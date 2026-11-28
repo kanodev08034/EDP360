@@ -1,0 +1,12 @@
+id: term.canonical-model
+type: term
+name: Canonical model
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Canonical model
+plain: Our common language for data, in three parts — the entities, the bundles that keep some of them together, and the contracts
+  they must meet to be certified. One model, applied one country and one business line at a time.
+example: Clients in two countries follow the same description, and are never mixed in one list.

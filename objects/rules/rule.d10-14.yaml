@@ -1,0 +1,37 @@
+id: rule.d10-14
+type: rule
+name: D10.14
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: null
+rule_family: domain
+domain: dom.d10
+rule: A Purchase Order, a Supplier Invoice and an Expense Report point to a Cost Centre valid on their date.
+severity: quarantine
+kind: reference
+entities:
+- ent.client-invoice
+- ent.client-payment
+- ent.gl-account
+- ent.edenred-company
+- ent.cost-allocation
+- ent.accounting-entry
+- ent.site-owner-payout
+- ent.energy-supply-invoice
+- ent.cost-centre
+- ent.supplier
+- ent.purchase-order
+- ent.supplier-invoice
+- ent.expense-report
+checks:
+- n: 1
+  text: A Purchase Order, a Supplier Invoice and an Expense Report point to a Cost Centre valid on their date.
+  kind: reference
+  targets:
+  - ent.purchase-order#cost_centre_ref
+  - ent.supplier-invoice#cost_centre_ref
+  - ent.expense-report#cost_centre_ref
+  - ent.cost-centre
+  derived: true

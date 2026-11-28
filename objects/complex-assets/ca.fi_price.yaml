@@ -1,0 +1,35 @@
+id: ca.fi_price
+type: complex-asset
+name: Price against the area
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.pricing-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.infrastructure360
+local_id: fi_price
+business_rules:
+- n: 1
+  text: Our price per kWh against our other sites in the same area and power class.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: Other operators' prices would need outside data, which the model does not hold.
+  kind: calculation
+  as_of: false
+counted_per: site × power class × month
+coverage: Sites with a tariff in force
+example: €0.59 per kWh at 150 kW; €0.55 on our other sites in the city
+reads:
+- vs.energy-tariffs-time-of-use-prices-grid-fees
+- pa.charging-site
+- pa.place
+- pa.evse
+reads_text:
+- Tariffs
+- Charging Site
+- Place
+- EVSE
+tags:
+- V0.3 Baseline

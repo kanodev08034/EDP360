@@ -1,0 +1,74 @@
+id: ent.purchase-order
+type: entity
+name: Purchase Order
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: null
+definition: 'An order Edenred places with a Supplier: who buys, for which cost centre, what category, how much, and its approval
+  and receipt.'
+group: F
+class: document
+domain: dom.d10
+generic_sor: sor.procurement
+declared_sor: Evalua
+assets:
+  a360.finance360: built_on
+business_line: Group
+key_fields:
+- field: purchase_order_id
+  holds: Identifier
+  type: id, key
+- field: purchase_order_number
+  holds: The number sent to the supplier
+  type: text
+- field: supplier_ref
+  holds: The Supplier
+  type: ref
+- field: buying_edenred_company_ref
+  holds: The Edenred Company that buys
+  type: ref
+- field: cost_centre_ref
+  holds: The Cost Centre charged
+  type: ref
+- field: requester_employee_ref
+  holds: The person who asked for it, an Employee
+  type: ref
+  pii: PII (via Employee)
+- field: spend_category_code
+  holds: Spend category
+  type: code
+  value_sets:
+  - vs.spend-category
+- field: order_date
+  holds: Date ordered
+  type: date
+- field: order_amount
+  holds: Order value, excluding tax
+  type: currency
+- field: order_currency
+  holds: Currency of the order
+  type: code
+  value_sets:
+  - vs.currency
+- field: purchase_order_status
+  holds: Draft · approved · ordered · received · closed · cancelled
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+relations:
+- field: supplier_ref
+  to: ent.supplier
+  kind: reference
+- field: buying_edenred_company_ref
+  to: ent.edenred-company
+  kind: reference
+- field: cost_centre_ref
+  to: ent.cost-centre
+  kind: reference
+- field: requester_employee_ref
+  to: ent.employee
+  kind: reference
+tags:
+- V0.3 Baseline

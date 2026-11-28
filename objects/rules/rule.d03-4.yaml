@@ -1,0 +1,30 @@
+id: rule.d03-4
+type: rule
+name: D03.4
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: domain
+domain: dom.d03
+rule: No field about a person crosses from the register.
+severity: block
+kind: entity
+entities:
+- ent.solution
+- ent.business-verification
+- ent.metric-definition
+- ent.business-unit
+- ent.business-signal
+- ent.recommendation
+- ent.legal-entity
+- ent.place
+- ent.residual-value-reference
+- ent.energy-price-index
+checks:
+- n: 1
+  text: No field about a person crosses from the register.
+  kind: privacy
+  targets: []
+  derived: true

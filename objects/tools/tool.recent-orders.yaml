@@ -1,0 +1,30 @@
+id: tool.recent-orders
+type: tool
+name: Recent orders
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d08
+tier: R0
+action: Search products, pricing and order status
+name_status: canonical
+zone: certified
+definition: Recent orders, as facts.
+touches:
+- object: ent.final-order
+  mode: read
+sor_types:
+- sor.order-management
+shortcut:
+  text: Orders API, only if an API product is in production. Orders as facts; never decides "active".
+  system: sys.back-office-oms
+rules:
+- B6.5
+- C55
+- §8
+ask: What did they order lately?
+example: Three orders in the last 90 days (facts, not a verdict).
+source: domains.md, C22 tool table

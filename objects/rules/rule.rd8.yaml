@@ -1,0 +1,11 @@
+id: rule.rd8
+type: rule
+name: RD8
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: register
+rule: A value set past its review date is shown as not reviewed.
+severity: warn

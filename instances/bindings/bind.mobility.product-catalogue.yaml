@@ -1,0 +1,32 @@
+id: bind.mobility.product-catalogue
+type: binding
+name: Mobility — Product catalogue
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+instance: inst.mobility
+sor_type: sor.product-catalogue
+entities:
+- ent.solution
+current:
+  system: null
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: discovery
+  end_date: null
+  migration_trigger: null
+  note: null
+target:
+  system: null
+  pattern: null
+  freshness: null
+  by: null
+  basis: null
+  confirmed: false
+candidates:
+- sys.product-master
+source: to fill at SCOPE

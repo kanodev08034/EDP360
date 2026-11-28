@@ -1,0 +1,12 @@
+id: term.anchor
+type: term
+name: Anchor
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Assets
+plain: The strongest outside identifier of a thing.
+example: The tax identifier for a company; the VIN for a vehicle.
+not: A name or a plate — never a key.

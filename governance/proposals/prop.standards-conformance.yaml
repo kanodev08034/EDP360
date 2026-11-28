@@ -1,0 +1,42 @@
+id: prop.standards-conformance
+type: proposal
+name: Standards conformance — EV charging, card payments, e-invoice, fuels and vehicles
+raised_by: Head of Assets Engineering & Acceleration
+raised_on: '2026-10-29'
+status: applied
+source: _inbox/reviews/review-standards-conformance-20261029.md
+targets:
+- ent.evse
+- ent.charging-connector
+- ent.charging-site
+- ent.charging-session
+- ent.charge-token
+- ent.evse-status-change
+- ent.roaming-settlement
+- ent.transaction
+- ent.client-invoice
+- ent.vehicle
+- ent.energy-price-index
+- ent.acceptance-point
+- vs.charging-connector-standard
+- vs.charge-token-type
+- vs.charging-role
+- vs.energy-and-fuel-product
+- vs.vehicle-class-powertrain-emission-class
+- vs.transaction-type
+- vs.evse-status
+- vs.charging-connector-status
+- vs.charging-connector-format
+- vs.charging-power-type
+- vs.charging-session-status
+- vs.authorisation-method
+- vs.charging-context
+- vs.charge-token-whitelist
+- vs.card-message-type
+- vs.card-response-code
+- vs.point-of-sale-entry-mode
+- vs.invoice-type
+- vs.vat-category
+- rule.rd10
+comments: []
+ruling: rul.standards-conformance

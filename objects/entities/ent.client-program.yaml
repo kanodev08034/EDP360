@@ -1,0 +1,70 @@
+id: ent.client-program
+type: entity
+name: Client Program
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: 'One Client''s configured subscription to one Solution, in one country and business line: the rules, limits, funding
+  and acceptance under which its Beneficiaries or Drivers use their instruments. Example: Maison Lemaire''s meal-voucher program
+  in Benefits & Engagement. It is not the issuer''s card programme: the issuer-level offering set up with a card scheme, such
+  as a meal card in one country, which the issuing platform calls a programme. In Mobility, the client''s fleet account plays
+  this role.'
+group: B
+class: master
+domain: dom.d07
+generic_sor: sor.program-card-management
+declared_sor: Paytech, the Core Issuing & Payments Platform; the rewards platform of one Engagement business unit (to confirm)
+assets:
+  a360.client360: built_on
+  a360.user360: built_on
+  a360.vehicle360: reads
+  a360.finance360: built_on
+business_line: Both
+key_fields:
+- field: client_program_id
+  holds: Identifier
+  type: uuid, key
+- field: client_ref
+  holds: The Client that owns it
+  type: ref
+- field: client_program_type
+  holds: Meal · food · multi · fleet…
+  type: picklist
+  value_sets:
+  - vs.client-program-type
+- field: program_funding_model
+  holds: Prepaid · postpaid
+  type: picklist
+  value_sets:
+  - vs.program-funding-model
+- field: load_schedule
+  holds: Load rhythm, for example monthly
+  type: schedule
+- field: client_program_status
+  holds: Setup → live → suspended → closed
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+- field: program_start_date
+  holds: Go-live date
+  type: date
+- field: funded_beneficiary_count
+  holds: Funded population
+  type: number, derived
+- field: country
+  holds: Country scope
+  type: code
+  value_sets:
+  - vs.country
+relations:
+- field: client_ref
+  to: ent.client
+  kind: reference
+- field: client_program_type
+  to: ent.solution
+  kind: reference
+tags:
+- V0.3 Baseline

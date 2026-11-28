@@ -1,0 +1,12 @@
+id: sys.braze
+type: system
+name: Braze
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: Braze
+plays:
+- sor_type: sor.marketing
+  note: customer engagement and activation, per country

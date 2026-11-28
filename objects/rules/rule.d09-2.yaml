@@ -1,0 +1,25 @@
+id: rule.d09-2
+type: rule
+name: D09.2
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d09
+rule: A Subscription's billing account exists in the same run.
+severity: quarantine
+kind: bundle
+bundle: Billing
+entities:
+- ent.billing-account
+- ent.subscription
+checks:
+- n: 1
+  text: A Subscription's billing account exists in the same run.
+  kind: reference
+  targets:
+  - ent.subscription#billing_account_ref
+  derived: true

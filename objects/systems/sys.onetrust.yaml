@@ -1,0 +1,12 @@
+id: sys.onetrust
+type: system
+name: OneTrust
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: OneTrust — the standard
+designation: standard
+plays:
+- sor_type: sor.consent

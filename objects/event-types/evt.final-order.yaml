@@ -1,0 +1,50 @@
+id: evt.final-order
+type: event-type
+name: Final Order changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+entity: ent.final-order
+sor_type: sor.order-management
+direction: from the source
+topic: '{instance}.order-management.final-order.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: final-order.received
+  name: Final Order received
+  field: final_order_status
+  value_set: vs.entity-status
+  dimension: Final Order
+  to: RECEIVED
+- event: final-order.in-fulfilment
+  name: Final Order in fulfilment
+  field: final_order_status
+  value_set: vs.entity-status
+  dimension: Final Order
+  to: IN_FULFILMENT
+- event: final-order.fulfilled
+  name: Final Order fulfilled
+  field: final_order_status
+  value_set: vs.entity-status
+  dimension: Final Order
+  to: FULFILLED
+- event: final-order.cancelled
+  name: Final Order cancelled
+  field: final_order_status
+  value_set: vs.entity-status
+  dimension: Final Order
+  to: CANCELLED
+privacy:
+  level: none
+  fields: []
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.final-order

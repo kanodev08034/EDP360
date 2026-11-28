@@ -1,0 +1,12 @@
+id: sys.core-products-authentication-service
+type: system
+name: Core products authentication service
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: Core products authentication service
+plays:
+- sor_type: sor.customer-identity-access
+  note: the digital log-ins of clients, merchants and users

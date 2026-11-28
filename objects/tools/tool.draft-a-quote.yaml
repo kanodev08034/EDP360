@@ -1,0 +1,25 @@
+id: tool.draft-a-quote
+type: tool
+name: Draft a quote
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d08
+tier: W1
+action: Draft a quote / price proposal
+name_status: canonical
+zone: master
+definition: Drafts a quote for a person to review. The pricing source per business line is to confirm.
+touches:
+- object: ent.quote
+  mode: write
+sor_types:
+- sor.sales
+rules:
+- B6.2
+ask: Draft a quote.
+example: Quote draft for 20 toll tags.
+source: domains.md, C22 tool table

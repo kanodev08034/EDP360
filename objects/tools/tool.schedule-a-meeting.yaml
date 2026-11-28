@@ -1,0 +1,27 @@
+id: tool.schedule-a-meeting
+type: tool
+name: Schedule a meeting
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  note: which function holds it is to confirm
+  steward: null
+domain: dom.d04
+tier: W1
+action: Schedule or propose a meeting
+name_status: working
+zone: master
+definition: Proposes a meeting invitation; a person sends it. Native Microsoft 365 in EdenSpark is the recorded exception
+  B7.5.
+touches:
+- label: Meeting & email
+  mode: write
+sor_types:
+- sor.knowledge-documents
+rules:
+- B7.5
+- B7.6
+ask: Book the follow-up meeting.
+example: Invitation drafted for the user to send.
+source: domains.md tier table (action without a C22 tool name yet; named when its domain product is defined — R3 A)

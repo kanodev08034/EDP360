@@ -1,0 +1,26 @@
+id: brg.bv4
+type: bridge
+name: Toll tag
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.vehicle360
+key: toll_tag_id
+decides: Toll cost per route and vehicle.
+example: Vehicle 004521 ↔ tag 88-2019
+entities:
+- ent.toll-tag
+tags:
+- V0.3 Baseline
+ends:
+  from: Vehicle
+  to: the toll tag
+bridge_kind: source-key
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: null

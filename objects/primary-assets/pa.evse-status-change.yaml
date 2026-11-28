@@ -1,0 +1,18 @@
+id: pa.evse-status-change
+type: primary-asset
+name: EVSE Status Change
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+scope: per-entity
+entity: ent.evse-status-change
+class: event
+kind: Resolved event
+re_keyed_to: Charging Connector → EVSE → Charge Point → Charging Site, as of the change
+assets:
+  a360.infrastructure360: built_on
+tags:
+- V0.4 Baseline

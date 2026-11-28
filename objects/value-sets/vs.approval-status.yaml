@@ -1,0 +1,52 @@
+id: vs.approval-status
+type: value-set
+name: Approval status
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: draft · submitted · approved · rejected
+scope: global
+tier: 1
+used_by_text: Price List, Quote
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: DRAFT
+    label:
+      en: draft
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: SUBMITTED
+    label:
+      en: submitted
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: APPROVED
+    label:
+      en: approved
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: REJECTED
+    label:
+      en: rejected
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

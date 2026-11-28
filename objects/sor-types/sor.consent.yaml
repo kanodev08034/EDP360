@@ -1,0 +1,17 @@
+id: sor.consent
+type: sor-type
+name: Consent & preferences
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: consent
+group: Customer lifecycle
+masters:
+- ent.consent
+domains:
+- dom.d12
+domains_text: D12 Marketing, Prospects & Leads
+tags:
+- V0.3 Baseline

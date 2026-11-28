@@ -1,0 +1,26 @@
+id: brg.bv3
+type: bridge
+name: Plate (dated)
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.vehicle360
+key: registration_plate
+decides: One vehicle's history stays in one place when the plate changes.
+example: ABC1234 → ABC1C34 (Mercosur), 2024
+entities:
+- ent.vehicle
+tags:
+- V0.3 Baseline
+ends:
+  from: Vehicle
+  to: the plate, which can change or move
+bridge_kind: source-key
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: null

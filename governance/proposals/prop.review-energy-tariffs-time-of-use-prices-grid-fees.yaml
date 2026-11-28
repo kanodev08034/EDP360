@@ -1,0 +1,14 @@
+id: prop.review-energy-tariffs-time-of-use-prices-grid-fees
+type: proposal
+name: Review the proposed values of Energy tariffs, time-of-use prices, grid fees (7)
+raised_by: Head of Assets Engineering & Acceleration
+raised_on: '2026-10-30'
+status: ruled
+review_by: role.bl-data-owner
+business_line: Mobility
+source: 'the proposal basis of the list: OCPI 2.3.0 Tariffs (TariffDimensionType, TariffType); price components and time bands
+  from usual electricity tariffs'
+targets:
+- vs.energy-tariffs-time-of-use-prices-grid-fees
+comments: []
+ruling: rul.reference-values-baseline

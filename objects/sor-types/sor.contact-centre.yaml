@@ -1,0 +1,17 @@
+id: sor.contact-centre
+type: sor-type
+name: Contact centre (calls)
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: contact_centre
+group: Customer lifecycle
+masters:
+- ent.voice-call
+domains:
+- dom.d11
+domains_text: D11 Customer & Service
+tags:
+- V0.3 Baseline

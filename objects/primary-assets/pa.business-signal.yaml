@@ -1,0 +1,21 @@
+id: pa.business-signal
+type: primary-asset
+name: Business Signal
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+scope: per-entity
+entity: ent.business-signal
+class: event
+kind: Resolved event
+re_keyed_to: its subject (client, legal entity, user, vehicle, card, merchant, charger), as of the time observed
+assets:
+  a360.client360: reads
+  a360.user360: reads
+  a360.vehicle360: reads
+  a360.merchant360: reads
+  a360.infrastructure360: reads
+tags:
+- V0.3 Baseline

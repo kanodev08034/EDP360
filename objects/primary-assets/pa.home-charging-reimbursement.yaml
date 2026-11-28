@@ -1,0 +1,20 @@
+id: pa.home-charging-reimbursement
+type: primary-asset
+name: Home-Charging Reimbursement
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+scope: per-entity
+entity: ent.home-charging-reimbursement
+class: document
+kind: Resolved document
+re_keyed_to: the employer (a Client) and the Charge Token; never the home address
+assets:
+  a360.user360: reads
+  a360.vehicle360: reads
+  a360.infrastructure360: built_on
+tags:
+- V0.3 Baseline

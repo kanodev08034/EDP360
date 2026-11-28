@@ -1,0 +1,36 @@
+id: rule.d07-6
+type: rule
+name: D07.6
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d07
+rule: A Driver's assigned vehicle exists in the same run; a vehicle's driver assignments are dated and do not overlap.
+severity: quarantine
+kind: bundle
+bundle: Fleet
+entities:
+- ent.client-program
+- ent.card
+- ent.beneficiary
+- ent.driver
+- ent.toll-tag
+- ent.charge-token
+- ent.card-balance-snapshot
+checks:
+- n: 1
+  text: A Driver's assigned vehicle exists in the same run
+  kind: reference
+  targets:
+  - ent.driver#assigned_vehicle_refs
+  derived: true
+- n: 2
+  text: a vehicle's driver assignments are dated and do not overlap.
+  kind: policy
+  targets:
+  - ent.driver#assigned_vehicle_refs
+  derived: true

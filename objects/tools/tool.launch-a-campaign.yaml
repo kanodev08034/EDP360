@@ -1,0 +1,15 @@
+id: tool.launch-a-campaign
+type: tool
+name: Launch a campaign
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d12
+tier: W2
+action: Launch a campaign to an external audience
+name_status: canonical
+zone: master
+source: domains.md, C22 tool table

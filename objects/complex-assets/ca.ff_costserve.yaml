@@ -1,0 +1,41 @@
+id: ca.ff_costserve
+type: complex-asset
+name: Cost to serve
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  note: Business-unit finance (D10 Finance & Invoicing)
+  steward: null
+asset_360: a360.finance360
+local_id: ff_costserve
+business_rules:
+- n: 1
+  text: The costs the ledger allocates to each client and solution — service effort, fees, funding, energy — per month, by
+    allocated cost type.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: The allocation rule and its version are recorded with each amount;
+  kind: calculation
+  as_of: false
+- n: 3
+  text: Finance owns the rule.
+  kind: calculation
+  as_of: false
+counted_per: client × solution × month
+coverage: Share of operating cost allocated to a client or a solution
+example: 'Mobility tolls: 0.46 million in October, two thirds paid to toll operators'
+reads:
+- pa.cost-allocation
+- pa.cost-centre
+- pa.gl-account
+- pa.solution
+reads_text:
+- Cost Allocation
+- Cost Centre
+- GL Account
+- Solution
+- Reference lists
+tags:
+- V0.4 Baseline

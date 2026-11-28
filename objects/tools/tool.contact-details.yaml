@@ -1,0 +1,26 @@
+id: tool.contact-details
+type: tool
+name: Contact details
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d11
+tier: R1
+action: Access individual contact records
+name_status: canonical
+zone: certified
+definition: Who to meet and how to reach them. Personal data.
+touches:
+- object: ent.client-contact
+  mode: read
+sor_types:
+- sor.sales
+rules:
+- B6.1
+- B6.7
+ask: Who do I meet?
+example: Fleet manager, phone and email. Personal data, purpose logged.
+source: domains.md, C22 tool table

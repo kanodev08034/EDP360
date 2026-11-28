@@ -1,0 +1,16 @@
+id: term.business-unit
+type: term
+name: Business Unit
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Organisation
+plain: 'How Edenred organises and owns: a business line in a country, or a group of countries. A management view, linked with
+  dates to the Edenred Companies that run it.'
+example: A Benefits & Engagement business unit covering two countries, run by three Edenred Companies.
+not: The operational business unit of the finance system, which processes transactions. Where a source delivers one, it is
+  a source attribute only.
+tags:
+- V0.3 Baseline

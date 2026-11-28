@@ -1,0 +1,47 @@
+id: ent.vehicle-inspection
+type: entity
+name: Vehicle Inspection
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+definition: 'A required inspection or emissions test of a vehicle: when it is due, when it was done, and the result.'
+group: D
+class: document
+domain: dom.d13
+generic_sor: sor.fleet-management
+declared_sor: Mobility platform
+assets:
+  a360.vehicle360: built_on
+business_line: Mobility
+key_fields:
+- field: vehicle_inspection_id
+  holds: Identifier
+  type: id, key
+- field: vehicle_ref
+  holds: The Vehicle
+  type: ref
+- field: vehicle_inspection_type
+  holds: Kind of inspection
+  type: picklist
+  value_sets:
+  - vs.vehicle-inspection-type
+- field: inspection_due_date
+  holds: Due date
+  type: date
+- field: inspection_done_date
+  holds: Date done
+  type: date
+- field: inspection_result
+  holds: Passed · failed
+  type: picklist
+  value_sets:
+  - vs.entity-status
+relations:
+- field: vehicle_ref
+  to: ent.vehicle
+  kind: reference
+tags:
+- V0.3 Baseline

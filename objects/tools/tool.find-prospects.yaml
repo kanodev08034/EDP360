@@ -1,0 +1,15 @@
+id: tool.find-prospects
+type: tool
+name: Find prospects
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d12
+tier: R0
+action: Search leads by firmographic criteria and score
+name_status: canonical
+zone: certified
+source: domains.md, C22 tool table

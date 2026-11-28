@@ -1,0 +1,14 @@
+id: prop.review-program-type
+type: proposal
+name: Review the proposed values of Program type (10)
+raised_by: Head of Assets Engineering & Acceleration
+raised_on: '2026-10-30'
+status: ruled
+review_by: role.bl-data-owner
+business_line: each
+source: 'the proposal basis of the list: the program types of Edenred''s three business lines; seven map to no solution family
+  yet — see the note'
+targets:
+- vs.client-program-type
+comments: []
+ruling: rul.reference-values-baseline

@@ -1,0 +1,24 @@
+id: rule.d02-4
+type: rule
+name: D02.4
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: domain
+domain: dom.d02
+rule: A Sign-in's method and result map to the register.
+severity: quarantine
+kind: entity
+entities:
+- ent.digital-account
+- ent.sign-in
+checks:
+- n: 1
+  text: A Sign-in's method and result map to the register.
+  kind: validity
+  targets:
+  - ent.sign-in#sign_in_method
+  - ent.sign-in#sign_in_result
+  derived: true

@@ -1,0 +1,30 @@
+id: brg.bf_supplier_le
+type: bridge
+name: Supplier ↔ Legal Entity, by tax identifier
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.finance360
+key: tax_identifier
+decides: ''
+example: Supplier S-0091 ↔ Legal Entity 004211
+systems_of_record:
+- procurement
+- identity_registry
+ends:
+  from: Supplier
+  to: Legal Entity
+bridge_kind: relationship
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: null
+entities:
+- ent.supplier
+- ent.legal-entity
+tags:
+- V0.4 Baseline

@@ -1,0 +1,37 @@
+id: rule.d03-7
+type: rule
+name: D03.7
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: domain
+domain: dom.d03
+rule: A Business Unit's Edenred Companies resolve to existing Edenred Companies; the links are dated.
+severity: quarantine
+kind: reference
+entities:
+- ent.solution
+- ent.business-verification
+- ent.metric-definition
+- ent.business-unit
+- ent.business-signal
+- ent.recommendation
+- ent.legal-entity
+- ent.place
+- ent.residual-value-reference
+- ent.energy-price-index
+checks:
+- n: 1
+  text: A Business Unit's Edenred Companies resolve to existing Edenred Companies
+  kind: reference
+  targets:
+  - ent.business-unit#edenred_company_refs
+  derived: true
+- n: 2
+  text: the links are dated.
+  kind: policy
+  targets:
+  - ent.business-unit
+  derived: true

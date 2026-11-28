@@ -1,0 +1,39 @@
+id: bind.mobility.fleet-management
+type: binding
+name: Mobility — Fleet management
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+instance: inst.mobility
+sor_type: sor.fleet-management
+entities:
+- ent.vehicle
+- ent.driver
+- ent.maintenance-order
+- ent.tyre-set
+- ent.lease-contract
+- ent.insurance-policy
+- ent.vehicle-tax-record
+- ent.vehicle-inspection
+- ent.traffic-fine
+- ent.home-charging-reimbursement
+current:
+  system: sys.mobility-platform
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: discovery
+  end_date: null
+  migration_trigger: null
+  note: null
+target:
+  system: sys.mobility-platform
+  pattern: null
+  freshness: null
+  by: null
+  basis: null
+  confirmed: false
+source: seeded from the notes

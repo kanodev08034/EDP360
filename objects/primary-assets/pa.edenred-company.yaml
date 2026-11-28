@@ -1,0 +1,18 @@
+id: pa.edenred-company
+type: primary-asset
+name: Edenred Company
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+scope: per-entity
+entity: ent.edenred-company
+class: master
+kind: Resolved master
+anchor: Its Legal Entity (tax identifier)
+assets:
+  a360.client360: reads
+  a360.merchant360: reads
+tags:
+- V0.3 Baseline

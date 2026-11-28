@@ -1,0 +1,30 @@
+id: rule.d10-3
+type: rule
+name: D10.3
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d10
+rule: The fiscal document ID is unique per country.
+severity: block
+kind: entity
+entities:
+- ent.client-invoice
+- ent.client-payment
+- ent.gl-account
+- ent.edenred-company
+- ent.cost-allocation
+- ent.accounting-entry
+- ent.site-owner-payout
+- ent.energy-supply-invoice
+checks:
+- n: 1
+  text: The fiscal document ID is unique per country.
+  kind: uniqueness
+  targets:
+  - ent.edenred-company#country_of_incorporation
+  derived: true

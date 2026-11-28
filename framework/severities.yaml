@@ -1,0 +1,13 @@
+severities:
+  block:
+    visual: Stop
+    colour: red
+    effect: The run is not promoted; the last certified run stays.
+  quarantine:
+    visual: Hold
+    colour: amber
+    effect: The row is held, counted and reported to the source owner.
+  warn:
+    visual: Flag
+    colour: blue
+    effect: The row promotes; the breach lowers coverage or the identity grade.

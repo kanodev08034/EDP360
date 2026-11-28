@@ -1,0 +1,15 @@
+id: bnd.procurement
+type: bundle
+name: Procurement
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+sor_role: sor.procurement
+entities:
+- ent.supplier
+- ent.purchase-order
+rules:
+- rule.d10-13
+why: A purchase order never exists without its supplier

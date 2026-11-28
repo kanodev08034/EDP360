@@ -1,0 +1,30 @@
+id: ca.fm_earn
+type: complex-asset
+name: Merchant revenue and commission
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  consulted:
+  - role.bl-data-owner
+  steward: null
+asset_360: a360.merchant360
+local_id: fm_earn
+business_rules:
+- n: 1
+  text: Commission and payment volume per merchant, month by month, under the contract terms in force on each payment date.
+  kind: calculation
+  as_of: false
+counted_per: merchant × month
+coverage: Merchants with commission terms on file
+example: 1.9% on 4.1 million this year
+reads:
+- pa.transaction
+- pa.client-contract
+- pa.merchant-settlement
+- pa.partner-merchant
+reads_text:
+- Transaction
+- Client Contract
+- Merchant Settlement
+- Partner Merchant

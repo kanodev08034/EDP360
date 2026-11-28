@@ -1,0 +1,12 @@
+id: sys.selligent
+type: system
+name: Selligent
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: Selligent
+plays:
+- sor_type: sor.marketing
+  note: campaigns and activation, per country

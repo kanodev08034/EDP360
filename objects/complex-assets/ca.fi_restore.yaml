@@ -1,0 +1,39 @@
+id: ca.fi_restore
+type: complex-asset
+name: Time to restore
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.charging-operations
+  business_line: Mobility
+  steward: null
+asset_360: a360.infrastructure360
+local_id: fi_restore
+business_rules:
+- n: 1
+  text: 'Per site and month: the time from the start of each outage to its end, by outage type and by the intervention that
+    ended it, and the share of outages a remote action resolved.'
+  kind: calculation
+  as_of: false
+- n: 2
+  text: A charging point reset again and again within the month is flagged for an on-site repair.
+  kind: calculation
+  as_of: false
+counted_per: site × month
+coverage: Outages with an end, and interventions linked to their outage
+example: Outages lasted 3 hours on average; remote resets ended 62% within 20 minutes; point 7 reset 11 times
+why: It is the answer that lets a person, or an agent, learn which fixes work.
+reads:
+- pa.charger-outage
+- pa.charger-intervention
+- pa.evse
+- pa.charge-point
+- pa.charging-site
+reads_text:
+- Charger Outage
+- Charger Intervention
+- EVSE
+- Charge Point
+- Charging Site
+tags:
+- V0.4 Baseline

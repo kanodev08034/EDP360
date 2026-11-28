@@ -1,0 +1,16 @@
+id: pat.zero-copy
+type: integration-pattern
+name: Zero-copy share
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+tools: Delta Sharing · Data360 zero copy
+freshness_classes:
+- near-real-time
+source_tier: Platform to platform
+when: Between Data360 and EDP 360, the default connectivity tier. CRM signals that land in the lakehouse still enter Raw through
+  Layer 6, never by reverse ETL.
+target_allowed: true
+source: salesforce-target-architecture — connectivity tiers; architecture-reference L5

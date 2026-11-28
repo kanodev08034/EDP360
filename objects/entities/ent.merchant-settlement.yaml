@@ -1,0 +1,70 @@
+id: ent.merchant-settlement
+type: entity
+name: Merchant Settlement
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: 'What Edenred pays a Partner Merchant: the face value of the transactions it accepted, less the merchant commission
+  — the reimbursement of the merchant.'
+group: C
+class: event
+domain: dom.d06
+generic_sor: sor.merchant-acquiring-settlement
+declared_sor: Paytech
+assets:
+  a360.merchant360: built_on
+  a360.finance360: built_on
+business_line: Both
+standard: ISO 20022 acquiring and settlement messages
+conformance: not yet checked
+key_fields:
+- field: merchant_settlement_id
+  holds: Identifier
+  type: uuid, key
+- field: partner_merchant_ref
+  holds: The Partner Merchant paid
+  type: ref
+- field: settlement_period_start_date
+  holds: Start of the settlement window
+  type: date
+- field: settlement_period_end_date
+  holds: End of the settlement window
+  type: date
+- field: gross_settlement_amount
+  holds: Gross amount
+  type: currency
+- field: settlement_fee_amount
+  holds: Fees withheld
+  type: currency
+- field: net_settlement_amount
+  holds: Net amount paid
+  type: currency
+- field: settlement_currency
+  holds: Currency of the settlement
+  type: code
+  value_sets:
+  - vs.currency
+- field: merchant_settlement_status
+  holds: Calculated → paid → reconciled
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+- field: payout_value_date
+  holds: Value date of the payout
+  type: date
+- field: payout_trace_key
+  holds: Bank or payment trace
+  type: identifier
+  pii: business-sensitive
+- field: ledger_reconciliation_key
+  holds: The ledger match
+  type: identifier
+relations:
+- field: partner_merchant_ref
+  to: ent.partner-merchant
+  kind: reference
+tags:
+- V0.3 Baseline

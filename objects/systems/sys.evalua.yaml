@@ -1,0 +1,11 @@
+id: sys.evalua
+type: system
+name: Evalua
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: null
+described_as: 'Evalua: source-to-pay — suppliers, sourcing and purchase orders'
+plays:
+- sor_type: sor.procurement

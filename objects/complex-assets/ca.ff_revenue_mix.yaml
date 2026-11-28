@@ -1,0 +1,37 @@
+id: ca.ff_revenue_mix
+type: complex-asset
+name: Revenue by solution and client segment
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  note: Business-unit finance (D10 Finance & Invoicing)
+  steward: null
+asset_360: a360.finance360
+local_id: ff_revenue_mix
+business_rules:
+- n: 1
+  text: Splits revenue by solution and by client segment, from the postings that carry them.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: Revenue the ledger does not split shows as "not split", never spread by a ratio.
+  kind: calculation
+  as_of: false
+counted_per: business unit × solution × segment × month
+coverage: Share of revenue split by solution
+example: 'Mobility: fuel cards 1.62 · tolls 0.51 · charging 0.18 · not split 0.04 million'
+reads:
+- ca.ff_revenue
+- pa.accounting-entry
+- pa.gl-account
+- pa.solution
+- pa.client
+reads_text:
+- Revenue by business unit
+- Accounting Entry
+- GL Account
+- Solution
+- Client
+tags:
+- V0.4 Baseline

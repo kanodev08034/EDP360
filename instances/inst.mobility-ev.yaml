@@ -1,0 +1,14 @@
+id: inst.mobility-ev
+type: instance
+name: Mobility EV charging
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+country: null
+business_line: Mobility
+hub: null
+source: A second Mobility instance for EVinfra360, because charging assets are certified per country (domains.md B4; GC ruling
+  R1 A, 31 Oct 2026). Its country is set at SCOPE.

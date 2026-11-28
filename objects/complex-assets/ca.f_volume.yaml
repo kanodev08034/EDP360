@@ -1,0 +1,38 @@
+id: ca.f_volume
+type: complex-asset
+name: Business volume per product
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  consulted:
+  - role.finance-owner
+  steward: null
+asset_360: a360.client360
+local_id: f_volume
+business_rules:
+- n: 1
+  text: The face value loaded or ordered, per client, product and month.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: 'It is not revenue: revenue is the fees we invoice.'
+  kind: calculation
+  as_of: false
+counted_per: client × product × month
+coverage: Loads resolved to a client and a product
+example: €184,000 of meal vouchers loaded in the last 4 months
+why: Some countries take it from the ledger instead, filtered by account; the rule card says which.
+reads:
+- pa.transaction
+- pa.client-program
+- pa.solution
+- brg.b3
+reads_text:
+- Transaction
+- Client Program
+- Solution
+- Core Issuing & Payments client ID
+tags:
+- V0.3 Baseline

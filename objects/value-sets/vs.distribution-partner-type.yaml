@@ -1,0 +1,44 @@
+id: vs.distribution-partner-type
+type: value-set
+name: Distribution partner type
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: reseller · broker · referral partner
+scope: global
+tier: 1
+used_by_text: Distribution Partner
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: RESELLER
+    label:
+      en: reseller
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: BROKER
+    label:
+      en: broker
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: REFERRAL_PARTNER
+    label:
+      en: referral partner
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

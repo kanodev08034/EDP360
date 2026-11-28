@@ -1,0 +1,52 @@
+id: vs.metric-level
+type: value-set
+name: Metric level
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: client · client program · country · business line
+scope: global
+tier: 1
+used_by_text: Metric Definition
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: CLIENT
+    label:
+      en: client
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CLIENT_PROGRAM
+    label:
+      en: client program
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: COUNTRY
+    label:
+      en: country
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: BUSINESS_LINE
+    label:
+      en: business line
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

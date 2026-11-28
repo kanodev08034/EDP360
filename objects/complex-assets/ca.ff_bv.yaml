@@ -1,0 +1,39 @@
+id: ca.ff_bv
+type: complex-asset
+name: Business volume
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  note: The business line; Group Finance for the definition
+  steward: null
+asset_360: a360.finance360
+local_id: ff_bv
+business_rules:
+- n: 1
+  text: 'Edenred''s activity measure: the issue volume of the preloaded solutions, plus the transaction volume of the other
+    solutions.'
+  kind: calculation
+  as_of: false
+- n: 2
+  text: A payment made on a preloaded card is never counted twice.
+  kind: calculation
+  as_of: false
+- n: 3
+  text: It is not revenue.
+  kind: calculation
+  as_of: false
+counted_per: business unit × month
+coverage: As issue and transaction volume
+example: Benefits & Engagement 48.6 million · Mobility 61.2 million
+reads:
+- ca.ff_issue
+- ca.ff_txnvol
+- pa.solution
+reads_text:
+- Issue volume
+- Transaction volume
+- Solution
+tags:
+- V0.4 Baseline

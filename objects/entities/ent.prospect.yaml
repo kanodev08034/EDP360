@@ -1,0 +1,90 @@
+id: ent.prospect
+type: entity
+name: Prospect
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: A company we are pursuing that is not yet a Client. Its propensity score is an attribute, computed in marketing.
+group: A
+class: master
+domain: dom.d12
+generic_sor: sor.sales
+declared_sor: Salesforce
+assets:
+  a360.client360: reads
+business_line: Both
+key_fields:
+- field: prospect_id
+  holds: Identifier
+  type: id, key
+- field: prospect_company_name
+  holds: Company name
+  type: text, required
+- field: legal_entity_ref
+  holds: The Legal Entity it is a role of, once resolved (role bridge, dated)
+  type: ref
+- field: tax_identifier
+  holds: Company tax identifier when known; used to resolve its Legal Entity
+  type: text, validated
+  pii: PII if sole trader
+- field: tax_identifier_type
+  holds: Kind of tax identifier
+  type: picklist
+  value_sets:
+  - vs.tax-identifier-type
+- field: main_client_contact_ref
+  holds: The person we are in touch with, a Client Contact
+  type: ref
+  pii: (PII via Client Contact)
+- field: lead_source_channel
+  holds: Channel the lead came from (WhatsApp, web, campaign)
+  type: picklist
+  value_sets:
+  - vs.interaction-channel
+- field: prospect_status
+  holds: Open → working → qualified → converted
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+- field: company_employee_count
+  holds: Declared size
+  type: number
+- field: solution_interests
+  holds: Meal · food · multi · fleet…
+  type: multi-select
+  value_sets:
+  - vs.solution-family
+- field: lead_score
+  holds: Composite lead score
+  type: number, copy
+- field: converted_client_ref
+  holds: The Client it became
+  type: ref
+- field: converted_opportunity_ref
+  holds: The Opportunity it became
+  type: ref
+- field: propensity_score
+  holds: Model score, 0–100 (behaviour and fit), computed in marketing
+  type: number, computed
+- field: propensity_grade
+  holds: Band A–D of the score
+  type: picklist, computed
+relations:
+- field: legal_entity_ref
+  to: ent.legal-entity
+  kind: role
+  note: A role of the Legal Entity, linked by a dated bridge at Primary.
+- field: main_client_contact_ref
+  to: ent.client-contact
+  kind: reference
+- field: converted_client_ref
+  to: ent.client
+  kind: reference
+- field: converted_opportunity_ref
+  to: ent.opportunity
+  kind: reference
+tags:
+- V0.3 Baseline

@@ -1,0 +1,23 @@
+topic,event_type,entity,role,binding,direction,privacy,transitions,status
+group.expense-management.expense-report.v1,evt.expense-report,Expense Report,Expense management,bind.group.expense-management,from the source,personal,expense-report.draft · expense-report.submitted · expense-report.approved · expense-report.rejected · expense-report.paid,baseline
+group.human-resources.employee.v1,evt.employee,Employee,Human resources,bind.group.human-resources,from the source,personal,employee.active · employee.on-leave · employee.left,baseline
+group.human-resources.organisation-unit.v1,evt.organisation-unit,Organisation Unit,Human resources,bind.group.human-resources,from the source,personal,organisation-unit.active · organisation-unit.closed,baseline
+group.identity-registry.legal-entity.v1,evt.legal-entity,Legal Entity,Identity registry,bind.group.identity-registry,published by EDP 360,personal,,baseline
+group.identity-registry.place.v1,evt.place,Place,Identity registry,bind.group.identity-registry,published by EDP 360,none,,baseline
+group.knowledge-documents.knowledge-article.v1,evt.knowledge-article,Knowledge Article,Knowledge & documents,bind.group.knowledge-documents,from the source,none,knowledge-article.draft · knowledge-article.published · knowledge-article.archived,baseline
+group.knowledge-documents.workplace-document.v1,evt.workplace-document,Workplace Document,Knowledge & documents,bind.group.knowledge-documents,from the source,personal,,baseline
+group.metric-semantic-catalogue.metric-definition.v1,evt.metric-definition,Metric Definition,Metric & semantic catalogue,bind.group.metric-semantic-catalogue,published by EDP 360,none,metric-definition.certified · metric-definition.draft · metric-definition.deprecated,baseline
+group.procurement.supplier.v1,evt.supplier,Supplier,Procurement,bind.group.procurement,from the source,sensitive,supplier.onboarding · supplier.active · supplier.blocked · supplier.ended,baseline
+group.procurement.purchase-order.v1,evt.purchase-order,Purchase Order,Procurement,bind.group.procurement,from the source,personal,purchase-order.draft · purchase-order.approved · purchase-order.ordered · purchase-order.received · purchase-order.closed · purchase-order.cancelled,baseline
+group.recommendation-log.recommendation.v1,evt.recommendation,Recommendation,Recommendation log,bind.group.recommendation-log,published by EDP 360,personal,,baseline
+group.reference-data-register.residual-value-reference.v1,evt.residual-value-reference,Residual Value Reference,Reference-data register,bind.group.reference-data-register,published by EDP 360,none,,baseline
+group.reference-data-register.energy-price-index.v1,evt.energy-price-index,Energy Price Index,Reference-data register,bind.group.reference-data-register,published by EDP 360,none,,baseline
+group.signal-register.business-signal.v1,evt.business-signal,Business Signal,Signal register,bind.group.signal-register,published by EDP 360,personal,business-signal.new · business-signal.acknowledged · business-signal.closed,baseline
+group.work-it-service-management.work-item.v1,evt.work-item,Work Item,Work & IT service management,bind.group.work-it-service-management,from the source,personal,,baseline
+group.work-it-service-management.it-incident.v1,evt.it-incident,IT Incident,Work & IT service management,bind.group.work-it-service-management,from the source,none,,baseline
+group.work-it-service-management.it-problem.v1,evt.it-problem,IT Problem,Work & IT service management,bind.group.work-it-service-management,from the source,none,,baseline
+group.work-it-service-management.it-change.v1,evt.it-change,IT Change,Work & IT service management,bind.group.work-it-service-management,from the source,none,,baseline
+group.work-it-service-management.application.v1,evt.application,Application,Work & IT service management,bind.group.work-it-service-management,from the source,personal,application.planned · application.live · application.retiring · application.retired,baseline
+group.work-it-service-management.device.v1,evt.device,Device,Work & IT service management,bind.group.work-it-service-management,from the source,personal,device.in-stock · device.assigned · device.in-repair · device.retired,baseline
+group.work-it-service-management.software-licence.v1,evt.software-licence,Software Licence,Work & IT service management,bind.group.work-it-service-management,from the source,none,software-licence.active · software-licence.expired,baseline
+group.workplace-facilities.office.v1,evt.office,Office,Workplace & facilities,bind.group.workplace-facilities,from the source,none,office.open · office.closed,baseline

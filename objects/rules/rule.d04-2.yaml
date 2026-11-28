@@ -1,0 +1,25 @@
+id: rule.d04-2
+type: rule
+name: D04.2
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  steward: null
+rule_family: domain
+domain: dom.d04
+rule: 'Only contract fields of an Employee cross: never national identifiers, pay, health or performance data.'
+severity: block
+kind: entity
+entities:
+- ent.workplace-document
+- ent.employee
+- ent.organisation-unit
+- ent.office
+checks:
+- n: 1
+  text: Only contract fields of an Employee cross
+  kind: privacy
+  targets:
+  - ent.employee
+  derived: true

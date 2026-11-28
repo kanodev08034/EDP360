@@ -1,0 +1,11 @@
+id: rule.u11
+type: rule
+name: U11
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: common
+rule: A reference to a row delivered by another run of the same source instance resolves at the same or a later watermark.
+severity: quarantine

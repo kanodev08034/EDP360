@@ -1,0 +1,16 @@
+id: bnd.client-program
+type: bundle
+name: Client Program
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+sor_role: sor.program-card-management
+entities:
+- ent.client-program
+- ent.card
+- ent.client-unit
+rules:
+- rule.d07-3
+why: Opening or closing a program opens or closes its cards; units scope them

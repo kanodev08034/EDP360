@@ -1,0 +1,11 @@
+id: term.identity-grade-a-d
+type: term
+name: Identity grade (A–D)
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Assets
+plain: How sure we are that a record is one real thing. A — anchor confirmed; B — anchor present; C — two facts agree; D —
+  one record only. The grade travels with every number.

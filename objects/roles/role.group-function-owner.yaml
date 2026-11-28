@@ -1,0 +1,11 @@
+id: role.group-function-owner
+type: role
+name: Group function owner
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.productops-head
+  steward: null
+kind: ownership
+scoped_by_business_line: false
+definition: Owns the meaning of a group function's domain (D04, D05). Which function holds it is to confirm.

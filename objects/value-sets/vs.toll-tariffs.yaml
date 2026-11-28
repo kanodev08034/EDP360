@@ -1,0 +1,137 @@
+id: vs.toll-tariffs
+type: value-set
+name: Toll tariffs
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: role.register-steward
+kind: reference table
+summary: operator tables, by vehicle class and emission class
+scope: per country
+tier: 3
+used_by_text: Transaction (toll)
+review_date: null
+enumerated: true
+note: 'a reference table: operator tables by vehicle class (UNECE), axles, Euro class and CO₂ class'
+proposal_basis: 'Eurovignette Directive (EU) 2022/362: distance- and time-based charging, CO₂ emission classes 1 to 5 for
+  heavy vehicles; axles as toll operators class vehicles'
+dimensions:
+- name: charging basis
+  values:
+  - code: DISTANCE_BASED
+    label:
+      en: Distance-based
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: SECTION_BASED
+    label:
+      en: Section-based
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: TIME_BASED
+    label:
+      en: Time-based
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: CONGESTION_ZONE
+    label:
+      en: Congestion zone
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+- name: axles
+  values:
+  - code: 2_AXLES
+    label:
+      en: 2 axles
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: 3_AXLES
+    label:
+      en: 3 axles
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: 4_AXLES
+    label:
+      en: 4 axles
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: 5_OR_MORE_AXLES
+    label:
+      en: 5 or more axles
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+- name: CO₂ emission class
+  values:
+  - code: CO2_CLASS_1
+    label:
+      en: CO2 class 1
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: CO2_CLASS_2
+    label:
+      en: CO2 class 2
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: CO2_CLASS_3
+    label:
+      en: CO2 class 3
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: CO2_CLASS_4
+    label:
+      en: CO2 class 4
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: CO2_CLASS_5
+    label:
+      en: CO2 class 5
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+tags:
+- V0.3 Baseline

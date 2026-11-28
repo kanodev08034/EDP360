@@ -1,0 +1,69 @@
+id: vs.it-device-type
+type: value-set
+name: IT device type
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  steward: role.register-steward
+kind: value set
+summary: laptop · desktop · phone · tablet · monitor · other
+scope: global
+tier: 1
+used_by_text: Device
+review_date: null
+enumerated: true
+proposal_basis: usual practice; to confirm with the owner
+dimensions:
+- name: values
+  values:
+  - code: LAPTOP
+    label:
+      en: Laptop
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: DESKTOP
+    label:
+      en: Desktop
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: PHONE
+    label:
+      en: Phone
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: TABLET
+    label:
+      en: Tablet
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: MONITOR
+    label:
+      en: Monitor
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: OTHER
+    label:
+      en: Other
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+tags:
+- V0.3 Baseline

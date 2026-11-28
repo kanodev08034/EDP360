@@ -1,0 +1,54 @@
+id: evt.device
+type: event-type
+name: Device changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  consulted:
+  - role.data-protection-officer
+  steward: null
+entity: ent.device
+sor_type: sor.work-it-service-management
+direction: from the source
+topic: group.work-it-service-management.device.v1
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: device.in-stock
+  name: Device in stock
+  field: device_status
+  value_set: vs.entity-status
+  dimension: Device
+  to: IN_STOCK
+- event: device.assigned
+  name: Device assigned
+  field: device_status
+  value_set: vs.entity-status
+  dimension: Device
+  to: ASSIGNED
+- event: device.in-repair
+  name: Device in repair
+  field: device_status
+  value_set: vs.entity-status
+  dimension: Device
+  to: IN_REPAIR
+- event: device.retired
+  name: Device retired
+  field: device_status
+  value_set: vs.entity-status
+  dimension: Device
+  to: RETIRED
+privacy:
+  level: personal
+  fields:
+  - field: assigned_employee_ref
+    handling: carried
+    basis: PII (via Employee)
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.device

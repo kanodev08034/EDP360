@@ -1,0 +1,26 @@
+id: tool.open-cases
+type: tool
+name: Open cases
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d11
+tier: R0
+action: Get account health and open cases
+name_status: canonical
+zone: certified
+definition: Open service cases. Needs near-real-time freshness.
+touches:
+- object: ent.service-case
+  mode: read
+sor_types:
+- sor.customer-service
+rules:
+- B6.1
+- freshness
+ask: Any open problem?
+example: 'One open case: a delayed card delivery.'
+source: domains.md, C22 tool table

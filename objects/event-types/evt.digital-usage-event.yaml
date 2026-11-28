@@ -1,0 +1,31 @@
+id: evt.digital-usage-event
+type: event-type
+name: Digital Usage Event changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  consulted:
+  - role.data-protection-officer
+  steward: null
+entity: ent.digital-usage-event
+sor_type: sor.product-analytics
+direction: from the source
+topic: '{instance}.product-analytics.digital-usage-event.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions: []
+privacy:
+  level: personal
+  fields:
+  - field: pseudonymous_account_key
+    handling: carried
+    basis: pseudonymous
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.digital-usage-event

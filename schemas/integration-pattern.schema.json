@@ -1,0 +1,122 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "integration-pattern",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "type",
+  "name",
+  "status",
+  "release",
+  "owners",
+  "tools",
+  "freshness_classes",
+  "when",
+  "target_allowed"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^pat\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "type": {
+   "const": "integration-pattern"
+  },
+  "name": {
+   "type": "string"
+  },
+  "status": {
+   "enum": [
+    "draft",
+    "proposed",
+    "baseline",
+    "canonical",
+    "retired"
+   ]
+  },
+  "release": {
+   "type": "string"
+  },
+  "owners": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "meaning_owner",
+    "steward"
+   ],
+   "properties": {
+    "meaning_owner": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^role\\.[a-z0-9\\-]+$"
+    },
+    "business_line": {
+     "enum": [
+      "Mobility",
+      "Benefits & Engagement",
+      "each",
+      null
+     ]
+    },
+    "consulted": {
+     "type": "array",
+     "items": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "pattern": "^role\\.[a-z0-9\\-]+$"
+     }
+    },
+    "steward": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^role\\.[a-z0-9\\-]+$"
+    },
+    "note": {
+     "type": "string"
+    }
+   }
+  },
+  "tags": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "tools": {
+   "type": "string"
+  },
+  "freshness_classes": {
+   "type": "array",
+   "items": {
+    "enum": [
+     "batch",
+     "near-real-time",
+     "real-time"
+    ]
+   }
+  },
+  "source_tier": {
+   "type": "string"
+  },
+  "when": {
+   "type": "string"
+  },
+  "target_allowed": {
+   "enum": [
+    true,
+    false,
+    "with justification"
+   ]
+  },
+  "source": {
+   "type": "string"
+  }
+ }
+}

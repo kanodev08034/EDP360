@@ -1,0 +1,168 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "bridge",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "type",
+  "name",
+  "status",
+  "release",
+  "owners",
+  "asset_360",
+  "key",
+  "decides"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^brg\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "type": {
+   "const": "bridge"
+  },
+  "name": {
+   "type": "string"
+  },
+  "status": {
+   "enum": [
+    "draft",
+    "proposed",
+    "baseline",
+    "canonical",
+    "retired"
+   ]
+  },
+  "release": {
+   "type": "string"
+  },
+  "owners": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "meaning_owner",
+    "steward"
+   ],
+   "properties": {
+    "meaning_owner": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^role\\.[a-z0-9\\-]+$"
+    },
+    "business_line": {
+     "enum": [
+      "Mobility",
+      "Benefits & Engagement",
+      "each",
+      null
+     ]
+    },
+    "consulted": {
+     "type": "array",
+     "items": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "pattern": "^role\\.[a-z0-9\\-]+$"
+     }
+    },
+    "steward": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^role\\.[a-z0-9\\-]+$"
+    },
+    "note": {
+     "type": "string"
+    }
+   }
+  },
+  "tags": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "asset_360": {
+   "type": "string",
+   "pattern": "^a360\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "key": {
+   "type": "string"
+  },
+  "decides": {
+   "type": "string"
+  },
+  "example": {
+   "type": "string"
+  },
+  "entities": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^ent\\.[A-Za-z0-9_.\\-]+$"
+   }
+  },
+  "systems_of_record": {},
+  "ends": {
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "from": {
+     "type": "string"
+    },
+    "to": {
+     "type": "string"
+    }
+   }
+  },
+  "bridge_kind": {
+   "enum": [
+    "source-key",
+    "relationship"
+   ]
+  },
+  "created_by": {
+   "enum": [
+    "declared",
+    "matched",
+    null
+   ]
+  },
+  "match_rule": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "overlap_rule": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "freshness": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "risk_tier": {
+   "enum": [
+    "R0",
+    "R1"
+   ]
+  },
+  "scope_rule": {
+   "type": [
+    "string",
+    "null"
+   ]
+  }
+ }
+}

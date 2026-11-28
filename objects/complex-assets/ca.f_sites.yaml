@@ -1,0 +1,33 @@
+id: ca.f_sites
+type: complex-asset
+name: Sites without a program
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+local_id: f_sites
+business_rules:
+- n: 1
+  text: The client's sites that have no program yet.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: Needs the client's sites, which no bundle feeds into Client360 yet (the site link).
+  kind: calculation
+  as_of: false
+counted_per: client × site
+coverage: Clients with their sites
+example: 2 of 5 sites covered
+reads:
+- pa.client-unit
+- pa.client-program
+- brg.b8
+reads_text:
+- Client Unit
+- Client Program
+- Site
+tags:
+- V0.3 Baseline

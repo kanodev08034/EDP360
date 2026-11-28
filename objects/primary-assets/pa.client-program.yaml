@@ -1,0 +1,20 @@
+id: pa.client-program
+type: primary-asset
+name: Client Program
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.client-program
+class: master
+kind: Resolved master
+anchor: Client Program ID from the Core Issuing & Payments Platform
+assets:
+  a360.client360: built_on
+  a360.user360: built_on
+  a360.vehicle360: reads
+tags:
+- V0.3 Baseline

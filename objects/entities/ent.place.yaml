@@ -1,0 +1,52 @@
+id: ent.place
+type: entity
+name: Place
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+definition: 'A physical location, recognised once per country and anchored on its geocoded address. What happens there is
+  a located record that points to it: a client''s site or depot (Client Unit), an Acceptance Point, where our cards are accepted,
+  a charging site, an outside point of interaction such as a fuel station outside our network. Example: a depot is a site
+  of a fleet client and a charging site of the same client — one Place with two links.'
+group: A
+class: master
+domain: dom.d03
+generic_sor: sor.identity-registry
+declared_sor: The Core360 registry, at Primary, from the sites, outlets and charging sites the sources deliver; no source
+  system masters it
+assets:
+  a360.client360: reads
+  a360.user360: reads
+  a360.vehicle360: reads
+  a360.merchant360: built_on
+  a360.infrastructure360: built_on
+business_line: Both
+key_fields:
+- field: place_id
+  holds: Edenred identifier, per country
+  type: id, key
+- field: normalised_address
+  holds: Normalised address
+  type: text
+- field: place_geolocation
+  holds: Latitude and longitude
+  type: geo
+- field: country
+  holds: Country scope
+  type: code
+  value_sets:
+  - vs.country
+- field: place_types
+  holds: Client site · acceptance point · charging site · outside point of interaction
+  type: multi-value
+  value_sets:
+  - vs.place-type
+- field: place_status
+  holds: Active · closed
+  type: picklist
+  value_sets:
+  - vs.entity-status
+tags:
+- V0.3 Baseline

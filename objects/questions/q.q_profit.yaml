@@ -1,0 +1,23 @@
+id: q.q_profit
+type: question
+name: Is the client profitable?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+asked_by: Finance, business line management
+decision: Pricing at renewal
+example_answer: Margin 22% after cost to serve; lifetime value about €60,000 over 4 years
+reads:
+- ca.f_price
+- ca.f_cost
+- ca.f_margin
+- ca.f_ltv
+freshness:
+  cadence: once a month
+  class: batch
+  when: Once a month, and before each renewal
+  basis: proposed

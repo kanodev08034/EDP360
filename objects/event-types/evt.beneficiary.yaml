@@ -1,0 +1,70 @@
+id: evt.beneficiary
+type: event-type
+name: Beneficiary changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  consulted:
+  - role.data-protection-officer
+  steward: null
+entity: ent.beneficiary
+sor_type: sor.beneficiary-management
+direction: from the source
+topic: '{instance}.beneficiary-management.beneficiary.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: beneficiary.enrolled
+  name: Beneficiary enrolled
+  field: beneficiary_status
+  value_set: vs.entity-status
+  dimension: Beneficiary
+  to: ENROLLED
+- event: beneficiary.active
+  name: Beneficiary active
+  field: beneficiary_status
+  value_set: vs.entity-status
+  dimension: Beneficiary
+  to: ACTIVE
+- event: beneficiary.suspended
+  name: Beneficiary suspended
+  field: beneficiary_status
+  value_set: vs.entity-status
+  dimension: Beneficiary
+  to: SUSPENDED
+- event: beneficiary.off-boarded
+  name: Beneficiary off-boarded
+  field: beneficiary_status
+  value_set: vs.entity-status
+  dimension: Beneficiary
+  to: OFF_BOARDED
+privacy:
+  level: sensitive
+  fields:
+  - field: beneficiary_full_name
+    handling: carried
+    basis: PII
+  - field: national_identity_number
+    handling: tokenised
+    basis: PII — sensitive
+  - field: email_address
+    handling: carried
+    basis: PII
+  - field: phone_number
+    handling: carried
+    basis: PII
+  - field: card_ref
+    handling: carried
+    basis: PII-adjacent
+  - field: consent_ref
+    handling: carried
+    basis: PII (consent)
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.beneficiary

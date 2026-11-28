@@ -1,0 +1,11 @@
+id: rule.rd2
+type: rule
+name: RD2
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: register
+rule: A code is never reused and never deleted; a retired value carries a valid to date.
+severity: block

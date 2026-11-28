@@ -1,0 +1,24 @@
+id: q.qv_misuse
+type: question
+name: Is anyone misusing a card?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.vehicle360
+asked_by: Fleet manager, risk
+decision: Which cards to block or check
+example_answer: Two fills in 40 minutes on one card — flagged
+reads:
+- ca.fv_misuse
+freshness:
+  cadence: within minutes
+  class: near-real-time
+  when: Within minutes, before the next fill-up
+  basis: The Four 360s
+  pace:
+  - sor.program-card-management
+  - sor.telematics
+  - sor.transaction-processing

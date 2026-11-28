@@ -1,0 +1,11 @@
+id: rul.agentic-reconciliation
+type: ruling
+name: Agentic lineage — reconciliation items R1–R6
+decided_by: GC
+decided_on: '2026-10-30'
+option: R1 A · R2 A · R3 A · R4 A · R5 A · R6 A
+proposals:
+- prop.agentic-reconciliation
+decision_record: claude/dr-2026-10-agentic-lineage.md
+register_number: null
+applied_in: rel.v0-1-baseline

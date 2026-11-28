@@ -1,0 +1,43 @@
+id: ent.toll-tag
+type: entity
+name: Toll Tag
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+definition: An on-board unit or tag that pays tolls — and sometimes parking — for one vehicle.
+group: C
+class: master
+domain: dom.d07
+generic_sor: sor.toll-services
+declared_sor: the toll platform, to confirm per country
+assets:
+  a360.vehicle360: built_on
+business_line: Mobility
+standard: EETS (Directive (EU) 2019/520); ISO 12855 toll data exchange
+conformance: not yet checked
+key_fields:
+- field: toll_tag_id
+  holds: Tag identifier
+  type: id, key
+- field: vehicle_ref
+  holds: The Vehicle it is bound to (dated)
+  type: ref
+- field: toll_network
+  holds: Toll network or interoperable service
+  type: picklist
+  value_sets:
+  - vs.toll-network
+- field: toll_tag_status
+  holds: Issued · active · blocked · returned
+  type: lifecycle
+  value_sets:
+  - vs.instrument-status
+relations:
+- field: vehicle_ref
+  to: ent.vehicle
+  kind: reference
+tags:
+- V0.3 Baseline

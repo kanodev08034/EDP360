@@ -1,0 +1,15 @@
+id: tool.draft-a-case-reply
+type: tool
+name: Draft a case reply
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d11
+tier: W1
+action: Draft a case response (agent confirms)
+name_status: canonical
+zone: master
+source: domains.md, C22 tool table

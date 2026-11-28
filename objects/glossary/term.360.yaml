@@ -1,0 +1,11 @@
+id: term.360
+type: term
+name: '360'
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Assets
+plain: The most complete Complex asset about one thing — Client360, Vehicle360. It is never finished — it has an owner who
+  keeps it up.

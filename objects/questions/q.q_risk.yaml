@@ -1,0 +1,21 @@
+id: q.q_risk
+type: question
+name: Which clients are the most likely to churn?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+asked_by: Account manager, retention team
+decision: Who to call this month
+example_answer: '42 clients at high risk this quarter; Maison Lemaire is one: renewal in 70 days, 3 escalated cases'
+reads:
+- ca.f_contract_risk
+- ca.f_churn
+freshness:
+  cadence: once a week
+  class: batch
+  when: Once a week, before the retention calls
+  basis: The Four 360s

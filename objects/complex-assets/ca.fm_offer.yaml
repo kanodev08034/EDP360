@@ -1,0 +1,32 @@
+id: ca.fm_offer
+type: complex-asset
+name: Merchants in sponsored offers, and the uplift
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.retail-media-lead
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.merchant360
+local_id: fm_offer
+business_rules:
+- n: 1
+  text: For each sponsored offer, the merchants and outlets that took part, and the change in visits and spend of the targeted
+    users against a comparable group.
+  kind: calculation
+  as_of: false
+counted_per: offer × merchant
+coverage: Offers with a comparison group
+example: +11% visits over 4 weeks
+reads:
+- pa.marketing-offer
+- pa.marketing-activation-event
+- pa.transaction
+- pa.acceptance-point
+- pa.basket-line
+reads_text:
+- Marketing Offer
+- Marketing Activation Event
+- Transaction
+- Acceptance Point
+- Basket Line

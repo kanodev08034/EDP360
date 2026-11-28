@@ -1,0 +1,11 @@
+id: rul.standards-conformance
+type: ruling
+name: Standards conformance
+decided_by: GC
+decided_on: '2026-10-29'
+option: A
+proposals:
+- prop.standards-conformance
+decision_record: claude/dr-2026-10-standards-conformance.md
+register_number: null
+applied_in: rel.v0-baseline

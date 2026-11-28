@@ -1,0 +1,11 @@
+id: role.finance-owner
+type: role
+name: Finance owner
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.productops-head
+  steward: null
+kind: ownership
+scoped_by_business_line: false
+definition: 'Group or company finance: invoices, payments, credit, accounting.'

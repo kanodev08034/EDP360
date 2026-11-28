@@ -1,0 +1,15 @@
+id: rdy.mobility.fleet-cost-per-km
+type: readiness
+name: Mobility — Fleet cost per km
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+instance: inst.mobility
+tool: tool.fleet-cost-per-km
+ready_from: B
+notes:
+  A1: The D13 domain product and Vehicle360 are still drafts.
+basis: Phases of mcp-servers-as-products §10, not a measured state

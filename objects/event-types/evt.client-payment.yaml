@@ -1,0 +1,56 @@
+id: evt.client-payment
+type: event-type
+name: Client Payment changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+entity: ent.client-payment
+sor_type: sor.invoicing-receivables
+direction: from the source
+topic: '{instance}.invoicing-receivables.client-payment.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: client-payment.initiated
+  name: Client Payment initiated
+  field: payment_status
+  value_set: vs.entity-status
+  dimension: Client Payment
+  to: INITIATED
+- event: client-payment.confirmed
+  name: Client Payment confirmed
+  field: payment_status
+  value_set: vs.entity-status
+  dimension: Client Payment
+  to: CONFIRMED
+- event: client-payment.reconciled
+  name: Client Payment reconciled
+  field: payment_status
+  value_set: vs.entity-status
+  dimension: Client Payment
+  to: RECONCILED
+- event: client-payment.failed
+  name: Client Payment failed
+  field: payment_status
+  value_set: vs.entity-status
+  dimension: Client Payment
+  to: FAILED
+privacy:
+  level: confidential
+  fields:
+  - field: payer_client_ref
+    handling: carried
+    basis: PII if individual
+  - field: bank_trace_key
+    handling: carried
+    basis: business-sensitive
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.client-payment

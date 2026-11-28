@@ -1,0 +1,75 @@
+id: ent.client-payment
+type: entity
+name: Client Payment
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: 'Money received from a Client: a Client Invoice paid, or a Client Program prefunded before its loads (the float).'
+group: C
+class: event
+domain: dom.d10
+generic_sor: sor.invoicing-receivables
+declared_sor: Oracle Cloud ERP (SAXO)
+assets:
+  a360.client360: built_on
+  a360.finance360: built_on
+business_line: Both
+standard: ISO 20022 payments and statements (pain, camt)
+conformance: not yet checked
+key_fields:
+- field: client_payment_id
+  holds: Identifier
+  type: uuid, key
+- field: client_invoice_ref
+  holds: The Client Invoice it pays
+  type: ref
+- field: sales_order_ref
+  holds: The Sales Order it pays, when paid before invoicing
+  type: ref
+- field: payment_method
+  holds: Instant transfer · card · transfer · direct debit
+  type: picklist
+  value_sets:
+  - vs.payment-method
+- field: payment_amount
+  holds: Amount paid
+  type: currency
+- field: payment_currency
+  holds: Currency of the payment
+  type: code
+  value_sets:
+  - vs.currency
+- field: payer_client_ref
+  holds: The Client that paid
+  type: ref
+  pii: PII if individual
+- field: payment_value_date
+  holds: Value date
+  type: date
+- field: payment_status
+  holds: Initiated → confirmed → reconciled → failed
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+- field: bank_trace_key
+  holds: Payment rail reference
+  type: identifier
+  pii: business-sensitive
+- field: ledger_reconciliation_key
+  holds: The ledger match
+  type: identifier
+relations:
+- field: client_invoice_ref
+  to: ent.client-invoice
+  kind: reference
+- field: sales_order_ref
+  to: ent.sales-order
+  kind: reference
+- field: payer_client_ref
+  to: ent.client
+  kind: reference
+tags:
+- V0.3 Baseline

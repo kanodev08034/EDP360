@@ -1,0 +1,35 @@
+naming_rules:
+- id: NR1
+  rule: A field name is lower snake_case and names one field. Never two fields under one name, never a slash.
+- id: NR2
+  rule: 'A field is self-explanatory out of its entity. Generic words never stand alone — status, type, name, title, description,
+    owner, period, amount, currency, channel, direction, purpose, party, team, score, priority, subject, source, method, result,
+    role, level, network, access — they take their subject first: client_invoice_status, card_status, call_direction. Two
+    scope keys keep their short names on every record, as in the envelope: country and business_line.'
+- id: NR3
+  rule: An entity's own identifier is <entity>_id; the number printed on a document is <entity>_number. A reference entity
+    keyed by a code uses <entity>_code.
+- id: NR4
+  rule: 'A reference to another entity of the model is <entity>_ref, or <entity>_refs for several. When the role differs from
+    the entity, the role comes first: employer_client_ref, site_owner_client_ref. A reference that can point to several entities
+    says so in its type and carries a sibling _type field where the target is not obvious.'
+- id: NR5
+  rule: 'An identifier issued outside the model — by a network, a bank, a partner, a source system, or an employee number
+    — ends with _key or _keys, and so do the key types of External References: crm_client_key, finance_customer_key. A field
+    keeps the name its standard gives it when the entity conforms to that standard: vin, evse_uid, buyer_reference, retrieval_reference_number.'
+- id: NR6
+  rule: 'Times: _at for a timestamp in UTC; _date for a calendar date; _period for an accounting or billing month (YYYY-MM).
+    An event carries occurred_at, or started_at and ended_at when it lasts. valid_from and valid_to date a versioned row.'
+- id: NR7
+  rule: 'Money: <subject>_amount, with a <subject>_currency field in the same record. A unit ends the name: _kwh, _km, _hours,
+    _days, _months, _percent, _count, _watts, _volts, _amperes, _bytes.'
+- id: NR8
+  rule: A yes-or-no field starts with is_ or has_.
+- id: NR9
+  rule: 'No vendor, product or tool word in an entity, a field or a reference list. Abbreviations only from this list: id,
+    gl, vat, vin, evse, uri, kwh, km, it, uid.'
+- id: NR10
+  rule: 'An entity name is a singular noun in Edenred language, self-explanatory out of context. A bare noun that could mean
+    several things takes a qualifier: Client Invoice, Service Case, IT Incident, Traffic Fine, Marketing Campaign.'
+- id: NR11
+  rule: 'A reference-list name is singular and self-explanatory out of context: GL account type, not Account type.'

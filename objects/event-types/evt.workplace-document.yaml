@@ -1,0 +1,30 @@
+id: evt.workplace-document
+type: event-type
+name: Workplace Document changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  consulted:
+  - role.data-protection-officer
+  steward: null
+entity: ent.workplace-document
+sor_type: sor.knowledge-documents
+direction: from the source
+topic: group.knowledge-documents.workplace-document.v1
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions: []
+privacy:
+  level: personal
+  fields:
+  - field: sensitivity_label
+    handling: carried
+    basis: governs PII handling
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.workplace-document

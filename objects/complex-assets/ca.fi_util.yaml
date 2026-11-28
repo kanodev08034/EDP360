@@ -1,0 +1,31 @@
+id: ca.fi_util
+type: complex-asset
+name: Site use
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.network-manager
+  business_line: Mobility
+  steward: null
+asset_360: a360.infrastructure360
+local_id: fi_util
+business_rules:
+- n: 1
+  text: Charges, energy delivered and occupancy (time charging against time available) per site, charging point and month.
+  kind: calculation
+  as_of: false
+counted_per: site × month
+coverage: Charges linked to an EVSE
+example: 1,920 charges, 31 MWh, busy 22% of the time
+reads:
+- pa.charging-session
+- pa.evse
+- pa.charge-point
+- pa.charging-site
+reads_text:
+- Charging Session
+- EVSE
+- Charge Point
+- Charging Site
+tags:
+- V0.3 Baseline

@@ -1,0 +1,12 @@
+id: sys.mixpanel
+type: system
+name: Mixpanel
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: Mixpanel — the reference (Smarter, Summit…)
+designation: reference
+plays:
+- sor_type: sor.product-analytics

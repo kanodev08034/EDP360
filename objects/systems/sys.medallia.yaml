@@ -1,0 +1,12 @@
+id: sys.medallia
+type: system
+name: Medallia
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: Medallia
+plays:
+- sor_type: sor.customer-feedback
+  note: merchants, users and clients

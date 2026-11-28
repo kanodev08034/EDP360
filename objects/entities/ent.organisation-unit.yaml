@@ -1,0 +1,68 @@
+id: ent.organisation-unit
+type: entity
+name: Organisation Unit
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  steward: null
+definition: One unit of the group's organisation tree — a division, a department, a team — with its parent, its head and its
+  dates. It is how people are organised; the Business Unit is how the group owns and steers, and a unit may be linked to one.
+group: F
+class: reference
+domain: dom.d04
+generic_sor: sor.human-resources
+declared_sor: Workday — to confirm
+assets: {}
+business_line: Group
+key_fields:
+- field: organisation_unit_id
+  holds: Identifier
+  type: id, key
+- field: organisation_unit_name
+  holds: Name
+  type: text
+- field: organisation_unit_type
+  holds: Division · department · team
+  type: picklist
+  value_sets:
+  - vs.organisation-unit-type
+- field: parent_organisation_unit_ref
+  holds: The unit above it, dated
+  type: ref
+- field: edenred_company_ref
+  holds: The Edenred Company it belongs to
+  type: ref
+- field: business_unit_ref
+  holds: The Business Unit it serves, where one applies, dated
+  type: ref
+- field: unit_head_employee_ref
+  holds: The person who heads it, an Employee
+  type: ref
+  pii: PII (via Employee)
+- field: organisation_unit_status
+  holds: Active · closed
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+- field: valid_from
+  holds: Valid from
+  type: date
+- field: valid_to
+  holds: Valid to
+  type: date
+relations:
+- field: parent_organisation_unit_ref
+  to: ent.organisation-unit
+  kind: reference
+- field: edenred_company_ref
+  to: ent.edenred-company
+  kind: reference
+- field: business_unit_ref
+  to: ent.business-unit
+  kind: reference
+- field: unit_head_employee_ref
+  to: ent.employee
+  kind: reference
+tags:
+- V0.3 Baseline

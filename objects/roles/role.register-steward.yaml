@@ -1,0 +1,11 @@
+id: role.register-steward
+type: role
+name: Register steward
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.productops-head
+  steward: null
+kind: stewardship
+scoped_by_business_line: false
+definition: 'Keeps the reference-data register: versions, labels, crosswalks (RD1–RD10).'

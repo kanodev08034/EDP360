@@ -1,0 +1,46 @@
+id: evt.client-contact
+type: event-type
+name: Client Contact changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  consulted:
+  - role.data-protection-officer
+  steward: null
+entity: ent.client-contact
+sor_type: sor.sales
+direction: from the source
+topic: '{instance}.sales.client-contact.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions: []
+privacy:
+  level: personal
+  fields:
+  - field: first_name
+    handling: carried
+    basis: PII
+  - field: last_name
+    handling: carried
+    basis: PII
+  - field: email_address
+    handling: carried
+    basis: PII
+  - field: phone_number
+    handling: carried
+    basis: PII
+  - field: mobile_phone_number
+    handling: carried
+    basis: PII
+  - field: is_email_opted_out
+    handling: carried
+    basis: PII (preference)
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.client-contact

@@ -1,0 +1,35 @@
+id: rule.d08-5
+type: rule
+name: D08.5
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d08
+rule: A Quote's opportunity exists; its expiry date is after its creation date.
+severity: quarantine
+kind: bundle
+bundle: Deal
+entities:
+- ent.price-list
+- ent.quote
+- ent.client-contract
+- ent.sales-order
+- ent.final-order
+- ent.roaming-agreement
+checks:
+- n: 1
+  text: A Quote's opportunity exists
+  kind: reference
+  targets:
+  - ent.quote#opportunity_ref
+  derived: true
+- n: 2
+  text: its expiry date is after its creation date.
+  kind: consistency
+  targets:
+  - ent.quote
+  derived: true

@@ -1,0 +1,61 @@
+id: ca.f_identity
+type: complex-asset
+name: Client profile & identity grade
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  note: Group for identity; the business line for segment
+  steward: null
+asset_360: a360.client360
+local_id: f_identity
+business_rules:
+- n: 1
+  text: 'One row per client: legal name, tax identifier, industry, segment, size tier, sector, relationship status, distribution
+    partner if any, and identity grade A–D.'
+  kind: calculation
+  as_of: false
+- n: 2
+  text: Name, tax identifier and industry come from its Legal Entity.
+  kind: calculation
+  as_of: false
+- n: 3
+  text: The segment is computed here and sent to the CRM.
+  kind: calculation
+  as_of: false
+- n: 4
+  text: At first, the tax identifier and the business verification set the grade; later, the official register confirms it.
+  kind: calculation
+  as_of: false
+- n: 5
+  text: 'If the same company is a client of another business line, the page shows only a flag: known to Edenred — contact
+    the owner.'
+  kind: scope
+  as_of: false
+counted_per: client × month
+coverage: Share of clients at grade A or B
+example: Maison Lemaire · Key Account · retail (NACE 47) · grade A
+reads:
+- pa.legal-entity
+- pa.client
+- brg.b5
+- brg.b12
+- brg.b1
+- brg.b11
+- brg.b15
+- pa.business-verification
+- vs.client-segment
+- vs.solution-family
+- vs.reason-code
+reads_text:
+- Legal Entity
+- Client
+- Legal Entity, by tax identifier (dated)
+- Official register entry
+- CRM record
+- Distribution partner (reseller, broker)
+- Same company in another business line
+- Business Verification
+- Reference lists
+tags:
+- V0.3 Baseline

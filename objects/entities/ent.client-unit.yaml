@@ -1,0 +1,59 @@
+id: ent.client-unit
+type: entity
+name: Client Unit
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: A site, department or cost centre inside a Client, where users are attached and costs roll up — a depot or a cost
+  centre in Mobility, a site or a department in Benefits & Engagement. Two depots are two units of one Client, not two Clients.
+group: A
+class: master
+domain: dom.d11
+generic_sor: sor.program-card-management
+declared_sor: Paytech, the Core Issuing & Payments Platform; the CRM mirrors
+assets:
+  a360.client360: built_on
+  a360.user360: reads
+  a360.vehicle360: reads
+  a360.infrastructure360: reads
+  a360.finance360: built_on
+business_line: Both
+key_fields:
+- field: client_unit_id
+  holds: Identifier
+  type: id, key
+- field: client_ref
+  holds: The Client it belongs to
+  type: ref
+- field: client_unit_type
+  holds: Site · department · cost centre
+  type: picklist
+  value_sets:
+  - vs.client-unit-type
+- field: client_unit_name
+  holds: Name
+  type: text
+- field: client_unit_address
+  holds: Address, for sites and depots
+  type: address
+- field: parent_client_unit_ref
+  holds: The unit above it
+  type: ref
+- field: establishment_tax_identifier
+  holds: The establishment's tax number, where one exists
+  type: text, validated
+relations:
+- field: client_ref
+  to: ent.client
+  kind: reference
+- field: parent_client_unit_ref
+  to: ent.client-unit
+  kind: reference
+- to: ent.place
+  kind: located
+  note: Points to a Place, decided at Primary.
+tags:
+- V0.3 Baseline

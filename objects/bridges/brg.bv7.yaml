@@ -1,0 +1,26 @@
+id: brg.bv7
+type: bridge
+name: Point of interaction
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.vehicle360
+key: acceptor_key
+decides: Price paid against other sites; spend outside the preferred network.
+example: Fill-up → station 0412
+entities:
+- ent.acceptance-point
+tags:
+- V0.3 Baseline
+ends:
+  from: Each fill-up of the vehicle
+  to: the acceptance point where each fill-up happened
+bridge_kind: source-key
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: null

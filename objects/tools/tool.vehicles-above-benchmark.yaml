@@ -1,0 +1,15 @@
+id: tool.vehicles-above-benchmark
+type: tool
+name: Vehicles above benchmark
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d13
+tier: R0
+action: List vehicles above the cost benchmark
+name_status: working
+zone: certified
+source: domains.md tier table (action without a C22 tool name yet; named when its domain product is defined — R3 A)

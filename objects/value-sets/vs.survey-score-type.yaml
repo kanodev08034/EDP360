@@ -1,0 +1,44 @@
+id: vs.survey-score-type
+type: value-set
+name: Survey score type
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: NPS 0–10 · CSAT 1–5 · effort score 1–7
+scope: global
+tier: 1
+used_by_text: Survey Response
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: NPS
+    label:
+      en: NPS 0–10
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CSAT
+    label:
+      en: CSAT 1–5
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: EFFORT_SCORE
+    label:
+      en: effort score 1–7
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

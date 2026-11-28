@@ -1,0 +1,50 @@
+id: evt.client-invoice
+type: event-type
+name: Client Invoice changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+entity: ent.client-invoice
+sor_type: sor.invoicing-receivables
+direction: from the source
+topic: '{instance}.invoicing-receivables.client-invoice.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: client-invoice.issued
+  name: Client Invoice issued
+  field: client_invoice_status
+  value_set: vs.entity-status
+  dimension: Client Invoice
+  to: ISSUED
+- event: client-invoice.paid
+  name: Client Invoice paid
+  field: client_invoice_status
+  value_set: vs.entity-status
+  dimension: Client Invoice
+  to: PAID
+- event: client-invoice.overdue
+  name: Client Invoice overdue
+  field: client_invoice_status
+  value_set: vs.entity-status
+  dimension: Client Invoice
+  to: OVERDUE
+- event: client-invoice.disputed
+  name: Client Invoice disputed
+  field: client_invoice_status
+  value_set: vs.entity-status
+  dimension: Client Invoice
+  to: DISPUTED
+privacy:
+  level: none
+  fields: []
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.client-invoice

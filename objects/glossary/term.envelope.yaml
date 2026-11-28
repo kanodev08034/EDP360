@@ -1,0 +1,11 @@
+id: term.envelope
+type: term
+name: Envelope
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Delivery
+plain: The few fields every row carries to say where it comes from — system, instance, record number, country, business line,
+  dates and run.

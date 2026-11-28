@@ -1,0 +1,43 @@
+id: rule.d11-2
+type: rule
+name: D11.2
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d11
+rule: Client Group and Client Unit parents exist; no cycle.
+severity: warn
+kind: bundle
+bundle: Client account
+entities:
+- ent.client
+- ent.client-group
+- ent.client-unit
+- ent.client-contact
+- ent.distribution-partner
+- ent.opportunity
+- ent.voice-call
+- ent.written-conversation
+- ent.sales-activity
+- ent.service-case
+- ent.survey-response
+- ent.digital-usage-event
+checks:
+- n: 1
+  text: Client Group and Client Unit parents exist
+  kind: reference
+  targets:
+  - ent.client-group#parent_client_group_ref
+  - ent.client-unit
+  derived: true
+- n: 2
+  text: no cycle.
+  kind: policy
+  targets:
+  - ent.client-group
+  - ent.client-unit
+  derived: true

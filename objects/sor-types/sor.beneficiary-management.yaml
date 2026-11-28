@@ -1,0 +1,17 @@
+id: sor.beneficiary-management
+type: sor-type
+name: Beneficiary management
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: beneficiary_management
+group: Instruments, programs and operations
+masters:
+- ent.beneficiary
+domains:
+- dom.d07
+domains_text: D07 Cards, Programs & Users
+tags:
+- V0.3 Baseline

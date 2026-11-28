@@ -1,0 +1,13 @@
+id: term.legal-entity-and-roles
+type: term
+name: Legal Entity and roles
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Canonical model
+plain: Every company is one Legal Entity, anchored on its tax identifier. Being a Client, a Prospect, a Partner Merchant,
+  a Distribution Partner or an Edenred Company is a role it plays.
+example: A supermarket chain is a Client of Mobility and a Partner Merchant of Benefits & Engagement — one Legal Entity, two
+  roles.

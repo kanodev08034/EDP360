@@ -1,0 +1,11 @@
+id: role.retail-media-lead
+type: role
+name: Retail media lead
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.productops-head
+  steward: null
+kind: ownership
+scoped_by_business_line: true
+definition: Owns retail media and its audiences.

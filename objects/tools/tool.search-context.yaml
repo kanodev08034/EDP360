@@ -1,0 +1,15 @@
+id: tool.search-context
+type: tool
+name: Search context
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+domain: dom.d01
+tier: R0
+action: search across the context packs the user may read
+name_status: canonical
+new_in_c22: true
+zone: content
+source: domains.md, C22 tool table

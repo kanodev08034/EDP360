@@ -1,0 +1,28 @@
+id: rule.d12-2
+type: rule
+name: D12.2
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d12
+rule: A Prospect's tax identifier, when present, matches its type and country.
+severity: warn
+kind: entity
+entities:
+- ent.prospect
+- ent.marketing-campaign
+- ent.consent
+- ent.marketing-audience
+- ent.marketing-activation-event
+- ent.marketing-offer
+checks:
+- n: 1
+  text: A Prospect's tax identifier, when present, matches its type and country.
+  kind: policy
+  targets:
+  - ent.prospect
+  derived: true

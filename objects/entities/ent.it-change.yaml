@@ -1,0 +1,56 @@
+id: ent.it-change
+type: entity
+name: IT Change
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  note: which function holds it is to confirm
+  steward: null
+definition: A planned modification to a service.
+group: F
+class: document
+domain: dom.d05
+generic_sor: sor.work-it-service-management
+declared_sor: Jira (service management)
+business_line: Group
+key_fields:
+- field: it_change_id
+  holds: Identifier
+  type: id, key
+- field: it_change_type
+  holds: Standard · normal · emergency
+  type: picklist
+  value_sets:
+  - local list
+- field: it_change_description
+  holds: What changes
+  type: text
+- field: it_change_scope
+  holds: The systems and services in scope
+  type: text
+- field: it_change_risk_class
+  holds: Risk class
+  type: matrix
+- field: it_change_status
+  holds: Draft → approved → implemented → reviewed
+  type: lifecycle
+  value_sets:
+  - local list
+- field: planned_start_at
+  holds: Planned start
+  type: ts
+- field: planned_end_at
+  holds: Planned end
+  type: ts
+- field: approval_keys
+  holds: Approval records of the change advisory board
+  type: identifiers
+- field: affected_system_keys
+  holds: Systems touched
+  type: identifiers
+- field: backout_plan
+  holds: How to roll back
+  type: text
+tags:
+- V0.3 Baseline

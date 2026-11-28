@@ -1,0 +1,19 @@
+id: pa.basket-line
+type: primary-asset
+name: Basket Line
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+scope: per-entity
+entity: ent.basket-line
+class: event
+kind: Resolved event
+re_keyed_to: Transaction → Acceptance Point, counted in groups only
+assets:
+  a360.user360: built_on
+  a360.merchant360: reads
+tags:
+- V0.3 Baseline

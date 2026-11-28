@@ -1,0 +1,18 @@
+id: pa.roaming-settlement
+type: primary-asset
+name: Roaming Settlement
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+scope: per-entity
+entity: ent.roaming-settlement
+class: document
+kind: Resolved document
+re_keyed_to: Roaming Agreement and the charges it settles
+assets:
+  a360.infrastructure360: built_on
+tags:
+- V0.3 Baseline

@@ -1,0 +1,33 @@
+id: rule.d03-6
+type: rule
+name: D03.6
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: domain
+domain: dom.d03
+rule: A certified Metric Definition has an owner, a grain and a scope.
+severity: block
+kind: entity
+entities:
+- ent.solution
+- ent.business-verification
+- ent.metric-definition
+- ent.business-unit
+- ent.business-signal
+- ent.recommendation
+- ent.legal-entity
+- ent.place
+- ent.residual-value-reference
+- ent.energy-price-index
+checks:
+- n: 1
+  text: A certified Metric Definition has an owner, a grain and a scope.
+  kind: completeness
+  targets:
+  - ent.metric-definition#metric_grain
+  - ent.metric-definition#metric_owner_employee_ref
+  - ent.metric-definition#metric_scope
+  derived: true

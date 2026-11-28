@@ -1,0 +1,54 @@
+id: rule.d13-4
+type: rule
+name: D13.4
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d13
+rule: A Charging Session's EVSE and connector exist; energy is zero or more; Edenred's role is set.
+severity: quarantine
+kind: reference
+entities:
+- ent.vehicle
+- ent.telematics-device
+- ent.charging-site
+- ent.charge-point
+- ent.evse
+- ent.charging-connector
+- ent.charging-session
+- ent.maintenance-order
+- ent.tyre-set
+- ent.lease-contract
+- ent.insurance-policy
+- ent.vehicle-tax-record
+- ent.vehicle-inspection
+- ent.traffic-fine
+- ent.evse-status-change
+- ent.home-charging-reimbursement
+checks:
+- n: 1
+  text: A Charging Session's EVSE and connector exist
+  kind: reference
+  targets:
+  - ent.charging-session#evse_ref
+  - ent.charging-session#charging_connector_ref
+  - ent.evse
+  derived: true
+- n: 2
+  text: energy is zero or more
+  kind: consistency
+  targets:
+  - ent.charging-session#energy_delivered_kwh
+  - ent.evse
+  derived: true
+- n: 3
+  text: Edenred's role is set.
+  kind: completeness
+  targets:
+  - ent.charging-session#edenred_charging_role
+  - ent.evse
+  derived: true

@@ -1,0 +1,7 @@
+binding_acceptance_checklist:
+- Every field maps to a key field of the entity, or is marked not delivered.
+- Every coded value maps to the register, by version.
+- Every key it carries is delivered as an External Reference with a key_type.
+- The SoR tag of each field — master, mirror or derived — agrees with the canonical model.
+- The as-of timestamp is named for each document and event.
+- The entity's and bundle's rules run on a sample run, with their counts reported.

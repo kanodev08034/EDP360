@@ -1,0 +1,28 @@
+id: rule.d08-4
+type: rule
+name: D08.4
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d08
+rule: A Final Order has at least one item.
+severity: quarantine
+kind: entity
+entities:
+- ent.price-list
+- ent.quote
+- ent.client-contract
+- ent.sales-order
+- ent.final-order
+- ent.roaming-agreement
+checks:
+- n: 1
+  text: A Final Order has at least one item.
+  kind: consistency
+  targets:
+  - ent.final-order
+  derived: true

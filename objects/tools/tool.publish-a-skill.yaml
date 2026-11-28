@@ -1,0 +1,15 @@
+id: tool.publish-a-skill
+type: tool
+name: Publish a skill
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+domain: dom.d01
+tier: W2
+action: under Approve and merge a proposed knowledge update
+name_status: canonical
+new_in_c22: true
+zone: content
+source: domains.md, C22 tool table

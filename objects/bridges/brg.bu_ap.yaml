@@ -1,0 +1,26 @@
+id: brg.bu_ap
+type: bridge
+name: Point of sale
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.user360
+key: acceptor_key
+decides: Where users spend, by area and category.
+example: Purchase → restaurant on Rue Neuve
+entities:
+- ent.acceptance-point
+tags:
+- V0.3 Baseline
+ends:
+  from: Each purchase of the user
+  to: the acceptance point where each purchase happened
+bridge_kind: source-key
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: null

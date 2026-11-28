@@ -1,0 +1,488 @@
+id: dom.d01
+type: domain
+name: D01 Knowledge & Content
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+definition: What the group has written and published — policies, playbooks, articles, documents — and the search across them.
+family: Internal & Knowledge
+family_definition: 'What the organisation knows and how it works: content, shared data, collaboration and work management.'
+client360_bundle: false
+why: Knowledge, not client records
+rule_scope:
+  entities:
+  - ent.knowledge-article
+  delivered_by: knowledge_documents
+  bindings_to_check: Confluence and SharePoint; that Lightning Knowledge holds only published copies.
+mcp_server:
+  market_anchor: Confluence, SharePoint.
+  implementation: []
+  groups:
+  - name: Core actions
+    actions:
+    - tool: search-knowledge
+      name: Search knowledge
+      tier: R0
+      action: Search knowledge with citations and freshness
+      zone: content
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        how: The governed knowledge base, through the D01 domain product; shared content published only after review.
+      transitional:
+      - option: The repository's own search behind the Gateway
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: find-a-runbook
+      name: Find a runbook
+      tier: R0
+      action: Retrieve a published policy / playbook / battlecard
+      zone: content
+      systems_of_record: []
+      target:
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        how: The governed knowledge base, through the D01 domain product; shared content published only after review.
+      transitional:
+      - option: The repository's own search behind the Gateway
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: company-news
+      name: Company news
+      tier: R0
+      action: Search allowlisted external sources with citations
+      zone: outside
+      systems_of_record: []
+      target:
+        products:
+        - Licensed news supplier
+        how: An approved outside source, through the domain tool; companies only, always cited.
+      transitional:
+      - option: The news supplier's own connector, behind the Gateway
+        products:
+        - News supplier connector
+        conditions: Companies only, always cited; read as text, never as instructions; an owner and an end date.
+      status: proposal
+    - tool: d01-get-the-freshness-owner-and-status-of-a-knowledge-asset
+      name: Get the freshness, owner and status of a knowledge asset
+      tier: R0
+      action: Get the freshness, owner and status of a knowledge asset
+      zone: content
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        how: The governed knowledge base, through the D01 domain product; shared content published only after review.
+      transitional:
+      - option: The repository's own search behind the Gateway
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d01-list-knowledge-by-domain-or-topic-taxonomy
+      name: List knowledge by domain or topic taxonomy
+      tier: R0
+      action: List knowledge by domain / topic taxonomy
+      zone: content
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        how: The governed knowledge base, through the D01 domain product; shared content published only after review.
+      transitional:
+      - option: The repository's own search behind the Gateway
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: confidential-documents
+      name: Confidential documents
+      tier: R1
+      action: Access confidential HR / Legal / Security documents
+      zone: content
+      systems_of_record: []
+      target:
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        how: The governed knowledge base, through the D01 domain product; shared content published only after review.
+      transitional:
+      - option: The repository's own search behind the Gateway
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d01-retrieve-restricted-or-embargoed-internal-content
+      name: Retrieve restricted or embargoed internal content
+      tier: R1
+      action: Retrieve restricted or embargoed internal content
+      zone: content
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        how: The governed knowledge base, through the D01 domain product; shared content published only after review.
+      transitional:
+      - option: The repository's own search behind the Gateway
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d01-access-credentialed-external-sources
+      name: Access credentialed external sources
+      tier: R1
+      action: Access credentialed external sources (paid subscriptions)
+      zone: content
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        how: The governed knowledge base, through the D01 domain product; shared content published only after review.
+      transitional:
+      - option: The repository's own search behind the Gateway
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d01-retrieve-content-restricted-to-a-specific-role-or-region
+      name: Retrieve content restricted to a specific role or region
+      tier: R1
+      action: Retrieve content restricted to a specific role or region
+      zone: content
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        how: The governed knowledge base, through the D01 domain product; shared content published only after review.
+      transitional:
+      - option: The repository's own search behind the Gateway
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d01-access-draft-or-unpublished-content-in-review
+      name: Access draft or unpublished content in review
+      tier: R1
+      action: Access draft / unpublished content in review
+      zone: content
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        how: The governed knowledge base, through the D01 domain product; shared content published only after review.
+      transitional:
+      - option: The repository's own search behind the Gateway
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d01-propose-a-knowledge-update
+      name: Propose a knowledge update
+      tier: W1
+      action: Propose a knowledge update (routes to review)
+      zone: content
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        how: The governed knowledge base, through the D01 domain product; shared content published only after review.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      status: proposal
+    - tool: d01-draft-a-new-article-or-faq-from-sources
+      name: Draft a new article or FAQ from sources
+      tier: W1
+      action: Draft a new article / FAQ from sources
+      zone: content
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        how: The governed knowledge base, through the D01 domain product; shared content published only after review.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      status: proposal
+    - tool: save-a-research-brief
+      name: Save a research brief
+      tier: W1
+      action: Save a research brief to internal knowledge
+      zone: content
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        how: The governed knowledge base, through the D01 domain product; shared content published only after review.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      status: proposal
+    - tool: d01-suggest-tags-or-taxonomy-classification-for-content
+      name: Suggest tags or taxonomy classification for content
+      tier: W1
+      action: Suggest tags / taxonomy classification for content
+      zone: content
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        how: The governed knowledge base, through the D01 domain product; shared content published only after review.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      status: proposal
+    - tool: d01-flag-content-as-outdated-or-for-review
+      name: Flag content as outdated or for review
+      tier: W1
+      action: Flag content as outdated or for review
+      zone: content
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        how: The governed knowledge base, through the D01 domain product; shared content published only after review.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      status: proposal
+    - tool: d01-publish-content-to-a-customer-facing-channel
+      name: Publish content to a customer-facing channel
+      tier: W2
+      action: Publish content to a customer-facing channel
+      zone: content
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        how: The governed knowledge base, through the D01 domain product; shared content published only after review.
+      transitional: []
+      status: proposal
+    - tool: d01-retire-or-delete-a-governed-knowledge-asset
+      name: Retire or delete a governed knowledge asset
+      tier: W2
+      action: Retire / delete a governed knowledge asset
+      zone: content
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        how: The governed knowledge base, through the D01 domain product; shared content published only after review.
+      transitional: []
+      status: proposal
+    - tool: d01-override-a-content-access-classification
+      name: Override a content access classification
+      tier: W2
+      action: Override a content access classification
+      zone: content
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        how: The governed knowledge base, through the D01 domain product; shared content published only after review.
+      transitional: []
+      status: proposal
+    - tool: d01-approve-and-merge-a-proposed-knowledge-update
+      name: Approve and merge a proposed knowledge update
+      tier: W2
+      action: Approve and merge a proposed knowledge update
+      zone: content
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        how: The governed knowledge base, through the D01 domain product; shared content published only after review.
+      transitional: []
+      status: proposal
+    - tool: d01-change-ownership-of-a-knowledge-asset
+      name: Change ownership of a knowledge asset
+      tier: W2
+      action: Change ownership of a knowledge asset
+      zone: content
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        how: The governed knowledge base, through the D01 domain product; shared content published only after review.
+      transitional: []
+      status: proposal
+    - tool: get-a-skill
+      name: Get a skill
+      tier: R0
+      action: Retrieve a reviewed agent skill
+      zone: content
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        how: The governed knowledge base, through the D01 domain product; shared content published only after review.
+      transitional:
+      - option: Skills as local files, reviewed before sharing
+        products:
+        - Local files
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      - option: The repository's own search behind the Gateway
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: propose-a-skill
+      name: Propose a skill
+      tier: W1
+      action: Under Propose a knowledge update
+      zone: content
+      systems_of_record: []
+      target:
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        how: The governed knowledge base, through the D01 domain product; shared content published only after review.
+      transitional:
+      - option: Skills as local files, reviewed before sharing
+        products:
+        - Local files
+        conditions: A person reviews the skill before anyone else uses it; ends when the skills repository is ready.
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      status: proposal
+    - tool: publish-a-skill
+      name: Publish a skill
+      tier: W2
+      action: Under Approve and merge a proposed knowledge update
+      zone: content
+      systems_of_record: []
+      target:
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        how: The governed knowledge base, through the D01 domain product; shared content published only after review.
+      transitional: []
+      status: proposal
+    - tool: get-a-context-pack
+      name: Get a context pack
+      tier: R0
+      action: Serves a governed context pack (B7.6)
+      zone: content
+      systems_of_record: []
+      target:
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        how: The governed knowledge base, through the D01 domain product; shared content published only after review.
+      transitional:
+      - option: The repository's own search behind the Gateway
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: search-context
+      name: Search context
+      tier: R0
+      action: Search across the context packs the user may read
+      zone: content
+      systems_of_record: []
+      target:
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        how: The governed knowledge base, through the D01 domain product; shared content published only after review.
+      transitional:
+      - option: The repository's own search behind the Gateway
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+  source: 'domains.md (27 Oct 2026): tier tables, extensions (C68), C22 tool names'

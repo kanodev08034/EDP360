@@ -1,0 +1,15 @@
+id: pa.application
+type: primary-asset
+name: Application
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  steward: null
+scope: per-entity
+entity: ent.application
+class: master
+kind: Resolved master
+assets: {}
+tags:
+- V0.3 Baseline

@@ -1,0 +1,42 @@
+id: rule.d11-17
+type: rule
+name: D11.17
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d11
+rule: A Voice Call's or Written Conversation's team is set (service or sales); a sales call made through the CRM's own log
+  is not delivered as a Voice Call.
+severity: warn
+kind: entity
+entities:
+- ent.client
+- ent.client-group
+- ent.client-unit
+- ent.client-contact
+- ent.distribution-partner
+- ent.opportunity
+- ent.voice-call
+- ent.written-conversation
+- ent.sales-activity
+- ent.service-case
+- ent.survey-response
+- ent.digital-usage-event
+checks:
+- n: 1
+  text: A Voice Call's or Written Conversation's team is set (service or sales)
+  kind: completeness
+  targets:
+  - ent.voice-call#handling_team
+  - ent.written-conversation
+  derived: true
+- n: 2
+  text: a sales call made through the CRM's own log is not delivered as a Voice Call.
+  kind: policy
+  targets:
+  - ent.voice-call
+  derived: true

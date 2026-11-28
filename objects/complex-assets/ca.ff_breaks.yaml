@@ -1,0 +1,36 @@
+id: ca.ff_breaks
+type: complex-asset
+name: Breaks, explained
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  note: Business-unit finance (D10 Finance & Invoicing)
+  steward: null
+asset_360: a360.finance360
+local_id: ff_breaks
+business_rules:
+- n: 1
+  text: 'Splits each break into known causes: credit notes issued after the close, revenue between Edenred companies, invoices
+    linked to no client, postings in another period.'
+  kind: calculation
+  as_of: false
+- n: 2
+  text: What remains is unexplained and goes to the finance owner in writing.
+  kind: calculation
+  as_of: false
+counted_per: business unit × month × cause
+coverage: Share of the break explained
+example: 0.02 million credit note after the close · 0.01 million between Edenred companies · 0 unexplained
+reads:
+- ca.ff_tie
+- pa.client-invoice
+- pa.accounting-entry
+- ca.ff_unlinked
+reads_text:
+- Tie to the close
+- Client Invoice
+- Accounting Entry
+- Invoices linked to no client
+tags:
+- V0.4 Baseline

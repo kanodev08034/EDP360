@@ -1,0 +1,14 @@
+id: prop.review-toll-tariffs
+type: proposal
+name: Review the proposed values of Toll tariffs (8)
+raised_by: Head of Assets Engineering & Acceleration
+raised_on: '2026-10-30'
+status: ruled
+review_by: role.bl-data-owner
+business_line: Mobility
+source: 'the proposal basis of the list: Eurovignette Directive (EU) 2022/362: distance- and time-based charging, CO₂ emission
+  classes 1 to 5 for heavy vehicles; axles as toll operators class vehicles'
+targets:
+- vs.toll-tariffs
+comments: []
+ruling: rul.reference-values-baseline

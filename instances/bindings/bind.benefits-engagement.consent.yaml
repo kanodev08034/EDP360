@@ -1,0 +1,33 @@
+id: bind.benefits-engagement.consent
+type: binding
+name: Benefits & Engagement — Consent & preferences
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+instance: inst.benefits-engagement
+sor_type: sor.consent
+entities:
+- ent.consent
+current:
+  system: null
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: discovery
+  end_date: null
+  migration_trigger: null
+  note: null
+target:
+  system: null
+  pattern: pat.event-stream
+  freshness: near-real-time
+  by: null
+  basis: 'Proposed under F1 (rul.freshness): q.qu_allowed needs this source within minutes; to confirm at SCOPE'
+  confirmed: false
+candidates:
+- sys.onetrust
+- sys.didomi
+source: to fill at SCOPE

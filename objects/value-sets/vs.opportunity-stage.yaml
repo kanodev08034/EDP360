@@ -1,0 +1,96 @@
+id: vs.opportunity-stage
+type: value-set
+name: Opportunity stage
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: role.register-steward
+kind: value set
+summary: group stages, with business-line stages beneath
+scope: per BL
+tier: 2
+used_by_text: Opportunity
+review_date: null
+enumerated: true
+local_beneath: business-line stages
+proposal_basis: the standard Salesforce opportunity stages, which the Salesforce target architecture names for relationship
+  sales (§11.4)
+dimensions:
+- name: group stage
+  values:
+  - code: PROSPECTING
+    label:
+      en: Prospecting
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: QUALIFICATION
+    label:
+      en: Qualification
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: NEEDS_ANALYSIS
+    label:
+      en: Needs analysis
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: VALUE_PROPOSITION
+    label:
+      en: Value proposition
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: DECISION_MAKERS_IDENTIFIED
+    label:
+      en: Decision makers identified
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: PROPOSAL
+    label:
+      en: Proposal
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: NEGOTIATION
+    label:
+      en: Negotiation
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: CLOSED_WON
+    label:
+      en: Closed won
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: CLOSED_LOST
+    label:
+      en: Closed lost
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+tags:
+- V0.3 Baseline

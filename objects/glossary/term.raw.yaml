@@ -1,0 +1,10 @@
+id: term.raw
+type: term
+name: Raw
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Assets
+plain: Data as it lands from a system, before any check.

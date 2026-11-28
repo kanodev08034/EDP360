@@ -1,0 +1,13 @@
+id: sys.genesys
+type: system
+name: Genesys
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: Genesys — the standard
+designation: standard
+plays:
+- sor_type: sor.contact-centre
+  note: calls and call routing

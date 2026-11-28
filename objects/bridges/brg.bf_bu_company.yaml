@@ -1,0 +1,30 @@
+id: brg.bf_bu_company
+type: bridge
+name: Business unit ↔ Edenred Company (dated)
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.finance360
+key: 'relation: business_unit_refs'
+decides: ''
+example: BU-BE-01 ↔ Edenred company 0012, since 2019
+systems_of_record:
+- performance_management
+- general_ledger
+ends:
+  from: Business unit
+  to: Edenred Company
+bridge_kind: relationship
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: null
+entities:
+- ent.business-unit
+- ent.edenred-company
+tags:
+- V0.4 Baseline

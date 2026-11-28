@@ -1,0 +1,26 @@
+id: rule.d05-2
+type: rule
+name: D05.2
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  note: which function holds it is to confirm
+  steward: null
+rule_family: domain
+domain: dom.d05
+rule: States follow each document's lifecycle.
+severity: warn
+kind: entity
+entities:
+- ent.work-item
+- ent.it-incident
+- ent.it-problem
+- ent.it-change
+checks:
+- n: 1
+  text: States follow each document's lifecycle.
+  kind: consistency
+  targets:
+  - ent.it-incident#it_incident_status
+  derived: true

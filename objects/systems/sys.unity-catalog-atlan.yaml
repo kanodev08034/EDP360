@@ -1,0 +1,13 @@
+id: sys.unity-catalog-atlan
+type: system
+name: Unity Catalog + Atlan
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: Unity Catalog + Atlan
+plays:
+- sor_type: sor.metric-semantic-catalogue
+- sor_type: sor.reference-data-register
+  note: the authored catalogue

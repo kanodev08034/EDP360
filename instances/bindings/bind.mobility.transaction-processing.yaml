@@ -1,0 +1,30 @@
+id: bind.mobility.transaction-processing
+type: binding
+name: Mobility — Transaction processing
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+instance: inst.mobility
+sor_type: sor.transaction-processing
+entities:
+- ent.transaction
+current:
+  system: sys.paytech
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: discovery
+  end_date: null
+  migration_trigger: null
+  note: null
+target:
+  system: sys.paytech
+  pattern: pat.event-stream
+  freshness: near-real-time
+  by: null
+  basis: Paytech plays it in every country and both business lines; transactions and payment events are Tier 3 sources.
+  confirmed: false
+source: seeded from the notes

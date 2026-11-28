@@ -1,0 +1,32 @@
+id: bind.mobility.charger-events
+type: binding
+name: Mobility — Charger events (OCPP)
+status: draft
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+instance: inst.mobility
+sor_type: sor.charger-events
+entities:
+- ent.evse-status-change
+- ent.charging-energy-interval
+current:
+  system: null
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: discovery
+  end_date: null
+  migration_trigger: null
+  note: null
+target:
+  system: null
+  pattern: null
+  freshness: null
+  by: null
+  basis: the stations' OCPP messages, from an OCPP integration platform still to identify (V0.4 Baseline)
+  confirmed: false
+candidates: []
+source: 'seeded from the V0.4 Baseline: the charger_events role'

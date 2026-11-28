@@ -1,0 +1,11 @@
+id: prop.evinfra360-name
+type: proposal
+name: Name the charging-infrastructure 360 EVinfra360
+raised_by: GC
+raised_on: '2026-10-31'
+status: ruled
+source: _inbox/reviews/review-vehicle360-evinfra360-20261031.md
+targets:
+- a360.infrastructure360
+comments: []
+ruling: rul.evinfra360-name

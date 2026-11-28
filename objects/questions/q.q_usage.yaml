@@ -1,0 +1,23 @@
+id: q.q_usage
+type: question
+name: How do their people use our products?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+asked_by: Account manager
+decision: Whether to run an adoption plan
+example_answer: 41 sign-ins by 4 administrators in September; 1,240 employees funded
+reads:
+- ca.f_active
+- ca.f_digital
+- ca.f_funded
+- ca.f_volume
+freshness:
+  cadence: once a week
+  class: batch
+  when: Once a week, to prepare the account call
+  basis: proposed

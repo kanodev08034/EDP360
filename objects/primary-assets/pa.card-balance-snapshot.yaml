@@ -1,0 +1,19 @@
+id: pa.card-balance-snapshot
+type: primary-asset
+name: Card Balance Snapshot
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.card-balance-snapshot
+class: event
+kind: Resolved event
+re_keyed_to: Card → user and Client Program, as of the snapshot
+assets:
+  a360.client360: reads
+  a360.user360: built_on
+tags:
+- V0.3 Baseline

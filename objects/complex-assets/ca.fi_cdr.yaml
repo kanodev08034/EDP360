@@ -1,0 +1,37 @@
+id: ca.fi_cdr
+type: complex-asset
+name: Charge records ready for billing
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  consulted:
+  - role.charging-operations
+  steward: null
+asset_360: a360.infrastructure360
+local_id: fi_cdr
+business_rules:
+- n: 1
+  text: Each charge record is closed, its energy is zero or more, a tariff was in force, Edenred's role is set and its charge
+    token is known.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: 'Charge records are money: this gate is stricter than for analysis.'
+  kind: calculation
+  as_of: false
+counted_per: charge
+coverage: Charges closed in the month
+example: 12 charges with no tariff in force
+reads:
+- pa.charging-session
+- pa.charge-token
+- brg.bi_token
+- vs.energy-tariffs-time-of-use-prices-grid-fees
+reads_text:
+- Charging Session
+- Charge Token
+- Charge token holder (dated)
+- Tariffs
+tags:
+- V0.3 Baseline

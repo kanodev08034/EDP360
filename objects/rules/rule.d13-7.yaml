@@ -1,0 +1,46 @@
+id: rule.d13-7
+type: rule
+name: D13.7
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d13
+rule: An EVSE Status Change points to an existing EVSE; the changes of one EVSE follow each other in time.
+severity: quarantine
+kind: reference
+entities:
+- ent.vehicle
+- ent.telematics-device
+- ent.charging-site
+- ent.charge-point
+- ent.evse
+- ent.charging-connector
+- ent.charging-session
+- ent.maintenance-order
+- ent.tyre-set
+- ent.lease-contract
+- ent.insurance-policy
+- ent.vehicle-tax-record
+- ent.vehicle-inspection
+- ent.traffic-fine
+- ent.evse-status-change
+- ent.home-charging-reimbursement
+checks:
+- n: 1
+  text: An EVSE Status Change points to an existing EVSE
+  kind: reference
+  targets:
+  - ent.evse-status-change#evse_ref
+  - ent.evse-status-change#charging_connector_ref
+  - ent.evse
+  derived: true
+- n: 2
+  text: the changes of one EVSE follow each other in time.
+  kind: timeliness
+  targets:
+  - ent.evse
+  derived: true

@@ -1,0 +1,15 @@
+id: bnd.invoicing
+type: bundle
+name: Invoicing
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+sor_role: sor.invoicing-receivables
+entities:
+- ent.client-invoice
+- ent.client-payment
+rules:
+- rule.d10-5
+why: Payments and credit notes point to invoices; corrections come as a set

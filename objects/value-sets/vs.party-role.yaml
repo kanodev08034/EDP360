@@ -1,0 +1,68 @@
+id: vs.party-role
+type: value-set
+name: Party role
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: Client · Prospect · Partner Merchant · Distribution Partner · Supplier · Edenred Company
+scope: global
+tier: 1
+used_by_text: Legal Entity
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: CLIENT
+    label:
+      en: Client
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: PROSPECT
+    label:
+      en: Prospect
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: PARTNER_MERCHANT
+    label:
+      en: Partner Merchant
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: DISTRIBUTION_PARTNER
+    label:
+      en: Distribution Partner
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: SUPPLIER
+    label:
+      en: Supplier
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: EDENRED_COMPANY
+    label:
+      en: Edenred Company
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

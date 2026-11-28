@@ -1,0 +1,14 @@
+id: sys.model-repository
+type: system
+name: Model repository
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: this repository, in Git
+plays:
+- sor_type: sor.reference-data-register
+  note: after the amendment of B5a
+- sor_type: sor.metric-semantic-catalogue
+  note: after the amendment of B5a

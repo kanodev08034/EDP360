@@ -1,0 +1,13 @@
+id: term.system-of-record-sor
+type: term
+name: System of Record (SoR)
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Sources
+plain: The one system where a kind of information is created and corrected. Copies are useful, but when they disagree, the
+  System of Record wins.
+example: The finance system for invoices, because that is where an invoice becomes legally valid.
+not: A copy, even a good one — such as the view of invoices inside the CRM.

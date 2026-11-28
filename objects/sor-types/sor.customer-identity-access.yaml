@@ -1,0 +1,18 @@
+id: sor.customer-identity-access
+type: sor-type
+name: Customer identity & access
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: customer_identity_access
+group: Digital channels
+masters:
+- ent.digital-account
+- ent.sign-in
+domains:
+- dom.d02
+domains_text: D02 Governance & Controls
+tags:
+- V0.3 Baseline

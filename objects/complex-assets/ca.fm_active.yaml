@@ -1,0 +1,32 @@
+id: ca.fm_active
+type: complex-asset
+name: Merchant activity and volume trend
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.network-manager
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.merchant360
+local_id: fm_active
+business_rules:
+- n: 1
+  text: Outlets with at least one payment in the month, and payment volume per merchant, month by month, each payment counted
+    at its outlet as of the payment date.
+  kind: threshold
+  as_of: true
+counted_per: merchant × month
+coverage: Payments resolved to an outlet
+example: 38 of 40 outlets active; volume −6% over 3 months
+reads:
+- pa.transaction
+- pa.acceptance-point
+- pa.partner-merchant
+- brg.bm_acceptor
+- brg.bm_ap
+reads_text:
+- Transaction
+- Acceptance Point
+- Partner Merchant
+- Acceptor key
+- Outlet of the merchant (dated)

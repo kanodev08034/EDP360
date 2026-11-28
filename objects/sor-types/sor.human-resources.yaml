@@ -1,0 +1,18 @@
+id: sor.human-resources
+type: sor-type
+name: Human resources
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: human_resources
+group: Internal and data
+masters:
+- ent.employee
+- ent.organisation-unit
+domains:
+- dom.d04
+domains_text: D04 People & Collaboration
+tags:
+- V0.3 Baseline

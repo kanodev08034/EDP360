@@ -1,0 +1,15 @@
+id: term.certification-score-a-e
+type: term
+name: Certification score (A–E)
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Assets
+plain: What a Primary asset is ready for. A — ready for money and customers; B — ready for daily work; C — ready for analysis;
+  D — not ready, tests only; E — do not use. It comes from twelve checks; the lowest check gives the letter. Proposed.
+example: 'Client, in one country of Benefits & Engagement: C · 21 points of 36 · Local use only (invented).'
+not: Not the identity grade A–D, which is on one record. Not said of people — people earn belts and habilitations.
+tags:
+- V0.4 Baseline

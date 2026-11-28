@@ -1,0 +1,34 @@
+id: rule.d11-8
+type: rule
+name: D11.8
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d11
+rule: A Client Unit carries a client reference that resolves in the same instance.
+severity: quarantine
+kind: reference
+entities:
+- ent.client
+- ent.client-group
+- ent.client-unit
+- ent.client-contact
+- ent.distribution-partner
+- ent.opportunity
+- ent.voice-call
+- ent.written-conversation
+- ent.sales-activity
+- ent.service-case
+- ent.survey-response
+- ent.digital-usage-event
+checks:
+- n: 1
+  text: A Client Unit carries a client reference that resolves in the same instance.
+  kind: reference
+  targets:
+  - ent.client-unit#client_ref
+  derived: true

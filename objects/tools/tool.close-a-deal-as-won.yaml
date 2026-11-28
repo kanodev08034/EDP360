@@ -1,0 +1,25 @@
+id: tool.close-a-deal-as-won
+type: tool
+name: Close a deal as won
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d11
+tier: W2
+action: Update opportunity to closed-won (revenue impact)
+name_status: canonical
+zone: master
+definition: 'Closes a deal as won. Revenue impact: approval and full audit.'
+touches:
+- object: ent.opportunity
+  mode: write
+sor_types:
+- sor.sales
+rules:
+- B6.2
+ask: Close the deal as won.
+example: Sent for approval; full audit.
+source: domains.md, C22 tool table

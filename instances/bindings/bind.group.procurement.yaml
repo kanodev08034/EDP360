@@ -1,0 +1,32 @@
+id: bind.group.procurement
+type: binding
+name: Group — Procurement
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: null
+instance: inst.group
+sor_type: sor.procurement
+entities:
+- ent.supplier
+- ent.purchase-order
+current:
+  system: sys.evalua
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: discovery
+  end_date: null
+  migration_trigger: null
+  note: null
+target:
+  system: null
+  pattern: null
+  freshness: null
+  by: null
+  basis: null
+  confirmed: false
+source: seeded from the notes
+candidates:
+- sys.evalua

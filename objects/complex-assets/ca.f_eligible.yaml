@@ -1,0 +1,55 @@
+id: ca.f_eligible
+type: complex-asset
+name: Cross-sell eligibility
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+local_id: f_eligible
+business_rules:
+- n: 1
+  text: 'A client and a product are eligible when: the client is active (Active client status); it is solvent and its credit
+    score is above the threshold; it has business volume in the recent window for its segment; it is old enough as a client
+    of that product; it has not been contacted, and has no open opportunity, on the product recently; no offer on the product
+    was lost recently; and it has no open escalated Service Case.'
+  kind: threshold
+  as_of: false
+- n: 2
+  text: Thresholds and windows are parameters of the rule card, set per country.
+  kind: threshold
+  as_of: false
+counted_per: client × product × month
+coverage: Clients for which every input is present
+example: 'Gift cards: eligible · eco-cheques: not eligible (offer lost in March)'
+why: Eligibility filters; the score ranks. Keeping them apart lets sales trust the list and challenge the ranking.
+reads:
+- pa.client
+- pa.legal-entity
+- brg.b12
+- pa.transaction
+- pa.client-program
+- pa.client-invoice
+- pa.opportunity
+- pa.interaction
+- pa.service-case
+- pa.solution
+- vs.client-segment
+- vs.solution-family
+- vs.reason-code
+reads_text:
+- Client
+- Legal Entity
+- Official register entry
+- Transaction
+- Client Program
+- Client Invoice
+- Opportunity
+- Interaction
+- Service Case
+- Solution
+- Reference lists
+tags:
+- V0.3 Baseline

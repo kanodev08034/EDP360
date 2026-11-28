@@ -1,0 +1,63 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "comment",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "type",
+  "target",
+  "release",
+  "text",
+  "kind",
+  "status"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^cmt\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "type": {
+   "const": "comment"
+  },
+  "target": {
+   "type": "string"
+  },
+  "release": {
+   "type": "string"
+  },
+  "text": {
+   "type": "string"
+  },
+  "kind": {
+   "enum": [
+    "question",
+    "correction",
+    "proposal",
+    "data-quality"
+   ]
+  },
+  "status": {
+   "enum": [
+    "new",
+    "under-review",
+    "accepted",
+    "declined",
+    "done"
+   ]
+  },
+  "from_role": {
+   "type": "string"
+  },
+  "created": {
+   "type": "string"
+  },
+  "page": {
+   "type": "string"
+  },
+  "proposal": {
+   "type": "string",
+   "pattern": "^prop\\.[A-Za-z0-9_.\\-]+$"
+  }
+ }
+}

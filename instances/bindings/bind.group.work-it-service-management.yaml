@@ -1,0 +1,35 @@
+id: bind.group.work-it-service-management
+type: binding
+name: Group — Work & IT service management
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+instance: inst.group
+sor_type: sor.work-it-service-management
+entities:
+- ent.work-item
+- ent.it-incident
+- ent.it-problem
+- ent.it-change
+- ent.application
+- ent.device
+- ent.software-licence
+current:
+  system: sys.jira
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: discovery
+  end_date: null
+  migration_trigger: null
+  note: null
+target:
+  system: null
+  pattern: null
+  freshness: null
+  by: null
+  basis: null
+  confirmed: false
+source: seeded from the notes

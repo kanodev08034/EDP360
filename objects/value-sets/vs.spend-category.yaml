@@ -1,0 +1,25 @@
+id: vs.spend-category
+type: value-set
+name: Spend category
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: role.register-steward
+kind: value set
+summary: UNSPSC segments as the group frame; the procurement system's categories mapped beneath
+scope: global
+tier: 2
+used_by_text: Supplier, Purchase Order
+standard: UNSPSC
+conformance: not yet checked
+review_date: null
+enumerated: true
+external:
+  standard: UNSPSC
+  version: to pin
+  note: segment level as the group frame
+proposal_basis: UNSPSC, the United Nations Standard Products and Services Code
+dimensions: []
+tags:
+- V0.3 Baseline

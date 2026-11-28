@@ -1,0 +1,73 @@
+id: ent.expense-report
+type: entity
+name: Expense Report
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: null
+definition: 'The expenses one person claims for a period, with their lines, approval and payment. It is personal data: read
+  as counts and totals, and one person''s report only through an R1 action logged with its purpose.'
+group: F
+class: document
+domain: dom.d10
+generic_sor: sor.expense-management
+declared_sor: The expense tool — to identify
+assets: {}
+business_line: Group
+key_fields:
+- field: expense_report_id
+  holds: Identifier
+  type: id, key
+- field: employee_ref
+  holds: The person who claims, an Employee
+  type: ref
+  pii: PII (via Employee)
+- field: edenred_company_ref
+  holds: The Edenred Company that pays
+  type: ref
+- field: cost_centre_ref
+  holds: The Cost Centre charged
+  type: ref
+- field: submitted_date
+  holds: Date submitted
+  type: date
+- field: expense_lines
+  holds: 'Per line: date, category, amount, currency and receipt'
+  type: lines
+  value_sets:
+  - vs.expense-category
+  - vs.currency
+  pii: PII possible in receipts
+- field: expense_total_amount
+  holds: Total claimed
+  type: currency
+- field: expense_currency
+  holds: Currency of the total
+  type: code
+  value_sets:
+  - vs.currency
+- field: approver_employee_ref
+  holds: The person who approved it, an Employee
+  type: ref
+  pii: PII (via Employee)
+- field: expense_report_status
+  holds: Draft · submitted · approved · rejected · paid
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+relations:
+- field: employee_ref
+  to: ent.employee
+  kind: reference
+- field: edenred_company_ref
+  to: ent.edenred-company
+  kind: reference
+- field: cost_centre_ref
+  to: ent.cost-centre
+  kind: reference
+- field: approver_employee_ref
+  to: ent.employee
+  kind: reference
+tags:
+- V0.3 Baseline

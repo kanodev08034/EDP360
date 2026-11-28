@@ -1,0 +1,29 @@
+id: rule.d12-3
+type: rule
+name: D12.3
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d12
+rule: A Marketing Campaign's start date is on or before its end date.
+severity: quarantine
+kind: entity
+entities:
+- ent.prospect
+- ent.marketing-campaign
+- ent.consent
+- ent.marketing-audience
+- ent.marketing-activation-event
+- ent.marketing-offer
+checks:
+- n: 1
+  text: A Marketing Campaign's start date is on or before its end date.
+  kind: consistency
+  targets:
+  - ent.marketing-campaign#campaign_start_date
+  - ent.marketing-campaign#campaign_end_date
+  derived: true

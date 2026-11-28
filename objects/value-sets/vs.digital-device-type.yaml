@@ -1,0 +1,44 @@
+id: vs.digital-device-type
+type: value-set
+name: Digital device type
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: web · iOS · Android
+scope: global
+tier: 1
+used_by_text: Digital Usage Event, Sign-in
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: WEB
+    label:
+      en: web
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: IOS
+    label:
+      en: iOS
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: ANDROID
+    label:
+      en: Android
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

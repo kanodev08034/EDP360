@@ -1,0 +1,11 @@
+id: role.data-protection-officer
+type: role
+name: Data protection officer
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.productops-head
+  steward: null
+kind: ownership
+scoped_by_business_line: false
+definition: Decides whether a use of personal data is allowed.

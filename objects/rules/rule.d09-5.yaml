@@ -1,0 +1,25 @@
+id: rule.d09-5
+type: rule
+name: D09.5
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d09
+rule: A Billing Account carries at least one client reference.
+severity: warn
+kind: entity
+effect: sets coverage
+entities:
+- ent.billing-account
+- ent.subscription
+checks:
+- n: 1
+  text: A Billing Account carries at least one client reference.
+  kind: consistency
+  targets:
+  - ent.billing-account#client_ref
+  derived: true

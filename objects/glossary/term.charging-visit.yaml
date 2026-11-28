@@ -1,0 +1,15 @@
+id: term.charging-visit
+type: term
+name: Charging visit
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Charging
+plain: 'One driver''s trip to a site, with all the attempts it took to charge. It is counted only: it never holds the driver,
+  the vehicle or the token.'
+example: 'Three attempts at 08:12, success at the third: one visit, a troubled success.'
+not: 'Not a Charging Session: a visit can hold several sessions, or none.'
+tags:
+- V0.4 Baseline

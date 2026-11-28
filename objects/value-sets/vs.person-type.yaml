@@ -1,0 +1,52 @@
+id: vs.person-type
+type: value-set
+name: Person type
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: client contact · merchant contact · beneficiary · driver
+scope: global
+tier: 1
+used_by_text: Digital Account, Survey Response
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: CLIENT_CONTACT
+    label:
+      en: client contact
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: MERCHANT_CONTACT
+    label:
+      en: merchant contact
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: BENEFICIARY
+    label:
+      en: beneficiary
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: DRIVER
+    label:
+      en: driver
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

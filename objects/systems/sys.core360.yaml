@@ -1,0 +1,13 @@
+id: sys.core360
+type: system
+name: Core360
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: Core360
+plays:
+- sor_type: sor.signal-register
+- sor_type: sor.recommendation-log
+  note: 'played by EDP 360 itself: the signals it records and the recommendations its models and agents make'

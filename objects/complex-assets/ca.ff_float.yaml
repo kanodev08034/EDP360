@@ -1,0 +1,40 @@
+id: ca.ff_float
+type: complex-asset
+name: Client money held
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  note: Group treasury and business-unit finance (to confirm)
+  steward: null
+asset_360: a360.finance360
+local_id: ff_float
+business_rules:
+- n: 1
+  text: Money received from clients for their loads — prefunding and paid load invoices — less what has been paid to merchants,
+    at each day's end.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: How expired and refunded value is treated is Finance's to define.
+  kind: calculation
+  as_of: false
+- n: 3
+  text: It matters most for preloaded solutions.
+  kind: calculation
+  as_of: false
+counted_per: business unit × day
+coverage: Share of load value linked to a payment received
+example: 'Benefits & Engagement: 22 million at the end of October'
+reads:
+- pa.client-payment
+- pa.transaction
+- pa.client-program
+- pa.merchant-settlement
+reads_text:
+- Client Payment
+- Transaction
+- Client Program
+- Merchant Settlement
+tags:
+- V0.4 Baseline

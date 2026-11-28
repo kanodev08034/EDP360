@@ -1,0 +1,36 @@
+id: rule.d10-13
+type: rule
+name: D10.13
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: null
+rule_family: domain
+domain: dom.d10
+rule: A Purchase Order's Supplier exists in the same run.
+severity: quarantine
+kind: bundle
+entities:
+- ent.client-invoice
+- ent.client-payment
+- ent.gl-account
+- ent.edenred-company
+- ent.cost-allocation
+- ent.accounting-entry
+- ent.site-owner-payout
+- ent.energy-supply-invoice
+- ent.cost-centre
+- ent.supplier
+- ent.purchase-order
+- ent.supplier-invoice
+- ent.expense-report
+checks:
+- n: 1
+  text: A Purchase Order's Supplier exists in the same run.
+  kind: reference
+  targets:
+  - ent.purchase-order#supplier_ref
+  - ent.supplier
+  derived: true
+bundle: Procurement

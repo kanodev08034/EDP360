@@ -1,0 +1,44 @@
+id: rule.d13-6
+type: rule
+name: D13.6
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d13
+rule: A Lease Contract's term and mileage limit are set; a Vehicle has one lease in force at a time.
+severity: warn
+kind: entity
+entities:
+- ent.vehicle
+- ent.telematics-device
+- ent.charging-site
+- ent.charge-point
+- ent.evse
+- ent.charging-connector
+- ent.charging-session
+- ent.maintenance-order
+- ent.tyre-set
+- ent.lease-contract
+- ent.insurance-policy
+- ent.vehicle-tax-record
+- ent.vehicle-inspection
+- ent.traffic-fine
+- ent.evse-status-change
+- ent.home-charging-reimbursement
+checks:
+- n: 1
+  text: A Lease Contract's term and mileage limit are set
+  kind: completeness
+  targets:
+  - ent.lease-contract#mileage_limit_km
+  derived: true
+- n: 2
+  text: a Vehicle has one lease in force at a time.
+  kind: completeness
+  targets:
+  - ent.vehicle
+  derived: true

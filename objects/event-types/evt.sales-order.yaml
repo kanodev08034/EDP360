@@ -1,0 +1,44 @@
+id: evt.sales-order
+type: event-type
+name: Sales Order changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+entity: ent.sales-order
+sor_type: sor.order-capture
+direction: from the source
+topic: '{instance}.order-capture.sales-order.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: sales-order.draft
+  name: Sales Order draft
+  field: sales_order_status
+  value_set: vs.entity-status
+  dimension: Sales Order
+  to: DRAFT
+- event: sales-order.submitted
+  name: Sales Order submitted
+  field: sales_order_status
+  value_set: vs.entity-status
+  dimension: Sales Order
+  to: SUBMITTED
+- event: sales-order.activated
+  name: Sales Order activated
+  field: sales_order_status
+  value_set: vs.entity-status
+  dimension: Sales Order
+  to: ACTIVATED
+privacy:
+  level: none
+  fields: []
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.sales-order

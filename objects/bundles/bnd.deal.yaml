@@ -1,0 +1,15 @@
+id: bnd.deal
+type: bundle
+name: Deal
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+sor_role: sor.sales
+entities:
+- ent.opportunity
+- ent.quote
+rules:
+- rule.d08-5
+why: A quote exists only inside its opportunity

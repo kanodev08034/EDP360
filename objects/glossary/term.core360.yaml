@@ -1,0 +1,11 @@
+id: term.core360
+type: term
+name: Core360
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Organisation
+plain: The certified core of EDP 360, where Certified, Primary and Complex assets live and where identity is decided.
+not: The Core Issuing & Payments Platform.

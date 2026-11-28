@@ -1,0 +1,88 @@
+id: ent.client-contact
+type: entity
+name: Client Contact
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: A person acting for a Client — or for a Prospect, before it becomes a Client — an HR or benefits manager, a fleet
+  or mobility manager, finance — with a role and an authority level (Explorer, Authorised, Legal representative).
+group: A
+class: master
+domain: dom.d11
+generic_sor: sor.sales
+declared_sor: Salesforce
+assets:
+  a360.client360: built_on
+business_line: Both
+key_fields:
+- field: client_contact_id
+  holds: Identifier
+  type: id, key
+- field: represented_organisation_ref
+  holds: The Client or the Prospect the person acts for
+  type: ref, required, several entities
+- field: first_name
+  holds: First name
+  type: text
+  pii: PII
+- field: last_name
+  holds: Last name
+  type: text
+  pii: PII
+- field: email_address
+  holds: Work email
+  type: email
+  pii: PII
+- field: phone_number
+  holds: Phone
+  type: phone
+  pii: PII
+- field: mobile_phone_number
+  holds: Mobile phone
+  type: phone
+  pii: PII
+- field: job_title
+  holds: Job title
+  type: text
+- field: contact_role
+  holds: Owner · fleet manager · finance · driver · other (program admin in Benefits & Engagement)
+  type: picklist
+  value_sets:
+  - vs.contact-role-and-authority-level
+- field: preferred_language
+  holds: Language for communications
+  type: picklist
+  value_sets:
+  - vs.language
+- field: contact_validation_status
+  holds: Unverified → channel verified (one-time code) → identity verified (with method and date)
+  type: picklist
+  value_sets:
+  - vs.contact-validation
+- field: is_email_opted_out
+  holds: Opted out of marketing email
+  type: boolean
+  pii: PII (preference)
+- field: contact_authority_level
+  holds: Explorer · authorised · legal representative — only for a validated contact, with evidence (method, date)
+  type: picklist
+  value_sets:
+  - vs.contact-role-and-authority-level
+- field: account_owner_employee_ref
+  holds: The sales representative who owns the relationship, an Employee
+  type: ref
+relations:
+- field: represented_organisation_ref
+  to: ent.client
+  kind: reference
+- field: represented_organisation_ref
+  to: ent.prospect
+  kind: reference
+- field: account_owner_employee_ref
+  to: ent.employee
+  kind: reference
+tags:
+- V0.3 Baseline

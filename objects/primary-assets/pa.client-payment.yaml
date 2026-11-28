@@ -1,0 +1,18 @@
+id: pa.client-payment
+type: primary-asset
+name: Client Payment
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.client-payment
+class: event
+kind: Resolved event
+re_keyed_to: Client Invoice, Client
+assets:
+  a360.client360: built_on
+tags:
+- V0.3 Baseline

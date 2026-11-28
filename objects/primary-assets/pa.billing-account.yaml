@@ -1,0 +1,18 @@
+id: pa.billing-account
+type: primary-asset
+name: Billing Account
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.billing-account
+class: master
+kind: Resolved master
+anchor: Billing account number
+assets:
+  a360.client360: built_on
+tags:
+- V0.3 Baseline

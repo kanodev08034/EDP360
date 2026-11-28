@@ -1,0 +1,11 @@
+id: role.network-manager
+type: role
+name: Network manager
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.productops-head
+  steward: null
+kind: ownership
+scoped_by_business_line: true
+definition: Owns the merchant or charging network of a business line.

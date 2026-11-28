@@ -1,0 +1,412 @@
+id: dom.d06
+type: domain
+name: D06 Payments & Settlement
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: 'Money that moves: authorisations, transactions, acceptance at merchants, clearing, settlement and disputes.'
+family: Operations & Commerce
+family_definition: 'The regulated core: money moves, cards live, fleets run, bills recur. Most W2 actions sit here.'
+client360_bundle: true
+why: Transactions, loads included
+rule_scope:
+  entities:
+  - ent.transaction
+  - ent.partner-merchant
+  - ent.acceptance-point
+  - ent.merchant-settlement
+  - ent.basket-line
+  - ent.roaming-settlement
+  delivered_by: transaction_processing · merchant_acquiring_settlement
+  bindings_to_check: Paytech, per country and business line instance; the vouchers and rewards platforms — the rewards platform
+    of one Engagement business unit, to confirm with the BL.
+mcp_server:
+  market_anchor: Visa / Mastercard, Paytech (the Core Issuing & Payments Platform).
+  implementation: []
+  groups:
+  - name: Core actions
+    actions:
+    - tool: d06-search-transactions-by-criteria-and-status
+      name: Search transactions by criteria and status
+      tier: R0
+      action: Search transactions by criteria and status
+      zone: certified
+      systems_of_record:
+      - transaction_processing
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d06-get-settlement-or-clearing-status
+      name: Get settlement or clearing status
+      tier: R0
+      action: Get settlement / clearing status
+      zone: certified
+      systems_of_record:
+      - transaction_processing
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d06-get-authorisation-status-for-a-transaction
+      name: Get authorisation status for a transaction
+      tier: R0
+      action: Get authorisation status for a transaction
+      zone: certified
+      systems_of_record:
+      - transaction_processing
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d06-get-acceptance-or-network-status-for-a-merchant
+      name: Get acceptance or network status for a merchant
+      tier: R0
+      action: Get acceptance / network status for a merchant
+      zone: certified
+      systems_of_record:
+      - transaction_processing
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d06-get-fees-or-interchange-for-a-transaction
+      name: Get fees or interchange for a transaction
+      tier: R0
+      action: Get fees / interchange for a transaction
+      zone: certified
+      systems_of_record:
+      - transaction_processing
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d06-access-pii-linked-transactions-and-reconciliation-data
+      name: Access PII-linked transactions and reconciliation data
+      tier: R1
+      action: Access PII-linked transactions and reconciliation data
+      zone: certified
+      systems_of_record:
+      - transaction_processing
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d06-retrieve-cardholder-or-beneficiary-transaction-history
+      name: Retrieve cardholder or beneficiary transaction history
+      tier: R1
+      action: Retrieve cardholder / beneficiary transaction history
+      zone: certified
+      systems_of_record:
+      - transaction_processing
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d06-access-dispute-or-chargeback-details
+      name: Access dispute or chargeback details
+      tier: R1
+      action: Access dispute / chargeback details
+      zone: certified
+      systems_of_record:
+      - transaction_processing
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d06-access-merchant-settlement-bank-details
+      name: Access merchant settlement bank details
+      tier: R1
+      action: Access merchant settlement bank details
+      zone: certified
+      systems_of_record:
+      - transaction_processing
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d06-retrieve-fraud-flagged-transaction-details
+      name: Retrieve fraud-flagged transaction details
+      tier: R1
+      action: Retrieve fraud-flagged transaction details
+      zone: certified
+      systems_of_record:
+      - transaction_processing
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d06-propose-a-reconciliation-adjustment
+      name: Propose a reconciliation adjustment
+      tier: W1
+      action: Propose a reconciliation adjustment (routes to review)
+      zone: master
+      systems_of_record:
+      - transaction_processing
+      target:
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Paytech
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d06-draft-a-refund-or-credit
+      name: Draft a refund or credit
+      tier: W1
+      action: Draft a refund / credit
+      zone: master
+      systems_of_record:
+      - transaction_processing
+      target:
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Paytech
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d06-flag-a-transaction-for-review
+      name: Flag a transaction for review
+      tier: W1
+      action: Flag a transaction for review
+      zone: master
+      systems_of_record:
+      - transaction_processing
+      target:
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Paytech
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d06-propose-a-dispute-or-chargeback-case
+      name: Propose a dispute or chargeback case
+      tier: W1
+      action: Propose a dispute / chargeback case
+      zone: master
+      systems_of_record:
+      - transaction_processing
+      target:
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Paytech
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d06-draft-a-fee-or-interchange-correction
+      name: Draft a fee or interchange correction
+      tier: W1
+      action: Draft a fee / interchange correction
+      zone: master
+      systems_of_record:
+      - transaction_processing
+      target:
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Paytech
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d06-reverse-or-void-a-transaction
+      name: Reverse or void a transaction
+      tier: W2
+      action: Reverse / void a transaction
+      zone: master
+      systems_of_record:
+      - transaction_processing
+      target:
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d06-process-a-settlement-or-payout
+      name: Process a settlement or payout
+      tier: W2
+      action: Process a settlement / payout
+      zone: master
+      systems_of_record:
+      - transaction_processing
+      target:
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d06-block-or-unblock-a-card-or-merchant
+      name: Block or unblock a card or merchant
+      tier: W2
+      action: Block / unblock a card or merchant
+      zone: master
+      systems_of_record:
+      - transaction_processing
+      target:
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d06-approve-a-chargeback-resolution
+      name: Approve a chargeback resolution
+      tier: W2
+      action: Approve a chargeback resolution
+      zone: master
+      systems_of_record:
+      - transaction_processing
+      target:
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d06-execute-a-bulk-payout-or-settlement-run
+      name: Execute a bulk payout or settlement run
+      tier: W2
+      action: Execute a bulk payout / settlement run
+      zone: master
+      systems_of_record:
+      - transaction_processing
+      target:
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+  source: 'domains.md (27 Oct 2026): tier tables, extensions (C68), C22 tool names'

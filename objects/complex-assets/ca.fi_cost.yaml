@@ -1,0 +1,26 @@
+id: ca.fi_cost
+type: complex-asset
+name: Energy cost per site
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: null
+asset_360: a360.infrastructure360
+local_id: fi_cost
+business_rules:
+- n: 1
+  text: What the energy delivered cost us, per site and month, from the energy supplier's invoices.
+  kind: calculation
+  as_of: false
+counted_per: site × month
+coverage: Sites with a supplier invoice for the month
+example: €6,200 in October
+reads:
+- pa.energy-supply-invoice
+- pa.charging-site
+reads_text:
+- Energy Supply Invoice
+- Charging Site
+tags:
+- V0.3 Baseline

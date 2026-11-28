@@ -1,0 +1,231 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "event-type",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "type",
+  "name",
+  "status",
+  "release",
+  "owners",
+  "entity",
+  "sor_type",
+  "direction",
+  "topic",
+  "key",
+  "payload",
+  "change_kinds",
+  "transitions",
+  "privacy"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^evt\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "name": {
+   "type": "string"
+  },
+  "status": {
+   "enum": [
+    "draft",
+    "proposed",
+    "baseline",
+    "canonical",
+    "retired"
+   ]
+  },
+  "release": {
+   "type": "string"
+  },
+  "owners": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "meaning_owner",
+    "steward"
+   ],
+   "properties": {
+    "meaning_owner": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^role\\.[a-z0-9\\-]+$"
+    },
+    "business_line": {
+     "enum": [
+      "Mobility",
+      "Benefits & Engagement",
+      "each",
+      null
+     ]
+    },
+    "consulted": {
+     "type": "array",
+     "items": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "pattern": "^role\\.[a-z0-9\\-]+$"
+     }
+    },
+    "steward": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^role\\.[a-z0-9\\-]+$"
+    },
+    "note": {
+     "type": "string"
+    }
+   }
+  },
+  "tags": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "type": {
+   "const": "event-type"
+  },
+  "entity": {
+   "type": "string",
+   "pattern": "^ent\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "sor_type": {
+   "type": "string",
+   "pattern": "^sor\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "direction": {
+   "enum": [
+    "from the source",
+    "published by EDP 360"
+   ]
+  },
+  "topic": {
+   "type": "string",
+   "pattern": "^(\\{instance\\}|group)\\.[a-z0-9\\-]+\\.[a-z0-9\\-]+\\.v[0-9]+$"
+  },
+  "key": {
+   "type": "string"
+  },
+  "payload": {
+   "type": "string"
+  },
+  "change_kinds": {
+   "type": "array",
+   "items": {
+    "enum": [
+     "created",
+     "updated",
+     "closed"
+    ]
+   }
+  },
+  "transitions": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "event",
+     "name",
+     "field",
+     "value_set",
+     "to"
+    ],
+    "properties": {
+     "event": {
+      "type": "string",
+      "pattern": "^[a-z0-9\\-]+\\.[a-z0-9\\-]+$"
+     },
+     "name": {
+      "type": "string"
+     },
+     "field": {
+      "type": "string"
+     },
+     "value_set": {
+      "type": "string",
+      "pattern": "^vs\\.[A-Za-z0-9_.\\-]+$"
+     },
+     "dimension": {
+      "type": "string"
+     },
+     "to": {
+      "type": "string"
+     },
+     "note": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "gaps": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "privacy": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "level",
+    "fields"
+   ],
+   "properties": {
+    "level": {
+     "enum": [
+      "none",
+      "personal",
+      "confidential",
+      "sensitive"
+     ]
+    },
+    "fields": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "field",
+       "handling"
+      ],
+      "properties": {
+       "field": {
+        "type": "string"
+       },
+       "handling": {
+        "enum": [
+         "carried",
+         "tokenised",
+         "withheld"
+        ]
+       },
+       "basis": {
+        "type": "string"
+       }
+      }
+     }
+    }
+   }
+  },
+  "derived": {
+   "type": "boolean"
+  },
+  "proposal": {
+   "type": "string",
+   "pattern": "^prop\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "source": {
+   "type": "string"
+  }
+ }
+}

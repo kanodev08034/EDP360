@@ -1,0 +1,18 @@
+id: pa.roaming-agreement
+type: primary-asset
+name: Roaming Agreement
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+scope: per-entity
+entity: ent.roaming-agreement
+class: document
+kind: Resolved document
+re_keyed_to: the partner's Legal Entity
+assets:
+  a360.infrastructure360: reads
+tags:
+- V0.3 Baseline

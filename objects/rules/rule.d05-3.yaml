@@ -1,0 +1,33 @@
+id: rule.d05-3
+type: rule
+name: D05.3
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  note: which function holds it is to confirm
+  steward: null
+rule_family: domain
+domain: dom.d05
+rule: A Work Item belongs to an existing project; an IT Change that fixes an IT Problem names it.
+severity: warn
+kind: reference
+entities:
+- ent.work-item
+- ent.it-incident
+- ent.it-problem
+- ent.it-change
+checks:
+- n: 1
+  text: A Work Item belongs to an existing project
+  kind: reference
+  targets:
+  - ent.work-item#project_key
+  derived: true
+- n: 2
+  text: an IT Change that fixes an IT Problem names it.
+  kind: reference
+  targets:
+  - ent.it-change
+  - ent.it-problem
+  derived: true

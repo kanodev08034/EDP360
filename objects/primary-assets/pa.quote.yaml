@@ -1,0 +1,18 @@
+id: pa.quote
+type: primary-asset
+name: Quote
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.quote
+class: document
+kind: Resolved document
+re_keyed_to: Opportunity, Client
+assets:
+  a360.client360: reads
+tags:
+- V0.3 Baseline

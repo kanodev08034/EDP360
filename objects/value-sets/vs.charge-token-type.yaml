@@ -1,0 +1,62 @@
+id: vs.charge-token-type
+type: value-set
+name: Charge token type
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: AD_HOC_USER · APP_USER · EMAID · OTHER · RFID
+scope: global
+tier: 1
+used_by_text: Charge Token
+standard: OCPI token type
+conformance: conforms
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: AD_HOC_USER
+    label:
+      en: AD_HOC_USER
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: APP_USER
+    label:
+      en: APP_USER
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: EMAID
+    label:
+      en: EMAID
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: OTHER
+    label:
+      en: OTHER
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: RFID
+    label:
+      en: RFID
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

@@ -1,0 +1,26 @@
+id: evt.basket-line
+type: event-type
+name: Basket Line changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+entity: ent.basket-line
+sor_type: sor.merchant-acquiring-settlement
+direction: from the source
+topic: '{instance}.merchant-acquiring-settlement.basket-line.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions: []
+privacy:
+  level: none
+  fields: []
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.basket-line

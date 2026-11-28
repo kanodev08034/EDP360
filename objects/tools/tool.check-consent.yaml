@@ -1,0 +1,26 @@
+id: tool.check-consent
+type: tool
+name: Check consent
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d12
+tier: R1
+action: Retrieve individual lead PII and consent status
+name_status: canonical
+zone: certified
+definition: Checks a contact may be approached. Needs near-real-time freshness.
+touches:
+- object: ent.consent
+  mode: read
+sor_types:
+- sor.consent
+rules:
+- B6.1
+- freshness
+ask: May I contact them?
+example: 'Commercial email: consent given.'
+source: domains.md, C22 tool table

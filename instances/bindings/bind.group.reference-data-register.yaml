@@ -1,0 +1,30 @@
+id: bind.group.reference-data-register
+type: binding
+name: Group — Reference-data register
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+instance: inst.group
+sor_type: sor.reference-data-register
+entities:
+- ent.residual-value-reference
+- ent.energy-price-index
+current:
+  system: sys.unity-catalog-atlan
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: transitional
+  end_date: null
+  migration_trigger: The Design Authority rules on the amendment of B5a.
+  note: 'GC''s choice of 30 Oct 2026: the repository masters the lists; the catalogue receives projections.'
+target:
+  system: sys.model-repository
+  pattern: pat.internal
+  freshness: null
+  by: null
+  basis: null
+  confirmed: false
+source: seeded from the notes

@@ -1,0 +1,19 @@
+id: pa.consent
+type: primary-asset
+name: Consent
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.consent
+class: master
+kind: Resolved master
+anchor: Person + purpose + channel
+assets:
+  a360.client360: reads
+  a360.user360: reads
+tags:
+- V0.3 Baseline

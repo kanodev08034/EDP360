@@ -1,0 +1,34 @@
+id: ca.fv_cpk_full
+type: complex-asset
+name: Cost per km
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.vehicle360
+local_id: fv_cpk_full
+business_rules:
+- n: 1
+  text: Full cost of ownership per vehicle and month divided by trusted distance.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: Certified only where telematics covers the period and every cost source is connected; absolute cost is published for
+    the rest (coverage rule).
+  kind: filter
+  as_of: false
+counted_per: vehicle × month
+coverage: Vehicles with a trusted distance and every cost source connected
+example: €2.41 per km
+why: 'What a vehicle really costs per km needs every cost, not only energy: maintenance, tyres, lease, insurance, taxes and
+  fines.'
+reads:
+- ca.fv_tco
+- ca.fv_distance
+reads_text:
+- Full cost of ownership
+- Trusted distance (odometer)
+tags:
+- V0.3 Baseline

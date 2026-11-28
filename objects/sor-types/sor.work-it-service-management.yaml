@@ -1,0 +1,23 @@
+id: sor.work-it-service-management
+type: sor-type
+name: Work & IT service management
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: work_it_service_management
+group: Internal and data
+masters:
+- ent.work-item
+- ent.it-incident
+- ent.it-problem
+- ent.it-change
+- ent.application
+- ent.device
+- ent.software-licence
+domains:
+- dom.d05
+domains_text: D05 Work & Service Management
+tags:
+- V0.3 Baseline

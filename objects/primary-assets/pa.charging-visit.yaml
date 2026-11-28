@@ -1,0 +1,27 @@
+id: pa.charging-visit
+type: primary-asset
+name: Charging Visit
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+scope: across-entities
+built_from:
+- ent.charging-session
+- ent.evse-status-change
+- ent.charge-token
+kind: Resolved event, across entities
+identity: 'One driver''s trip to a site: the attempts of one charge token at one site within 30 minutes, or on one EVSE within
+  2 minutes when there is no token. The windows are parameters of the rule card'
+history: Built once the window closes; never rewritten
+resolution: 'Charging Site and EVSE, as of the first attempt. The token is read only to group the attempts and is never stored:
+  the visit holds no driver, no vehicle and no token'
+common_fields: charging_visit_id · charging_site_ref · evse_ref · visit_started_at · charge_attempt_count · charging_visit_outcome
+  (Charging visit outcome)
+coverage: Attempts that could not be grouped
+assets:
+  EVinfra360: built_on
+tags:
+- V0.4 Baseline

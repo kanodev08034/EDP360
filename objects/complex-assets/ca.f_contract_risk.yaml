@@ -1,0 +1,36 @@
+id: ca.f_contract_risk
+type: complex-asset
+name: Contract at risk
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+local_id: f_contract_risk
+business_rules:
+- n: 1
+  text: 'A contract renewing within 90 days, combined with risk signals: escalated cases, a sponsor contact who left, falling
+    activity.'
+  kind: calculation
+  as_of: false
+counted_per: contract × month
+coverage: Contracts with a renewal date — missing on part of the book today
+example: Renewal in 70 days · 3 escalated cases
+reads:
+- pa.client-contract
+- brg.b6
+- pa.service-case
+- brg.b10
+- pa.client-contact
+- brg.b9
+reads_text:
+- Client Contract
+- Client Contract
+- Service Case
+- Service case
+- Client Contact
+- Contact (dated, personal data)
+tags:
+- V0.3 Baseline

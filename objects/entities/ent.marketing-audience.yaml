@@ -1,0 +1,75 @@
+id: ent.marketing-audience
+type: entity
+name: Marketing Audience
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: 'A defined group of clients, users, drivers or merchants selected for one activation: its purpose, its selection
+  rule, its size and the share held back on purpose as a control group. It is the unit we activate or sell, never a list of
+  people that leaves Edenred. Example: "Weekday lunch, city centre", 18,400 users with consent for personalised offers, 10%
+  held back.'
+group: E
+class: document
+domain: dom.d12
+generic_sor: sor.marketing
+declared_sor: Marketing Cloud Next in the Home Org; Selligent or Braze per country — built from certified data
+assets:
+  a360.client360: reads
+  a360.user360: built_on
+  a360.vehicle360: reads
+  a360.merchant360: reads
+business_line: Both
+key_fields:
+- field: marketing_audience_id
+  holds: Identifier
+  type: id, key
+- field: audience_name
+  holds: Name of the audience
+  type: text
+- field: consent_purpose
+  holds: The purpose its members agreed to
+  type: picklist
+  value_sets:
+  - vs.consent-purpose-and-channel
+- field: audience_subject_type
+  holds: 'Who it groups: clients, users, drivers, merchants'
+  type: picklist
+  value_sets:
+  - vs.tracked-subject-type
+- field: selection_metric_definition_ref
+  holds: The certified rule card that selects its members, a Metric Definition
+  type: ref
+- field: selection_rule_version
+  holds: The version of that rule card
+  type: text
+- field: member_count
+  holds: Number of members; never below the minimum size
+  type: number
+- field: control_group_percent
+  holds: Share held back on purpose, to measure the impact
+  type: number
+- field: business_line
+  holds: Business line
+  type: picklist
+  value_sets:
+  - vs.business-line
+- field: audience_status
+  holds: Draft · approved · active · retired
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+- field: audience_owner_employee_ref
+  holds: Owner, an Employee
+  type: ref
+relations:
+- field: selection_metric_definition_ref
+  to: ent.metric-definition
+  kind: reference
+- field: audience_owner_employee_ref
+  to: ent.employee
+  kind: reference
+tags:
+- V0.3 Baseline

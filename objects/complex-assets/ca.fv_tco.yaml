@@ -1,0 +1,42 @@
+id: ca.fv_tco
+type: complex-asset
+name: Full cost of ownership
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.vehicle360
+local_id: fv_tco
+business_rules:
+- n: 1
+  text: 'All costs per vehicle and month: energy, tolls, maintenance, tyres, lease, insurance, taxes and fines, each as of
+    its date.'
+  kind: calculation
+  as_of: true
+counted_per: vehicle × month
+coverage: Vehicles with every cost source connected
+example: €6,900 in September
+reads:
+- vs.energy-and-fuel-product
+- pa.transaction
+- pa.vehicle
+- pa.maintenance-order
+- pa.tyre-set
+- pa.lease-contract
+- pa.insurance-policy
+- pa.vehicle-tax-record
+- pa.traffic-fine
+reads_text:
+- Energy and fuel products
+- Transaction
+- Vehicle
+- Maintenance Order
+- Tyre Set
+- Lease Contract
+- Insurance Policy
+- Vehicle Tax Record
+- Traffic Fine
+tags:
+- V0.3 Baseline

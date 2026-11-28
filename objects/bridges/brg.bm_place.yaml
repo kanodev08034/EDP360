@@ -1,0 +1,25 @@
+id: brg.bm_place
+type: bridge
+name: Place (dated)
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.merchant360
+key: place_id
+decides: Where each outlet is; outlets at the same place.
+example: Restaurant 12 → 12 Market Street
+entities:
+- ent.acceptance-point
+- ent.place
+ends:
+  from: The outlet
+  to: 'the Place: address and position'
+bridge_kind: relationship
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: null

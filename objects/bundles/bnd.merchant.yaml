@@ -1,0 +1,18 @@
+id: bnd.merchant
+type: bundle
+name: Merchant
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+sor_role: sor.merchant-acquiring-settlement
+entities:
+- ent.partner-merchant
+- ent.acceptance-point
+- ent.merchant-settlement
+rules:
+- rule.d06-5
+- rule.d06-6
+why: A merchant opens and closes its acceptance points; settlements belong to a merchant, and a closed merchant settles its
+  last batch

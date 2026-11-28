@@ -1,0 +1,16 @@
+id: rdy.mobility.identify-client-or-prospect
+type: readiness
+name: 'Mobility — Identify: client or prospect'
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+instance: inst.mobility
+tool: tool.identify-client-or-prospect
+ready_from: A2
+notes:
+  A1: 'No shortcut outside Salesforce: it waits for certified identity. The in-org assistant reads the Salesforce record natively,
+    labelled "not certified".'
+basis: Phases of mcp-servers-as-products §10, not a measured state

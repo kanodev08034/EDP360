@@ -1,0 +1,35 @@
+id: ca.fi_revenue
+type: complex-asset
+name: Charging revenue per site, by role
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-management
+  business_line: Mobility
+  consulted:
+  - role.finance-owner
+  steward: null
+asset_360: a360.infrastructure360
+local_id: fi_revenue
+business_rules:
+- n: 1
+  text: 'Charging revenue per site and month, by Edenred''s role: invoiced to clients, and paid on the spot by card.'
+  kind: calculation
+  as_of: false
+counted_per: site × role × month
+coverage: Charges linked to an invoice line or a card payment
+example: '€14,300 in October: €9,100 invoiced, €5,200 paid on the spot'
+reads:
+- pa.charging-session
+- pa.client-invoice
+- brg.bi_invoice
+- pa.transaction
+- pa.charging-site
+reads_text:
+- Charging Session
+- Client Invoice
+- Client Invoice line
+- Transaction
+- Charging Site
+tags:
+- V0.3 Baseline

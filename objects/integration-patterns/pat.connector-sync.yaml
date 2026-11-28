@@ -1,0 +1,17 @@
+id: pat.connector-sync
+type: integration-pattern
+name: Connector sync
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+tools: Airbyte · REST · CDC connectors
+freshness_classes:
+- batch
+- near-real-time
+source_tier: Tier 1/2 — application and SaaS sources
+when: 'Application and SaaS sources; a source near end of life; batch by design; a source still in discovery. Not a fallback:
+  labelled permanent, transitional or discovery.'
+target_allowed: true
+source: adoption-engagement — Kafka vs Airbyte; Source Taxonomy

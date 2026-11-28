@@ -1,0 +1,43 @@
+id: ent.client-group
+type: entity
+name: Client Group
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: The group or holding above one or more Clients — the key-account view of a relationship.
+group: A
+class: master
+domain: dom.d11
+generic_sor: sor.sales
+declared_sor: Salesforce (Account hierarchy)
+assets:
+  a360.client360: built_on
+business_line: Both
+key_fields:
+- field: client_group_id
+  holds: Identifier
+  type: id, key
+- field: client_group_name
+  holds: Group name
+  type: text
+- field: parent_client_group_ref
+  holds: The group above it, if any
+  type: ref
+- field: is_key_account
+  holds: Managed as a key account
+  type: boolean
+- field: account_owner_employee_ref
+  holds: Group account owner, an Employee
+  type: ref
+relations:
+- field: parent_client_group_ref
+  to: ent.client-group
+  kind: reference
+- field: account_owner_employee_ref
+  to: ent.employee
+  kind: reference
+tags:
+- V0.3 Baseline

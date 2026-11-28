@@ -1,0 +1,67 @@
+id: ent.subscription
+type: entity
+name: Subscription
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: A recurring billing arrangement with a Client.
+group: C
+class: document
+domain: dom.d09
+generic_sor: sor.billing-subscription
+declared_sor: Zuora; Salesforce in simpler cases
+assets:
+  a360.client360: built_on
+business_line: Both
+key_fields:
+- field: subscription_id
+  holds: Identifier
+  type: id, key
+- field: subscription_number
+  holds: The number shown to the client
+  type: text
+- field: billing_account_ref
+  holds: The Billing Account it belongs to
+  type: ref
+- field: subscription_status
+  holds: Active → suspended → cancelled
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+- field: subscription_term_type
+  holds: Evergreen · fixed term
+  type: picklist
+  value_sets:
+  - vs.subscription-term-type
+- field: subscription_start_date
+  holds: Start
+  type: date
+- field: subscription_end_date
+  holds: End
+  type: date
+- field: monthly_recurring_revenue_amount
+  holds: Monthly recurring revenue
+  type: currency, computed
+- field: subscription_currency
+  holds: Currency of the subscription
+  type: code
+  value_sets:
+  - vs.currency
+- field: rate_plan_keys
+  holds: The rate plans that make it up
+  type: related
+- field: is_auto_renewing
+  holds: Renews automatically
+  type: boolean
+- field: pending_amendment_key
+  holds: A change in progress (for example two more employees)
+  type: identifier
+relations:
+- field: billing_account_ref
+  to: ent.billing-account
+  kind: reference
+tags:
+- V0.3 Baseline

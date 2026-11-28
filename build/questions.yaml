@@ -1,0 +1,401 @@
+questions:
+- id: q.q_active
+  question: Is the client still active?
+  asset_360: Client360
+  asked_by: Country GM, account manager
+  decision: Where the retention team spends the quarter
+  reads:
+  - Active client status
+- id: q.q_crosssell
+  question: What should we offer this client next — and why?
+  asset_360: Client360
+  asked_by: Account manager
+  decision: The next offer, and how to explain it to the client
+  reads:
+  - Cross-sell eligibility
+  - Solutions held and not held
+  - Sites without a program
+  - Cross-sell score
+  - Next best offer
+  - Score explanation
+- id: q.q_partners
+  question: Which partners bring us clients, and what do we owe them?
+  asset_360: Client360
+  asked_by: Partner manager, Finance
+  decision: Commission payments, and which partners to invest in
+  reads:
+  - Clients brought by partners
+  - Commission owed per partner
+- id: q.q_pay
+  question: Does the client pay on time, and is it solvent?
+  asset_360: Client360
+  asked_by: Finance, credit
+  decision: Credit limits and collection effort
+  reads:
+  - Payment behaviour
+  - Solvency and credit risk
+- id: q.q_profit
+  question: Is the client profitable?
+  asset_360: Client360
+  asked_by: Finance, business line management
+  decision: Pricing at renewal
+  reads:
+  - Price realised against list
+  - Cost to serve
+  - Margin
+  - Lifetime value estimate
+- id: q.q_revenue
+  question: Is revenue going up or down?
+  asset_360: Client360
+  asked_by: Country GM, Finance
+  decision: Which clients to review first
+  reads:
+  - Revenue trend
+- id: q.q_risk
+  question: Which clients are the most likely to churn?
+  asset_360: Client360
+  asked_by: Account manager, retention team
+  decision: Who to call this month
+  reads:
+  - Contract at risk
+  - Churn risk score
+- id: q.q_satisfied
+  question: Are they satisfied?
+  asset_360: Client360
+  asked_by: Service manager
+  decision: Whether to escalate the account
+  reads:
+  - Satisfaction score
+  - Service health
+- id: q.q_usage
+  question: How do their people use our products?
+  asset_360: Client360
+  asked_by: Account manager
+  decision: Whether to run an adoption plan
+  reads:
+  - Active client status
+  - Digital engagement
+  - Funded population trend
+  - Business volume per product
+- id: q.q_who
+  question: Who is this client, and how sure are we?
+  asset_360: Client360
+  asked_by: Account manager, data steward
+  decision: Which record to trust before any figure is shown
+  reads:
+  - Client profile & identity grade
+  - Group roll-up
+  - Client seniority per product
+- id: q.q_xs_product
+  question: Which clients are the most likely to buy in a cross-selling campaign?
+  asset_360: Client360
+  asked_by: Sales lead, marketing
+  decision: Who the campaign targets, product by product
+  reads:
+  - Cross-sell eligibility
+  - Cross-sell score
+  - Last sales contact
+- id: q.qi_allowed
+  question: Is this use of charging data allowed?
+  asset_360: EVinfra360
+  asked_by: Data protection officer, asset owner
+  decision: Go or no-go before any analysis or offer
+  reads:
+  - Use check
+- id: q.qi_co2
+  question: How much CO₂ did the charging avoid, for each client?
+  asset_360: EVinfra360
+  asked_by: Fleet manager, sustainability lead
+  decision: The client's emissions report
+  reads:
+  - CO₂ avoided per client
+- id: q.qi_golive
+  question: Is this new charger ready to go live?
+  asset_360: EVinfra360
+  asked_by: Charging operations, the site owner's account manager
+  decision: Go or no-go for each charge point
+  reads:
+  - Go-live check
+- id: q.qi_margin
+  question: Does each site make money, by Edenred's role, and is its price right?
+  asset_360: EVinfra360
+  asked_by: Business line management, pricing
+  decision: The tariff and the contract renewal of each site
+  reads:
+  - Charging revenue per site, by role
+  - Price against the area
+  - Energy cost per site
+  - Margin per site
+- id: q.qi_money
+  question: Does every charge turn into the right money?
+  asset_360: EVinfra360
+  asked_by: Finance
+  decision: Close the month with no lost or double-counted charge
+  reads:
+  - Charge records ready for billing
+  - Money reconciled, by role
+- id: q.qi_next
+  question: Where should the next chargers go?
+  asset_360: EVinfra360
+  asked_by: Network manager
+  decision: The installation plan
+  reads:
+  - Our fleets' charging elsewhere
+  - Site use
+  - Demand with no charger
+- id: q.qi_owner
+  question: Who owns and hosts each site, and is it also a client or a merchant we already know?
+  asset_360: EVinfra360
+  asked_by: Account manager, identity steward
+  decision: One relationship per company, across Client360 and Merchant360
+  reads:
+  - Site owner and host
+  - Site as a place of acceptance
+- id: q.qi_up
+  question: Is every charger working, and where do we lose charges?
+  asset_360: EVinfra360
+  asked_by: Charging operations
+  decision: Which sites get a technician first
+  reads:
+  - Charger availability
+  - Charging success
+- id: q.qi_use
+  question: How much is each site used?
+  asset_360: EVinfra360
+  asked_by: Network manager, site owner
+  decision: Add chargers, move them or close the site
+  reads:
+  - Site use
+- id: q.qi_who
+  question: 'Who charges here: our client fleets, roaming drivers or the public?'
+  asset_360: EVinfra360
+  asked_by: Network manager, sales
+  decision: Fleet offers on the sites fleets use most
+  reads:
+  - Who charges here
+- id: q.qm_active
+  question: Is the merchant active, and is its volume growing or falling?
+  asset_360: Merchant360
+  asked_by: Network manager
+  decision: Which merchants to visit this quarter
+  reads:
+  - Merchant activity and volume trend
+- id: q.qm_earn
+  question: What does each merchant earn us?
+  asset_360: Merchant360
+  asked_by: Business line management
+  decision: Commission terms at renewal
+  reads:
+  - Merchant revenue and commission
+- id: q.qm_gaps
+  question: Where do users want to spend but find no merchant that accepts us?
+  asset_360: Merchant360
+  asked_by: Merchant-acquisition lead
+  decision: Where to recruit merchants
+  reads:
+  - Acceptance network gaps
+- id: q.qm_next
+  question: Which merchants should acquisition call next?
+  asset_360: Merchant360
+  asked_by: Merchant-acquisition lead
+  decision: The call list for the month
+  reads:
+  - Merchants to sign next
+  - Acceptance network gaps
+- id: q.qm_offer
+  question: Which merchants take part in sponsored offers, and did it work?
+  asset_360: Merchant360
+  asked_by: Retail media lead
+  decision: Which merchants to invite to the next offer
+  reads:
+  - Merchants in sponsored offers, and the uplift
+- id: q.qm_paid
+  question: Is every merchant paid right and on time?
+  asset_360: Merchant360
+  asked_by: Finance
+  decision: Release or hold each settlement run
+  reads:
+  - Settlement reconciled
+- id: q.qm_quiet
+  question: Which outlets went quiet, or have terminals that stopped accepting?
+  asset_360: Merchant360
+  asked_by: Network operations
+  decision: Which outlets to call or visit first
+  reads:
+  - Quiet outlets and terminals
+- id: q.qm_risk
+  question: Which merchants show unusual payment patterns?
+  asset_360: Merchant360
+  asked_by: Risk, Finance
+  decision: Which merchants to review before the next settlement
+  reads:
+  - Unusual merchant patterns
+- id: q.qm_who
+  question: Who is this merchant, and how sure are we?
+  asset_360: Merchant360
+  asked_by: Merchant-acquisition lead, identity steward
+  decision: Which record to trust before any figure is shown
+  reads:
+  - Merchant profile & identity grade
+- id: q.qu_allowed
+  question: Is this use of the data allowed?
+  asset_360: User360
+  asked_by: Data protection officer, asset owner
+  decision: Go or no-go before any activation
+  reads:
+  - Use check
+- id: q.qu_audience
+  question: Which audiences can we offer a brand or a merchant?
+  asset_360: User360
+  asked_by: Retail media lead
+  decision: The offer to a brand, activated in our own channels
+  reads:
+  - Consented audiences
+  - Use check
+- id: q.qu_employer
+  question: What anonymised insight can we share back with an employer?
+  asset_360: User360
+  asked_by: Account manager
+  decision: A paid insight product that also helps the renewal
+  reads:
+  - Employer insight, anonymised
+  - Use check
+- id: q.qu_engage
+  question: How engaged is the user in the app, and what keeps them active?
+  asset_360: User360
+  asked_by: Benefits product manager
+  decision: The roadmap and the in-app journeys
+  reads:
+  - App engagement
+- id: q.qu_gaps
+  question: Where do users want to spend but find no merchant that accepts us?
+  asset_360: User360
+  asked_by: Merchant acquisition lead
+  decision: Where to recruit merchants, and what to sell them
+  reads:
+  - Acceptance network gaps
+  - Spending patterns, in aggregate
+- id: q.qu_held
+  question: Who is this user, and which of our solutions do they hold and use?
+  asset_360: User360
+  asked_by: Benefits product manager
+  decision: The user base for every other question
+  reads:
+  - Solutions held and used per user
+- id: q.qu_next
+  question: Which next solution would this user value, among what their employer can fund?
+  asset_360: User360
+  asked_by: Account manager, Benefits product manager
+  decision: What to propose to the employer, and which nudge to show in the app
+  reads:
+  - Next solution for this user
+  - Solutions held and used per user
+- id: q.qu_spend
+  question: Where, when and on what do users spend?
+  asset_360: User360
+  asked_by: Retail media lead
+  decision: The shopper insight we sell — always in aggregate
+  reads:
+  - Spending patterns, in aggregate
+- id: q.qu_unused
+  question: Which users leave part of their benefits unused?
+  asset_360: User360
+  asked_by: Benefits product manager, CRM lead
+  decision: Who to activate, and how
+  reads:
+  - Unused benefits
+  - Solutions held and used per user
+- id: q.qu_uplift
+  question: Did a sponsored offer change spending?
+  asset_360: User360
+  asked_by: Retail media lead, the brand
+  decision: Whether the brand renews, and at what price
+  reads:
+  - Offer uplift
+  - Use check
+- id: q.qv_budget
+  question: Which sites or cost centres are over budget?
+  asset_360: Vehicle360
+  asked_by: Fleet manager, finance
+  decision: Budget talks with each site
+  reads:
+  - Cost by site and cost centre
+- id: q.qv_cpk
+  question: What does each vehicle cost me per km?
+  asset_360: Vehicle360
+  asked_by: Fleet manager
+  decision: Which vehicles to review
+  reads:
+  - Cost per km
+  - Energy cost per km
+  - Energy cost per vehicle per month
+  - Trusted distance (odometer)
+  - Toll cost per vehicle
+- id: q.qv_driver
+  question: Which drivers use more fuel on the same model?
+  asset_360: Vehicle360
+  asked_by: Fleet manager
+  decision: Coaching, not policing
+  reads:
+  - Fuel per 100 km by driver, same model
+- id: q.qv_due
+  question: What do I owe, and when, for taxes, inspections and fines?
+  asset_360: Vehicle360
+  asked_by: Fleet manager, admin
+  decision: One compliance calendar
+  reads:
+  - Taxes, inspections and fines calendar
+- id: q.qv_ev
+  question: What are my emissions, and what changes if I electrify?
+  asset_360: Vehicle360
+  asked_by: Fleet manager, sustainability
+  decision: Which vehicles to electrify first
+  reads:
+  - CO₂ per km
+  - Electric against diesel cost per km
+- id: q.qv_mileage
+  question: Will I exceed the contract mileage?
+  asset_360: Vehicle360
+  asked_by: Fleet manager
+  decision: Swap vehicles between drivers before penalties
+  reads:
+  - Mileage forecast against contract
+- id: q.qv_misuse
+  question: Is anyone misusing a card?
+  asset_360: Vehicle360
+  asked_by: Fleet manager, risk
+  decision: Which cards to block or check
+  reads:
+  - Card misuse flags
+- id: q.qv_price
+  question: Am I paying too much per litre or per kWh?
+  asset_360: Vehicle360
+  asked_by: Fleet manager, purchasing
+  decision: Which stations to steer drivers to
+  reads:
+  - Price paid by site
+  - Price against the regional index
+- id: q.qv_replace
+  question: Should I keep or replace this vehicle?
+  asset_360: Vehicle360
+  asked_by: Fleet manager
+  decision: Replacement plan
+  reads:
+  - Replace or keep
+- id: q.qv_tcodrivers
+  question: What drives my fleet's total cost, and how did it change over the last 3 months?
+  asset_360: Vehicle360
+  asked_by: Fleet manager, finance
+  decision: Which cost to act on first
+  reads:
+  - Fleet cost by type, and its trend
+  - Full cost of ownership
+  - Energy cost per vehicle per month
+- id: q.qv_top10
+  question: What are the 10 most expensive vehicles in my fleet?
+  asset_360: Vehicle360
+  asked_by: Fleet manager
+  decision: Where to act first
+  reads:
+  - Full cost of ownership
+  - Cost per km

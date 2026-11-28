@@ -1,0 +1,45 @@
+id: ent.application
+type: entity
+name: Application
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  steward: null
+definition: A software application Edenred runs or subscribes to, with its owner, its instances and the System-of-Record roles
+  it plays. The systems listed in the model are its first entries.
+group: F
+class: master
+domain: dom.d05
+generic_sor: sor.work-it-service-management
+declared_sor: Jira (service management assets) — to confirm
+assets: {}
+business_line: Group
+key_fields:
+- field: application_id
+  holds: Identifier
+  type: id, key
+- field: application_name
+  holds: Name
+  type: text
+- field: application_owner_employee_ref
+  holds: The person accountable for it, an Employee
+  type: ref
+  pii: PII (via Employee)
+- field: played_sor_role_codes
+  holds: The generic System-of-Record roles it plays
+  type: codes
+- field: application_instances
+  holds: 'Its instances: orgs, tenants, platforms per country'
+  type: text list
+- field: application_status
+  holds: Planned · live · retiring · retired
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+relations:
+- field: application_owner_employee_ref
+  to: ent.employee
+  kind: reference
+tags:
+- V0.3 Baseline

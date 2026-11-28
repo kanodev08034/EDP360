@@ -1,0 +1,21 @@
+id: q.qi_owner
+type: question
+name: Who owns and hosts each site, and is it also a client or a merchant we already know?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.infrastructure360
+asked_by: Account manager, identity steward
+decision: One relationship per company, across Client360 and Merchant360
+example_answer: 'Rheinpark Hotels: a client at grade A; the car park is also the place of a fuel-card acceptance point'
+reads:
+- ca.fi_owner
+- ca.fi_merchant
+freshness:
+  cadence: once a day
+  class: batch
+  when: Once a day, when a site or a contract is signed
+  basis: proposed

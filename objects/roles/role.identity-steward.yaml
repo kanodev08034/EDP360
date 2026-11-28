@@ -1,0 +1,11 @@
+id: role.identity-steward
+type: role
+name: Identity steward
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.productops-head
+  steward: null
+kind: stewardship
+scoped_by_business_line: true
+definition: Reviews matches and identity grades (C38).

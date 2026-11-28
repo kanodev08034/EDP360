@@ -1,0 +1,30 @@
+id: sys.jira
+type: system
+name: Jira
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: Jira
+plays:
+- sor_type: sor.work-it-service-management
+default_integration:
+  status: baseline
+  source_instance: the Atlassian site; group level, one site for the group
+  modes:
+  - use: full run
+    pattern: pat.connector-sync
+    tools: Jira REST API, or the Airbyte Jira connector
+    freshness: batch
+    note: the default; no 360 reads work items for clients
+  - use: changes
+    pattern: pat.event-stream
+    tools: Jira webhooks into Kafka
+    freshness: near-real-time
+    optional: true
+    note: only where a consumer needs it now, such as agents that watch incidents; the full run still runs
+  rules:
+  - Read only. Nothing is written back to Jira from EDP 360 (commandment 3).
+  - Project and issue-type schemes map to the Work Item, IT Incident, IT Problem and IT Change entities in the binding, not in the connector.
+  proposal: prop.events-and-integration-profiles

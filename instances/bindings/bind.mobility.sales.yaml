@@ -1,0 +1,37 @@
+id: bind.mobility.sales
+type: binding
+name: Mobility — Sales
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+instance: inst.mobility
+sor_type: sor.sales
+entities:
+- ent.prospect
+- ent.client
+- ent.client-group
+- ent.client-contact
+- ent.distribution-partner
+- ent.opportunity
+- ent.quote
+- ent.sales-activity
+current:
+  system: sys.salesforce
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: discovery
+  end_date: null
+  migration_trigger: null
+  note: null
+target:
+  system: sys.salesforce
+  pattern: pat.connector-sync
+  freshness: near-real-time
+  by: null
+  basis: Moonshot runs in the self-serve companion org of Mobility (C32, C33); Salesforce is a Tier 1/2 application source.
+  confirmed: false
+source: seeded from the notes

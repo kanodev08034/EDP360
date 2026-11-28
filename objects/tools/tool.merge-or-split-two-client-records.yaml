@@ -1,0 +1,25 @@
+id: tool.merge-or-split-two-client-records
+type: tool
+name: Merge or split two client records
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+domain: dom.d03
+tier: W2
+action: Merge or split two client records (a person approves; reversible — C45)
+name_status: canonical
+zone: master
+definition: Merges or splits two client records in the Core360 registry. A person approves; reversible; no write-back to the
+  sources (C45).
+touches:
+- object: ent.client
+  mode: write
+sor_types:
+- sor.identity-registry
+rules:
+- C45
+- B6.2
+note: Added to the C22 tool table by GC's ruling rul.agentic-reconciliation (R2 A); the D03 table in domains.md is to edit.
+source: rul.agentic-reconciliation (R2 A); mcp-servers-as-products §6

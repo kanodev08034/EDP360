@@ -1,0 +1,19 @@
+id: pa.digital-account
+type: primary-asset
+name: Digital Account
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+scope: per-entity
+entity: ent.digital-account
+class: master
+kind: Resolved master
+anchor: Login identifier per portal
+assets:
+  a360.client360: built_on
+  a360.user360: reads
+  a360.merchant360: reads
+tags:
+- V0.3 Baseline

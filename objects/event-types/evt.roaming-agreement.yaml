@@ -1,0 +1,44 @@
+id: evt.roaming-agreement
+type: event-type
+name: Roaming Agreement changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+entity: ent.roaming-agreement
+sor_type: sor.contract-management
+direction: from the source
+topic: '{instance}.contract-management.roaming-agreement.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: roaming-agreement.draft
+  name: Roaming Agreement draft
+  field: roaming_agreement_status
+  value_set: vs.entity-status
+  dimension: Roaming Agreement
+  to: DRAFT
+- event: roaming-agreement.active
+  name: Roaming Agreement active
+  field: roaming_agreement_status
+  value_set: vs.entity-status
+  dimension: Roaming Agreement
+  to: ACTIVE
+- event: roaming-agreement.ended
+  name: Roaming Agreement ended
+  field: roaming_agreement_status
+  value_set: vs.entity-status
+  dimension: Roaming Agreement
+  to: ENDED
+privacy:
+  level: none
+  fields: []
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.roaming-agreement

@@ -1,0 +1,71 @@
+id: ent.driver
+type: entity
+name: Driver
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+definition: A person operating a fleet vehicle under a Mobility program; transacts at fuel and mobility merchants.
+group: A
+class: master
+domain: dom.d07
+generic_sor: sor.fleet-management
+declared_sor: Mobility Platform
+assets:
+  a360.user360: built_on
+  a360.vehicle360: reads
+  a360.infrastructure360: reads
+business_line: Mobility
+key_fields:
+- field: driver_id
+  holds: Identifier
+  type: uuid, key
+- field: driver_full_name
+  holds: The person's full name
+  type: text
+  pii: PII
+- field: driving_licence_number
+  holds: Driving licence number
+  type: text
+  pii: PII — sensitive
+- field: employer_client_ref
+  holds: The fleet Client that employs the driver
+  type: ref
+- field: assigned_vehicle_refs
+  holds: The Vehicles currently assigned
+  type: refs
+- field: card_ref
+  holds: The fuel or fleet Card, tokenised
+  type: token
+  pii: PII-adjacent
+- field: driver_status
+  holds: Active · suspended · off-boarded
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+- field: telematics_consent_ref
+  holds: Consent to link vehicle data to the driver
+  type: ref
+  pii: PII (consent)
+- field: country
+  holds: Country scope
+  type: code
+  value_sets:
+  - vs.country
+relations:
+- field: employer_client_ref
+  to: ent.client
+  kind: reference
+- field: assigned_vehicle_refs
+  to: ent.vehicle
+  kind: reference
+- field: card_ref
+  to: ent.card
+  kind: reference
+- field: telematics_consent_ref
+  to: ent.consent
+  kind: reference
+tags:
+- V0.3 Baseline

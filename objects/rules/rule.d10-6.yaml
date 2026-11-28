@@ -1,0 +1,33 @@
+id: rule.d10-6
+type: rule
+name: D10.6
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d10
+rule: Every Client Invoice carries at least one client reference.
+severity: warn
+kind: entity
+effect: sets coverage
+entities:
+- ent.client-invoice
+- ent.client-payment
+- ent.gl-account
+- ent.edenred-company
+- ent.cost-allocation
+- ent.accounting-entry
+- ent.site-owner-payout
+- ent.energy-supply-invoice
+checks:
+- n: 1
+  text: Every Client Invoice carries at least one client reference.
+  kind: consistency
+  targets:
+  - ent.client-invoice#client_ref
+  - ent.client-invoice#billing_account_ref
+  - ent.client-invoice#buyer_reference
+  derived: true

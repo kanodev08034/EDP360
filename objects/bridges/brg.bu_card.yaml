@@ -1,0 +1,26 @@
+id: brg.bu_card
+type: bridge
+name: Card (dated)
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.user360
+key: card_id
+decides: Spend per user, across all their cards.
+example: B-55102 ↔ card **** 2207, since 2024
+entities:
+- ent.card
+tags:
+- V0.3 Baseline
+ends:
+  from: User
+  to: each card the user holds
+bridge_kind: source-key
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R1
+scope_rule: null

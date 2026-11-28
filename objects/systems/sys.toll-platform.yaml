@@ -1,0 +1,11 @@
+id: sys.toll-platform
+type: system
+name: Toll platform
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: Toll platform
+plays:
+- sor_type: sor.toll-services

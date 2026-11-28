@@ -1,0 +1,52 @@
+id: vs.company-size-tier
+type: value-set
+name: Company size tier
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: Micro · Small · Medium · Large
+scope: global
+tier: 1
+used_by_text: Client
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: MICRO
+    label:
+      en: Micro
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: SMALL
+    label:
+      en: Small
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: MEDIUM
+    label:
+      en: Medium
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: LARGE
+    label:
+      en: Large
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

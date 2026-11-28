@@ -1,0 +1,26 @@
+id: evt.lease-contract
+type: event-type
+name: Lease Contract changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+entity: ent.lease-contract
+sor_type: sor.fleet-management
+direction: from the source
+topic: '{instance}.fleet-management.lease-contract.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions: []
+privacy:
+  level: none
+  fields: []
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.lease-contract

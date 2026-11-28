@@ -1,0 +1,37 @@
+id: vs.vehicle-tax-type
+type: value-set
+name: Vehicle tax type
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: 'group frame: annual tax · registration fee; national taxes beneath'
+scope: per country
+tier: 2
+used_by_text: Vehicle Tax Record
+review_date: null
+enumerated: true
+local_beneath: national taxes
+dimensions:
+- name: group frame
+  values:
+  - code: ANNUAL_TAX
+    label:
+      en: annual tax
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: REGISTRATION_FEE
+    label:
+      en: registration fee
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

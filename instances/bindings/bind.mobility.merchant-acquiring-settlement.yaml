@@ -1,0 +1,33 @@
+id: bind.mobility.merchant-acquiring-settlement
+type: binding
+name: Mobility — Merchant acquiring & settlement
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+instance: inst.mobility
+sor_type: sor.merchant-acquiring-settlement
+entities:
+- ent.partner-merchant
+- ent.acceptance-point
+- ent.merchant-settlement
+current:
+  system: sys.paytech
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: discovery
+  end_date: null
+  migration_trigger: null
+  note: null
+target:
+  system: sys.paytech
+  pattern: pat.connector-sync
+  freshness: batch
+  by: null
+  basis: 'R2 A (31 Oct 2026): no question of the business line needs merchant data within minutes, and no consumer is named;
+    a daily sync, to confirm at SCOPE'
+  confirmed: false
+source: seeded from the notes

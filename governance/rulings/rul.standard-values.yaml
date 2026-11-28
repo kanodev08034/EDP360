@@ -1,0 +1,11 @@
+id: rul.standard-values
+type: ruling
+name: Accept the reference values taken from a standard
+decided_by: GC
+decided_on: '2026-10-30'
+option: 6 A
+proposals:
+- prop.values-checks-bindings
+decision_record: claude/dr-2026-10-values-checks-bindings.md
+register_number: null
+applied_in: rel.v0-1-baseline

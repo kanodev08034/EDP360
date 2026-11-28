@@ -1,0 +1,48 @@
+id: rule.d11-16
+type: rule
+name: D11.16
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d11
+rule: A Survey Response's respondent type is set; a client contact's or merchant user's reference resolves at Primary; a beneficiary's
+  or driver's is pseudonymous.
+severity: quarantine
+kind: entity
+entities:
+- ent.client
+- ent.client-group
+- ent.client-unit
+- ent.client-contact
+- ent.distribution-partner
+- ent.opportunity
+- ent.voice-call
+- ent.written-conversation
+- ent.sales-activity
+- ent.service-case
+- ent.survey-response
+- ent.digital-usage-event
+checks:
+- n: 1
+  text: A Survey Response's respondent type is set
+  kind: completeness
+  targets:
+  - ent.survey-response#respondent_type
+  - ent.survey-response#respondent_ref
+  derived: true
+- n: 2
+  text: a client contact's or merchant user's reference resolves at Primary
+  kind: reference
+  targets:
+  - ent.survey-response
+  derived: true
+- n: 3
+  text: a beneficiary's or driver's is pseudonymous.
+  kind: privacy
+  targets:
+  - ent.survey-response
+  derived: true

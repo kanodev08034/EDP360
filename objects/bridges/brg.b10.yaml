@@ -1,0 +1,26 @@
+id: brg.b10
+type: bridge
+name: Service case
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.client360
+key: Service Case.client_ref
+decides: Service cost; complaints as a risk signal.
+example: 3 cases linked this quarter
+entities:
+- ent.service-case
+tags:
+- V0.3 Baseline
+ends:
+  from: The client
+  to: service cases that carry the client's reference
+bridge_kind: source-key
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: null

@@ -1,0 +1,16 @@
+id: rdy.mobility.schedule-a-meeting
+type: readiness
+name: Mobility — Schedule a meeting
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+instance: inst.mobility
+tool: tool.schedule-a-meeting
+ready_from: A2
+notes:
+  A2: 'Native Microsoft 365 in EdenSpark: the recorded exception B7.5.'
+  B: Off EdenSpark the exception no longer applies; through the D04 tool at the Gateway (to confirm).
+basis: Phases of mcp-servers-as-products §10, not a measured state

@@ -1,0 +1,35 @@
+id: ca.ff_margin
+type: complex-asset
+name: Margin by solution and client
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  note: Business-unit finance (D10 Finance & Invoicing)
+  steward: null
+asset_360: a360.finance360
+local_id: ff_margin
+business_rules:
+- n: 1
+  text: Revenue less the cost to serve, per solution and per client, each month.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: It uses the allocation as recorded and never allocates again — so it matches the books.
+  kind: calculation
+  as_of: false
+counted_per: business unit × solution × month; client × month
+coverage: Share of revenue with its cost allocated
+example: Meal vouchers 31% · gift cards 12% · fuel cards 18% · tolls 9%
+reads:
+- ca.ff_revenue_mix
+- ca.ff_costserve
+- pa.client
+- pa.solution
+reads_text:
+- Revenue by solution and client segment
+- Cost to serve
+- Client
+- Solution
+tags:
+- V0.4 Baseline

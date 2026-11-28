@@ -1,0 +1,24 @@
+id: brg.bm_other
+type: bridge
+name: Same company in another business line
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.merchant360
+key: legal_entity_id
+decides: 'Only a flag: known to Edenred — contact the owner. No data crosses business lines.'
+example: 'Also a client of another business line: contact the owner'
+entities:
+- ent.legal-entity
+ends:
+  from: Merchant
+  to: the same Legal Entity in another business line
+bridge_kind: relationship
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: 'Only a flag crosses business lines: known to Edenred — contact the owner (C19).'

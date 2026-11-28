@@ -1,0 +1,54 @@
+id: ent.insurance-policy
+type: entity
+name: Insurance Policy
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+definition: 'The insurance of a vehicle: the insurer, the premium, the dates, and the claims made under it.'
+group: D
+class: document
+domain: dom.d13
+generic_sor: sor.fleet-management
+declared_sor: Mobility platform
+assets:
+  a360.vehicle360: built_on
+business_line: Mobility
+key_fields:
+- field: insurance_policy_id
+  holds: Identifier
+  type: id, key
+- field: vehicle_ref
+  holds: The Vehicle
+  type: ref
+- field: insurer_ref
+  holds: The insurer, a Legal Entity
+  type: ref
+- field: annual_premium_amount
+  holds: Premium per year
+  type: number
+- field: premium_currency
+  holds: Currency of the premium
+  type: code
+  value_sets:
+  - vs.currency
+- field: policy_start_date
+  holds: Start
+  type: date
+- field: policy_end_date
+  holds: End
+  type: date
+- field: insurance_claims
+  holds: 'Claims: date and amount'
+  type: repeated
+relations:
+- field: vehicle_ref
+  to: ent.vehicle
+  kind: reference
+- field: insurer_ref
+  to: ent.legal-entity
+  kind: reference
+tags:
+- V0.3 Baseline

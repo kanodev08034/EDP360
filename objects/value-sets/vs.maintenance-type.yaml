@@ -1,0 +1,52 @@
+id: vs.maintenance-type
+type: value-set
+name: Maintenance type
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: service · repair · tyres · bodywork
+scope: global
+tier: 1
+used_by_text: Maintenance Order
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: SERVICE
+    label:
+      en: service
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: REPAIR
+    label:
+      en: repair
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: TYRES
+    label:
+      en: tyres
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: BODYWORK
+    label:
+      en: bodywork
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

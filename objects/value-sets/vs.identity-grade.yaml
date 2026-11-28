@@ -1,0 +1,53 @@
+id: vs.identity-grade
+type: value-set
+name: Identity grade
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: A · B · C · D; the anchors behind each grade are rules per entity and country
+scope: global
+tier: 1
+used_by_text: Legal Entity
+review_date: null
+enumerated: true
+note: the anchors behind each grade are rules per entity and country (C38)
+dimensions:
+- name: values
+  values:
+  - code: A
+    label:
+      en: A
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: B
+    label:
+      en: B
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: C
+    label:
+      en: C
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: D
+    label:
+      en: D
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

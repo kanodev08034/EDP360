@@ -1,0 +1,36 @@
+id: rule.d07-3
+type: rule
+name: D07.3
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d07
+rule: A Card's program exists in the same run; its status maps to the instrument statuses.
+severity: quarantine
+kind: bundle
+bundle: Client Program
+entities:
+- ent.client-program
+- ent.card
+- ent.beneficiary
+- ent.driver
+- ent.toll-tag
+- ent.charge-token
+- ent.card-balance-snapshot
+checks:
+- n: 1
+  text: A Card's program exists in the same run
+  kind: reference
+  targets:
+  - ent.card
+  derived: true
+- n: 2
+  text: its status maps to the instrument statuses.
+  kind: validity
+  targets:
+  - ent.card#card_status
+  derived: true

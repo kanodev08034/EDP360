@@ -1,0 +1,34 @@
+id: ca.fi_merchant
+type: complex-asset
+name: Site as a place of acceptance
+status: baseline
+release: V0.3 Baseline
+owners:
+  steward: role.identity-steward
+  meaning_owner: null
+asset_360: a360.infrastructure360
+local_id: fi_merchant
+business_rules:
+- n: 1
+  text: Whether a charging site shares its Place with an acceptance point, or its owner's Legal Entity with a partner merchant.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: Shown as a link only.
+  kind: filter
+  as_of: false
+counted_per: site
+coverage: Sites with a Place
+example: Same Place as a fuel-card acceptance point
+reads:
+- pa.place
+- pa.legal-entity
+- pa.acceptance-point
+- brg.bi_ap
+reads_text:
+- Place
+- Legal Entity
+- Acceptance Point
+- Acceptance point at the same Place
+tags:
+- V0.3 Baseline

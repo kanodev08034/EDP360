@@ -1,0 +1,37 @@
+id: ca.fu_held
+type: complex-asset
+name: Solutions held and used per user
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.user360
+local_id: fu_held
+business_rules:
+- n: 1
+  text: 'Per user and month: the solutions the employer funds for them, and the ones they used at least once.'
+  kind: threshold
+  as_of: false
+counted_per: user × solution × month
+coverage: Cards linked to a user
+example: 'Meal vouchers: used weekly · eco-cheques: held, never used'
+reads:
+- pa.beneficiary
+- pa.card
+- pa.client-program
+- pa.solution
+- pa.transaction
+- brg.bu_card
+- brg.bu_employer
+reads_text:
+- Beneficiary
+- Card
+- Client Program
+- Solution
+- Transaction
+- Card (dated)
+- Employer (dated)
+tags:
+- V0.3 Baseline

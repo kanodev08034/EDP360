@@ -1,0 +1,51 @@
+id: evt.evse-status-change
+type: event-type
+name: EVSE Status Change changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+entity: ent.evse-status-change
+sor_type: sor.charger-events
+direction: from the source
+topic: '{instance}.charger-events.evse-status-change.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: evse-status-change.available
+  name: EVSE Status Change available
+  field: charging_connector_status
+  value_set: vs.charging-connector-status
+  to: Available
+- event: evse-status-change.occupied
+  name: EVSE Status Change occupied
+  field: charging_connector_status
+  value_set: vs.charging-connector-status
+  to: Occupied
+- event: evse-status-change.reserved
+  name: EVSE Status Change reserved
+  field: charging_connector_status
+  value_set: vs.charging-connector-status
+  to: Reserved
+- event: evse-status-change.unavailable
+  name: EVSE Status Change unavailable
+  field: charging_connector_status
+  value_set: vs.charging-connector-status
+  to: Unavailable
+- event: evse-status-change.faulted
+  name: EVSE Status Change faulted
+  field: charging_connector_status
+  value_set: vs.charging-connector-status
+  to: Faulted
+privacy:
+  level: none
+  fields: []
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.evse-status-change

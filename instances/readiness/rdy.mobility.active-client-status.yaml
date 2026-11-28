@@ -1,0 +1,16 @@
+id: rdy.mobility.active-client-status
+type: readiness
+name: Mobility — Active client status
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+instance: inst.mobility
+tool: tool.active-client-status
+ready_from: A2
+notes:
+  A1: A shortcut may only return facts, never the verdict. Those facts come from Recent orders, if the Orders API product
+    is in production.
+basis: Phases of mcp-servers-as-products §10, not a measured state

@@ -1,0 +1,32 @@
+id: bind.benefits-engagement.customer-feedback
+type: binding
+name: Benefits & Engagement — Customer feedback (surveys)
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+instance: inst.benefits-engagement
+sor_type: sor.customer-feedback
+entities:
+- ent.survey-response
+current:
+  system: null
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: discovery
+  end_date: null
+  migration_trigger: null
+  note: null
+target:
+  system: null
+  pattern: null
+  freshness: null
+  by: null
+  basis: null
+  confirmed: false
+candidates:
+- sys.medallia
+source: to fill at SCOPE

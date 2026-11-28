@@ -1,0 +1,40 @@
+id: rule.d03-10
+type: rule
+name: D03.10
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: domain
+domain: dom.d03
+rule: A Recommendation names its model or rule card and its version; its response is dated after it was issued.
+severity: block
+kind: entity
+entities:
+- ent.solution
+- ent.business-verification
+- ent.metric-definition
+- ent.business-unit
+- ent.business-signal
+- ent.recommendation
+- ent.legal-entity
+- ent.place
+- ent.residual-value-reference
+- ent.energy-price-index
+checks:
+- n: 1
+  text: A Recommendation names its model or rule card and its version
+  kind: completeness
+  targets:
+  - ent.recommendation#decision_metric_definition_ref
+  - ent.recommendation#decision_model_version
+  derived: true
+- n: 2
+  text: its response is dated after it was issued.
+  kind: consistency
+  targets:
+  - ent.recommendation#occurred_at
+  - ent.recommendation#recommendation_response
+  - ent.recommendation#responded_at
+  derived: true

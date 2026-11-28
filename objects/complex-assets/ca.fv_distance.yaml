@@ -1,0 +1,29 @@
+id: ca.fv_distance
+type: complex-asset
+name: Trusted distance (odometer)
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.vehicle360
+local_id: fv_distance
+business_rules:
+- n: 1
+  text: Distance driven per vehicle and month — from telematics first; the odometer typed at the pump only as a flagged fallback.
+  kind: filter
+  as_of: false
+counted_per: vehicle × month
+coverage: Vehicles with a telematics device for the whole month
+example: 2,860 km in September
+reads:
+- pa.vehicle
+- pa.telematics-device
+- brg.bv2
+reads_text:
+- Vehicle
+- Telematics Device
+- Telematics device
+tags:
+- V0.3 Baseline

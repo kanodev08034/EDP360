@@ -1,0 +1,11 @@
+id: term.identity-registry
+type: term
+name: Identity registry
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Assets
+plain: The role, played by Core360, that decides one Legal Entity and one Place across all systems. Nothing is written back
+  to the systems.

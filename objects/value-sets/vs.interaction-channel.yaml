@@ -1,0 +1,108 @@
+id: vs.interaction-channel
+type: value-set
+name: Interaction channel
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: phone · email · SMS · WhatsApp · chat · web portal · app · push · in-app · partner portal · meeting
+scope: global
+tier: 1
+used_by_text: Marketing Activation Event, Marketing Campaign, Service Case, Written Conversation, Sales Activity, Prospect
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: PHONE
+    label:
+      en: phone
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: EMAIL
+    label:
+      en: email
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: SMS
+    label:
+      en: SMS
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: WHATSAPP
+    label:
+      en: WhatsApp
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CHAT
+    label:
+      en: chat
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: WEB_PORTAL
+    label:
+      en: web portal
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: APP
+    label:
+      en: app
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: PUSH
+    label:
+      en: push
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: IN_APP
+    label:
+      en: in-app
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: PARTNER_PORTAL
+    label:
+      en: partner portal
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: MEETING
+    label:
+      en: meeting
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

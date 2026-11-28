@@ -1,0 +1,34 @@
+id: ca.ff_order_invoice
+type: complex-asset
+name: Orders billed
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  note: Billing team (D09 Billing & Subscription)
+  steward: null
+asset_360: a360.finance360
+local_id: ff_order_invoice
+business_rules:
+- n: 1
+  text: Each executed order matched to its client invoice, both ways.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: Orders with no invoice after the billing cut-off, and invoices with no order, are listed for their owners.
+  kind: calculation
+  as_of: false
+counted_per: business unit × month
+coverage: Share of executed orders with an invoice
+example: 37 orders in Benefits & Engagement and 12 in Mobility with no invoice after the cut-off
+reads:
+- pa.sales-order
+- pa.client-invoice
+- pa.client
+reads_text:
+- Sales Order & Final Order
+- Client Invoice
+- Client
+tags:
+- V0.4 Baseline

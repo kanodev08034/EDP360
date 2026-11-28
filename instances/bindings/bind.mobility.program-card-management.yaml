@@ -1,0 +1,33 @@
+id: bind.mobility.program-card-management
+type: binding
+name: Mobility — Program & card management (issuing)
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+instance: inst.mobility
+sor_type: sor.program-card-management
+entities:
+- ent.client-program
+- ent.card
+- ent.client-unit
+- ent.card-balance-snapshot
+current:
+  system: sys.paytech
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: discovery
+  end_date: null
+  migration_trigger: null
+  note: null
+target:
+  system: sys.paytech
+  pattern: pat.event-stream
+  freshness: near-real-time
+  by: null
+  basis: Paytech plays it in every country and both business lines.
+  confirmed: false
+source: seeded from the notes

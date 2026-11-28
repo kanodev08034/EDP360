@@ -1,0 +1,30 @@
+id: bind.mobility.conversations
+type: binding
+name: Mobility — Conversations (messaging and agent conversations)
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+instance: inst.mobility
+sor_type: sor.conversations
+entities:
+- ent.written-conversation
+current:
+  system: sys.cloud-native-conversation-runtime
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: discovery
+  end_date: null
+  migration_trigger: null
+  note: null
+target:
+  system: sys.cloud-native-conversation-runtime
+  pattern: pat.event-stream
+  freshness: real-time
+  by: null
+  basis: 'Kept under R2 A for a named consumer: the Moonshot conversation runtime (C32) — to confirm at SCOPE'
+  confirmed: false
+source: seeded from the notes

@@ -1,0 +1,34 @@
+id: bind.benefits-engagement.program-card-management
+type: binding
+name: Benefits & Engagement — Program & card management (issuing)
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+instance: inst.benefits-engagement
+sor_type: sor.program-card-management
+entities:
+- ent.client-program
+- ent.card
+- ent.client-unit
+- ent.card-balance-snapshot
+current:
+  system: sys.paytech
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: discovery
+  end_date: null
+  migration_trigger: null
+  note: null
+target:
+  system: sys.paytech
+  pattern: pat.event-stream
+  freshness: near-real-time
+  by: null
+  basis: Kept under R2 A only if this instance runs the same issuing platform whose stream Mobility needs for card misuse
+    — to confirm at SCOPE
+  confirmed: false
+source: seeded from the notes

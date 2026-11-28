@@ -1,0 +1,12 @@
+id: term.bridge
+type: term
+name: Bridge
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Assets
+plain: A dated link between a thing and a key that a system carries. A bridge is never overwritten — a change closes one link
+  and opens another.
+example: Client 000184 ↔ billing account GH-1001, since March 2024.

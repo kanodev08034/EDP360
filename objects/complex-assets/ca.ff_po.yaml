@@ -1,0 +1,29 @@
+id: ca.ff_po
+type: complex-asset
+name: Purchase-order coverage
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  note: Procurement lead
+  steward: null
+asset_360: a360.finance360
+local_id: ff_po
+business_rules:
+- n: 1
+  text: The share of supplier invoice value that matches a purchase order, by cost centre.
+  kind: calculation
+  as_of: false
+counted_per: cost centre × month
+coverage: As spend
+example: 81% in October
+reads:
+- pa.supplier-invoice
+- pa.purchase-order
+- pa.cost-centre
+reads_text:
+- Supplier Invoice
+- Purchase Order
+- Cost Centre
+tags:
+- V0.4 Baseline

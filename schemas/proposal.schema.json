@@ -1,0 +1,75 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "proposal",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "type",
+  "targets",
+  "raised_by",
+  "raised_on",
+  "status"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^prop\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "type": {
+   "const": "proposal"
+  },
+  "name": {
+   "type": "string"
+  },
+  "raised_by": {
+   "type": "string"
+  },
+  "review_by": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^role\\.[a-z0-9\\-]+$"
+  },
+  "business_line": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "raised_on": {
+   "type": "string"
+  },
+  "status": {
+   "enum": [
+    "open",
+    "under-review",
+    "ruled",
+    "applied",
+    "withdrawn"
+   ]
+  },
+  "source": {
+   "type": "string"
+  },
+  "targets": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "string"
+   }
+  },
+  "comments": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^cmt\\.[A-Za-z0-9_.\\-]+$"
+   }
+  },
+  "ruling": {
+   "type": "string",
+   "pattern": "^rul\\.[A-Za-z0-9_.\\-]+$"
+  }
+ }
+}

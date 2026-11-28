@@ -1,0 +1,11 @@
+id: role.bl-management
+type: role
+name: Business-line management
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.productops-head
+  steward: null
+kind: ownership
+scoped_by_business_line: true
+definition: The business line's management team, for decisions across its products.

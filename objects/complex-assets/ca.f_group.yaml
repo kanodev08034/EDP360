@@ -1,0 +1,35 @@
+id: ca.f_group
+type: complex-asset
+name: Group roll-up
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+local_id: f_group
+business_rules:
+- n: 1
+  text: Clients rolled up to their Client Group, as of the date, so a key account is seen whole before a renewal.
+  kind: calculation
+  as_of: true
+- n: 2
+  text: The group is the account hierarchy of the CRM — not the billing tree, and not the chain of shareholders.
+  kind: calculation
+  as_of: false
+counted_per: group × month
+coverage: Clients with a group link
+example: 'Lemaire Group: 3 companies'
+reads:
+- pa.client
+- pa.client-group
+- brg.b7
+- pa.legal-entity
+reads_text:
+- Client
+- Client Group
+- Client group (dated)
+- Legal Entity
+tags:
+- V0.3 Baseline

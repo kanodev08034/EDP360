@@ -1,0 +1,46 @@
+id: rule.d11-5
+type: rule
+name: D11.5
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d11
+rule: An Opportunity's or Service Case's client exists in the same instance; a Voice Call's or Written Conversation's party
+  resolves to a Client Contact (of a Client or a Prospect) or a user.
+severity: quarantine
+kind: reference
+entities:
+- ent.client
+- ent.client-group
+- ent.client-unit
+- ent.client-contact
+- ent.distribution-partner
+- ent.opportunity
+- ent.voice-call
+- ent.written-conversation
+- ent.sales-activity
+- ent.service-case
+- ent.survey-response
+- ent.digital-usage-event
+checks:
+- n: 1
+  text: An Opportunity's or Service Case's client exists in the same instance
+  kind: reference
+  targets:
+  - ent.opportunity#client_ref
+  - ent.service-case
+  derived: true
+- n: 2
+  text: a Voice Call's or Written Conversation's party resolves to a Client Contact (of a Client or a Prospect) or a user.
+  kind: reference
+  targets:
+  - ent.voice-call#counterpart_ref
+  - ent.written-conversation
+  - ent.client-contact
+  - ent.client
+  - ent.prospect
+  derived: true

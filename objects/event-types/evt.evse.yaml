@@ -1,0 +1,71 @@
+id: evt.evse
+type: event-type
+name: EVSE changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+entity: ent.evse
+sor_type: sor.ev-charging
+direction: from the source
+topic: '{instance}.ev-charging.evse.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: evse.available
+  name: EVSE available
+  field: evse_status
+  value_set: vs.evse-status
+  to: AVAILABLE
+- event: evse.blocked
+  name: EVSE blocked
+  field: evse_status
+  value_set: vs.evse-status
+  to: BLOCKED
+- event: evse.charging
+  name: EVSE charging
+  field: evse_status
+  value_set: vs.evse-status
+  to: CHARGING
+- event: evse.inoperative
+  name: EVSE inoperative
+  field: evse_status
+  value_set: vs.evse-status
+  to: INOPERATIVE
+- event: evse.outoforder
+  name: EVSE outoforder
+  field: evse_status
+  value_set: vs.evse-status
+  to: OUTOFORDER
+- event: evse.planned
+  name: EVSE planned
+  field: evse_status
+  value_set: vs.evse-status
+  to: PLANNED
+- event: evse.removed
+  name: EVSE removed
+  field: evse_status
+  value_set: vs.evse-status
+  to: REMOVED
+- event: evse.reserved
+  name: EVSE reserved
+  field: evse_status
+  value_set: vs.evse-status
+  to: RESERVED
+- event: evse.unknown
+  name: EVSE unknown
+  field: evse_status
+  value_set: vs.evse-status
+  to: UNKNOWN
+privacy:
+  level: none
+  fields: []
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.evse

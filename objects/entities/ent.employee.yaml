@@ -1,0 +1,94 @@
+id: ent.employee
+type: entity
+name: Employee
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  steward: null
+definition: 'A person employed by an Edenred Company, as the HR system records them: their company, organisation unit, cost
+  centre, manager and dates of employment. It is the most sensitive data the group holds. The person''s sign-in identity stays
+  in the identity directory; an Employee is read as counts, and one person''s record only through an R1 action logged with
+  its purpose. No agent ranks or scores employees. No binding is made before a data-protection impact assessment.'
+group: F
+class: master
+domain: dom.d04
+generic_sor: sor.human-resources
+declared_sor: Workday — to confirm per country
+assets: {}
+business_line: Group
+key_fields:
+- field: employee_id
+  holds: The person's identifier in the HR system
+  type: id, key
+- field: employee_full_name
+  holds: The person's full name
+  type: text
+  pii: PII
+- field: work_email_address
+  holds: Work email
+  type: email
+  pii: PII
+- field: directory_account_key
+  holds: The person's sign-in account in the identity directory, dated
+  type: identifier
+  pii: PII
+- field: employer_edenred_company_ref
+  holds: The Edenred Company that employs the person, dated
+  type: ref
+- field: organisation_unit_ref
+  holds: The Organisation Unit the person belongs to, dated
+  type: ref
+- field: cost_centre_ref
+  holds: The Cost Centre the person's costs go to, dated
+  type: ref
+- field: manager_employee_ref
+  holds: The person's manager, an Employee, dated
+  type: ref
+  pii: PII (via the manager)
+- field: job_title
+  holds: Job title
+  type: text
+- field: employment_type
+  holds: Permanent · fixed term · apprentice · intern
+  type: picklist
+  value_sets:
+  - vs.employment-type
+- field: employment_start_date
+  holds: First day of employment
+  type: date
+- field: employment_end_date
+  holds: Last day of employment, when it has ended
+  type: date
+- field: work_location_office_ref
+  holds: The Office the person works from, dated
+  type: ref
+- field: employee_status
+  holds: Active · on leave · left
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+  pii: PII (leave)
+- field: country
+  holds: 'Country scope: the country whose law governs the record'
+  type: code
+  value_sets:
+  - vs.country
+relations:
+- field: employer_edenred_company_ref
+  to: ent.edenred-company
+  kind: reference
+- field: organisation_unit_ref
+  to: ent.organisation-unit
+  kind: reference
+- field: cost_centre_ref
+  to: ent.cost-centre
+  kind: reference
+- field: manager_employee_ref
+  to: ent.employee
+  kind: reference
+- field: work_location_office_ref
+  to: ent.office
+  kind: reference
+tags:
+- V0.3 Baseline

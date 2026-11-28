@@ -1,0 +1,33 @@
+id: ca.f_ltv
+type: complex-asset
+name: Lifetime value estimate
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  consulted:
+  - role.bl-data-owner
+  steward: null
+asset_360: a360.client360
+local_id: f_ltv
+business_rules:
+- n: 1
+  text: 'The value a client is expected to bring over the rest of its relationship: yearly margin times the expected years
+    left, from the contract term and the churn risk.'
+  kind: calculation
+  as_of: false
+counted_per: client × year
+coverage: Clients with invoices over at least 12 months
+example: About €60,000 of margin over the next 4 years
+reads:
+- pa.client-invoice
+- pa.client-contract
+- pa.subscription
+- pa.cost-allocation
+reads_text:
+- Client Invoice
+- Client Contract
+- Subscription
+- Cost Allocation
+tags:
+- V0.3 Baseline

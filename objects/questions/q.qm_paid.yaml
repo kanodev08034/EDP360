@@ -1,0 +1,20 @@
+id: q.qm_paid
+type: question
+name: Is every merchant paid right and on time?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.merchant360
+asked_by: Finance
+decision: Release or hold each settlement run
+example_answer: 'October: 3 settlements short by the commission of a cancelled promotion'
+reads:
+- ca.fm_paid
+freshness:
+  cadence: once a day
+  class: batch
+  when: Once a day, before each settlement run
+  basis: proposed

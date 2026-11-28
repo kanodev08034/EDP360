@@ -1,0 +1,21 @@
+id: pa.place
+type: primary-asset
+name: Place
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+scope: per-entity
+entity: ent.place
+class: master
+kind: Resolved master
+anchor: Geocoded, normalised address
+assets:
+  a360.client360: reads
+  a360.user360: reads
+  a360.vehicle360: reads
+  a360.merchant360: built_on
+  a360.infrastructure360: built_on
+tags:
+- V0.3 Baseline

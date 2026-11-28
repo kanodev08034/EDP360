@@ -1,0 +1,73 @@
+id: vs.transaction-type
+type: value-set
+name: Transaction type
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: load · purchase · redemption · fill-up · toll passage · charging payment; card types map to the ISO 8583 processing
+  code, toll passage to ISO 12855, charging payment to the OCPI charge detail record
+scope: global
+tier: 1
+used_by_text: Transaction
+standard: Edenred list; card types map to the ISO 8583 processing code
+conformance: conforms
+review_date: null
+enumerated: true
+note: card types map to the ISO 8583 processing code, toll passage to ISO 12855, charging payment to the OCPI charge detail
+  record
+dimensions:
+- name: values
+  values:
+  - code: LOAD
+    label:
+      en: load
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: PURCHASE
+    label:
+      en: purchase
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: REDEMPTION
+    label:
+      en: redemption
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: FILL_UP
+    label:
+      en: fill-up
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: TOLL_PASSAGE
+    label:
+      en: toll passage
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CHARGING_PAYMENT
+    label:
+      en: charging payment
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

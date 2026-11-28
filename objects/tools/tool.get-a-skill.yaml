@@ -1,0 +1,29 @@
+id: tool.get-a-skill
+type: tool
+name: Get a skill
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+domain: dom.d01
+tier: R0
+action: retrieve a reviewed agent skill
+name_status: canonical
+new_in_c22: true
+zone: content
+definition: Loads a reviewed skill, which the agent then follows.
+touches:
+- label: Skill
+  mode: read
+sor_types:
+- sor.knowledge-documents
+shortcut:
+  text: Skills kept as local files, reviewed before sharing.
+  label: Local skill files
+rules:
+- B6.8
+- §8
+ask: How do I qualify this prospect?
+example: Six questions on fuel spend, tolls and fleet size.
+source: domains.md, C22 tool table

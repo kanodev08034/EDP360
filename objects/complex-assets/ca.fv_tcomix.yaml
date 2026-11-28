@@ -1,0 +1,46 @@
+id: ca.fv_tcomix
+type: complex-asset
+name: Fleet cost by type, and its trend
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.vehicle360
+local_id: fv_tcomix
+business_rules:
+- n: 1
+  text: The fleet's total cost of ownership split by fleet cost type — energy, tolls, maintenance, tyres, lease, insurance,
+    taxes and fees, fines — month by month, with each type's share and its change over the last three months.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: Each cost counts in the month it was incurred, not the month it was invoiced.
+  kind: calculation
+  as_of: false
+counted_per: fleet × fleet cost type × month
+coverage: Vehicles with every cost source connected for all three months
+example: Maintenance +18% over 3 months
+reads:
+- vs.energy-and-fuel-product
+- pa.transaction
+- pa.vehicle
+- pa.maintenance-order
+- pa.tyre-set
+- pa.lease-contract
+- pa.insurance-policy
+- pa.vehicle-tax-record
+- pa.traffic-fine
+reads_text:
+- Energy and fuel products
+- Transaction
+- Vehicle
+- Maintenance Order
+- Tyre Set
+- Lease Contract
+- Insurance Policy
+- Vehicle Tax Record
+- Traffic Fine
+tags:
+- V0.3 Baseline

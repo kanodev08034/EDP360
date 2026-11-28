@@ -1,0 +1,45 @@
+id: vs.organisation-unit-type
+type: value-set
+name: Organisation unit type
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  steward: role.register-steward
+kind: value set
+summary: 'group frame: division · department · team; local levels beneath'
+scope: global
+tier: 2
+used_by_text: Organisation Unit
+review_date: null
+enumerated: true
+proposal_basis: usual practice; to confirm with the owner
+dimensions:
+- name: values
+  values:
+  - code: DIVISION
+    label:
+      en: Division
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: DEPARTMENT
+    label:
+      en: Department
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: TEAM
+    label:
+      en: Team
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+tags:
+- V0.3 Baseline

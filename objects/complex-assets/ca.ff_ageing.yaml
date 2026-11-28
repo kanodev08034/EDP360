@@ -1,0 +1,37 @@
+id: ca.ff_ageing
+type: complex-asset
+name: Receivables ageing
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  note: Business-unit finance (D10 Finance & Invoicing)
+  steward: null
+asset_360: a360.finance360
+local_id: ff_ageing
+business_rules:
+- n: 1
+  text: 'The open amount of each invoice — gross amount less payments and credit notes — by days past due: not due, 1–30,
+    31–60, 61–90, over 90.'
+  kind: calculation
+  as_of: false
+- n: 2
+  text: Money paid before an invoice, such as prefunding, is shown apart.
+  kind: calculation
+  as_of: false
+counted_per: business unit × client × day
+coverage: Share of payments matched to an invoice
+example: 'Mobility: 5.8 million open · 0.9 million over 60 days'
+reads:
+- pa.client-invoice
+- pa.client-payment
+- pa.client
+- brg.b2
+reads_text:
+- Client Invoice
+- Client Payment
+- Client
+- Billing account
+- Reference lists
+tags:
+- V0.4 Baseline

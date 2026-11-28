@@ -1,0 +1,21 @@
+id: pa.recommendation
+type: primary-asset
+name: Recommendation
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+scope: per-entity
+entity: ent.recommendation
+class: event
+kind: Resolved event
+re_keyed_to: its subject, its model and version, and the outcome that followed
+assets:
+  a360.client360: reads
+  a360.user360: reads
+  a360.vehicle360: reads
+  a360.merchant360: reads
+  a360.infrastructure360: reads
+tags:
+- V0.3 Baseline

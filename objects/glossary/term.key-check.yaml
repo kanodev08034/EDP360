@@ -1,0 +1,15 @@
+id: term.key-check
+type: term
+name: Key check
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Assets
+plain: 'One of the two checks of the certification score that are needed for any advanced use and any use beyond the business
+  unit: the same data language in every system, and one Edenred ID for each record.'
+example: A Vehicle asset that still carries the local platform's codes is marked Local use only.
+not: 'Not a bonus: a key check is a condition.'
+tags:
+- V0.4 Baseline

@@ -1,0 +1,67 @@
+id: ent.quote
+type: entity
+name: Quote
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: A priced offer issued to a Client.
+group: B
+class: document
+domain: dom.d08
+generic_sor: sor.sales
+declared_sor: Salesforce
+assets:
+  a360.client360: reads
+business_line: Both
+key_fields:
+- field: quote_id
+  holds: Identifier
+  type: id, key
+- field: quote_number
+  holds: The number shown to the client
+  type: text
+- field: opportunity_ref
+  holds: The Opportunity
+  type: ref, required
+- field: quote_status
+  holds: Draft → presented → accepted or expired
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+- field: quoted_monthly_amount
+  holds: Quoted value per month
+  type: currency
+- field: quote_currency
+  holds: Currency of the quote
+  type: code
+  value_sets:
+  - vs.currency
+- field: discount_percent
+  holds: Discount applied
+  type: '%, within guardrails'
+- field: quote_expiry_date
+  holds: Valid until (for example 7 days)
+  type: date
+- field: pricing_calculation_key
+  holds: Trace of the pricing engine's calculation
+  type: external ref
+- field: quote_margin_impact
+  holds: Effect on margin, a guardrail
+  type: computed
+- field: quote_approval_status
+  holds: Approval state; a person approves
+  type: picklist
+  value_sets:
+  - vs.approval-status
+- field: quote_lines
+  holds: Products, quantities, unit fees
+  type: related list
+relations:
+- field: opportunity_ref
+  to: ent.opportunity
+  kind: reference
+tags:
+- V0.3 Baseline

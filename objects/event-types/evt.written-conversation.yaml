@@ -1,0 +1,31 @@
+id: evt.written-conversation
+type: event-type
+name: Written Conversation changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  consulted:
+  - role.data-protection-officer
+  steward: null
+entity: ent.written-conversation
+sor_type: sor.conversations
+direction: from the source
+topic: '{instance}.conversations.written-conversation.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions: []
+privacy:
+  level: personal
+  fields:
+  - field: counterpart_ref
+    handling: carried
+    basis: PII
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.written-conversation

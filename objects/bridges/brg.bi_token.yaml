@@ -1,0 +1,28 @@
+id: brg.bi_token
+type: bridge
+name: Charge token holder (dated)
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.infrastructure360
+key: Charge Token.token_holder_ref
+decides: Which client's fleet charged; CO₂ per client.
+example: RFID 04A7… → driver D-2210 → Bauer Logistik, since March
+entities:
+- ent.charge-token
+- ent.driver
+- ent.vehicle
+tags:
+- V0.3 Baseline
+ends:
+  from: Each charging session
+  to: 'the charge token''s holder: driver, vehicle, client fleet — personal data'
+bridge_kind: relationship
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R1
+scope_rule: null

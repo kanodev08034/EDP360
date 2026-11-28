@@ -1,0 +1,26 @@
+id: brg.bv1
+type: bridge
+name: Fuel card
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.vehicle360
+key: card_id
+decides: Where the fuel budget goes; fills bigger than the tank.
+example: Vehicle 004521 ↔ card **** 4471, 1 March → 30 June
+entities:
+- ent.card
+tags:
+- V0.3 Baseline
+ends:
+  from: Vehicle
+  to: each fuel card, as it moves between vehicles
+bridge_kind: source-key
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: null

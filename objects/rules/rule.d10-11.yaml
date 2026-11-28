@@ -1,0 +1,31 @@
+id: rule.d10-11
+type: rule
+name: D10.11
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d10
+rule: A Site Owner Payout points to its Charging Site and to the charges it pays for.
+severity: quarantine
+kind: reference
+entities:
+- ent.client-invoice
+- ent.client-payment
+- ent.gl-account
+- ent.edenred-company
+- ent.cost-allocation
+- ent.accounting-entry
+- ent.site-owner-payout
+- ent.energy-supply-invoice
+checks:
+- n: 1
+  text: A Site Owner Payout points to its Charging Site and to the charges it pays for.
+  kind: reference
+  targets:
+  - ent.site-owner-payout#charging_site_ref
+  - ent.charging-site
+  derived: true

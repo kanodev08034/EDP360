@@ -1,0 +1,13 @@
+id: sys.paytech
+type: system
+name: Paytech
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: Paytech — the Core Issuing & Payments Platform, every country and both business lines
+plays:
+- sor_type: sor.program-card-management
+- sor_type: sor.transaction-processing
+- sor_type: sor.merchant-acquiring-settlement

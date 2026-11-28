@@ -1,0 +1,16 @@
+id: pa.software-licence
+type: primary-asset
+name: Software Licence
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  steward: null
+scope: per-entity
+entity: ent.software-licence
+class: reference
+kind: Conformed reference
+assets: {}
+tags:
+- V0.3 Baseline
+versioning: Versioned; from its System of Record

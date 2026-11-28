@@ -1,0 +1,34 @@
+id: rule.d13-12
+type: rule
+name: D13.12
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d13
+rule: The intervals of one Charging Session do not overlap, and their energy adds up to the session's within a tolerance set
+  by the D13 owner.
+severity: warn
+kind: reference
+entities:
+- ent.vehicle
+- ent.telematics-device
+- ent.charging-site
+- ent.charge-point
+- ent.evse
+- ent.charging-connector
+- ent.charging-session
+- ent.maintenance-order
+- ent.tyre-set
+- ent.lease-contract
+- ent.insurance-policy
+- ent.vehicle-tax-record
+- ent.vehicle-inspection
+- ent.traffic-fine
+- ent.evse-status-change
+- ent.home-charging-reimbursement
+- ent.charger-intervention
+- ent.charging-energy-interval

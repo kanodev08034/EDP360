@@ -1,0 +1,17 @@
+id: sor.transaction-processing
+type: sor-type
+name: Transaction processing
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: transaction_processing
+group: Instruments, programs and operations
+masters:
+- ent.transaction
+domains:
+- dom.d06
+domains_text: D06 Payments & Settlement
+tags:
+- V0.3 Baseline

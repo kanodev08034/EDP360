@@ -1,0 +1,26 @@
+id: ca.f_margin
+type: complex-asset
+name: Margin
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: null
+asset_360: a360.client360
+local_id: f_margin
+business_rules:
+- n: 1
+  text: Invoiced revenue minus cost to serve, per client and month.
+  kind: calculation
+  as_of: false
+counted_per: client × month
+coverage: Clients with revenue and an allocation for the month
+example: 22% in September
+reads:
+- pa.client-invoice
+- pa.cost-allocation
+reads_text:
+- Client Invoice
+- Cost Allocation
+tags:
+- V0.3 Baseline

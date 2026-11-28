@@ -1,0 +1,38 @@
+id: rule.d03-11
+type: rule
+name: D03.11
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: domain
+domain: dom.d03
+rule: A Place carries a geocode and a country; a private home is never registered as a Place.
+severity: block
+kind: entity
+entities:
+- ent.solution
+- ent.business-verification
+- ent.metric-definition
+- ent.business-unit
+- ent.business-signal
+- ent.recommendation
+- ent.legal-entity
+- ent.place
+- ent.residual-value-reference
+- ent.energy-price-index
+checks:
+- n: 1
+  text: A Place carries a geocode and a country
+  kind: completeness
+  targets:
+  - ent.place#place_geolocation
+  - ent.place#country
+  derived: true
+- n: 2
+  text: a private home is never registered as a Place.
+  kind: policy
+  targets:
+  - ent.place
+  derived: true

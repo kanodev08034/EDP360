@@ -1,0 +1,76 @@
+id: vs.charger-intervention-type
+type: value-set
+name: Charger intervention type
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: role.register-steward
+kind: value set
+summary: remote reset · remote unlock · firmware update · on-site repair · part replacement · inspection
+scope: global
+tier: 2
+used_by_text: Charger Intervention
+review_date: null
+enumerated: true
+proposal_basis: 'derived from the V0.4 Baseline summary: one value per item, codes and labels to confirm by a steward'
+dimensions:
+- name: values
+  values:
+  - code: REMOTE_RESET
+    label:
+      en: remote reset
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: REMOTE_UNLOCK
+    label:
+      en: remote unlock
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: FIRMWARE_UPDATE
+    label:
+      en: firmware update
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: ON_SITE_REPAIR
+    label:
+      en: on-site repair
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: PART_REPLACEMENT
+    label:
+      en: part replacement
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: INSPECTION
+    label:
+      en: inspection
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+tags:
+- V0.4 Baseline

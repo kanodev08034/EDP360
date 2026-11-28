@@ -1,0 +1,51 @@
+id: ent.gl-account
+type: entity
+name: GL Account
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+definition: A general-ledger account in the financial backbone.
+group: F
+class: reference
+domain: dom.d10
+generic_sor: sor.general-ledger
+declared_sor: Oracle Cloud ERP (SAXO)
+business_line: Group
+key_fields:
+- field: gl_account_code
+  holds: Chart-of-accounts code
+  type: code, key
+  value_sets:
+  - vs.chart-of-accounts
+- field: gl_account_name
+  holds: Account name
+  type: text
+- field: gl_account_type
+  holds: Asset · liability · income · expense
+  type: picklist
+  value_sets:
+  - vs.gl-account-type
+- field: edenred_company_ref
+  holds: The Edenred Company whose chart it belongs to
+  type: ref
+- field: gl_account_currency
+  holds: Currency of the account
+  type: code
+  value_sets:
+  - vs.currency
+- field: is_gl_account_active
+  holds: In use
+  type: boolean
+- field: revenue_mapping_rule_key
+  holds: How revenue and fees map to the account
+  type: rules ref
+relations:
+- field: edenred_company_ref
+  to: ent.edenred-company
+  kind: reference
+tags:
+- V0.3 Baseline
+assets:
+  a360.finance360: reads

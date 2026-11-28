@@ -1,0 +1,47 @@
+id: rule.d13-8
+type: rule
+name: D13.8
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d13
+rule: A Home-Charging Reimbursement references the employer and the Charge Token; the home address never crosses.
+severity: block
+kind: entity
+entities:
+- ent.vehicle
+- ent.telematics-device
+- ent.charging-site
+- ent.charge-point
+- ent.evse
+- ent.charging-connector
+- ent.charging-session
+- ent.maintenance-order
+- ent.tyre-set
+- ent.lease-contract
+- ent.insurance-policy
+- ent.vehicle-tax-record
+- ent.vehicle-inspection
+- ent.traffic-fine
+- ent.evse-status-change
+- ent.home-charging-reimbursement
+checks:
+- n: 1
+  text: A Home-Charging Reimbursement references the employer and the Charge Token
+  kind: policy
+  targets:
+  - ent.home-charging-reimbursement#employer_client_ref
+  - ent.home-charging-reimbursement#charge_token_ref
+  - ent.charge-token
+  derived: true
+- n: 2
+  text: the home address never crosses.
+  kind: policy
+  targets:
+  - ent.home-charging-reimbursement
+  - ent.charge-token
+  derived: true

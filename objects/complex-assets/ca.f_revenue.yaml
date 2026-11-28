@@ -1,0 +1,35 @@
+id: ca.f_revenue
+type: complex-asset
+name: Revenue trend
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  consulted:
+  - role.bl-data-owner
+  steward: null
+asset_360: a360.client360
+local_id: f_revenue
+business_rules:
+- n: 1
+  text: 'Invoiced revenue: invoices net of credit notes, excluding tax, by issue date, in the invoice currency; trend over
+    12 months.'
+  kind: calculation
+  as_of: false
+counted_per: client × month
+coverage: Share of invoices resolved to a client
+example: Down 8% over 12 months
+reads:
+- pa.client
+- pa.billing-account
+- pa.client-invoice
+- brg.b2
+- brg.b16
+reads_text:
+- Client
+- Billing Account
+- Client Invoice
+- Billing account
+- Finance customer
+tags:
+- V0.3 Baseline

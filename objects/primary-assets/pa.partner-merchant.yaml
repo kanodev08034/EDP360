@@ -1,0 +1,20 @@
+id: pa.partner-merchant
+type: primary-asset
+name: Partner Merchant
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.partner-merchant
+class: master
+kind: Resolved master
+anchor: Its Legal Entity (role bridge)
+assets:
+  a360.user360: reads
+  a360.vehicle360: reads
+  a360.merchant360: built_on
+tags:
+- V0.3 Baseline

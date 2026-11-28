@@ -1,0 +1,20 @@
+id: sor.marketing
+type: sor-type
+name: Marketing and activation
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: marketing
+group: Customer lifecycle
+masters:
+- ent.marketing-campaign
+- ent.marketing-audience
+- ent.marketing-activation-event
+- ent.marketing-offer
+domains:
+- dom.d12
+domains_text: D12 Marketing, Prospects & Leads
+tags:
+- V0.3 Baseline

@@ -1,0 +1,41 @@
+id: rule.d10-17
+type: rule
+name: D10.17
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: null
+rule_family: domain
+domain: dom.d10
+rule: A Cost Centre code is unique within its Edenred Company; a closed cost centre keeps its code.
+severity: block
+kind: entity
+entities:
+- ent.client-invoice
+- ent.client-payment
+- ent.gl-account
+- ent.edenred-company
+- ent.cost-allocation
+- ent.accounting-entry
+- ent.site-owner-payout
+- ent.energy-supply-invoice
+- ent.cost-centre
+- ent.supplier
+- ent.purchase-order
+- ent.supplier-invoice
+- ent.expense-report
+checks:
+- n: 1
+  text: A Cost Centre code is unique within its Edenred Company
+  kind: uniqueness
+  targets:
+  - ent.cost-centre#cost_centre_code
+  - ent.cost-centre#edenred_company_ref
+  derived: true
+- n: 2
+  text: a closed cost centre keeps its code.
+  kind: policy
+  targets:
+  - ent.cost-centre#cost_centre_code
+  derived: true

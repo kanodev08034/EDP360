@@ -1,0 +1,24 @@
+id: tool.save-a-research-brief
+type: tool
+name: Save a research brief
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+domain: dom.d01
+tier: W1
+action: Save a research brief to internal knowledge
+name_status: canonical
+zone: content
+definition: Saves a research brief so the next person does not start again.
+touches:
+- object: ent.workplace-document
+  mode: write
+sor_types:
+- sor.knowledge-documents
+rules:
+- B6.8
+ask: Save this brief.
+example: Brief saved, ready for the next colleague.
+source: domains.md, C22 tool table

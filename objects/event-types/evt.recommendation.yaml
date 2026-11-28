@@ -1,0 +1,33 @@
+id: evt.recommendation
+type: event-type
+name: Recommendation changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  consulted:
+  - role.data-protection-officer
+  steward: null
+entity: ent.recommendation
+sor_type: sor.recommendation-log
+direction: published by EDP 360
+topic: group.recommendation-log.recommendation.v1
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions: []
+privacy:
+  level: personal
+  fields:
+  - field: recommendation_subject_ref
+    handling: carried
+    basis: PII when the subject is a person
+  - field: recipient_ref
+    handling: carried
+    basis: PII
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.recommendation

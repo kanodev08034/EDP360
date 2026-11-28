@@ -1,0 +1,478 @@
+id: dom.d02
+type: domain
+name: D02 Governance & Controls
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+definition: 'The platform''s rules made queryable: risk tiers, policies, lanes, approvals and audit; plus identity, digital
+  log-ins and the observability of agents.'
+family: Governance & Platform
+family_definition: 'The spine made queryable: rules, risk tiers and approvals, with identity and observability built in.'
+client360_bundle: true
+why: Digital log-ins of clients, merchants and users (aggregates)
+rule_scope:
+  entities:
+  - ent.digital-account
+  - ent.sign-in
+  delivered_by: customer_identity_access
+  bindings_to_check: the core products authentication service, per portal and app; which system creates a client administrator's
+    account (the authentication service or the CRM).
+mcp_server:
+  market_anchor: policy-as-code, Datadog.
+  implementation: []
+  groups:
+  - name: Core actions
+    actions:
+    - tool: d02-get-an-action-s-risk-tier-and-approval-requirements
+      name: Get an action's risk tier and approval requirements
+      tier: R0
+      action: Get an action's risk tier and approval requirements
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional:
+      - option: Azure APIM, the current gateway, until the move to Kong
+        products:
+        - Azure APIM
+        conditions: The same rules; the move to Kong runs in waves, never a direct line meanwhile.
+      status: proposal
+    - tool: d02-get-compliant-wording-by-country-and-context
+      name: Get compliant wording by country and context
+      tier: R0
+      action: Get compliant wording by country and context
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional:
+      - option: Azure APIM, the current gateway, until the move to Kong
+        products:
+        - Azure APIM
+        conditions: The same rules; the move to Kong runs in waves, never a direct line meanwhile.
+      status: proposal
+    - tool: d02-list-active-policies-and-guardrails
+      name: List active policies and guardrails
+      tier: R0
+      action: List active policies and guardrails
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional:
+      - option: Azure APIM, the current gateway, until the move to Kong
+        products:
+        - Azure APIM
+        conditions: The same rules; the move to Kong runs in waves, never a direct line meanwhile.
+      status: proposal
+    - tool: d02-get-the-current-lane-of-a-use-case-or-asset
+      name: Get the current lane of a use case or asset
+      tier: R0
+      action: Get the current lane of a use case or asset
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional:
+      - option: Azure APIM, the current gateway, until the move to Kong
+        products:
+        - Azure APIM
+        conditions: The same rules; the move to Kong runs in waves, never a direct line meanwhile.
+      status: proposal
+    - tool: d02-check-whether-a-tool-or-action-is-allowlisted
+      name: Check whether a tool or action is allowlisted
+      tier: R0
+      action: Check whether a tool or action is allowlisted
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional:
+      - option: Azure APIM, the current gateway, until the move to Kong
+        products:
+        - Azure APIM
+        conditions: The same rules; the move to Kong runs in waves, never a direct line meanwhile.
+      status: proposal
+    - tool: d02-access-audit-logs-or-compliance-evidence-for-a-use-case
+      name: Access audit logs or compliance evidence for a use case
+      tier: R1
+      action: Access audit logs / compliance evidence for a use case
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional:
+      - option: Azure APIM, the current gateway, until the move to Kong
+        products:
+        - Azure APIM
+        conditions: The same rules; the move to Kong runs in waves, never a direct line meanwhile.
+      status: proposal
+    - tool: d02-retrieve-restricted-exception-history
+      name: Retrieve restricted exception history
+      tier: R1
+      action: Retrieve restricted exception history
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional:
+      - option: Azure APIM, the current gateway, until the move to Kong
+        products:
+        - Azure APIM
+        conditions: The same rules; the move to Kong runs in waves, never a direct line meanwhile.
+      status: proposal
+    - tool: d02-view-identity-and-permission-assignments
+      name: View identity and permission assignments
+      tier: R1
+      action: View identity and permission assignments
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional:
+      - option: Azure APIM, the current gateway, until the move to Kong
+        products:
+        - Azure APIM
+        conditions: The same rules; the move to Kong runs in waves, never a direct line meanwhile.
+      status: proposal
+    - tool: d02-access-kill-switch-and-incident-history
+      name: Access kill-switch and incident history
+      tier: R1
+      action: Access kill-switch and incident history
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional:
+      - option: Azure APIM, the current gateway, until the move to Kong
+        products:
+        - Azure APIM
+        conditions: The same rules; the move to Kong runs in waves, never a direct line meanwhile.
+      status: proposal
+    - tool: d02-retrieve-pii-access-purpose-justification-logs
+      name: Retrieve PII-access purpose-justification logs
+      tier: R1
+      action: Retrieve PII-access purpose-justification logs
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional:
+      - option: Azure APIM, the current gateway, until the move to Kong
+        products:
+        - Azure APIM
+        conditions: The same rules; the move to Kong runs in waves, never a direct line meanwhile.
+      status: proposal
+    - tool: d02-propose-a-policy-or-guardrail-change
+      name: Propose a policy or guardrail change
+      tier: W1
+      action: Propose a policy / guardrail change (routes to review)
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional:
+      - option: Azure APIM, the current gateway, until the move to Kong
+        products:
+        - Azure APIM
+        conditions: The same rules; the move to Kong runs in waves, never a direct line meanwhile.
+      status: proposal
+    - tool: d02-draft-an-exception-request
+      name: Draft an exception request
+      tier: W1
+      action: Draft an exception request
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional:
+      - option: Azure APIM, the current gateway, until the move to Kong
+        products:
+        - Azure APIM
+        conditions: The same rules; the move to Kong runs in waves, never a direct line meanwhile.
+      status: proposal
+    - tool: d02-log-a-purpose-justification-for-an-r1-access
+      name: Log a purpose-justification for an R1 access
+      tier: W1
+      action: Log a purpose-justification for an R1 access
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional:
+      - option: Azure APIM, the current gateway, until the move to Kong
+        products:
+        - Azure APIM
+        conditions: The same rules; the move to Kong runs in waves, never a direct line meanwhile.
+      status: proposal
+    - tool: d02-propose-a-lane-promotion
+      name: Propose a lane promotion
+      tier: W1
+      action: Propose a lane promotion (routes to gate)
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional:
+      - option: Azure APIM, the current gateway, until the move to Kong
+        products:
+        - Azure APIM
+        conditions: The same rules; the move to Kong runs in waves, never a direct line meanwhile.
+      status: proposal
+    - tool: d02-draft-a-risk-tier-classification-for-a-new-action
+      name: Draft a risk-tier classification for a new action
+      tier: W1
+      action: Draft a risk-tier classification for a new action
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional:
+      - option: Azure APIM, the current gateway, until the move to Kong
+        products:
+        - Azure APIM
+        conditions: The same rules; the move to Kong runs in waves, never a direct line meanwhile.
+      status: proposal
+    - tool: d02-activate-or-modify-a-governance-rule
+      name: Activate or modify a governance rule
+      tier: W2
+      action: Activate or modify a governance rule
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional: []
+      status: proposal
+    - tool: d02-grant-or-revoke-a-tool-gateway-permission
+      name: Grant or revoke a Tool Gateway permission
+      tier: W2
+      action: Grant / revoke a Tool Gateway permission
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional: []
+      status: proposal
+    - tool: d02-trigger-a-kill-switch
+      name: Trigger a kill switch
+      tier: W2
+      action: Trigger a kill switch
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional: []
+      status: proposal
+    - tool: d02-approve-a-lane-promotion
+      name: Approve a lane promotion
+      tier: W2
+      action: Approve a lane promotion
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional: []
+      status: proposal
+    - tool: d02-approve-or-activate-an-exception
+      name: Approve or activate an exception
+      tier: W2
+      action: Approve or activate an exception
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional: []
+      status: proposal
+  - name: Risk and compliance
+    actions:
+    - tool: d02-get-the-policies-that-apply-to-my-unit
+      name: Get the policies that apply to my unit
+      tier: R0
+      action: Get the policies that apply to my unit
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional:
+      - option: Azure APIM, the current gateway, until the move to Kong
+        products:
+        - Azure APIM
+        conditions: The same rules; the move to Kong runs in waves, never a direct line meanwhile.
+      status: proposal
+    - tool: d02-get-a-control-s-status-and-last-test
+      name: Get a control's status and last test
+      tier: R0
+      action: Get a control's status and last test
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional:
+      - option: Azure APIM, the current gateway, until the move to Kong
+        products:
+        - Azure APIM
+        conditions: The same rules; the move to Kong runs in waves, never a direct line meanwhile.
+      status: proposal
+    - tool: d02-access-an-audit-finding-s-details
+      name: Access an audit finding's details
+      tier: R1
+      action: Access an audit finding's details
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional:
+      - option: Azure APIM, the current gateway, until the move to Kong
+        products:
+        - Azure APIM
+        conditions: The same rules; the move to Kong runs in waves, never a direct line meanwhile.
+      status: proposal
+    - tool: d02-access-another-unit-s-risk-register
+      name: Access another unit's risk register
+      tier: R1
+      action: Access another unit's risk register
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional:
+      - option: Azure APIM, the current gateway, until the move to Kong
+        products:
+        - Azure APIM
+        conditions: The same rules; the move to Kong runs in waves, never a direct line meanwhile.
+      status: proposal
+    - tool: d02-draft-a-policy-update
+      name: Draft a policy update
+      tier: W1
+      action: Draft a policy update
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional:
+      - option: Azure APIM, the current gateway, until the move to Kong
+        products:
+        - Azure APIM
+        conditions: The same rules; the move to Kong runs in waves, never a direct line meanwhile.
+      status: proposal
+    - tool: d02-propose-a-risk-rating
+      name: Propose a risk rating
+      tier: W1
+      action: Propose a risk rating
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional:
+      - option: Azure APIM, the current gateway, until the move to Kong
+        products:
+        - Azure APIM
+        conditions: The same rules; the move to Kong runs in waves, never a direct line meanwhile.
+      status: proposal
+    - tool: d02-record-a-control-test-result
+      name: Record a control test result
+      tier: W1
+      action: Record a control test result
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional:
+      - option: Azure APIM, the current gateway, until the move to Kong
+        products:
+        - Azure APIM
+        conditions: The same rules; the move to Kong runs in waves, never a direct line meanwhile.
+      status: proposal
+    - tool: d02-publish-a-policy
+      name: Publish a policy
+      tier: W2
+      action: Publish a policy
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional: []
+      status: proposal
+    - tool: d02-accept-a-risk
+      name: Accept a risk
+      tier: W2
+      action: Accept a risk
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional: []
+      status: proposal
+    - tool: d02-close-an-audit-finding
+      name: Close an audit finding
+      tier: W2
+      action: Close an audit finding
+      zone: gateway
+      systems_of_record: []
+      target:
+        products:
+        - Kong AI Gateway
+        how: A control of the Gateway itself.
+      transitional: []
+      status: proposal
+  source: 'domains.md (27 Oct 2026): tier tables, extensions (C68), C22 tool names'

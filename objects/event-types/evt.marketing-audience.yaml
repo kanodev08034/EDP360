@@ -1,0 +1,50 @@
+id: evt.marketing-audience
+type: event-type
+name: Marketing Audience changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+entity: ent.marketing-audience
+sor_type: sor.marketing
+direction: from the source
+topic: '{instance}.marketing.marketing-audience.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: marketing-audience.draft
+  name: Marketing Audience draft
+  field: audience_status
+  value_set: vs.entity-status
+  dimension: Marketing Audience
+  to: DRAFT
+- event: marketing-audience.approved
+  name: Marketing Audience approved
+  field: audience_status
+  value_set: vs.entity-status
+  dimension: Marketing Audience
+  to: APPROVED
+- event: marketing-audience.active
+  name: Marketing Audience active
+  field: audience_status
+  value_set: vs.entity-status
+  dimension: Marketing Audience
+  to: ACTIVE
+- event: marketing-audience.retired
+  name: Marketing Audience retired
+  field: audience_status
+  value_set: vs.entity-status
+  dimension: Marketing Audience
+  to: RETIRED
+privacy:
+  level: none
+  fields: []
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.marketing-audience

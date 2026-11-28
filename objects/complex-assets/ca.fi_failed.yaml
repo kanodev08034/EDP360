@@ -1,0 +1,48 @@
+id: ca.fi_failed
+type: complex-asset
+name: Charging success
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.charging-operations
+  business_line: Mobility
+  steward: null
+asset_360: a360.infrastructure360
+local_id: fi_failed
+business_rules:
+- n: 1
+  text: 'Per site and month, from the Charging Visits: the share of visits where the first attempt succeeded, the share that
+    succeeded after two or more attempts (troubled success), and the share that failed.'
+  kind: calculation
+  as_of: false
+- n: 2
+  text: An attempt succeeds when a session exists, more than 0.1 kWh is delivered, the stop reason is on the normal list,
+    and the connector is not faulted next.
+  kind: calculation
+  as_of: false
+- n: 3
+  text: Short charges (under 2 minutes) stay as a diagnostic line per charging point and connector.
+  kind: calculation
+  as_of: false
+- n: 4
+  text: The thresholds and the normal stop reasons are parameters of the rule card.
+  kind: calculation
+  as_of: false
+counted_per: site × month
+coverage: Visits on charging points with a status history and stop reasons for the whole month
+example: 86% first-attempt success · 9% troubled success · 5% failed; connector 2 of EVSE 7 in half of the failures
+reads:
+- pa.charging-visit
+- pa.charging-session
+- pa.evse
+- pa.charging-connector
+- brg.bi_evse
+reads_text:
+- Charging Visit
+- Charging Session
+- EVSE
+- Charging Connector
+- Published EVSE ID
+tags:
+- V0.4 Baseline
+why: 'It measures the driver''s experience, not only the charger''s: a driver who needed three tries is counted.'

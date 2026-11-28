@@ -1,0 +1,20 @@
+id: q.qu_held
+type: question
+name: Who is this user, and which of our solutions do they hold and use?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.user360
+asked_by: Benefits product manager
+decision: The user base for every other question
+example_answer: Holds meal vouchers and eco-cheques; uses meal vouchers every week
+reads:
+- ca.fu_held
+freshness:
+  cadence: once a day
+  class: batch
+  when: Once a day, for the service team and the other User360 questions; the app reads live balances from the card platform
+  basis: The Four 360s

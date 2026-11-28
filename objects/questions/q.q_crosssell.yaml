@@ -1,0 +1,25 @@
+id: q.q_crosssell
+type: question
+name: What should we offer this client next — and why?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+asked_by: Account manager
+decision: The next offer, and how to explain it to the client
+example_answer: Eligible for gift cards; no gift program yet; top of the list for its segment — propose before December
+reads:
+- ca.f_eligible
+- ca.f_whitespace
+- ca.f_sites
+- ca.f_propensity
+- ca.f_nbo
+- ca.f_explain
+freshness:
+  cadence: once a day
+  class: batch
+  when: Once a day, before each client meeting
+  basis: proposed

@@ -1,0 +1,36 @@
+id: rule.d06-7
+type: rule
+name: D06.7
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d06
+rule: A Partner Merchant resolves to a Legal Entity at Primary; its acceptance products map to the solution families.
+severity: quarantine
+kind: reference
+entities:
+- ent.transaction
+- ent.partner-merchant
+- ent.acceptance-point
+- ent.merchant-settlement
+- ent.basket-line
+- ent.roaming-settlement
+checks:
+- n: 1
+  text: A Partner Merchant resolves to a Legal Entity at Primary
+  kind: reference
+  targets:
+  - ent.partner-merchant#legal_name
+  - ent.legal-entity
+  derived: true
+- n: 2
+  text: its acceptance products map to the solution families.
+  kind: validity
+  targets:
+  - ent.partner-merchant#accepted_solution_families
+  - ent.legal-entity
+  derived: true

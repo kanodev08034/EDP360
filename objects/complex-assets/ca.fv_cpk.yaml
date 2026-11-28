@@ -1,0 +1,40 @@
+id: ca.fv_cpk
+type: complex-asset
+name: Energy cost per km
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.vehicle360
+local_id: fv_cpk
+business_rules:
+- n: 1
+  text: Energy cost per vehicle and month divided by trusted distance.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: Certified only where telematics covers the period; absolute cost is published for the rest (coverage rule).
+  kind: filter
+  as_of: false
+counted_per: vehicle × month
+coverage: Vehicles with a trusted distance — the coverage rule
+example: €1.20 per km
+why: 'Cost per km fails on the distance, not on the costs: without telematics, we have no distance we can trust.'
+reads:
+- pa.vehicle
+- pa.transaction
+- pa.telematics-device
+- brg.bv1
+- brg.bv2
+- brg.bv4
+reads_text:
+- Vehicle
+- Transaction
+- Telematics Device
+- Fuel card
+- Telematics device
+- Toll tag
+tags:
+- V0.3 Baseline

@@ -1,0 +1,37 @@
+id: ca.fi_recon
+type: complex-asset
+name: Money reconciled, by role
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: null
+asset_360: a360.infrastructure360
+local_id: fi_recon
+business_rules:
+- n: 1
+  text: 'Every charge ends in exactly one place, by Edenred''s role: an invoice to the client (service provider), a payout
+    to the site owner (operator), a reimbursement to the employee (home), or a settlement with a roaming partner.'
+  kind: calculation
+  as_of: false
+counted_per: charge × month
+coverage: Charges matched to their money
+example: 31 charges not billed yet
+reads:
+- pa.charging-session
+- pa.client-invoice
+- brg.bi_invoice
+- pa.site-owner-payout
+- pa.home-charging-reimbursement
+- pa.roaming-settlement
+- pa.roaming-agreement
+reads_text:
+- Charging Session
+- Client Invoice
+- Client Invoice line
+- Site Owner Payout
+- Home-Charging Reimbursement
+- Roaming Settlement
+- Roaming Agreement
+tags:
+- V0.3 Baseline

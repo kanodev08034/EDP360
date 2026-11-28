@@ -1,0 +1,50 @@
+id: ca.fi_co2
+type: complex-asset
+name: CO₂ avoided per client
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  note: the fleet manager's report
+  steward: null
+asset_360: a360.infrastructure360
+local_id: fi_co2
+business_rules:
+- n: 1
+  text: Energy charged by a client's fleet × (emissions of the diesel it replaces − emissions of the grid at that hour in
+    that country), from the CO₂ factors by version.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: The hour comes from the Charging Energy Intervals where they exist; otherwise the day's average factor is used, and
+    the coverage line shows the share computed by the hour.
+  kind: calculation
+  as_of: false
+- n: 3
+  text: Counted per client and month.
+  kind: calculation
+  as_of: false
+counted_per: client × month
+coverage: Charges resolved to a client — part of public charging is not; share of energy computed by the hour
+example: 'Bauer Logistik: 8.3 tonnes avoided in October, 78% of the energy computed by the hour'
+reads:
+- pa.charging-session
+- pa.charging-energy-interval
+- pa.charge-token
+- brg.bi_token
+- pa.vehicle
+- pa.driver
+- pa.client
+- vs.co2-factors
+reads_text:
+- Charging Session
+- Charging Energy Interval
+- Charge Token
+- Charge token holder (dated)
+- Vehicle
+- Driver
+- Client
+- CO₂ factors
+tags:
+- V0.4 Baseline

@@ -1,0 +1,150 @@
+primary_envelope:
+  note: 'Every Primary asset carries these technical fields beside its key fields. Core360 builds them at Primary; no source
+    delivers them. A field listed for some data classes applies to those classes only. <entity> stands for the entity''s own
+    name: client_id, client_invoice_id.'
+  fields:
+  - field: <entity>_id
+    type: id, key
+    holds: 'The canonical identifier, assigned at Primary: through the bridges for a master or a reference, from the envelope''s
+      record ID for a document or an event'
+    classes: &id001
+    - master
+    - reference
+    - document
+    - event
+  - field: country
+    type: code
+    holds: 'Scope key: one country'
+    classes: *id001
+    value_set: Country
+  - field: business_line
+    type: code
+    holds: 'Scope key: one business line'
+    classes: *id001
+    value_set: Business line
+  - field: valid_from
+    type: date
+    holds: Start of this version's validity, as of the business date
+    classes:
+    - master
+    - reference
+  - field: valid_to
+    type: date
+    holds: End of this version's validity; empty while it is in force
+    classes:
+    - master
+    - reference
+  - field: is_current_version
+    type: boolean
+    holds: This version is the one in force today
+    classes:
+    - master
+    - reference
+  - field: identity_grade
+    type: picklist
+    holds: 'A · B · C · D: how sure we are that this is one thing'
+    classes:
+    - master
+    value_set: Identity grade
+  - field: source_system
+    type: code
+    holds: The generic System-of-Record role of the source row; for a master, the role whose values this version keeps (every
+      other source key stays on its bridge)
+    classes: *id001
+    value_set: generic_sor
+  - field: source_product
+    type: code
+    holds: The product that played that role
+    classes: *id001
+    value_set: source_product
+  - field: source_instance
+    type: text
+    holds: The org, tenant or platform the row came from
+    classes: *id001
+  - field: source_record_id
+    type: text
+    holds: The row's own identifier in that instance
+    classes: *id001
+  - field: source_updated_at
+    type: timestamp
+    holds: When the source last changed the row, in UTC
+    classes: *id001
+  - field: run_id
+    type: text
+    holds: The run that delivered the row
+    classes: *id001
+  - field: extracted_at
+    type: timestamp
+    holds: The run's watermark, in UTC
+    classes: *id001
+  - field: built_at
+    type: timestamp
+    holds: When Core360 wrote this version, in UTC
+    classes: *id001
+  - field: record_state
+    type: picklist
+    holds: Empty while the row is live; otherwise closed · inactive · not received · unmatched (the record states)
+    classes: *id001
+  - field: closed_at
+    type: timestamp
+    holds: When the source closed or deleted the row, in UTC; empty if live
+    classes: *id001
+  - field: is_resolved
+    type: boolean
+    holds: Linked to its master at Primary; the coverage line counts the rows that are not
+    classes:
+    - document
+    - event
+  - field: warned_rule_ids
+    type: list
+    holds: The Warn rules the row breached; it still promotes, and the breach lowers coverage or the identity grade
+    classes: *id001
+bridge_record:
+  note: 'Every bridge keeps one row per source key and period: which key, from where, how it was matched, and when.'
+  fields:
+  - field: <entity>_id
+    type: id
+    holds: The canonical side of the link
+    classes: *id001
+  - field: key_type
+    type: code
+    holds: The External Reference key type, for example finance_customer_key
+    classes: *id001
+    value_set: key_type
+  - field: key_value
+    type: text
+    holds: The key as the source gives it
+    classes: *id001
+  - field: source_system
+    type: code
+    holds: The generic System-of-Record role that holds the key
+    classes: *id001
+    value_set: generic_sor
+  - field: source_instance
+    type: text
+    holds: The org, tenant or platform
+    classes: *id001
+  - field: valid_from
+    type: date
+    holds: Start of the link
+    classes: *id001
+  - field: valid_to
+    type: date
+    holds: End of the link; empty while it holds
+    classes: *id001
+  - field: match_method
+    type: picklist
+    holds: declared · exact key · rule · steward
+    classes: *id001
+  - field: match_rule_version
+    type: text
+    holds: The version of the match rule, when the link was matched by rule
+    classes: *id001
+  - field: matched_at
+    type: timestamp
+    holds: When the link was made, in UTC
+    classes: *id001
+  - field: run_id
+    type: text
+    holds: The run that made or confirmed the link
+    classes: *id001

@@ -1,0 +1,30 @@
+id: prop.model-as-code
+type: proposal
+name: The canonical model as code
+raised_by: Head of Assets Engineering & Acceleration
+raised_on: '2026-10-30'
+status: ruled
+source: claude/dr-2026-10-model-as-code.md
+targets:
+- rule.rd1
+- role.group-data-owner
+- role.group-function-owner
+- role.bl-data-owner
+- role.bl-management
+- role.finance-owner
+- role.pricing-owner
+- role.sales-lead
+- role.service-owner
+- role.network-manager
+- role.merchant-acquisition-lead
+- role.retail-media-lead
+- role.risk-owner
+- role.charging-operations
+- role.product-manager
+- role.account-manager
+- role.data-protection-officer
+- role.productops-head
+- role.register-steward
+- role.identity-steward
+comments: []
+ruling: rul.model-as-code

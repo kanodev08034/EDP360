@@ -1,0 +1,54 @@
+id: vs.telematics-data-type
+type: value-set
+name: Telematics data type
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: odometer · trips · location · faults
+scope: global
+tier: 1
+used_by_text: Telematics Device
+standard: rFMS; ISO 15143-3
+conformance: not yet checked
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: ODOMETER
+    label:
+      en: odometer
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: TRIPS
+    label:
+      en: trips
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: LOCATION
+    label:
+      en: location
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: FAULTS
+    label:
+      en: faults
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

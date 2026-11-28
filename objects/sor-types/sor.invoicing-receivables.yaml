@@ -1,0 +1,18 @@
+id: sor.invoicing-receivables
+type: sor-type
+name: Invoicing & receivables
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: invoicing_receivables
+group: Money
+masters:
+- ent.client-invoice
+- ent.client-payment
+domains:
+- dom.d10
+domains_text: D10 Finance & Invoicing
+tags:
+- V0.3 Baseline

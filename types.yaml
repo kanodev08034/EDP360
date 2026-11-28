@@ -1,0 +1,60 @@
+# Every object type in the model: its ID prefix, its folder, where it is mastered, and what it must carry.
+# Every type is mastered here (GC, 30 Oct 2026, decision 1 B). The catalogue — Unity Catalog, UC Metrics,
+# the Atlan glossary — receives projections built from each release. This needs the amendment of B5a.
+statuses: [draft, proposed, baseline, canonical, retired]   # only GC or the Design Authority sets baseline or canonical
+severities: [block, quarantine, warn]
+languages: [en, fr, es, pt]          # GC, 30 Oct 2026 (decision 1 A)
+freshness_classes: [batch, near-real-time, real-time]   # Layer 6
+cadences: [as it happens, within minutes, once a day, once a week, once a month]   # when a decision needs its answer
+cadence_class: {as it happens: real-time, within minutes: near-real-time, once a day: batch, once a week: batch, once a month: batch}
+# F1 A (GC, 31 Oct 2026): a System of Record's target freshness is pulled by the strictest question it feeds; only the sources
+# a question names as its pace must meet a need in minutes, the rest of its lineage is daily. The validator checks every binding.
+binding_labels: [permanent, transitional, discovery]     # the SCOPE gate; a tactical solution is transitional, with an end date or a migration trigger (GC, 30 Oct 2026, decision 2 A)
+check_kinds: [completeness, validity, reference, uniqueness, consistency, timeliness, reconciliation, privacy, policy]
+group_level_sor: [sor.human-resources, sor.workplace-facilities, sor.procurement, sor.expense-management, sor.knowledge-documents, sor.work-it-service-management, sor.identity-registry, sor.reference-data-register, sor.metric-semantic-catalogue, sor.signal-register, sor.recommendation-log]
+tiers: [R0, R1, W1, W2]                                   # per action, never per agent (C22)
+zones: [certified, master, content, outside]              # the four zones behind a tool (mcp-servers-as-products §3)
+lane_steps: [L0, A1, A2, B]                               # Lane 0 · Lane A pilot phase · Lane A grow phase · Lane B
+lane_phases:                                              # two phases inside Lane A, not new lanes (GC, 30 Oct 2026, R6 A; mcp-servers-as-products §10 phases 1 and 2)
+  L0: {lane: Lane 0, phase: null}
+  A1: {lane: Lane A, phase: pilot, note: read only}
+  A2: {lane: Lane A, phase: grow, note: first W1 actions}
+  B:  {lane: Lane B, phase: null}
+lane_rules:                                               # what a tier may do in each lane step, before source readiness (architecture-reference; §8; §10)
+  L0: {R0: sample, R1: blocked, W1: blocked, W2: blocked}
+  A1: {R0: live, R1: logged, W1: blocked, W2: blocked}
+  A2: {R0: live, R1: logged, W1: confirm, W2: blocked}
+  B:  {R0: live, R1: logged, W1: confirm, W2: approve}
+business_rule_kinds: [calculation, attribution, filter, threshold, scope, privacy]
+types:
+  domain:         {prefix: dom,  folder: objects/domains,          master: git,       required: [definition, family]}
+  sor-type:       {prefix: sor,  folder: objects/sor-types,        master: git,       required: [key, group, masters]}
+  entity:         {prefix: ent,  folder: objects/entities,         master: git,       required: [class, domain, generic_sor, key_fields]}
+  value-set:      {prefix: vs,   folder: objects/value-sets,       master: git,       required: [summary, enumerated, dimensions, scope, tier]}
+  rule:           {prefix: rule, folder: objects/rules,            master: git,       required: [rule_family, rule, severity]}
+  check:          {prefix: chk,  folder: objects/checks,           master: git,       required: [example, outcome]}
+  bundle:         {prefix: bnd,  folder: objects/bundles,          master: git,       required: [sor_role, entities]}
+  primary-asset:  {prefix: pa,   folder: objects/primary-assets,   master: git,       required: [scope, kind]}
+  bridge:         {prefix: brg,  folder: objects/bridges,          master: git,       required: [asset_360, key, decides]}
+  complex-asset:  {prefix: ca,   folder: objects/complex-assets,   master: git,       required: [asset_360, business_rules, reads]}
+  question:       {prefix: q,    folder: objects/questions,        master: git,       required: [asset_360, reads]}
+  asset-360:      {prefix: a360, folder: objects/assets-360,       master: git,       required: [purpose, primary_assets]}
+  term:           {prefix: term, folder: objects/glossary,         master: git,       required: [plain]}
+  role:           {prefix: role, folder: objects/roles,            master: git,       required: [kind, definition]}
+  crosswalk:      {prefix: xw,   folder: objects/crosswalks,       master: git,       required: [value_set, source, version, entries]}
+  system:         {prefix: sys,  folder: objects/systems,          master: git,       required: [plays]}
+  integration-pattern: {prefix: pat, folder: objects/integration-patterns, master: git, required: [tools, freshness_classes, when, target_allowed]}
+  instance:       {prefix: inst, folder: instances,                master: git,       required: [country, business_line]}
+  binding:        {prefix: bind, folder: instances/bindings,       master: git,       required: [instance, sor_type, current, target]}
+  event-type:     {prefix: evt,  folder: objects/event-types,      master: git,       required: [entity, sor_type, direction, topic, key, change_kinds, transitions, privacy]}   # rul.events-and-business-line-bindings
+  tool:           {prefix: tool, folder: objects/tools,            master: git,       required: [domain, tier, action, name_status, zone]}
+  use-case:       {prefix: uc,   folder: objects/use-cases,        master: git,       required: [experience_product, persona, intent, journeys, assessment]}
+  readiness:      {prefix: rdy,  folder: instances/readiness,      master: git,       required: [instance, tool, ready_from, basis]}
+governance:
+  comment:  {prefix: cmt,  folder: governance/comments,  required: [target, release, text, kind, status]}
+  proposal: {prefix: prop, folder: governance/proposals, required: [targets, raised_by, raised_on, status]}
+  ruling:   {prefix: rul,  folder: governance/rulings,   required: [decided_by, decided_on, option, proposals]}
+  release:  {prefix: rel,  folder: governance/releases,  required: [date, status, decided_by]}
+comment_kinds: [question, correction, proposal, data-quality]   # as on the lineage assistant
+comment_statuses: [new, under-review, accepted, declined, done]
+proposal_statuses: [open, under-review, ruled, applied, withdrawn]

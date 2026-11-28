@@ -1,0 +1,36 @@
+id: rule.d10-15
+type: rule
+name: D10.15
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: null
+rule_family: domain
+domain: dom.d10
+rule: A Supplier Invoice that names a purchase order matches an existing Purchase Order of the same Supplier.
+severity: warn
+kind: reference
+entities:
+- ent.client-invoice
+- ent.client-payment
+- ent.gl-account
+- ent.edenred-company
+- ent.cost-allocation
+- ent.accounting-entry
+- ent.site-owner-payout
+- ent.energy-supply-invoice
+- ent.cost-centre
+- ent.supplier
+- ent.purchase-order
+- ent.supplier-invoice
+- ent.expense-report
+checks:
+- n: 1
+  text: A Supplier Invoice that names a purchase order matches an existing Purchase Order of the same Supplier.
+  kind: reconciliation
+  targets:
+  - ent.supplier-invoice#purchase_order_ref
+  - ent.supplier-invoice#supplier_ref
+  - ent.purchase-order
+  derived: true

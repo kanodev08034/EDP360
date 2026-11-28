@@ -1,0 +1,52 @@
+id: vs.work-priority
+type: value-set
+name: Work priority
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: low · medium · high · urgent
+scope: global
+tier: 1
+used_by_text: Service Case, Work Item
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: LOW
+    label:
+      en: low
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: MEDIUM
+    label:
+      en: medium
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: HIGH
+    label:
+      en: high
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: URGENT
+    label:
+      en: urgent
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

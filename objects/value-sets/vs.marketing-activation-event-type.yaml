@@ -1,0 +1,100 @@
+id: vs.marketing-activation-event-type
+type: value-set
+name: Marketing activation event type
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: held back · sent · delivered · shown · opened · clicked · replied · unsubscribed · bounced · converted
+scope: global
+tier: 1
+used_by_text: Marketing Activation Event
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: HELD_BACK
+    label:
+      en: held back
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: SENT
+    label:
+      en: sent
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: DELIVERED
+    label:
+      en: delivered
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: SHOWN
+    label:
+      en: shown
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: OPENED
+    label:
+      en: opened
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CLICKED
+    label:
+      en: clicked
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: REPLIED
+    label:
+      en: replied
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: UNSUBSCRIBED
+    label:
+      en: unsubscribed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: BOUNCED
+    label:
+      en: bounced
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CONVERTED
+    label:
+      en: converted
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

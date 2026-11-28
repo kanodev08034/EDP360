@@ -1,0 +1,17 @@
+id: sor.metric-semantic-catalogue
+type: sor-type
+name: Metric & semantic catalogue
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: metric_semantic_catalogue
+group: Internal and data
+masters:
+- ent.metric-definition
+domains:
+- dom.d03
+domains_text: D03 Enterprise Data & Referential
+tags:
+- V0.3 Baseline

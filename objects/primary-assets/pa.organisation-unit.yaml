@@ -1,0 +1,16 @@
+id: pa.organisation-unit
+type: primary-asset
+name: Organisation Unit
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  steward: null
+scope: per-entity
+entity: ent.organisation-unit
+class: reference
+kind: Conformed reference
+assets: {}
+tags:
+- V0.3 Baseline
+versioning: Versioned; from its System of Record

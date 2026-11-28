@@ -1,0 +1,26 @@
+id: tool.fleet-cost-per-km
+type: tool
+name: Fleet cost per km
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d13
+tier: R0
+action: Get TCO and cost per km for a vehicle or a fleet
+name_status: working
+zone: certified
+definition: TCO and cost per km of a vehicle or a fleet, from Vehicle360.
+touches:
+- object: ca.fv_cpk
+  mode: read
+sor_types:
+- sor.fleet-management
+- sor.transaction-processing
+rules:
+- B6.1
+ask: What is their cost per km?
+example: Cost per km above the benchmark for similar fleets.
+source: domains.md tier table (action without a C22 tool name yet; named when its domain product is defined — R3 A)

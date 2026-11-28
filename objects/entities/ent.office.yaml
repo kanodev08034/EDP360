@@ -1,0 +1,52 @@
+id: ent.office
+type: entity
+name: Office
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  steward: null
+definition: 'A place where Edenred people work: an office or a hub, with its address, its company and its capacity. Its address
+  is resolved to a Place.'
+group: F
+class: master
+domain: dom.d04
+generic_sor: sor.workplace-facilities
+declared_sor: Workday work locations — to confirm; a facilities tool where one exists
+assets: {}
+business_line: Group
+key_fields:
+- field: office_id
+  holds: Identifier
+  type: id, key
+- field: office_name
+  holds: Name
+  type: text
+- field: office_address
+  holds: Address, resolved to a Place
+  type: address
+- field: country
+  holds: Country scope
+  type: code
+  value_sets:
+  - vs.country
+- field: edenred_company_ref
+  holds: The Edenred Company that runs it
+  type: ref
+- field: desk_capacity_count
+  holds: Number of desks
+  type: number
+- field: office_status
+  holds: Open · closed
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+relations:
+- field: edenred_company_ref
+  to: ent.edenred-company
+  kind: reference
+- to: ent.place
+  kind: located
+  note: Points to a Place, decided at Primary.
+tags:
+- V0.3 Baseline

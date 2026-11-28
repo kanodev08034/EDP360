@@ -1,0 +1,10 @@
+id: term.lineage
+type: term
+name: Lineage
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Assets
+plain: The chain from an answer back to the systems it comes from — built backwards, from the question to the Systems of Record.

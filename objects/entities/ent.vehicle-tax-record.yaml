@@ -1,0 +1,53 @@
+id: ent.vehicle-tax-record
+type: entity
+name: Vehicle Tax Record
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+definition: 'An annual tax or registration fee owed for a vehicle: what, how much, and when it is due. Vehicle registries
+  enter as dated observations.'
+group: D
+class: document
+domain: dom.d13
+generic_sor: sor.fleet-management
+declared_sor: Mobility platform
+assets:
+  a360.vehicle360: built_on
+business_line: Mobility
+key_fields:
+- field: vehicle_tax_record_id
+  holds: Identifier
+  type: id, key
+- field: vehicle_ref
+  holds: The Vehicle
+  type: ref
+- field: vehicle_tax_type
+  holds: Kind of tax or fee
+  type: picklist
+  value_sets:
+  - vs.vehicle-tax-type
+- field: tax_amount
+  holds: Amount
+  type: number
+- field: tax_currency
+  holds: Currency of the amount
+  type: code
+  value_sets:
+  - vs.currency
+- field: tax_due_date
+  holds: Due date
+  type: date
+- field: tax_record_status
+  holds: Due · paid
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+relations:
+- field: vehicle_ref
+  to: ent.vehicle
+  kind: reference
+tags:
+- V0.3 Baseline

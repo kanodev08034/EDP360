@@ -1,0 +1,94 @@
+id: ent.business-signal
+type: entity
+name: Business Signal
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+definition: 'A change we observe about something we track, inside or outside Edenred, recorded so that it can raise an alert:
+  an insolvency notice, a change of director, a card blocked for fraud, a charger going offline, a competitor''s price change.
+  Observed signals come from a source or a data provider; derived signals come from our own models, such as a score crossing
+  a threshold, and say so. A Business Signal masters nothing: the source keeps its own data. The alert it raises is an action
+  (W1); when it needs follow-up, it becomes a Service Case.'
+group: E
+class: event
+domain: dom.d03
+generic_sor: sor.signal-register
+declared_sor: Core360, from the sources, providers and models that report changes
+assets:
+  a360.client360: reads
+  a360.user360: reads
+  a360.vehicle360: reads
+  a360.merchant360: reads
+  a360.infrastructure360: reads
+business_line: Both
+key_fields:
+- field: business_signal_id
+  holds: Identifier
+  type: id, key
+- field: signal_subject_type
+  holds: What it is about
+  type: picklist
+  value_sets:
+  - vs.tracked-subject-type
+- field: signal_subject_ref
+  holds: The record it is about
+  type: ref, several entities
+  pii: PII when the subject is a person
+- field: signal_type
+  holds: Kind of signal, from the group frame
+  type: picklist
+  value_sets:
+  - vs.business-signal-type
+- field: signal_origin
+  holds: Observed (from a source or provider) · derived (from one of our models)
+  type: picklist
+  value_sets:
+  - vs.business-signal-origin
+- field: reported_by_source
+  holds: The system, provider or model that reported it
+  type: text
+- field: occurred_at
+  holds: When it happened or was seen
+  type: ts
+- field: signal_severity
+  holds: Info · warning · critical
+  type: picklist
+  value_sets:
+  - vs.business-signal-severity
+- field: evidence_record_key
+  holds: The record or observation behind it
+  type: identifier
+- field: signal_status
+  holds: New · acknowledged · closed
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+relations:
+- field: signal_subject_ref
+  to: ent.client
+  kind: reference
+- field: signal_subject_ref
+  to: ent.legal-entity
+  kind: reference
+- field: signal_subject_ref
+  to: ent.beneficiary
+  kind: reference
+- field: signal_subject_ref
+  to: ent.driver
+  kind: reference
+- field: signal_subject_ref
+  to: ent.vehicle
+  kind: reference
+- field: signal_subject_ref
+  to: ent.card
+  kind: reference
+- field: signal_subject_ref
+  to: ent.partner-merchant
+  kind: reference
+- field: signal_subject_ref
+  to: ent.evse
+  kind: reference
+tags:
+- V0.3 Baseline

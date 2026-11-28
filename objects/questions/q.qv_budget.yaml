@@ -1,0 +1,20 @@
+id: q.qv_budget
+type: question
+name: Which sites or cost centres are over budget?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.vehicle360
+asked_by: Fleet manager, finance
+decision: Budget talks with each site
+example_answer: North depot 12% over budget
+reads:
+- ca.fv_budget
+freshness:
+  cadence: once a month
+  class: batch
+  when: Once a month, for the budget talk with each site
+  basis: proposed

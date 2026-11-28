@@ -1,0 +1,20 @@
+id: q.qm_gaps
+type: question
+name: Where do users want to spend but find no merchant that accepts us?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.merchant360
+asked_by: Merchant-acquisition lead
+decision: Where to recruit merchants
+example_answer: Around two business parks, users walk 2 km to the nearest accepting restaurant
+reads:
+- ca.fm_gaps
+freshness:
+  cadence: once a month
+  class: batch
+  when: Once a month, for the recruitment plan
+  basis: proposed

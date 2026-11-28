@@ -1,0 +1,12 @@
+id: rule.u12
+type: rule
+name: U12
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: common
+rule: 'Four states, never confused: closed (deleted or closed in the source), inactive (kept with an inactive status), not
+  received (absent from a full run, with no closure — never treated as deleted), unmatched (linked to no master at Primary).'
+severity: warn

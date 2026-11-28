@@ -1,0 +1,17 @@
+id: pa.residual-value-reference
+type: primary-asset
+name: Residual Value Reference
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+scope: per-entity
+entity: ent.residual-value-reference
+class: reference
+kind: Conformed reference
+versioning: Versioned; from the register
+assets:
+  a360.vehicle360: built_on
+tags:
+- V0.3 Baseline

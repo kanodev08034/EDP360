@@ -1,0 +1,58 @@
+id: evt.prospect
+type: event-type
+name: Prospect changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  consulted:
+  - role.data-protection-officer
+  steward: null
+entity: ent.prospect
+sor_type: sor.sales
+direction: from the source
+topic: '{instance}.sales.prospect.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: prospect.open
+  name: Prospect open
+  field: prospect_status
+  value_set: vs.entity-status
+  dimension: Prospect
+  to: OPEN
+- event: prospect.working
+  name: Prospect working
+  field: prospect_status
+  value_set: vs.entity-status
+  dimension: Prospect
+  to: WORKING
+- event: prospect.qualified
+  name: Prospect qualified
+  field: prospect_status
+  value_set: vs.entity-status
+  dimension: Prospect
+  to: QUALIFIED
+- event: prospect.converted
+  name: Prospect converted
+  field: prospect_status
+  value_set: vs.entity-status
+  dimension: Prospect
+  to: CONVERTED
+privacy:
+  level: personal
+  fields:
+  - field: tax_identifier
+    handling: carried
+    basis: PII if sole trader
+  - field: main_client_contact_ref
+    handling: carried
+    basis: (PII via Client Contact)
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.prospect

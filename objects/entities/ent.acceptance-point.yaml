@@ -1,0 +1,61 @@
+id: ent.acceptance-point
+type: entity
+name: Acceptance Point
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: 'One place where Edenred solutions are accepted — a store, a restaurant, a fuel station, a workshop — under one
+  Partner Merchant: the card acceptor of payment networks. It carries its own category code and the dated keys of its payment
+  terminals. A transaction carries the acceptor and terminal keys, so it says where it happened. Example: a restaurant chain
+  is one Partner Merchant with forty Acceptance Points; its restaurant on Avenida Reforma has three terminals.'
+group: A
+class: master
+domain: dom.d06
+generic_sor: sor.merchant-acquiring-settlement
+declared_sor: Paytech
+assets:
+  a360.user360: reads
+  a360.vehicle360: reads
+  a360.merchant360: built_on
+  a360.infrastructure360: reads
+business_line: Both
+standard: ISO 8583 / ISO 20022 acceptor and terminal identifiers; ISO 18245 merchant category
+conformance: conforms
+key_fields:
+- field: acceptance_point_id
+  holds: Edenred identifier
+  type: id, key
+- field: partner_merchant_ref
+  holds: The Partner Merchant it belongs to
+  type: ref
+- field: acceptor_key
+  holds: The acceptor identifier in payment messages
+  type: External Reference `acceptor_key`
+- field: terminal_keys
+  holds: Terminal identifiers, each with valid from and to
+  type: External References `terminal_key`
+- field: merchant_category_code
+  holds: Merchant category (ISO 18245)
+  type: code
+  value_sets:
+  - vs.merchant-category
+- field: acceptance_point_address
+  holds: Location, resolved to a Place
+  type: address
+- field: acceptance_point_status
+  holds: Opened · active · suspended · closed
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+relations:
+- field: partner_merchant_ref
+  to: ent.partner-merchant
+  kind: reference
+- to: ent.place
+  kind: located
+  note: Points to a Place, decided at Primary.
+tags:
+- V0.3 Baseline

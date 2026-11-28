@@ -1,0 +1,18 @@
+id: pa.vehicle-tax-record
+type: primary-asset
+name: Vehicle Tax Record
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+scope: per-entity
+entity: ent.vehicle-tax-record
+class: document
+kind: Resolved document
+re_keyed_to: Vehicle, as of its due date
+assets:
+  a360.vehicle360: built_on
+tags:
+- V0.3 Baseline

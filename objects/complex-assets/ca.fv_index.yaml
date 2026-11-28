@@ -1,0 +1,31 @@
+id: ca.fv_index
+type: complex-asset
+name: Price against the regional index
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.vehicle360
+local_id: fv_index
+business_rules:
+- n: 1
+  text: Price paid against the regional price index of the same product and day.
+  kind: calculation
+  as_of: false
+counted_per: acceptance point × month
+coverage: Fill-ups with an index for their area and day
+example: 4% above the regional average
+reads:
+- pa.transaction
+- pa.acceptance-point
+- pa.place
+- pa.energy-price-index
+reads_text:
+- Transaction
+- Acceptance Point
+- Place
+- Energy Price Index
+tags:
+- V0.3 Baseline

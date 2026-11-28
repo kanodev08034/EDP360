@@ -1,0 +1,33 @@
+id: ca.fu_unused
+type: complex-asset
+name: Unused benefits
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.user360
+local_id: fu_unused
+business_rules:
+- n: 1
+  text: Dormant cards (no purchase in 60 days), balance left unspent, and solutions funded but never activated.
+  kind: calculation
+  as_of: false
+counted_per: user × solution × month
+coverage: Users with a balance snapshot
+example: Card dormant for 75 days; €86 left on eco-cheques
+reads:
+- pa.card
+- pa.client-program
+- pa.transaction
+- pa.sign-in
+- pa.card-balance-snapshot
+reads_text:
+- Card
+- Client Program
+- Transaction
+- Sign-in
+- Card Balance Snapshot
+tags:
+- V0.3 Baseline

@@ -1,0 +1,154 @@
+id: vs.reason-code
+type: value-set
+name: Reason code
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: role.register-steward
+kind: value set
+summary: 'group frame: lost · cancelled · not renewed · blocked, each with group reasons (price, competitor, service, fraud…);
+  business-line reasons beneath'
+scope: per BL
+tier: 2
+used_by_text: Card, Opportunity
+review_date: null
+enumerated: true
+local_beneath: business-line reasons
+proposal_basis: the four outcomes and first four reasons are the model's; the others are usual win–loss and churn reasons
+dimensions:
+- name: outcome
+  values:
+  - code: LOST
+    label:
+      en: Lost
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CANCELLED
+    label:
+      en: Cancelled
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: NOT_RENEWED
+    label:
+      en: Not renewed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: BLOCKED
+    label:
+      en: Blocked
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: group reason
+  values:
+  - code: PRICE
+    label:
+      en: Price
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: COMPETITOR
+    label:
+      en: Competitor
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: SERVICE
+    label:
+      en: Service
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: FRAUD
+    label:
+      en: Fraud
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: PRODUCT_FIT
+    label:
+      en: Product fit
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: BUDGET_CUT
+    label:
+      en: Budget cut
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: CLIENT_CLOSED_OR_MERGED
+    label:
+      en: Client closed or merged
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: REGULATION_CHANGE
+    label:
+      en: Regulation change
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: NO_DECISION
+    label:
+      en: No decision
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: NON_PAYMENT
+    label:
+      en: Non-payment
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: VERIFICATION_FAILED
+    label:
+      en: Verification failed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: DUPLICATE_OR_DATA_ERROR
+    label:
+      en: Duplicate or data error
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+tags:
+- V0.3 Baseline

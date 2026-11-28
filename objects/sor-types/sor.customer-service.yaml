@@ -1,0 +1,17 @@
+id: sor.customer-service
+type: sor-type
+name: Customer service
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: customer_service
+group: Customer lifecycle
+masters:
+- ent.service-case
+domains:
+- dom.d11
+domains_text: D11 Customer & Service
+tags:
+- V0.3 Baseline

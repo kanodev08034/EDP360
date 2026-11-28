@@ -1,0 +1,30 @@
+id: rule.d07-1
+type: rule
+name: D07.1
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d07
+rule: Every Client Program carries a client reference.
+severity: warn
+kind: entity
+effect: sets coverage
+entities:
+- ent.client-program
+- ent.card
+- ent.beneficiary
+- ent.driver
+- ent.toll-tag
+- ent.charge-token
+- ent.card-balance-snapshot
+checks:
+- n: 1
+  text: Every Client Program carries a client reference.
+  kind: completeness
+  targets:
+  - ent.client-program#client_ref
+  derived: true

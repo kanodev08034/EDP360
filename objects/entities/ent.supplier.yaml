@@ -1,0 +1,69 @@
+id: ent.supplier
+type: entity
+name: Supplier
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: null
+definition: A company that sells to Edenred — a role of its Legal Entity, anchored on its tax identifier, so one supplier
+  is recognised once across every Edenred Company it serves.
+group: F
+class: master
+domain: dom.d10
+generic_sor: sor.procurement
+declared_sor: Evalua
+assets:
+  a360.finance360: built_on
+business_line: Group
+key_fields:
+- field: supplier_id
+  holds: Identifier in the procurement system
+  type: id, key
+- field: legal_entity_ref
+  holds: The Legal Entity it is a role of (role bridge, dated)
+  type: ref
+- field: legal_name
+  holds: Registered name
+  type: text
+- field: tax_identifier
+  holds: Tax identifier
+  type: text, validated
+  pii: PII if sole trader
+- field: tax_identifier_type
+  holds: Kind of tax identifier
+  type: picklist
+  value_sets:
+  - vs.tax-identifier-type
+- field: served_edenred_company_refs
+  holds: The Edenred Companies it sells to
+  type: refs
+- field: spend_category_codes
+  holds: What it sells, by spend category
+  type: codes
+  value_sets:
+  - vs.spend-category
+- field: payment_terms
+  holds: Days to pay
+  type: picklist
+  value_sets:
+  - vs.payment-terms
+- field: supplier_bank_account_key
+  holds: Bank account for payments, masked
+  type: masked
+  pii: business-sensitive · kept only in the source
+- field: supplier_status
+  holds: Onboarding · active · blocked · ended
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+relations:
+- field: legal_entity_ref
+  to: ent.legal-entity
+  kind: role
+  note: A role of the Legal Entity, linked by a dated bridge at Primary.
+- field: served_edenred_company_refs
+  to: ent.edenred-company
+  kind: reference
+tags:
+- V0.3 Baseline

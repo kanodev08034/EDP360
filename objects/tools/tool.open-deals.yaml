@@ -1,0 +1,26 @@
+id: tool.open-deals
+type: tool
+name: Open deals
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d11
+tier: R0
+action: Get opportunity stage and forecast
+name_status: canonical
+zone: certified
+definition: Deals in progress. Needs near-real-time freshness.
+touches:
+- object: ent.opportunity
+  mode: read
+sor_types:
+- sor.sales
+rules:
+- B6.1
+- freshness
+ask: Anything in progress?
+example: 'One open deal: toll tags for 20 new trucks.'
+source: domains.md, C22 tool table

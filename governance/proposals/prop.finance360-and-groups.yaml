@@ -1,0 +1,67 @@
+id: prop.finance360-and-groups
+type: proposal
+name: Finance360, and the six 360s in three groups
+raised_by: Head of Assets Engineering & Acceleration
+raised_on: '2026-11-22'
+status: applied
+review_by: role.group-data-owner
+source: 'the V0.4 Draft model file (canonical-model-v0-4-draft.yaml, 2026-11-22), split into object files; every new object
+  is derived and proposed; framework: framework/groups-360.yaml · schemas/asset-360.schema.json (group, anchor, instances,
+  identity) · schemas/rule.schema.json (decision)'
+targets:
+- a360.client360
+- a360.finance360
+- a360.merchant360
+- a360.user360
+- a360.vehicle360
+- brg.bf_bu_company
+- brg.bf_supplier_le
+- ca.ff_ageing
+- ca.ff_breaks
+- ca.ff_bu_compare
+- ca.ff_budget
+- ca.ff_bv
+- ca.ff_charging
+- ca.ff_costserve
+- ca.ff_dso
+- ca.ff_float
+- ca.ff_issue
+- ca.ff_margin
+- ca.ff_order_invoice
+- ca.ff_po
+- ca.ff_revenue
+- ca.ff_revenue_mix
+- ca.ff_settle
+- ca.ff_spend
+- ca.ff_tie
+- ca.ff_txnvol
+- ca.ff_unlinked
+- ent.accounting-entry
+- ent.billing-account
+- ent.business-unit
+- ent.charging-site
+- ent.client
+- ent.client-invoice
+- ent.client-payment
+- ent.client-program
+- ent.client-unit
+- ent.cost-allocation
+- ent.cost-centre
+- ent.edenred-company
+- ent.energy-supply-invoice
+- ent.final-order
+- ent.gl-account
+- ent.legal-entity
+- ent.merchant-settlement
+- ent.partner-merchant
+- ent.purchase-order
+- ent.roaming-settlement
+- ent.sales-order
+- ent.site-owner-payout
+- ent.solution
+- ent.supplier
+- ent.supplier-invoice
+- ent.transaction
+- rule.d07-7
+comments: []
+ruling: rul.v0-4-baseline

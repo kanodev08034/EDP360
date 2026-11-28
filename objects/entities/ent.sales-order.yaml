@@ -1,0 +1,76 @@
+id: ent.sales-order
+type: entity
+name: Sales Order
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: Once confirmed and paid, it is executed as a Final Order in the back-office OMS.
+group: B
+class: document
+domain: dom.d08
+generic_sor: sor.order-capture
+declared_sor: Salesforce
+assets:
+  a360.client360: built_on
+  a360.finance360: built_on
+business_line: Both
+key_fields:
+- field: sales_order_id
+  holds: Identifier
+  type: id, key
+- field: sales_order_number
+  holds: The order number shown to the client
+  type: text
+- field: client_ref
+  holds: The Client
+  type: ref
+- field: client_contract_ref
+  holds: The Client Contract it falls under
+  type: ref
+- field: sales_order_type
+  holds: New · top-up · replacement · amendment
+  type: picklist
+  value_sets:
+  - vs.sales-order-type
+- field: sales_order_status
+  holds: Draft → submitted → activated
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+- field: load_effective_date
+  holds: Date the loads or credentials take effect
+  type: date
+- field: order_total_amount
+  holds: Order value
+  type: currency
+- field: order_currency
+  holds: Currency of the order
+  type: picklist
+  value_sets:
+  - vs.currency
+- field: final_order_ref
+  holds: The Final Order in the back-office order system
+  type: ref
+- field: order_payment_status
+  holds: From the payment provider
+  type: picklist, read-only
+  value_sets:
+  - vs.entity-status
+- field: funded_beneficiary_count
+  holds: Funded population in this order
+  type: number
+relations:
+- field: client_ref
+  to: ent.client
+  kind: reference
+- field: client_contract_ref
+  to: ent.client-contract
+  kind: reference
+- field: final_order_ref
+  to: ent.final-order
+  kind: reference
+tags:
+- V0.3 Baseline

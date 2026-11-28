@@ -1,0 +1,118 @@
+id: vs.vat-category
+type: value-set
+name: VAT category
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: the UNCL 5305 VAT category codes (standard rate · zero rate · exempt · reverse charge · outside scope…); national
+  rates beneath
+scope: per country
+tier: 2
+used_by_text: Client Invoice
+standard: UNCL 5305 (EN 16931 BT-151)
+conformance: conforms
+review_date: null
+enumerated: true
+external:
+  standard: UNCL 5305
+  version: as restricted by EN 16931
+local_beneath: national rates
+proposal_basis: the UNCL 5305 codes that EN 16931 allows for the VAT category (BT-151)
+dimensions:
+- name: UNCL 5305
+  values:
+  - code: S
+    label:
+      en: Standard rate
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: Z
+    label:
+      en: Zero rated
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: E
+    label:
+      en: Exempt from tax
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: AE
+    label:
+      en: Reverse charge
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: K
+    label:
+      en: Intra-community supply (VAT exempt, EEA)
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: G
+    label:
+      en: Free export, tax not charged
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: O
+    label:
+      en: Outside the scope of VAT
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: L
+    label:
+      en: Canary Islands general indirect tax (IGIC)
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: M
+    label:
+      en: Ceuta and Melilla tax (IPSI)
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: B
+    label:
+      en: Transferred (VAT), Italy split payment
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+tags:
+- V0.3 Baseline

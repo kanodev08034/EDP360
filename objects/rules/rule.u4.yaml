@@ -1,0 +1,11 @@
+id: rule.u4
+type: rule
+name: U4
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: common
+rule: country and business_line are set.
+severity: quarantine

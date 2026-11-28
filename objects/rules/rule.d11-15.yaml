@@ -1,0 +1,40 @@
+id: rule.d11-15
+type: rule
+name: D11.15
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d11
+rule: No verbatim text crosses; only the themes and sentiment classified at the source.
+severity: block
+kind: entity
+entities:
+- ent.client
+- ent.client-group
+- ent.client-unit
+- ent.client-contact
+- ent.distribution-partner
+- ent.opportunity
+- ent.voice-call
+- ent.written-conversation
+- ent.sales-activity
+- ent.service-case
+- ent.survey-response
+- ent.digital-usage-event
+checks:
+- n: 1
+  text: No verbatim text crosses
+  kind: privacy
+  targets: []
+  derived: true
+- n: 2
+  text: only the themes and sentiment classified at the source.
+  kind: privacy
+  targets:
+  - ent.survey-response#survey_themes
+  - ent.survey-response#survey_sentiment
+  derived: true

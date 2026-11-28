@@ -1,0 +1,11 @@
+id: sys.mobility-platform
+type: system
+name: Mobility platform
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: Mobility platform
+plays:
+- sor_type: sor.fleet-management

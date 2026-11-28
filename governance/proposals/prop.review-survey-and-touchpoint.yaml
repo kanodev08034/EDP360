@@ -1,0 +1,14 @@
+id: prop.review-survey-and-touchpoint
+type: proposal
+name: Review the proposed values of Survey and touchpoint (10)
+raised_by: Head of Assets Engineering & Acceleration
+raised_on: '2026-10-30'
+status: ruled
+review_by: role.bl-data-owner
+business_line: each
+source: 'the proposal basis of the list: relationship and touchpoint surveys as usual in NPS programs; the moments named in
+  the model (onboarding, case closed, relationship survey, transaction) plus usual ones'
+targets:
+- vs.survey-and-touchpoint
+comments: []
+ruling: rul.reference-values-baseline

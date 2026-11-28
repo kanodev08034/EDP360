@@ -1,0 +1,24 @@
+id: pa.charger-outage
+type: primary-asset
+name: Charger Outage
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+scope: across-entities
+built_from:
+- ent.evse-status-change
+- ent.charger-intervention
+kind: Resolved event, across entities
+identity: One EVSE, from the status change that opened the outage to the one that closed it
+history: Open while it lasts; closed once, never rewritten. An exclusion is added with its reason, never by deleting the outage
+resolution: EVSE → Charge Point → Charging Site, as of the start of the outage; the Charger Intervention that ended it
+common_fields: charger_outage_id · evse_ref · outage_started_at · outage_ended_at · charger_outage_type (Charger outage type)
+  · first connector_error_code (Charger error code) · is_excluded · exclusion_reason (Outage exclusion reason) · ending charger_intervention_ref
+coverage: Outages still open after a day; excluded outages with no reason
+assets:
+  EVinfra360: built_on
+tags:
+- V0.4 Baseline

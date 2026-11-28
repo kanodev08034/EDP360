@@ -1,0 +1,15 @@
+id: term.risk-tier-r0-r1-w1-w2
+type: term
+name: Risk tier (R0 · R1 · W1 · W2)
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Delivery
+plain: 'How much care an action needs, set per action. R0: read ordinary data. R1: read personal or sensitive data, with a
+  recorded reason. W1: a change a person confirms, easy to undo. W2: a change with real impact — money, a customer, a merge
+  — that needs approval and can be reversed.'
+example: Reading a client's segment is R0; reading a contact's phone number is R1; reporting a data error to its owner is
+  W1; merging two client records is W2.
+not: A level given to a whole agent or person. The tier belongs to each action.

@@ -1,0 +1,35 @@
+id: ca.fv_ev
+type: complex-asset
+name: Electric against diesel cost per km
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.vehicle360
+local_id: fv_ev
+business_rules:
+- n: 1
+  text: Cost per km of electric vehicles — public, depot and home charging split — against comparable diesel vehicles.
+  kind: calculation
+  as_of: false
+counted_per: vehicle × month
+coverage: Charging sessions resolved to a vehicle
+example: Electric vans 35% cheaper per km on depot charging
+reads:
+- pa.charging-session
+- pa.charge-token
+- brg.bv12
+- pa.charging-site
+- pa.transaction
+- pa.vehicle
+reads_text:
+- Charging Session
+- Charge Token
+- Charge card or depot charge point
+- Charging infrastructure
+- Transaction
+- Vehicle
+tags:
+- V0.3 Baseline

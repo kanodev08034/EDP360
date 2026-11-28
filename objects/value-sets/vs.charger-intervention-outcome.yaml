@@ -1,0 +1,49 @@
+id: vs.charger-intervention-outcome
+type: value-set
+name: Charger intervention outcome
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: role.register-steward
+kind: value set
+summary: resolved · not resolved · no fault found
+scope: global
+tier: 2
+used_by_text: Charger Intervention
+review_date: null
+enumerated: true
+proposal_basis: 'derived from the V0.4 Baseline summary: one value per item, codes and labels to confirm by a steward'
+dimensions:
+- name: values
+  values:
+  - code: RESOLVED
+    label:
+      en: resolved
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: NOT_RESOLVED
+    label:
+      en: not resolved
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: NO_FAULT_FOUND
+    label:
+      en: no fault found
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+tags:
+- V0.4 Baseline

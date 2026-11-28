@@ -1,0 +1,60 @@
+id: vs.place-type
+type: value-set
+name: Place type
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: client site · acceptance point · charging site · outside point of interaction · Edenred office
+scope: global
+tier: 1
+used_by_text: Place
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: CLIENT_SITE
+    label:
+      en: client site
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: ACCEPTANCE_POINT
+    label:
+      en: acceptance point
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CHARGING_SITE
+    label:
+      en: charging site
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: OUTSIDE_POINT_OF_INTERACTION
+    label:
+      en: outside point of interaction
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: OFFICE
+    label:
+      en: Edenred office
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+tags:
+- V0.3 Baseline

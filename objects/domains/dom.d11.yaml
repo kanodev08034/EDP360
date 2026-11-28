@@ -1,0 +1,439 @@
+id: dom.d11
+type: domain
+name: D11 Customer & Service
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: 'The client relationship: clients, their groups, units and contacts, opportunities, cases, calls, conversations
+  and feedback.'
+family: Customer Lifecycle
+family_definition: 'The revenue engine: from first touch to signed commerce, with a different privacy regime at each stage.'
+client360_bundle: true
+why: The client's CRM record, contacts, opportunities, cases; product events (aggregates)
+rule_scope:
+  entities:
+  - ent.client
+  - ent.client-group
+  - ent.client-unit
+  - ent.client-contact
+  - ent.distribution-partner
+  - ent.opportunity
+  - ent.voice-call
+  - ent.written-conversation
+  - ent.sales-activity
+  - ent.service-case
+  - ent.survey-response
+  - ent.digital-usage-event
+  delivered_by: sales · program_card_management (Client Unit) · customer_service · contact_centre · conversations · customer_feedback
+    · product_analytics
+  bindings_to_check: Salesforce per companion org (Account, Contact, Opportunity, Case — key-field standard); legacy CRM orgs
+    while transitional; the contact-centre platform (Voice Call); the Cloud-Native conversation runtime and Salesforce messaging
+    (Written Conversation, per instance); the Core Issuing & Payments Platforms for Client Units; Mixpanel per portal (Smarter,
+    Summit…) and Piano where a portal does not run Mixpanel (Digital Usage Event); Medallia per BL (Survey Response).
+mcp_server:
+  market_anchor: Salesforce Sales + Service / Agentforce.
+  implementation: []
+  groups:
+  - name: Core actions
+    actions:
+    - tool: client-overview
+      name: Client overview
+      tier: R0
+      action: Search accounts, get case context and pipeline
+      zone: certified
+      systems_of_record:
+      - sales
+      - order_management
+      - transaction_processing
+      - identity_registry
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      - option: Read the System of Record through its API product
+        products:
+        - Back-office OMS
+        - Paytech
+        - Vouchers and rewards platforms
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: open-cases
+      name: Open cases
+      tier: R0
+      action: Get account health and open cases
+      zone: certified
+      systems_of_record:
+      - customer_service
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      status: proposal
+    - tool: open-deals
+      name: Open deals
+      tier: R0
+      action: Get opportunity stage and forecast
+      zone: certified
+      systems_of_record:
+      - sales
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      status: proposal
+    - tool: d11-get-a-case-s-sla-or-priority-status
+      name: Get a case's SLA or priority status
+      tier: R0
+      action: Get a case's SLA / priority status
+      zone: certified
+      systems_of_record:
+      - sales
+      - customer_service
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      status: proposal
+    - tool: d11-get-account-activity-or-interaction-history
+      name: Get account activity or interaction history
+      tier: R0
+      action: Get account activity / interaction history
+      zone: certified
+      systems_of_record:
+      - sales
+      - customer_service
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      status: proposal
+    - tool: d11-access-customer-pii-or-sensitive-case-notes
+      name: Access customer PII or sensitive case notes
+      tier: R1
+      action: Access customer PII or sensitive case notes
+      zone: certified
+      systems_of_record:
+      - sales
+      - customer_service
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      status: proposal
+    - tool: d11-retrieve-contract-or-entitlement-linked-service-data
+      name: Retrieve contract or entitlement-linked service data
+      tier: R1
+      action: Retrieve contract / entitlement-linked service data
+      zone: certified
+      systems_of_record:
+      - sales
+      - customer_service
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      status: proposal
+    - tool: contact-details
+      name: Contact details
+      tier: R1
+      action: Access individual contact records
+      zone: certified
+      systems_of_record:
+      - sales
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      status: proposal
+    - tool: complaint-details
+      name: Complaint details
+      tier: R1
+      action: Access sensitive complaint / escalation details
+      zone: certified
+      systems_of_record: []
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      status: proposal
+    - tool: d11-retrieve-consent-or-communication-preference-data
+      name: Retrieve consent or communication-preference data
+      tier: R1
+      action: Retrieve consent / communication-preference data
+      zone: certified
+      systems_of_record:
+      - sales
+      - customer_service
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      status: proposal
+    - tool: follow-up-task
+      name: Follow-up task
+      tier: W1
+      action: Create a follow-up task linked to a case
+      zone: master
+      systems_of_record:
+      - sales
+      target:
+        products:
+        - Salesforce
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Salesforce
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: draft-a-case-reply
+      name: Draft a case reply
+      tier: W1
+      action: Draft a case response (agent confirms)
+      zone: master
+      systems_of_record: []
+      target:
+        products:
+        - Salesforce
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Salesforce
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: propose-a-deal-update
+      name: Propose a deal update
+      tier: W1
+      action: Propose an opportunity update
+      zone: master
+      systems_of_record:
+      - sales
+      target:
+        products:
+        - Salesforce
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Salesforce
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d11-draft-a-customer-facing-reply
+      name: Draft a customer-facing reply
+      tier: W1
+      action: Draft a customer-facing reply (routes to confirm)
+      zone: master
+      systems_of_record:
+      - sales
+      - customer_service
+      target:
+        products:
+        - Salesforce
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Salesforce
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d11-propose-a-case-reassignment-or-escalation
+      name: Propose a case reassignment or escalation
+      tier: W1
+      action: Propose a case reassignment / escalation
+      zone: master
+      systems_of_record:
+      - sales
+      - customer_service
+      target:
+        products:
+        - Salesforce
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Salesforce
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d11-close-or-escalate-a-case-with-customer-impact
+      name: Close or escalate a case with customer impact
+      tier: W2
+      action: Close / escalate a case with customer impact
+      zone: master
+      systems_of_record:
+      - sales
+      - customer_service
+      target:
+        products:
+        - Salesforce
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: close-a-deal-as-won
+      name: Close a deal as won
+      tier: W2
+      action: Update opportunity to closed-won (revenue impact)
+      zone: master
+      systems_of_record:
+      - sales
+      target:
+        products:
+        - Salesforce
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d11-modify-an-account-s-service-entitlements
+      name: Modify an account's service entitlements
+      tier: W2
+      action: Modify an account's service entitlements
+      zone: master
+      systems_of_record:
+      - sales
+      - customer_service
+      target:
+        products:
+        - Salesforce
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d11-send-a-customer-facing-communication
+      name: Send a customer-facing communication
+      tier: W2
+      action: Send a customer-facing communication
+      zone: master
+      systems_of_record:
+      - sales
+      - customer_service
+      target:
+        products:
+        - Salesforce
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: goodwill-credit
+      name: Goodwill credit
+      tier: W2
+      action: Apply a goodwill credit / concession
+      zone: master
+      systems_of_record: []
+      target:
+        products:
+        - Salesforce
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: active-client-status
+      name: Active client status
+      tier: R0
+      action: The certified verdict from Core360
+      zone: certified
+      systems_of_record:
+      - sales
+      - order_capture
+      - transaction_processing
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Facts only, never the verdict
+        products:
+        - Orders API
+        conditions: A shortcut may return facts (three orders in 90 days), never the verdict; the verdict exists only once
+          certified.
+      status: proposal
+  source: 'domains.md (27 Oct 2026): tier tables, extensions (C68), C22 tool names'

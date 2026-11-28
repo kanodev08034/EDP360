@@ -1,0 +1,44 @@
+id: vs.business-signal-severity
+type: value-set
+name: Business signal severity
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: info · warning · critical
+scope: global
+tier: 1
+used_by_text: Business Signal
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: INFO
+    label:
+      en: info
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: WARNING
+    label:
+      en: warning
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CRITICAL
+    label:
+      en: critical
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

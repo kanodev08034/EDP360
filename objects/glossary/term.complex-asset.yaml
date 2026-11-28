@@ -1,0 +1,11 @@
+id: term.complex-asset
+type: term
+name: Complex asset
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Assets
+plain: A trusted answer to a business question, built from Primary assets with business rules and arithmetic only.
+example: Revenue down 8% over 12 months.

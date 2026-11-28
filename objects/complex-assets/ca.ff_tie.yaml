@@ -1,0 +1,39 @@
+id: ca.ff_tie
+type: complex-asset
+name: Tie to the close
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  note: Business-unit finance; Group Finance sets the tolerance
+  steward: null
+asset_360: a360.finance360
+local_id: ff_tie
+business_rules:
+- n: 1
+  text: Certified revenue, margin and allocated cost, per business unit and month, compared with the closed management figures.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: Within the tolerance Finance sets, the figure is published.
+  kind: calculation
+  as_of: false
+- n: 3
+  text: 'Outside it, the gap is a break: it is reported to the finance owner, and the certified money answers wait until it
+    is explained.'
+  kind: calculation
+  as_of: false
+counted_per: business unit × month
+coverage: Months tied, of months closed
+example: 'October: Benefits & Engagement 1.20 against 1.23 million — a break; Mobility ties'
+why: 'The management figures check the answer. They never build it: a figure built on already-allocated totals could not be
+  traced back to an invoice.'
+reads:
+- ca.ff_revenue
+- ca.ff_margin
+reads_text:
+- Revenue by business unit
+- Margin by solution and client
+- Close figures (control totals)
+tags:
+- V0.4 Baseline

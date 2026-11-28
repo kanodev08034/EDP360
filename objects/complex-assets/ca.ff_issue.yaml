@@ -1,0 +1,45 @@
+id: ca.ff_issue
+type: complex-asset
+name: Issue volume
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  note: The business line
+  steward: null
+asset_360: a360.finance360
+local_id: ff_issue
+business_rules:
+- n: 1
+  text: Face value of the loads clients funded on their programs, by load date.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: A reversal cancels its load.
+  kind: calculation
+  as_of: false
+- n: 3
+  text: Loads are linked to the client through its program, as of the load date.
+  kind: calculation
+  as_of: true
+- n: 4
+  text: It applies to preloaded solutions, mostly in Benefits & Engagement.
+  kind: calculation
+  as_of: false
+counted_per: business unit × solution × month
+coverage: Share of loads linked to a client program
+example: 'Benefits & Engagement, October: 48.6 million loaded by 1,240 clients'
+reads:
+- pa.transaction
+- pa.client-program
+- brg.b3
+- pa.client
+reads_text:
+- Transaction
+- Client Program
+- Core Issuing & Payments client ID
+- Client
+- Reference lists
+tags:
+- V0.4 Baseline

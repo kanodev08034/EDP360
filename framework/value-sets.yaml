@@ -1,0 +1,27 @@
+value_sets:
+  source_system:
+    value_set: generic_sor
+    note: the generic System-of-Record type the source plays for the delivered entity (see generic_systems_of_record); official_register
+      for register observations
+  source_product:
+    note: D03 Enterprise Data & Referential value set; one value per product in use (vendor names live only in bindings)
+  key_type:
+  - tax_identifier
+  - crm_client_key
+  - billing_account_key
+  - core_issuing_client_key
+  - platform_client_key
+  - finance_customer_key
+  - client_contract_key
+  - sales_order_key
+  - final_order_key
+  - digital_account_key
+  - acceptor_key
+  - terminal_key
+  tax_identifier_subtype:
+  - RFC
+  - CNPJ
+  - CUIT
+  - SIREN
+  - VAT
+  - commercial_register_number

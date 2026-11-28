@@ -1,0 +1,42 @@
+id: ca.fm_identity
+type: complex-asset
+name: Merchant profile & identity grade
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  note: Group for identity; the business line for segment
+  steward: null
+asset_360: a360.merchant360
+local_id: fm_identity
+business_rules:
+- n: 1
+  text: The merchant's legal name, tax identifier, chain and outlets on one card, with a grade A to D that says how sure we
+    are it is the same company everywhere.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: 'Another business line learns only: known to Edenred — contact the owner.'
+  kind: scope
+  as_of: false
+counted_per: merchant
+coverage: Merchants resolved to a Legal Entity at grade A or B
+example: Casa Ramos — grade A; 40 outlets
+reads:
+- pa.partner-merchant
+- pa.legal-entity
+- brg.bm_le
+- brg.bm_crm
+- brg.bm_ap
+- brg.bm_other
+- vs.merchant-category
+- vs.solution-family
+- vs.entity-status
+reads_text:
+- Partner Merchant
+- Legal Entity
+- Legal Entity, by tax identifier (dated)
+- CRM merchant record
+- Outlet of the merchant (dated)
+- Same company in another business line
+- Reference lists

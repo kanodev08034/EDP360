@@ -1,0 +1,20 @@
+id: q.qv_due
+type: question
+name: What do I owe, and when, for taxes, inspections and fines?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.vehicle360
+asked_by: Fleet manager, admin
+decision: One compliance calendar
+example_answer: Annual tax due in March for 12 vehicles; 3 inspections next month; 2 unpaid fines
+reads:
+- ca.fv_calendar
+freshness:
+  cadence: once a week
+  class: batch
+  when: Once a week, before a due date passes
+  basis: The Four 360s

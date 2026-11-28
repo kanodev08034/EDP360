@@ -1,0 +1,38 @@
+id: rule.d13-2
+type: rule
+name: D13.2
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d13
+rule: A Telematics Device's vehicle links are dated and do not overlap.
+severity: quarantine
+kind: entity
+entities:
+- ent.vehicle
+- ent.telematics-device
+- ent.charging-site
+- ent.charge-point
+- ent.evse
+- ent.charging-connector
+- ent.charging-session
+- ent.maintenance-order
+- ent.tyre-set
+- ent.lease-contract
+- ent.insurance-policy
+- ent.vehicle-tax-record
+- ent.vehicle-inspection
+- ent.traffic-fine
+- ent.evse-status-change
+- ent.home-charging-reimbursement
+checks:
+- n: 1
+  text: A Telematics Device's vehicle links are dated and do not overlap.
+  kind: policy
+  targets:
+  - ent.telematics-device#vehicle_ref
+  derived: true

@@ -1,0 +1,12 @@
+id: term.data-class
+type: term
+name: Data class
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Canonical model
+plain: The kind of data an entity is. A master is a thing with an identity; a document is a record with a life; an event is
+  a fact that happened; a reference is a shared list. The class sets how the entity is kept and checked.
+example: Client is a master, Client Invoice a document, Transaction an event, Price List a reference.

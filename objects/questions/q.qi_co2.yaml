@@ -1,0 +1,20 @@
+id: q.qi_co2
+type: question
+name: How much CO₂ did the charging avoid, for each client?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.infrastructure360
+asked_by: Fleet manager, sustainability lead
+decision: The client's emissions report
+example_answer: 'Bauer Logistik: 8.3 tonnes avoided in October, on 12,000 kWh'
+reads:
+- ca.fi_co2
+freshness:
+  cadence: once a month
+  class: batch
+  when: Once a month, for the client's emissions report
+  basis: proposed

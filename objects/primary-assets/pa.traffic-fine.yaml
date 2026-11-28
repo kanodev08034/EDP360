@@ -1,0 +1,18 @@
+id: pa.traffic-fine
+type: primary-asset
+name: Traffic Fine
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+scope: per-entity
+entity: ent.traffic-fine
+class: event
+kind: Resolved event
+re_keyed_to: Vehicle and, where the law allows, its Driver, as of the offence
+assets:
+  a360.vehicle360: built_on
+tags:
+- V0.3 Baseline

@@ -1,0 +1,46 @@
+id: ca.ff_bu_compare
+type: complex-asset
+name: Business units side by side
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  note: Group Finance
+  steward: null
+asset_360: a360.finance360
+local_id: ff_bu_compare
+business_rules:
+- n: 1
+  text: Revenue, margin, business volume and days sales outstanding per business unit and month, in one reporting currency,
+    side by side.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: A business unit is shown only when its money answers tie to the close and its data carries the mark "Comparable across
+    countries".
+  kind: calculation
+  as_of: false
+- n: 3
+  text: 'Figures are compared, never added into one client view: client-level detail never crosses business lines.'
+  kind: calculation
+  as_of: false
+counted_per: business unit × month
+coverage: Business units shown, of business units in scope
+example: 6 of 7 business units shown in October; one waits for its tie
+why: The group sees every business unit the same way, without moving any client's data from one business line to another.
+reads:
+- ca.ff_revenue
+- ca.ff_margin
+- ca.ff_bv
+- ca.ff_dso
+- ca.ff_tie
+- pa.business-unit
+reads_text:
+- Revenue by business unit
+- Margin by solution and client
+- Business volume
+- Days sales outstanding
+- Tie to the close
+- Business Unit
+tags:
+- V0.4 Baseline

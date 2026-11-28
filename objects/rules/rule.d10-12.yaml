@@ -1,0 +1,32 @@
+id: rule.d10-12
+type: rule
+name: D10.12
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d10
+rule: An Energy Supply Invoice points to a Charging Site and a period.
+severity: quarantine
+kind: reference
+entities:
+- ent.client-invoice
+- ent.client-payment
+- ent.gl-account
+- ent.edenred-company
+- ent.cost-allocation
+- ent.accounting-entry
+- ent.site-owner-payout
+- ent.energy-supply-invoice
+checks:
+- n: 1
+  text: An Energy Supply Invoice points to a Charging Site and a period.
+  kind: reference
+  targets:
+  - ent.energy-supply-invoice#charging_site_ref
+  - ent.energy-supply-invoice#supply_period
+  - ent.charging-site
+  derived: true

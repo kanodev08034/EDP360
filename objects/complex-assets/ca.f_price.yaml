@@ -1,0 +1,33 @@
+id: ca.f_price
+type: complex-asset
+name: Price realised against list
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.pricing-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+local_id: f_price
+business_rules:
+- n: 1
+  text: The price actually invoiced against the price list for the same solution, segment and currency.
+  kind: calculation
+  as_of: false
+counted_per: client × solution × month
+coverage: Invoices with a price list in force
+example: Realised fee 2.1% against a list fee of 2.5%
+reads:
+- pa.client-invoice
+- pa.subscription
+- pa.price-list
+- pa.client-contract
+- pa.solution
+reads_text:
+- Client Invoice
+- Subscription
+- Price List
+- Client Contract
+- Solution
+tags:
+- V0.3 Baseline

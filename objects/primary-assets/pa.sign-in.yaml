@@ -1,0 +1,19 @@
+id: pa.sign-in
+type: primary-asset
+name: Sign-in
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+scope: per-entity
+entity: ent.sign-in
+class: event
+kind: Resolved event
+re_keyed_to: Digital Account → Client (through the Client Contact)
+assets:
+  a360.client360: built_on
+  a360.user360: reads
+  a360.merchant360: reads
+tags:
+- V0.3 Baseline

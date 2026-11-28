@@ -1,0 +1,11 @@
+id: term.crosswalk
+type: term
+name: Crosswalk
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Reference data
+plain: The mapping from a system's local codes to the group codes.
+example: The platform's product code TR-GIFT-02 maps to the solution family gift.

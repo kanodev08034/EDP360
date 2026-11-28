@@ -1,0 +1,39 @@
+id: ca.fi_allowed
+type: complex-asset
+name: Use check
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.data-protection-officer
+  consulted:
+  - role.bl-data-owner
+  steward: null
+asset_360: a360.infrastructure360
+local_id: fi_allowed
+business_rules:
+- n: 1
+  text: 'Before any analysis or offer: home charging is read only with a recorded reason and never shown at an address; roaming
+    partner data is used only where the contract allows it; drivers are counted, never followed; nothing crosses to another
+    business line.'
+  kind: privacy
+  as_of: false
+counted_per: use × date
+coverage: Uses checked before they run
+example: Not allowed — a site report that shows home charging at an address
+why: A home charger shows where a person lives and when they are home.
+reads:
+- pa.charging-session
+- pa.charge-token
+- pa.driver
+- pa.roaming-agreement
+- vs.charging-connector-standard
+- vs.evse-status
+- vs.unit-of-measure
+reads_text:
+- Charging Session
+- Charge Token
+- Driver
+- Roaming Agreement
+- Reference lists
+tags:
+- V0.3 Baseline

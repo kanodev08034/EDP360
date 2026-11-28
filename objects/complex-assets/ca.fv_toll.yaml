@@ -1,0 +1,33 @@
+id: ca.fv_toll
+type: complex-asset
+name: Toll cost per vehicle
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.vehicle360
+local_id: fv_toll
+business_rules:
+- n: 1
+  text: Toll passages tied to the vehicle through its tag, or through its plate as of the passage date for free-flow tolls.
+  kind: attribution
+  as_of: true
+counted_per: vehicle × month
+coverage: Passages resolved to a vehicle
+example: €610 in September
+reads:
+- pa.toll-tag
+- brg.bv4
+- brg.bv3
+- pa.transaction
+- pa.vehicle
+reads_text:
+- Toll Tag
+- Toll tag
+- Plate (dated)
+- Transaction
+- Vehicle
+tags:
+- V0.3 Baseline

@@ -1,0 +1,300 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "value-set",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "type",
+  "name",
+  "status",
+  "release",
+  "owners",
+  "summary",
+  "enumerated",
+  "dimensions",
+  "scope",
+  "tier"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^vs\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "type": {
+   "const": "value-set"
+  },
+  "name": {
+   "type": "string"
+  },
+  "status": {
+   "enum": [
+    "draft",
+    "proposed",
+    "baseline",
+    "canonical",
+    "retired"
+   ]
+  },
+  "release": {
+   "type": "string"
+  },
+  "owners": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "meaning_owner",
+    "steward"
+   ],
+   "properties": {
+    "meaning_owner": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^role\\.[a-z0-9\\-]+$"
+    },
+    "business_line": {
+     "enum": [
+      "Mobility",
+      "Benefits & Engagement",
+      "each",
+      null
+     ]
+    },
+    "consulted": {
+     "type": "array",
+     "items": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "pattern": "^role\\.[a-z0-9\\-]+$"
+     }
+    },
+    "steward": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^role\\.[a-z0-9\\-]+$"
+    },
+    "note": {
+     "type": "string"
+    }
+   }
+  },
+  "tags": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "kind": {
+   "enum": [
+    "value set",
+    "reference table"
+   ]
+  },
+  "summary": {
+   "type": "string"
+  },
+  "scope": {
+   "enum": [
+    "global",
+    "per country",
+    "per BL",
+    "per portal"
+   ]
+  },
+  "tier": {
+   "enum": [
+    1,
+    2,
+    3,
+    "—"
+   ]
+  },
+  "used_by_text": {
+   "type": "string"
+  },
+  "standard": {
+   "type": "string"
+  },
+  "conformance": {
+   "enum": [
+    "conforms",
+    "partial",
+    "not yet checked"
+   ]
+  },
+  "conformance_gap": {
+   "type": "string"
+  },
+  "review_date": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "enumerated": {
+   "type": "boolean"
+  },
+  "partial": {
+   "type": "boolean"
+  },
+  "proposal_basis": {
+   "type": "string"
+  },
+  "to_enumerate": {
+   "type": "string"
+  },
+  "note": {
+   "type": "string"
+  },
+  "local_beneath": {
+   "type": "string"
+  },
+  "examples": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "external": {
+   "type": "object",
+   "required": [
+    "standard"
+   ],
+   "properties": {
+    "standard": {
+     "type": "string"
+    },
+    "version": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "note": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   },
+   "additionalProperties": false
+  },
+  "dimensions": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "name",
+     "values"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "field": {
+      "type": "string"
+     },
+     "values": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "code",
+        "label",
+        "valid_from",
+        "valid_to"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "code": {
+         "type": "string",
+         "pattern": "^[A-Za-z0-9_]+$"
+        },
+        "label": {
+         "type": "object",
+         "required": [
+          "en"
+         ],
+         "additionalProperties": false,
+         "properties": {
+          "en": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "fr": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "es": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "pt": {
+           "type": [
+            "string",
+            "null"
+           ]
+          }
+         }
+        },
+        "parent": {
+         "type": "string"
+        },
+        "country": {
+         "type": "string",
+         "pattern": "^[A-Z]{2}$"
+        },
+        "valid_from": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "valid_to": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "replaced_by": {
+         "type": "string"
+        },
+        "proposed": {
+         "type": "boolean"
+        },
+        "ruling": {
+         "type": "string",
+         "pattern": "^rul\\.[A-Za-z0-9_.\\-]+$"
+        },
+        "maps_to": {
+         "type": "object",
+         "properties": {
+          "value_set": {
+           "type": "string"
+          },
+          "code": {
+           "type": "string"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

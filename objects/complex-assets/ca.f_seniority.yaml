@@ -1,0 +1,35 @@
+id: ca.f_seniority
+type: complex-asset
+name: Client seniority per product
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+local_id: f_seniority
+business_rules:
+- n: 1
+  text: The date of the client's first invoice for each product, from the finance system.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: 'The CRM''s first-invoice date is not used: it resets when a contract is renegotiated.'
+  kind: calculation
+  as_of: false
+counted_per: client × product
+coverage: Clients whose first invoice is inside the history kept; an empty date means older than the history
+example: Meal vouchers since 2019
+reads:
+- pa.client-invoice
+- brg.b16
+- pa.client-program
+- pa.solution
+reads_text:
+- Client Invoice
+- Finance customer
+- Client Program
+- Solution
+tags:
+- V0.3 Baseline

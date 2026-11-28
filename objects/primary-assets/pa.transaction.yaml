@@ -1,0 +1,22 @@
+id: pa.transaction
+type: primary-asset
+name: Transaction
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.transaction
+class: event
+kind: Resolved event
+re_keyed_to: Client Program, Card, Acceptance Point → Client, Vehicle (through the card bridge, as of the date)
+assets:
+  a360.client360: built_on
+  a360.user360: built_on
+  a360.vehicle360: built_on
+  a360.merchant360: built_on
+  a360.infrastructure360: reads
+tags:
+- V0.3 Baseline

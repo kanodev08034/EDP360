@@ -1,0 +1,69 @@
+id: ent.work-item
+type: entity
+name: Work Item
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  note: which function holds it is to confirm
+  steward: null
+group: F
+class: document
+domain: dom.d05
+generic_sor: sor.work-it-service-management
+declared_sor: Jira
+business_line: Group
+key_fields:
+- field: work_item_id
+  holds: Identifier
+  type: id, key
+- field: project_key
+  holds: The board or project
+  type: identifier
+- field: work_item_type
+  holds: Story · bug · task · epic
+  type: picklist
+  value_sets:
+  - local list
+- field: work_item_summary
+  holds: Title
+  type: text
+- field: work_item_status
+  holds: Workflow state
+  type: lifecycle
+  value_sets:
+  - local list
+- field: assignee_employee_ref
+  holds: The person assigned, an Employee
+  type: ref
+  pii: work PII (name)
+- field: work_item_priority
+  holds: Priority
+  type: picklist
+  value_sets:
+  - vs.work-priority
+- field: iteration_key
+  holds: The planning iteration
+  type: identifier
+- field: parent_item_key
+  holds: The parent item
+  type: identifier
+- field: work_item_created_at
+  holds: Created
+  type: ts
+- field: work_item_resolved_at
+  holds: Resolved
+  type: ts
+- field: work_item_labels
+  holds: Labels
+  type: tags
+- field: work_item_components
+  holds: Components
+  type: tags
+tags:
+- V0.3 Baseline
+definition: 'A unit of project or engineering work: a story, a bug, a task or an epic, on a team''s board.'
+relations:
+- field: assignee_employee_ref
+  to: ent.employee
+  kind: reference

@@ -1,0 +1,19 @@
+id: pa.marketing-campaign
+type: primary-asset
+name: Marketing Campaign
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.marketing-campaign
+class: document
+kind: Resolved document
+re_keyed_to: —
+assets:
+  a360.client360: reads
+  a360.merchant360: reads
+tags:
+- V0.3 Baseline

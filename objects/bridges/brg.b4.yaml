@@ -1,0 +1,26 @@
+id: brg.b4
+type: bridge
+name: Platform client code
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.client360
+key: platform_client_key
+decides: Activity on other product platforms, under one client.
+example: Not used by Maison Lemaire
+entities:
+- ent.client-program
+tags:
+- V0.3 Baseline
+ends:
+  from: Client
+  to: the client's code on other product platforms
+bridge_kind: source-key
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: null

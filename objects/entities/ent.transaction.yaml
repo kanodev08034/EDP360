@@ -1,0 +1,125 @@
+id: ent.transaction
+type: entity
+name: Transaction
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: 'A money movement on an Edenred instrument: a load funded by the client — the source of issue volume — or a payment
+  made with the instrument — a purchase or a voucher redemption in Benefits & Engagement; a fill-up, a toll passage or a charging
+  payment in Mobility — the source of transaction volume. The type tells them apart. Balances and limits are read from the
+  Card and its Transactions.'
+group: C
+class: event
+domain: dom.d06
+generic_sor: sor.transaction-processing
+declared_sor: Paytech; the rewards platform of one Engagement business unit (to confirm)
+assets:
+  a360.client360: built_on
+  a360.user360: built_on
+  a360.vehicle360: built_on
+  a360.merchant360: built_on
+  a360.infrastructure360: reads
+  a360.finance360: built_on
+business_line: Both
+standard: ISO 8583 card messages for card types (moving to ISO 20022 card and acquiring messages); ISO 12855 for toll passages;
+  OCPI charge detail records for charging payments
+conformance: conforms
+key_fields:
+- field: transaction_id
+  holds: Identifier
+  type: uuid, key
+- field: occurred_at
+  holds: Event time, in UTC
+  type: ts, required
+- field: terminal_local_time
+  holds: Local date and time at the terminal
+  type: ts
+- field: transaction_amount
+  holds: Value
+  type: currency
+- field: transaction_currency
+  holds: Currency of the value
+  type: code
+  value_sets:
+  - vs.currency
+- field: card_ref
+  holds: The Card, tokenised
+  type: token
+  pii: PII-adjacent
+- field: acceptor_key
+  holds: The acceptor, a dated key of the Acceptance Point
+  type: External Reference `acceptor_key`
+- field: terminal_key
+  holds: The terminal, a dated key of the Acceptance Point
+  type: External Reference `terminal_key`
+- field: merchant_category_code
+  holds: Merchant category (ISO 18245)
+  type: code
+  value_sets:
+  - vs.merchant-category
+- field: client_program_ref
+  holds: The Client Program it falls under
+  type: ref
+- field: card_message_type
+  holds: Authorisation · financial · reversal · chargeback
+  type: code
+  value_sets:
+  - vs.card-message-type
+- field: processing_code
+  holds: ISO 8583 processing code
+  type: code
+- field: card_response_code
+  holds: Approved or declined, and why
+  type: code
+  value_sets:
+  - vs.card-response-code
+- field: authorisation_code
+  holds: Authorisation ID from the payment network
+  type: text
+- field: retrieval_reference_number
+  holds: ISO 8583 retrieval reference, to tie authorisation to clearing
+  type: identifier
+- field: system_trace_audit_number
+  holds: ISO 8583 trace number
+  type: identifier
+- field: point_of_sale_entry_mode
+  holds: How the card was read
+  type: code
+  value_sets:
+  - vs.point-of-sale-entry-mode
+- field: transaction_status
+  holds: Authorised → cleared → settled → reversed
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+- field: merchant_settlement_ref
+  holds: The Merchant Settlement that paid it
+  type: ref
+- field: transaction_type
+  holds: Load · purchase · redemption · fill-up · toll passage · charging payment
+  type: picklist, required
+  value_sets:
+  - vs.transaction-type
+- field: payment_channel
+  holds: In store · online · app
+  type: picklist
+  value_sets:
+  - vs.payment-channel
+relations:
+- field: card_ref
+  to: ent.card
+  kind: reference
+- field: client_program_ref
+  to: ent.client-program
+  kind: reference
+- field: merchant_settlement_ref
+  to: ent.merchant-settlement
+  kind: reference
+- field: acceptor_key
+  to: ent.acceptance-point
+  kind: reference
+tags:
+- V0.3 Baseline

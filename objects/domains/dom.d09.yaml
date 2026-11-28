@@ -1,0 +1,447 @@
+id: dom.d09
+type: domain
+name: D09 Billing & Subscription
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: 'Recurring charges: billing accounts, subscriptions, rating and invoice runs.'
+family: Operations & Commerce
+family_definition: 'The regulated core: money moves, cards live, fleets run, bills recur. Most W2 actions sit here.'
+client360_bundle: true
+why: Billing accounts and subscriptions
+rule_scope:
+  entities:
+  - ent.billing-account
+  - ent.subscription
+  delivered_by: billing_subscription
+  bindings_to_check: Zuora per tenant; whether the Zuora 360 package is deployed in the Salesforce orgs (see Billing Account).
+mcp_server:
+  market_anchor: Zuora.
+  implementation: []
+  groups:
+  - name: Core actions
+    actions:
+    - tool: d09-get-subscription-status-and-billing-schedule
+      name: Get subscription status and billing schedule
+      tier: R0
+      action: Get subscription status and billing schedule
+      zone: certified
+      systems_of_record:
+      - billing_subscription
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      - option: Read the System of Record through its API product
+        products:
+        - Zuora
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d09-get-usage-or-rating-for-a-period
+      name: Get usage or rating for a period
+      tier: R0
+      action: Get usage / rating for a period
+      zone: certified
+      systems_of_record:
+      - billing_subscription
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      - option: Read the System of Record through its API product
+        products:
+        - Zuora
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d09-get-invoice-run-status
+      name: Get invoice-run status
+      tier: R0
+      action: Get invoice-run status
+      zone: certified
+      systems_of_record:
+      - billing_subscription
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      - option: Read the System of Record through its API product
+        products:
+        - Zuora
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d09-get-a-price-or-rate-plan
+      name: Get a price or rate plan
+      tier: R0
+      action: Get a price / rate plan
+      zone: certified
+      systems_of_record:
+      - billing_subscription
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      - option: Read the System of Record through its API product
+        products:
+        - Zuora
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d09-get-billing-account-balance
+      name: Get billing-account balance
+      tier: R0
+      action: Get billing-account balance
+      zone: certified
+      systems_of_record:
+      - billing_subscription
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      - option: Read the System of Record through its API product
+        products:
+        - Zuora
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d09-access-account-billing-pii-and-payment-methods
+      name: Access account billing PII and payment methods
+      tier: R1
+      action: Access account billing PII and payment methods
+      zone: certified
+      systems_of_record:
+      - billing_subscription
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      - option: Read the System of Record through its API product
+        products:
+        - Zuora
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d09-retrieve-usage-at-individual-or-beneficiary-level
+      name: Retrieve usage at individual or beneficiary level
+      tier: R1
+      action: Retrieve usage at individual / beneficiary level
+      zone: certified
+      systems_of_record:
+      - billing_subscription
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      - option: Read the System of Record through its API product
+        products:
+        - Zuora
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d09-access-dunning-or-collections-status
+      name: Access dunning or collections status
+      tier: R1
+      action: Access dunning / collections status
+      zone: certified
+      systems_of_record:
+      - billing_subscription
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      - option: Read the System of Record through its API product
+        products:
+        - Zuora
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d09-retrieve-stored-payment-instrument-details
+      name: Retrieve stored payment-instrument details
+      tier: R1
+      action: Retrieve stored payment-instrument details
+      zone: certified
+      systems_of_record:
+      - billing_subscription
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      - option: Read the System of Record through its API product
+        products:
+        - Zuora
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d09-access-tax-sensitive-billing-data
+      name: Access tax-sensitive billing data
+      tier: R1
+      action: Access tax-sensitive billing data
+      zone: certified
+      systems_of_record:
+      - billing_subscription
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      - option: Read the System of Record through its API product
+        products:
+        - Zuora
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d09-propose-a-subscription-change
+      name: Propose a subscription change
+      tier: W1
+      action: Propose a subscription change (upgrade / downgrade)
+      zone: master
+      systems_of_record:
+      - billing_subscription
+      target:
+        products:
+        - Salesforce
+        - Zuora
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Salesforce
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d09-draft-a-billing-adjustment-or-credit-memo
+      name: Draft a billing adjustment or credit memo
+      tier: W1
+      action: Draft a billing adjustment / credit memo
+      zone: master
+      systems_of_record:
+      - billing_subscription
+      target:
+        products:
+        - Salesforce
+        - Zuora
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Salesforce
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d09-propose-a-proration
+      name: Propose a proration
+      tier: W1
+      action: Propose a proration
+      zone: master
+      systems_of_record:
+      - billing_subscription
+      target:
+        products:
+        - Salesforce
+        - Zuora
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Salesforce
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d09-draft-a-rate-plan-change
+      name: Draft a rate-plan change
+      tier: W1
+      action: Draft a rate-plan change
+      zone: master
+      systems_of_record:
+      - billing_subscription
+      target:
+        products:
+        - Salesforce
+        - Zuora
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Salesforce
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d09-propose-a-payment-method-update
+      name: Propose a payment-method update
+      tier: W1
+      action: Propose a payment-method update
+      zone: master
+      systems_of_record:
+      - billing_subscription
+      target:
+        products:
+        - Salesforce
+        - Zuora
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Salesforce
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d09-run-or-finalise-a-billing-cycle
+      name: Run or finalise a billing cycle
+      tier: W2
+      action: Run / finalise a billing cycle
+      zone: master
+      systems_of_record:
+      - billing_subscription
+      target:
+        products:
+        - Salesforce
+        - Zuora
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d09-apply-a-credit-or-refund-to-an-account
+      name: Apply a credit or refund to an account
+      tier: W2
+      action: Apply a credit / refund to an account
+      zone: master
+      systems_of_record:
+      - billing_subscription
+      target:
+        products:
+        - Salesforce
+        - Zuora
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d09-change-a-subscription-s-pricing-or-terms
+      name: Change a subscription's pricing or terms
+      tier: W2
+      action: Change a subscription's pricing or terms
+      zone: master
+      systems_of_record:
+      - billing_subscription
+      target:
+        products:
+        - Salesforce
+        - Zuora
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d09-cancel-a-subscription
+      name: Cancel a subscription
+      tier: W2
+      action: Cancel a subscription
+      zone: master
+      systems_of_record:
+      - billing_subscription
+      target:
+        products:
+        - Salesforce
+        - Zuora
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d09-write-off-or-adjust-a-delinquent-balance
+      name: Write off or adjust a delinquent balance
+      tier: W2
+      action: Write off or adjust a delinquent balance
+      zone: master
+      systems_of_record:
+      - billing_subscription
+      target:
+        products:
+        - Salesforce
+        - Zuora
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+  source: 'domains.md (27 Oct 2026): tier tables, extensions (C68), C22 tool names'

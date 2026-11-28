@@ -1,0 +1,16 @@
+id: term.primary-envelope
+type: term
+name: Primary envelope
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Delivery
+plain: 'The technical fields every Primary asset carries beside its own fields: its canonical ID, its scope, its validity
+  dates, its identity grade, the source row and run it came from, when Core360 built it, and its state.'
+example: A Client Invoice in Core360 carries client_invoice_id, country, business_line, source_system invoicing_receivables,
+  source_record_id, run_id, built_at and is_resolved.
+not: The envelope of a delivered row, which the source fills at Certified; the Primary envelope is built by Core360.
+tags:
+- V0.3 Baseline

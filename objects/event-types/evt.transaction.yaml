@@ -1,0 +1,55 @@
+id: evt.transaction
+type: event-type
+name: Transaction changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  consulted:
+  - role.data-protection-officer
+  steward: null
+entity: ent.transaction
+sor_type: sor.transaction-processing
+direction: from the source
+topic: '{instance}.transaction-processing.transaction.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: transaction.authorised
+  name: Transaction authorised
+  field: transaction_status
+  value_set: vs.entity-status
+  dimension: Transaction
+  to: AUTHORISED
+- event: transaction.cleared
+  name: Transaction cleared
+  field: transaction_status
+  value_set: vs.entity-status
+  dimension: Transaction
+  to: CLEARED
+- event: transaction.settled
+  name: Transaction settled
+  field: transaction_status
+  value_set: vs.entity-status
+  dimension: Transaction
+  to: SETTLED
+- event: transaction.reversed
+  name: Transaction reversed
+  field: transaction_status
+  value_set: vs.entity-status
+  dimension: Transaction
+  to: REVERSED
+privacy:
+  level: personal
+  fields:
+  - field: card_ref
+    handling: carried
+    basis: PII-adjacent
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.transaction

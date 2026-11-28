@@ -1,0 +1,20 @@
+id: q.q_active
+type: question
+name: Is the client still active?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+asked_by: Country GM, account manager
+decision: Where the retention team spends the quarter
+example_answer: Yes — it orders every month, and 95% of its employees used their card
+reads:
+- ca.f_active
+freshness:
+  cadence: once a month
+  class: batch
+  when: Once a month, before the account review
+  basis: The Four 360s

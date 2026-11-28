@@ -1,0 +1,21 @@
+id: q.qu_audience
+type: question
+name: Which audiences can we offer a brand or a merchant?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.user360
+asked_by: Retail media lead
+decision: The offer to a brand, activated in our own channels
+example_answer: '“Weekday lunch, the city centre”: 18,400 consenting users'
+reads:
+- ca.fu_audience
+- ca.fu_allowed
+freshness:
+  cadence: once a day
+  class: batch
+  when: Once a day, before an offer goes out
+  basis: The Four 360s

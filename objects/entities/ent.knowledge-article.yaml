@@ -1,0 +1,59 @@
+id: ent.knowledge-article
+type: entity
+name: Knowledge Article
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+definition: A curated, version-controlled knowledge document.
+group: F
+class: document
+domain: dom.d01
+generic_sor: sor.knowledge-documents
+declared_sor: Confluence & SharePoint
+business_line: Group
+key_fields:
+- field: knowledge_article_id
+  holds: Identifier
+  type: id, key
+- field: article_title
+  holds: Title
+  type: text
+- field: article_body
+  holds: Content
+  type: rich text
+- field: article_language
+  holds: Language
+  type: code
+  value_sets:
+  - vs.language
+- field: article_status
+  holds: Draft → published → archived
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+- field: valid_from
+  holds: Valid from
+  type: date
+- field: review_due_date
+  holds: Next review
+  type: date
+- field: content_owner_employee_ref
+  holds: Content owner, an Employee
+  type: ref
+- field: knowledge_space_key
+  holds: The space it is stored in
+  type: identifier
+- field: knowledge_domain_tag
+  holds: The domain it belongs to (D01 Knowledge & Content)
+  type: identifier
+- field: citation_uri
+  holds: The address an agent cites
+  type: uri
+tags:
+- V0.3 Baseline
+relations:
+- field: content_owner_employee_ref
+  to: ent.employee
+  kind: reference

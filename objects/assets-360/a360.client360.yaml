@@ -1,0 +1,640 @@
+id: a360.client360
+type: asset-360
+name: Client360
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+business_line: Benefits & Engagement · Mobility
+purpose: Who the client is, how it uses us, what it is worth, whether it will stay — and what more we could offer, within
+  one business line.
+primary_assets:
+- local_id: p_le
+  primary_asset: pa.legal-entity
+  name: Legal Entity
+  kind: Resolved master
+  summary: 'anchor: tax identifier'
+  identity: 'Anchor: the company''s tax identifier. Match on it first, then on the company register, then on links the client
+    declared. A name or an address only suggests a match. Grade A to D. It holds the legal name, the industry, the registered
+    address and the verification status.'
+  history: Legal name, status, industry and address dated, from the register's observations and the business verification.
+  resolution: —
+  coverage: Share of Legal Entities at each grade.
+  owners:
+    meaning_owner: role.group-data-owner
+    steward: role.identity-steward
+  example: Legal Entity 000184 · company number 0456.789.123 · NACE 47.11 · grade A
+  systems_of_record:
+  - identity_registry
+  entities:
+  - ent.legal-entity
+  - ent.business-verification
+  tags:
+  - V0.3 Baseline
+- local_id: p_client
+  primary_asset: pa.client
+  name: Client
+  kind: Resolved master
+  summary: a role of the Legal Entity
+  identity: 'Its Legal Entity, through the role bridge. The role is true on relationship evidence: a contract, an active program
+    or accepted terms.'
+  history: Segment, owner, group and relationship status (onboarding, live, suspended, terminated) dated.
+  resolution: —
+  coverage: Clients with no link to a billing account (so no revenue) or to the payment platform (so no activity).
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: role.identity-steward
+  example: Client 000184 in Benefits & Engagement
+  entities:
+  - ent.client
+  tags:
+  - V0.3 Baseline
+- local_id: p_group
+  primary_asset: pa.client-group
+  name: Client Group
+  kind: Resolved master
+  summary: account hierarchy, dated
+  identity: 'Group ID from the CRM''s account hierarchy: the group above one or more Clients, and the group above it. Not
+    the billing tree.'
+  history: Each change of group dated, on the Client and on the group.
+  resolution: —
+  coverage: Clients with no group link.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Lemaire Group · key account
+  entities:
+  - ent.client-group
+  tags:
+  - V0.3 Baseline
+- local_id: p_unit
+  primary_asset: pa.client-unit
+  name: Client Unit
+  kind: Resolved master
+  summary: site and cost centre
+  identity: Unit ID from the Core Issuing & Payments Platform; establishment tax number where one exists.
+  history: Dated; a unit can move between parents.
+  resolution: —
+  coverage: Units with no client.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Liège depot
+  entities:
+  - ent.client-unit
+  tags:
+  - V0.3 Baseline
+- local_id: p_contact
+  primary_asset: pa.client-contact
+  name: Client Contact
+  kind: Resolved master
+  summary: within one client only
+  identity: Normalised email or phone, within the same client — never across clients.
+  history: Role, authority level and validation dated.
+  resolution: —
+  coverage: Clients with no validated contact.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: HR manager, authorised signatory
+  entities:
+  - ent.client-contact
+  tags:
+  - V0.3 Baseline
+- local_id: p_program
+  primary_asset: pa.client-program
+  name: Client Program
+  kind: Resolved master
+  summary: one client × one solution
+  identity: Client Program ID from the Core Issuing & Payments Platform; its client through the payment-platform link or the
+    platform-code link.
+  history: Status, funding model and load cycle dated.
+  resolution: —
+  coverage: Programs with no client reference.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Client Program P-221 · meal · monthly loads
+  entities:
+  - ent.client-program
+  tags:
+  - V0.3 Baseline
+- local_id: p_billacc
+  primary_asset: pa.billing-account
+  name: Billing Account
+  kind: Resolved master
+  summary: 'anchor: account number'
+  identity: Billing account number.
+  history: Status and payment terms dated.
+  resolution: —
+  coverage: Billing accounts with no client reference.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: ML-1001
+  entities:
+  - ent.billing-account
+  tags:
+  - V0.3 Baseline
+- local_id: p_dacc
+  primary_asset: pa.digital-account
+  name: Digital Account
+  kind: Resolved master
+  summary: one login per portal
+  identity: Login identifier per portal.
+  history: Status dated.
+  resolution: —
+  coverage: Accounts whose holder is unknown.
+  owners:
+    meaning_owner: role.group-data-owner
+    steward: null
+  example: 4 administrator accounts on the client portal
+  entities:
+  - ent.digital-account
+  tags:
+  - V0.3 Baseline
+- local_id: p_solution
+  primary_asset: pa.solution
+  name: Solution
+  kind: Resolved master
+  summary: the product catalogue
+  identity: Product-master code.
+  history: Versions dated.
+  resolution: —
+  coverage: Programs with no solution.
+  owners:
+    meaning_owner: role.group-data-owner
+    steward: null
+  example: Meal · Gift · Fuel
+  entities:
+  - ent.solution
+  tags:
+  - V0.3 Baseline
+- local_id: p_txn
+  primary_asset: pa.transaction
+  name: Transaction
+  kind: Resolved event
+  summary: loads and payments
+  identity: Source transaction ID.
+  history: Append-only; a reversal points to its original.
+  resolution: Client Program → Client, as of the transaction timestamp.
+  coverage: Loads resolved to no client.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Load of 1 October → Client Program P-221 → Client 000184
+  entities:
+  - ent.transaction
+  tags:
+  - V0.3 Baseline
+- local_id: p_invoice
+  primary_asset: pa.client-invoice
+  name: Client Invoice
+  kind: Resolved document
+  summary: fiscal document
+  identity: Client Invoice number, and the e-invoice number where the country has one.
+  history: Issued → paid → cancelled, dated.
+  resolution: Client through the billing-account link or the finance-customer link, as of the issue date.
+  coverage: Invoices resolved to no client.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Client Invoice F-2210 of 3 September → Client 000184
+  entities:
+  - ent.client-invoice
+  tags:
+  - V0.3 Baseline
+- local_id: p_payment
+  primary_asset: pa.client-payment
+  name: Client Payment
+  kind: Resolved event
+  summary: payments received
+  identity: Payment ID.
+  history: Append-only.
+  resolution: Client Invoice → Client, as of the payment date.
+  coverage: Payments with no invoice.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Payment of 20 September → Client Invoice F-2210
+  entities:
+  - ent.client-payment
+  tags:
+  - V0.3 Baseline
+- local_id: p_subscription
+  primary_asset: pa.subscription
+  name: Subscription
+  kind: Resolved document
+  summary: current version only
+  identity: Subscription ID, current version.
+  history: Each version dated.
+  resolution: Billing Account → Client, as of each version.
+  coverage: Subscriptions whose account links to no client.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Platform fee plan, annual
+  entities:
+  - ent.subscription
+  tags:
+  - V0.3 Baseline
+- local_id: p_contract
+  primary_asset: pa.client-contract
+  name: Client Contract
+  kind: Resolved document
+  summary: renewal date
+  identity: Client Contract ID.
+  history: Draft → active → renewed or expired, dated.
+  resolution: Client, as of signature.
+  coverage: Contracts with no renewal date.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Renews on 6 January
+  entities:
+  - ent.client-contract
+  tags:
+  - V0.3 Baseline
+- local_id: p_opportunity
+  primary_asset: pa.opportunity
+  name: Opportunity
+  kind: Resolved document
+  summary: stages and reason codes
+  identity: Opportunity ID.
+  history: Stage changes dated; won or lost with a reason code.
+  resolution: Client, as of creation.
+  coverage: Opportunities with no client.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Gift cards offered in 2025 — lost · price
+  entities:
+  - ent.opportunity
+  tags:
+  - V0.3 Baseline
+- local_id: p_quote
+  primary_asset: pa.quote
+  name: Quote
+  kind: Resolved document
+  summary: inside its opportunity
+  identity: Quote ID.
+  history: Versions dated.
+  resolution: Opportunity → Client.
+  coverage: Quotes with no opportunity.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Quote Q-77, 2 versions
+  entities:
+  - ent.quote
+  tags:
+  - V0.3 Baseline
+- local_id: p_salesorder
+  primary_asset: pa.sales-order
+  name: Sales Order & Final Order
+  kind: Resolved document
+  summary: ordered, then fulfilled
+  identity: Order IDs; each Sales Order matched to its Final Order.
+  history: States dated.
+  resolution: Client, as of the order date.
+  coverage: Orders matched one way only.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Monthly load order
+  entities:
+  - ent.sales-order
+  - ent.final-order
+  tags:
+  - V0.3 Baseline
+- local_id: p_case
+  primary_asset: pa.service-case
+  name: Service Case
+  kind: Resolved document
+  summary: service cases
+  identity: Service Case ID.
+  history: Opened → escalated → resolved, dated.
+  resolution: Client and contact, as of opening.
+  coverage: Cases with no client.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: 3 escalated cases this quarter
+  entities:
+  - ent.service-case
+  tags:
+  - V0.3 Baseline
+- local_id: p_interaction
+  primary_asset: pa.interaction
+  name: Interaction
+  kind: Resolved event
+  summary: every exchange, on one timeline
+  identity: 'The source record ID of each exchange: call, conversation, email or meeting, case, activation, survey answer.
+    Never merged across sources.'
+  history: Append-only; the outcome is dated.
+  resolution: Party → Client Contact → Client, as of the exchange.
+  coverage: Exchanges with no client.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: 12 calls, 3 meetings and 2 emails in September
+  entities:
+  - ent.voice-call
+  - ent.written-conversation
+  - ent.sales-activity
+  - ent.service-case
+  - ent.marketing-activation-event
+  - ent.survey-response
+  tags:
+  - V0.3 Baseline
+- local_id: p_signal
+  primary_asset: pa.business-signal
+  name: Business Signal
+  kind: Resolved event
+  summary: observed or derived changes
+  identity: Business Signal ID; its type, origin and source.
+  history: New → acknowledged → closed, dated.
+  resolution: Subject → Legal Entity or Client, as of the time observed.
+  coverage: Signals with no subject.
+  owners:
+    meaning_owner: role.group-data-owner
+    steward: null
+  example: Sponsor left, 2 October · observed in the CRM
+  entities:
+  - ent.business-signal
+  tags:
+  - V0.3 Baseline
+- local_id: p_reco
+  primary_asset: pa.recommendation
+  name: Recommendation
+  kind: Resolved event
+  summary: what our models proposed, and the response
+  identity: Recommendation ID; model and version.
+  history: Issued → responded → closed, dated.
+  resolution: Subject → Client; outcome → Opportunity or Sales Order.
+  coverage: Recommendations with no response.
+  owners:
+    meaning_owner: role.group-data-owner
+    steward: null
+  example: Gift cards proposed, cross-sell score version 3 · accepted
+  entities:
+  - ent.recommendation
+  tags:
+  - V0.3 Baseline
+- local_id: p_activation
+  primary_asset: pa.marketing-activation-event
+  name: Marketing Activation Event
+  kind: Resolved event
+  summary: the campaign's steps, per contact
+  identity: Activation event ID.
+  history: Append-only.
+  resolution: Recipient → Client Contact → Client, as of the event.
+  coverage: Events with no client.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Gift-card email sent 3 October, opened, clicked
+  entities:
+  - ent.marketing-activation-event
+  tags:
+  - V0.3 Baseline
+- local_id: p_feedback
+  primary_asset: pa.survey-response
+  name: Survey Response
+  kind: Resolved event
+  summary: survey answers
+  identity: Survey Response ID.
+  history: Append-only.
+  resolution: Respondent → Client; users only as counts.
+  coverage: Answers with no client.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: CSAT 2 of 5 after case C-981
+  entities:
+  - ent.survey-response
+  tags:
+  - V0.3 Baseline
+- local_id: p_signin
+  primary_asset: pa.sign-in
+  name: Sign-in
+  kind: Resolved event
+  summary: digital log-ins
+  identity: Sign-in ID.
+  history: Append-only.
+  resolution: Digital Account → Client Contact → Client.
+  coverage: Sign-ins with no client.
+  owners:
+    meaning_owner: role.group-data-owner
+    steward: null
+  example: 41 sign-ins in September
+  entities:
+  - ent.sign-in
+  tags:
+  - V0.3 Baseline
+- local_id: p_pevent
+  primary_asset: pa.digital-usage-event
+  name: Digital Usage Event
+  kind: Resolved event
+  summary: portal and app events
+  identity: Event ID.
+  history: Append-only.
+  resolution: Pseudonymous account → Client, as counts only.
+  coverage: Events with no client.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: order_load_started × 9
+  entities:
+  - ent.digital-usage-event
+  tags:
+  - V0.3 Baseline
+- local_id: p_verif
+  primary_asset: pa.business-verification
+  name: Business Verification
+  kind: Resolved document
+  summary: business verification
+  identity: Business Verification ID.
+  history: Pending → verified or rejected, dated.
+  resolution: Legal Entity and Client; a Verified decision raises the grade to A.
+  coverage: Clients never verified.
+  owners:
+    meaning_owner: role.group-data-owner
+    steward: null
+  example: Verified on 2 September 2026
+  entities:
+  - ent.business-verification
+  tags:
+  - V0.3 Baseline
+- local_id: p_pricelist
+  primary_asset: pa.price-list
+  name: Price List
+  kind: Shared reference list
+  summary: versioned prices
+  identity: Solution × segment × currency × validity.
+  history: Every version kept.
+  resolution: —
+  coverage: Invoices with no price list in force.
+  owners:
+    meaning_owner: role.pricing-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Meal, Key Account, EUR, 2026
+  entities:
+  - ent.price-list
+  tags:
+  - V0.3 Baseline
+- local_id: r_ref
+  value_sets:
+  - vs.client-segment
+  - vs.solution-family
+  - vs.reason-code
+  name: Reference lists
+  kind: Shared reference list
+  summary: segment · solution family · reason codes
+  identity: Codes of the Edenred Reference Framework, by version.
+  history: Every version kept; codes never reused.
+  resolution: Each system's local codes mapped by crosswalk.
+  coverage: Unmapped local codes.
+  owners:
+    steward: role.register-steward
+    meaning_owner: null
+  example: lost · price; Key Account; gift
+  systems_of_record:
+  - reference_data_register
+  entities: []
+  tags:
+  - V0.3 Baseline
+- local_id: b1
+  bridge: brg.b1
+- local_id: b2
+  bridge: brg.b2
+- local_id: b3
+  bridge: brg.b3
+- local_id: b4
+  bridge: brg.b4
+- local_id: b5
+  bridge: brg.b5
+- local_id: b6
+  bridge: brg.b6
+- local_id: b7
+  bridge: brg.b7
+- local_id: b8
+  bridge: brg.b8
+- local_id: b9
+  bridge: brg.b9
+- local_id: b10
+  bridge: brg.b10
+- local_id: b11
+  bridge: brg.b11
+- local_id: b12
+  bridge: brg.b12
+- local_id: b15
+  bridge: brg.b15
+- local_id: b16
+  bridge: brg.b16
+- local_id: b17
+  bridge: brg.b17
+- local_id: p_costalloc
+  primary_asset: pa.cost-allocation
+  name: Cost Allocation
+  kind: Resolved document
+  summary: cost to serve, per period
+  identity: Allocation ID; its rule and period.
+  history: Each period closed, never edited after.
+  resolution: Client, Solution or site, per period.
+  coverage: Clients with no allocation.
+  owners:
+    meaning_owner: role.finance-owner
+    steward: null
+  example: 'Service and funding cost, September: €1,150'
+  entities:
+  - ent.cost-allocation
+  tags:
+  - V0.3 Baseline
+- local_id: p_partner
+  primary_asset: pa.distribution-partner
+  name: Distribution Partner
+  kind: Resolved master
+  summary: reseller, broker or partner
+  identity: Partner ID; its Legal Entity by tax identifier (role bridge).
+  history: Agreement, promotion codes and commission terms dated.
+  resolution: —
+  coverage: Partners with no agreement on file.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Broker Lumen Seguros · partner since 2022
+  entities:
+  - ent.distribution-partner
+  tags: []
+tags:
+- V0.3 Baseline
+- V0.4 Baseline
+group: across_business_lines
+anchor:
+  key: Tax identifier
+  unique_id: the Edenred client ID, anchored on the tax identifier
+  entity: Client
+instances: One instance per business line, never merged. Across business lines, at most "known to Edenred — contact the owner".
+identity:
+  subject: 'The company we have a relationship with, in one business line: the legal entity, not the site, the billing account
+    or the CRM record.'
+  matching_order:
+  - Tax identifier, exact and format-checked; the identifier is set per country (RFC in Mexico, CNPJ root in Brazil, CUIT
+    in Argentina, SIREN in France, commercial register or VAT number in Germany)
+  - Official company register, read with a recorded reason through D03
+  - 'Links the client declared: billing account, contract, platform codes'
+  supporting:
+  - Legal name
+  - Registered address
+  - Billing account
+  - Contract
+  - Validated contact
+  grades:
+    A:
+      rule: Tax identifier verified against the official register, or by a business verification marked Verified
+      unlocks: 'Everything: consolidation across CRM orgs, revenue and activity verdicts, credit exposure'
+    B:
+      rule: Tax identifier present and format-valid, not yet verified
+      unlocks: Consolidation inside the business line; activity and revenue. A merge needs a register check first
+    C:
+      rule: 'No tax identifier; legal name plus two of: billing account, contract, registered address, validated contact'
+      unlocks: Figures per linked record, flagged. No merge across orgs, no credit exposure
+    D:
+      rule: One source record only
+      unlocks: Reporting on that record. Not yet a client
+  never_a_key:
+  - 'The name: companies rename and trade under brands'
+  - The address
+  - 'The full CNPJ in Brazil: it identifies a branch, so matching on it turns sites into clients'
+  hard_part: 'One company leaves many records: a CRM opportunity under a trade name, a billing record with the tax identifier,
+    one client per depot, a second CRM org. Nobody made a mistake; no step asked whether the company was already ours.'
+  enrichment:
+  - Search before creating; pick the company from the official register
+  - Capture the tax identifier at the first qualified contact, not at invoicing
+  - Merging or splitting is approved by a person, and can be undone
+  privacy: 'A sole trader''s tax identifier is personal data: read with a recorded reason.'
+  example: 'Grupo Herrera: eight records in two CRM orgs, billing and the vouchers platform; one RFC makes them one client.'

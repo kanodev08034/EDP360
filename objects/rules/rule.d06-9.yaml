@@ -1,0 +1,29 @@
+id: rule.d06-9
+type: rule
+name: D06.9
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d06
+rule: A Roaming Settlement points to its Roaming Agreement and to the charges it settles.
+severity: quarantine
+kind: reference
+entities:
+- ent.transaction
+- ent.partner-merchant
+- ent.acceptance-point
+- ent.merchant-settlement
+- ent.basket-line
+- ent.roaming-settlement
+checks:
+- n: 1
+  text: A Roaming Settlement points to its Roaming Agreement and to the charges it settles.
+  kind: reference
+  targets:
+  - ent.roaming-settlement#roaming_agreement_ref
+  - ent.roaming-agreement
+  derived: true

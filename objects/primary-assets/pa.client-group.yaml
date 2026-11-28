@@ -1,0 +1,18 @@
+id: pa.client-group
+type: primary-asset
+name: Client Group
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.client-group
+class: master
+kind: Resolved master
+anchor: Group ID from the CRM's account hierarchy, dated — the group above one or more Clients; not the billing tree
+assets:
+  a360.client360: built_on
+tags:
+- V0.3 Baseline

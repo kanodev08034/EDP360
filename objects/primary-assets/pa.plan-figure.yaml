@@ -1,0 +1,17 @@
+id: pa.plan-figure
+type: primary-asset
+name: Plan Figure
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.plan-figure
+class: document
+kind: Resolved document
+assets:
+  a360.finance360: built_on
+tags:
+- V0.4 Baseline

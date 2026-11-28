@@ -1,0 +1,11 @@
+id: rul.freshness
+type: ruling
+name: Freshness pulled by the questions
+decided_by: GC
+decided_on: '2026-10-31'
+option: F1 A · F2 A · F3 A
+proposals:
+- prop.freshness-by-question
+decision_record: claude/freshness-integration-by-question.md
+register_number: null
+applied_in: rel.v0-1-baseline

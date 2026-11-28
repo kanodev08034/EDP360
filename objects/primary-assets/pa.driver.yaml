@@ -1,0 +1,20 @@
+id: pa.driver
+type: primary-asset
+name: Driver
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+scope: per-entity
+entity: ent.driver
+class: master
+kind: Resolved master
+anchor: Fleet client + driver reference, within the role only
+assets:
+  a360.user360: built_on
+  a360.vehicle360: reads
+  a360.infrastructure360: reads
+tags:
+- V0.3 Baseline

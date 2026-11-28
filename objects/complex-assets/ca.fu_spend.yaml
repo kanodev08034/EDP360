@@ -1,0 +1,41 @@
+id: ca.fu_spend
+type: complex-asset
+name: Spending patterns, in aggregate
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.retail-media-lead
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.user360
+local_id: fu_spend
+business_rules:
+- n: 1
+  text: Spending by merchant category, area and time of day, for groups above the minimum size.
+  kind: threshold
+  as_of: false
+- n: 2
+  text: Product-level detail comes from basket lines, where a merchant data contract exists.
+  kind: calculation
+  as_of: false
+counted_per: group × category × area × week
+coverage: Purchases resolved to an acceptance point and a Place
+example: 'Lunch: Tuesday to Thursday, the city centre'
+reads:
+- pa.transaction
+- pa.acceptance-point
+- pa.place
+- brg.bu_ap
+- vs.merchant-category
+- vs.solution-family
+- vs.consent-purpose-and-channel
+- pa.basket-line
+reads_text:
+- Transaction
+- Acceptance Point
+- Place
+- Point of sale
+- Reference lists
+- Basket Line
+tags:
+- V0.3 Baseline

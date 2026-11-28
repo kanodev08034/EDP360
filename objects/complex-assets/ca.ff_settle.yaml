@@ -1,0 +1,34 @@
+id: ca.ff_settle
+type: complex-asset
+name: Settlements match transactions
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  note: Settlement owner (D06 Payments & Settlement)
+  steward: null
+asset_360: a360.finance360
+local_id: ff_settle
+business_rules:
+- n: 1
+  text: The net amount paid to each merchant compared with the transactions it accepted in the period, less its commission.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: Breaks are reported to the settlement owner, and the certified money answers wait.
+  kind: calculation
+  as_of: false
+counted_per: merchant × settlement period
+coverage: Share of accepted transactions that carry their settlement
+example: 4 merchants with breaks in Benefits & Engagement · 2 fuel stations in Mobility
+reads:
+- pa.merchant-settlement
+- pa.transaction
+- pa.partner-merchant
+reads_text:
+- Merchant Settlement
+- Transaction
+- Partner Merchant
+tags:
+- V0.4 Baseline

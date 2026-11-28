@@ -1,0 +1,78 @@
+id: vs.sign-in-method-and-result
+type: value-set
+name: Sign-in method and result
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: password · single sign-on · one-time code · biometric; success · failure · locked
+scope: global
+tier: 1
+used_by_text: Sign-in
+review_date: null
+enumerated: true
+dimensions:
+- name: method
+  values:
+  - code: PASSWORD
+    label:
+      en: password
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: SINGLE_SIGN_ON
+    label:
+      en: single sign-on
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: ONE_TIME_CODE
+    label:
+      en: one-time code
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: BIOMETRIC
+    label:
+      en: biometric
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: result
+  values:
+  - code: SUCCESS
+    label:
+      en: success
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: FAILURE
+    label:
+      en: failure
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: LOCKED
+    label:
+      en: locked
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

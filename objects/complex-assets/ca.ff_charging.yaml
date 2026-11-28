@@ -1,0 +1,37 @@
+id: ca.ff_charging
+type: complex-asset
+name: Charging margin per site
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  business_line: Mobility
+  note: Mobility finance; charging operations
+  steward: null
+asset_360: a360.finance360
+local_id: ff_charging
+business_rules:
+- n: 1
+  text: 'What each charging site earned in the month — charging sessions billed, and roaming settlements in our favour — less
+    what it cost: the energy billed by the supplier, the payout to the site owner, and roaming settlements we owe.'
+  kind: calculation
+  as_of: false
+counted_per: charging site × month
+coverage: Share of sessions with their charge detail record and price
+example: 310 sites · earned 0.42 million · energy 0.26 · site owners 0.05 · 23 sites below zero
+reads:
+- pa.charging-session
+- pa.charging-site
+- pa.energy-supply-invoice
+- pa.site-owner-payout
+- pa.roaming-settlement
+- pa.supplier-invoice
+reads_text:
+- Charging Session
+- Charging Site
+- Energy Supply Invoice
+- Site Owner Payout
+- Roaming Settlement
+- Supplier Invoice
+tags:
+- V0.4 Baseline

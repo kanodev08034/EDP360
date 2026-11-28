@@ -1,0 +1,18 @@
+id: sor.contract-management
+type: sor-type
+name: Contract management
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: contract_management
+group: Customer lifecycle
+masters:
+- ent.client-contract
+- ent.roaming-agreement
+domains:
+- dom.d08
+domains_text: D08 B2B Commerce & Contracts
+tags:
+- V0.3 Baseline

@@ -1,0 +1,15 @@
+id: tool.propose-a-skill
+type: tool
+name: Propose a skill
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+domain: dom.d01
+tier: W1
+action: under Propose a knowledge update
+name_status: canonical
+new_in_c22: true
+zone: content
+source: domains.md, C22 tool table

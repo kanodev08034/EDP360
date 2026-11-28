@@ -1,0 +1,79 @@
+id: ent.marketing-campaign
+type: entity
+name: Marketing Campaign
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: A marketing action towards Prospects or Clients, including promotion and referral codes.
+group: E
+class: document
+domain: dom.d12
+generic_sor: sor.marketing
+declared_sor: Marketing Cloud Next in the Home Org; Selligent or Braze per country
+assets:
+  a360.client360: reads
+  a360.merchant360: reads
+business_line: Both
+key_fields:
+- field: marketing_campaign_id
+  holds: Identifier
+  type: id, key
+- field: campaign_name
+  holds: Name
+  type: text
+- field: campaign_type
+  holds: Email · paid media · event · journey
+  type: picklist
+  value_sets:
+  - vs.marketing-campaign-type
+- field: campaign_channel
+  holds: The channel it runs on
+  type: picklist
+  value_sets:
+  - vs.interaction-channel
+- field: campaign_status
+  holds: Planned → active → completed
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+- field: campaign_start_date
+  holds: Start
+  type: date
+- field: campaign_end_date
+  holds: End
+  type: date
+- field: attribution_key
+  holds: The attribution key carried by campaign links
+  type: text
+- field: budgeted_cost_amount
+  holds: Budget
+  type: currency
+- field: actual_cost_amount
+  holds: Spend
+  type: currency
+- field: cost_currency
+  holds: Currency of the budget and spend
+  type: code
+  value_sets:
+  - vs.currency
+- field: journey_key
+  holds: The marketing journey identifier
+  type: external id
+- field: prospect_count
+  holds: Prospects it brought
+  type: computed
+- field: converted_prospect_count
+  holds: Prospects converted to Clients
+  type: computed
+- field: marketing_audience_ref
+  holds: The Marketing Audience targeted
+  type: ref
+relations:
+- field: marketing_audience_ref
+  to: ent.marketing-audience
+  kind: reference
+tags:
+- V0.3 Baseline

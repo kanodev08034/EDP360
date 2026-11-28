@@ -1,0 +1,24 @@
+id: rule.d04-1
+type: rule
+name: D04.1
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  note: which function holds it is to confirm
+  steward: null
+rule_family: domain
+domain: dom.d04
+rule: A Workplace Document carries a sensitivity label and a retention class.
+severity: quarantine
+kind: entity
+entities:
+- ent.workplace-document
+checks:
+- n: 1
+  text: A Workplace Document carries a sensitivity label and a retention class.
+  kind: privacy
+  targets:
+  - ent.workplace-document#sensitivity_label
+  - ent.workplace-document#retention_class
+  derived: true

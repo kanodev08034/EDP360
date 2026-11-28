@@ -1,0 +1,47 @@
+id: vs.unit-of-measure
+type: value-set
+name: Unit of measure
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: litre · kWh · km; how consumption is shown (L/100 km or km/L) is a display setting per country
+scope: global
+tier: 1
+used_by_text: Vehicle360 metrics
+standard: UN/CEFACT Recommendation 20
+conformance: not yet checked
+review_date: null
+enumerated: true
+note: how consumption is shown (L/100 km or km/L) is a display setting per country
+dimensions:
+- name: UN/CEFACT Recommendation 20
+  values:
+  - code: LTR
+    label:
+      en: litre
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: KWH
+    label:
+      en: kWh
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: KMT
+    label:
+      en: km
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

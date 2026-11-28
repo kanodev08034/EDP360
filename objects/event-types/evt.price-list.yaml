@@ -1,0 +1,46 @@
+id: evt.price-list
+type: event-type
+name: Price List changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+entity: ent.price-list
+sor_type: sor.pricing-rating
+direction: from the source
+topic: '{instance}.pricing-rating.price-list.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: price-list.draft
+  name: Price List draft
+  field: price_approval_status
+  value_set: vs.approval-status
+  to: DRAFT
+- event: price-list.submitted
+  name: Price List submitted
+  field: price_approval_status
+  value_set: vs.approval-status
+  to: SUBMITTED
+- event: price-list.approved
+  name: Price List approved
+  field: price_approval_status
+  value_set: vs.approval-status
+  to: APPROVED
+- event: price-list.rejected
+  name: Price List rejected
+  field: price_approval_status
+  value_set: vs.approval-status
+  to: REJECTED
+privacy:
+  level: none
+  fields: []
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.price-list

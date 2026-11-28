@@ -1,0 +1,31 @@
+id: ca.f_funded
+type: complex-asset
+name: Funded population trend
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+local_id: f_funded
+business_rules:
+- n: 1
+  text: Number of beneficiaries the client funds each month, and its trend.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: A count, never a list of people.
+  kind: calculation
+  as_of: false
+counted_per: client × month
+coverage: Programs with a client reference
+example: 1,240 employees funded, +6% in a year
+reads:
+- pa.client-program
+- pa.client
+reads_text:
+- Client Program
+- Client
+tags:
+- V0.3 Baseline

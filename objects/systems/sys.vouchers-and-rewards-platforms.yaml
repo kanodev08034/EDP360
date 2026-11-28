@@ -1,0 +1,14 @@
+id: sys.vouchers-and-rewards-platforms
+type: system
+name: Vouchers and rewards platforms
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: Vouchers and rewards platforms
+plays:
+- sor_type: sor.program-card-management
+- sor_type: sor.transaction-processing
+  note: per instance — the rewards platform of one Engagement business unit, to confirm with the BL
+to_confirm: true

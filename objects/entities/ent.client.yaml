@@ -1,0 +1,94 @@
+id: ent.client
+type: entity
+name: Client
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: A company, non-profit or public institution that buys Edenred solutions — the legal entity, anchored on its tax
+  identifier.
+group: A
+class: master
+domain: dom.d11
+generic_sor: sor.sales
+declared_sor: Salesforce (the Account); identity decided in Core360
+assets:
+  a360.client360: built_on
+  a360.user360: reads
+  a360.vehicle360: reads
+  a360.infrastructure360: reads
+  a360.finance360: built_on
+business_line: Both
+key_fields:
+- field: client_id
+  holds: Edenred identifier, decided in Core360; it survives changes in the CRM
+  type: uuid, key
+- field: legal_entity_ref
+  holds: The Legal Entity it is a role of (role bridge, dated)
+  type: ref, required
+- field: legal_name
+  holds: Registered name
+  type: text, required
+- field: country
+  holds: Country scope
+  type: code, required
+  value_sets:
+  - vs.country
+- field: business_line
+  holds: Business line scope
+  type: code, required
+  value_sets:
+  - vs.business-line
+- field: client_segment
+  holds: SME · Middle Market · Key Account — computed in EDP 360 from its rule card; the CRM holds a copy
+  type: picklist, derived
+  value_sets:
+  - vs.client-segment
+- field: company_size_tier
+  holds: Micro · small · medium · large
+  type: picklist
+  value_sets:
+  - vs.company-size-tier
+- field: public_or_private_sector
+  holds: Private · public
+  type: picklist
+  value_sets:
+  - vs.public-or-private-sector
+- field: client_status
+  holds: 'Relationship status: onboarding · live · suspended · terminated'
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+- field: company_employee_count
+  holds: Company headcount, declared or from the register
+  type: number
+- field: client_since_date
+  holds: Date of the first contract
+  type: date
+- field: primary_client_contact_ref
+  holds: The main Client Contact
+  type: ref
+  pii: (PII via Client Contact)
+- field: client_group_ref
+  holds: Its Client Group, if any (dated)
+  type: ref
+- field: collective_labour_agreement_codes
+  holds: Collective labour agreements it belongs to (joint committees, where the country has them)
+  type: multi-select
+  value_sets:
+  - vs.collective-labour-agreement
+relations:
+- field: legal_entity_ref
+  to: ent.legal-entity
+  kind: role
+  note: A role of the Legal Entity, linked by a dated bridge at Primary.
+- field: primary_client_contact_ref
+  to: ent.client-contact
+  kind: reference
+- field: client_group_ref
+  to: ent.client-group
+  kind: reference
+tags:
+- V0.3 Baseline

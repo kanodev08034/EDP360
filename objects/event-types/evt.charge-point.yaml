@@ -1,0 +1,26 @@
+id: evt.charge-point
+type: event-type
+name: Charge Point changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+entity: ent.charge-point
+sor_type: sor.ev-charging
+direction: from the source
+topic: '{instance}.ev-charging.charge-point.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions: []
+privacy:
+  level: none
+  fields: []
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.charge-point

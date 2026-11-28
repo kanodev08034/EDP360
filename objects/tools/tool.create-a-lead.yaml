@@ -1,0 +1,28 @@
+id: tool.create-a-lead
+type: tool
+name: Create a lead
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d12
+tier: W1
+action: outbound leads only
+name_status: canonical
+new_in_c22: true
+zone: master
+definition: Creates an outbound lead in the master record; a person confirms. Toward Salesforce, the Gateway presents its
+  own identity with the user's scope.
+touches:
+- object: ent.prospect
+  mode: write
+sor_types:
+- sor.sales
+rules:
+- B6.2
+- C66
+ask: Create the lead.
+example: Lead prepared with company, source and next step. Waits for the user's confirmation.
+source: domains.md, C22 tool table

@@ -1,0 +1,47 @@
+id: rule.d13-5
+type: rule
+name: D13.5
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d13
+rule: A Maintenance Order, a Tyre Set, a Lease Contract, an Insurance Policy, a Vehicle Tax Record, a Vehicle Inspection and
+  a Traffic Fine each point to one Vehicle, as of their date.
+severity: quarantine
+kind: reference
+entities:
+- ent.vehicle
+- ent.telematics-device
+- ent.charging-site
+- ent.charge-point
+- ent.evse
+- ent.charging-connector
+- ent.charging-session
+- ent.maintenance-order
+- ent.tyre-set
+- ent.lease-contract
+- ent.insurance-policy
+- ent.vehicle-tax-record
+- ent.vehicle-inspection
+- ent.traffic-fine
+- ent.evse-status-change
+- ent.home-charging-reimbursement
+checks:
+- n: 1
+  text: A Maintenance Order, a Tyre Set, a Lease Contract, an Insurance Policy, a Vehicle Tax Record, a Vehicle Inspection
+    and a Traffic Fine each point to one Vehicle, as of their date.
+  kind: reference
+  targets:
+  - ent.maintenance-order#vehicle_ref
+  - ent.tyre-set
+  - ent.lease-contract
+  - ent.insurance-policy
+  - ent.vehicle-tax-record
+  - ent.vehicle-inspection
+  - ent.traffic-fine
+  - ent.vehicle
+  derived: true

@@ -1,0 +1,33 @@
+name: model
+on:
+  pull_request:
+    # edited: the merge gate reads the Ruling line from the description, so a changed description is checked again
+    types: [opened, synchronize, reopened, edited]
+  push:
+    branches: [main]
+    tags: ["v*"]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pyyaml jsonschema
+      - name: Merge gate (catalogue-mastered files, rulings, validation)
+        if: github.event_name == 'pull_request'
+        env: { PR_BODY: "${{ github.event.pull_request.body }}" }
+        run: |
+          printf '%s' "$PR_BODY" > /tmp/body.txt
+          python3 tools/check_pr.py --changed $(git diff --name-only HEAD~1) --body /tmp/body.txt
+      - name: Validate
+        run: python3 tools/validate.py
+      - name: Build the release files
+        run: python3 tools/export.py
+      - name: Build the agentic lineage pages
+        run: python3 tools/agentic.py --standalone
+      - uses: actions/upload-artifact@v4
+        with: { name: model-build, path: build/ }
+  # On a release tag, a further job loads build/ into the catalogue (Unity Catalog and Atlan).
+  # It is left out of this prototype: it needs the catalogue's service identity and its API.

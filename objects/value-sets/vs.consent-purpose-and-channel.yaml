@@ -1,0 +1,79 @@
+id: vs.consent-purpose-and-channel
+type: value-set
+name: Consent purpose and channel
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: 'group frame: marketing · service · data sharing; WhatsApp · email · SMS · voice; national legal bases beneath'
+scope: per country
+tier: 2
+used_by_text: Marketing Audience, Consent
+review_date: null
+enumerated: true
+local_beneath: national legal bases
+dimensions:
+- name: purpose
+  values:
+  - code: MARKETING
+    label:
+      en: marketing
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: SERVICE
+    label:
+      en: service
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: DATA_SHARING
+    label:
+      en: data sharing
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: channel
+  values:
+  - code: WHATSAPP
+    label:
+      en: WhatsApp
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: EMAIL
+    label:
+      en: email
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: SMS
+    label:
+      en: SMS
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: VOICE
+    label:
+      en: voice
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

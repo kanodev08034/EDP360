@@ -1,0 +1,43 @@
+id: evt.metric-definition
+type: event-type
+name: Metric Definition changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+entity: ent.metric-definition
+sor_type: sor.metric-semantic-catalogue
+direction: published by EDP 360
+topic: group.metric-semantic-catalogue.metric-definition.v1
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: metric-definition.certified
+  name: Metric Definition certified
+  field: metric_certification_status
+  value_set: vs.entity-status
+  dimension: Metric Definition
+  to: CERTIFIED
+- event: metric-definition.draft
+  name: Metric Definition draft
+  field: metric_certification_status
+  value_set: vs.entity-status
+  dimension: Metric Definition
+  to: DRAFT
+- event: metric-definition.deprecated
+  name: Metric Definition deprecated
+  field: metric_certification_status
+  value_set: vs.entity-status
+  dimension: Metric Definition
+  to: DEPRECATED
+privacy:
+  level: none
+  fields: []
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.metric-definition

@@ -1,0 +1,59 @@
+id: ent.digital-usage-event
+type: entity
+name: Digital Usage Event
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: 'One tracked action in an Edenred portal or app — a screen viewed, a load started, a card blocked — named from
+  the portal''s tracking plan. Example: an HR manager in Benefits & Engagement starts a monthly load in the client portal;
+  the analytics source records one Digital Usage Event, order_load_started.'
+group: E
+class: event
+domain: dom.d11
+generic_sor: sor.product-analytics
+declared_sor: 'Per portal: Mixpanel, the reference (Smarter, Summit…); Piano where a portal does not run Mixpanel — to confirm
+  per portal'
+assets:
+  a360.client360: built_on
+  a360.user360: reads
+  a360.merchant360: reads
+  a360.infrastructure360: reads
+business_line: Both
+key_fields:
+- field: digital_usage_event_id
+  holds: Identifier
+  type: id, key
+- field: usage_event_name
+  holds: From the tracking plan
+  type: picklist
+  value_sets:
+  - vs.tracking-plan
+- field: pseudonymous_account_key
+  holds: Pseudonymous Digital Account identifier
+  type: identifier
+  pii: pseudonymous
+- field: portal_or_app
+  holds: Portal or app
+  type: picklist
+  value_sets:
+  - vs.portal-and-app
+- field: occurred_at
+  holds: When it happened
+  type: ts
+- field: digital_device_type
+  holds: Web · iOS · Android
+  type: picklist
+  value_sets:
+  - vs.digital-device-type
+- field: event_properties
+  holds: Contract properties of the event, from the tracking plan
+  type: map
+relations:
+- field: pseudonymous_account_key
+  to: ent.digital-account
+  kind: reference
+tags:
+- V0.3 Baseline

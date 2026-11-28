@@ -1,0 +1,29 @@
+id: rule.d08-3
+type: rule
+name: D08.3
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d08
+rule: An activated prepaid Sales Order has a confirmed payment status.
+severity: warn
+kind: entity
+entities:
+- ent.price-list
+- ent.quote
+- ent.client-contract
+- ent.sales-order
+- ent.final-order
+- ent.roaming-agreement
+checks:
+- n: 1
+  text: An activated prepaid Sales Order has a confirmed payment status.
+  kind: completeness
+  targets:
+  - ent.sales-order#sales_order_status
+  - ent.sales-order#order_payment_status
+  derived: true

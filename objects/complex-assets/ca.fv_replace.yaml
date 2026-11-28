@@ -1,0 +1,33 @@
+id: ca.fv_replace
+type: complex-asset
+name: Replace or keep
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.vehicle360
+local_id: fv_replace
+business_rules:
+- n: 1
+  text: When to replace each vehicle, from cost trends, downtime and resale value, against the end of its lease.
+  kind: calculation
+  as_of: false
+counted_per: vehicle × month
+coverage: Vehicles with maintenance history and a resale value
+example: Replace in March
+reads:
+- pa.vehicle
+- vs.energy-and-fuel-product
+- pa.maintenance-order
+- pa.residual-value-reference
+- pa.lease-contract
+reads_text:
+- Vehicle
+- Energy and fuel products
+- Maintenance Order
+- Residual Value Reference
+- Lease Contract
+tags:
+- V0.3 Baseline

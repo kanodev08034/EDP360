@@ -1,0 +1,17 @@
+id: sor.telematics
+type: sor-type
+name: Telematics
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: telematics
+group: Instruments, programs and operations
+masters:
+- ent.telematics-device
+domains:
+- dom.d13
+domains_text: D13 Fleet & Telematics
+tags:
+- V0.3 Baseline

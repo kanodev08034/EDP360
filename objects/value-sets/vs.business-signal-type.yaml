@@ -1,0 +1,170 @@
+id: vs.business-signal-type
+type: value-set
+name: Business signal type
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: 'group frame: company (insolvency notice · change of director · change of address) · relationship (contract ending
+  · sponsor left) · instrument (card blocked for fraud · tag lost) · asset (charger offline · vehicle fault) · market (competitor
+  price change) · model (score crossed a threshold); business-line types beneath'
+scope: global
+tier: 2
+used_by_text: Business Signal
+review_date: null
+enumerated: true
+local_beneath: business-line types
+dimensions:
+- name: group frame
+  values:
+  - code: COMPANY
+    label:
+      en: company
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: INSOLVENCY_NOTICE
+    label:
+      en: insolvency notice
+      fr: null
+      es: null
+      pt: null
+    parent: COMPANY
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CHANGE_OF_DIRECTOR
+    label:
+      en: change of director
+      fr: null
+      es: null
+      pt: null
+    parent: COMPANY
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CHANGE_OF_ADDRESS
+    label:
+      en: change of address
+      fr: null
+      es: null
+      pt: null
+    parent: COMPANY
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: RELATIONSHIP
+    label:
+      en: relationship
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CONTRACT_ENDING
+    label:
+      en: contract ending
+      fr: null
+      es: null
+      pt: null
+    parent: RELATIONSHIP
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: SPONSOR_LEFT
+    label:
+      en: sponsor left
+      fr: null
+      es: null
+      pt: null
+    parent: RELATIONSHIP
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: INSTRUMENT
+    label:
+      en: instrument
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CARD_BLOCKED_FOR_FRAUD
+    label:
+      en: card blocked for fraud
+      fr: null
+      es: null
+      pt: null
+    parent: INSTRUMENT
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: TAG_LOST
+    label:
+      en: tag lost
+      fr: null
+      es: null
+      pt: null
+    parent: INSTRUMENT
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: ASSET
+    label:
+      en: asset
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CHARGER_OFFLINE
+    label:
+      en: charger offline
+      fr: null
+      es: null
+      pt: null
+    parent: ASSET
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: VEHICLE_FAULT
+    label:
+      en: vehicle fault
+      fr: null
+      es: null
+      pt: null
+    parent: ASSET
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: MARKET
+    label:
+      en: market
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: COMPETITOR_PRICE_CHANGE
+    label:
+      en: competitor price change
+      fr: null
+      es: null
+      pt: null
+    parent: MARKET
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: MODEL
+    label:
+      en: model
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: SCORE_CROSSED_A_THRESHOLD
+    label:
+      en: score crossed a threshold
+      fr: null
+      es: null
+      pt: null
+    parent: MODEL
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

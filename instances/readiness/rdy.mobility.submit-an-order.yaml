@@ -1,0 +1,13 @@
+id: rdy.mobility.submit-an-order
+type: readiness
+name: Mobility — Submit an order
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+instance: inst.mobility
+tool: tool.submit-an-order
+ready_from: B
+basis: Phases of mcp-servers-as-products §10, not a measured state

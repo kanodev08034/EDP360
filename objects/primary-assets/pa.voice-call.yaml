@@ -1,0 +1,20 @@
+id: pa.voice-call
+type: primary-asset
+name: Voice Call
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.voice-call
+class: event
+kind: Resolved event
+re_keyed_to: Client Contact (of a Client or a Prospect) or user → Client
+assets:
+  a360.client360: reads
+  a360.user360: reads
+  a360.merchant360: reads
+tags:
+- V0.3 Baseline

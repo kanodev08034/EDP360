@@ -1,0 +1,52 @@
+id: vs.sales-order-type
+type: value-set
+name: Sales order type
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: new · top-up · replacement · amendment
+scope: global
+tier: 1
+used_by_text: Sales Order
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: NEW
+    label:
+      en: new
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: TOP_UP
+    label:
+      en: top-up
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: REPLACEMENT
+    label:
+      en: replacement
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: AMENDMENT
+    label:
+      en: amendment
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

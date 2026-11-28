@@ -1,0 +1,18 @@
+id: pa.accounting-entry
+type: primary-asset
+name: Accounting Entry
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.accounting-entry
+class: event
+kind: Resolved event
+re_keyed_to: GL Account, Edenred Company, and the Client and Solution where the ledger carries them
+assets:
+  a360.client360: reads
+tags:
+- V0.3 Baseline

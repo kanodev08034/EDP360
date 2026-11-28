@@ -1,0 +1,11 @@
+id: rule.u3
+type: rule
+name: U3
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: common
+rule: Closures are kept as closed_at; rows are never dropped.
+severity: block

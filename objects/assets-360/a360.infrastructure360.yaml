@@ -1,0 +1,605 @@
+id: a360.infrastructure360
+type: asset-360
+name: EVinfra360
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+business_line: Mobility
+purpose: Whether our chargers work, how much they are used, whether every charge becomes the right money — and where the next
+  ones should go.
+primary_assets:
+- local_id: pi_site
+  primary_asset: pa.charging-site
+  name: Charging Site
+  kind: Resolved master
+  summary: the location of the chargers
+  identity: Site ID from the EV charging platform; its Place, decided in Core360.
+  history: Owner, access (public, private, fleet only) and status dated.
+  resolution: —
+  coverage: Sites with no Place or no owner.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: Rheinpark car park · 8 charge points · public
+  entities:
+  - ent.charging-site
+  tags:
+  - V0.3 Baseline
+- local_id: pi_cp
+  primary_asset: pa.charge-point
+  name: Charge Point
+  kind: Resolved master
+  summary: one charging station
+  identity: Charge point ID; its identity on the platform and its serial number.
+  history: 'Site, model and firmware dated: a replaced station keeps its history.'
+  resolution: —
+  coverage: Charge points with no site.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: CP-0417 · 150 kW · 2 charging points
+  entities:
+  - ent.charge-point
+  tags:
+  - V0.3 Baseline
+- local_id: pi_evse
+  primary_asset: pa.evse
+  name: EVSE
+  kind: Resolved master
+  summary: one charging point — one vehicle at a time
+  identity: The operator's party and the EVSE uid, which never changes; the published EVSE ID as second key.
+  history: Status and power dated.
+  resolution: —
+  coverage: Charges with no EVSE.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: DE*…*E0012345*1 · available
+  entities:
+  - ent.evse
+  tags:
+  - V0.3 Baseline
+- local_id: pi_connector
+  primary_asset: pa.charging-connector
+  name: Charging Connector
+  kind: Resolved master
+  summary: one plug
+  identity: EVSE + connector number.
+  history: Standard and maximum power dated.
+  resolution: —
+  coverage: Connectors with no standard or no power.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: Connector 2 · CCS · 150 kW
+  entities:
+  - ent.charging-connector
+  tags:
+  - V0.3 Baseline
+- local_id: pi_session
+  primary_asset: pa.charging-session
+  name: Charging Session
+  kind: Resolved event
+  summary: one charge, with its charge record
+  identity: Session ID.
+  history: Append-only; a correction is a new record. Edenred's role recorded on each one.
+  resolution: EVSE and connector; charge token → driver or vehicle → client, as of the start of the charge.
+  coverage: Charges with no EVSE, no token or no role.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: Charge of 14 October, 38 kWh, service provider
+  entities:
+  - ent.charging-session
+  tags:
+  - V0.3 Baseline
+- local_id: pi_token
+  primary_asset: pa.charge-token
+  name: Charge Token
+  kind: Resolved master
+  summary: RFID card or app credential
+  identity: Token UID.
+  history: Holder and status dated.
+  resolution: —
+  coverage: Tokens with no holder.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: RFID 04A7… · fleet card of Bauer Logistik
+  entities:
+  - ent.charge-token
+  tags:
+  - V0.3 Baseline
+- local_id: pi_driver
+  primary_asset: pa.driver
+  name: Driver
+  kind: Resolved master
+  summary: within the role only · personal data
+  identity: Fleet client + driver reference, within the role; never matched across roles.
+  history: Employer and assignments dated.
+  resolution: —
+  coverage: Tokens held by an unknown driver.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: Driver D-2210 of Bauer Logistik
+  entities:
+  - ent.driver
+  tags:
+  - V0.3 Baseline
+- local_id: pi_vehicle
+  primary_asset: pa.vehicle
+  name: Vehicle
+  kind: Resolved master
+  summary: from Vehicle360
+  identity: VIN; registry number as second anchor; grade A–D.
+  history: Plate, client and status dated.
+  resolution: —
+  coverage: Charges with no vehicle.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: Electric van 007710
+  entities:
+  - ent.vehicle
+  tags:
+  - V0.3 Baseline
+- local_id: pi_owner
+  primary_asset: pa.client
+  name: Client
+  kind: Resolved master
+  summary: site owner or fleet client, from Client360
+  identity: Its Legal Entity, through the role bridge.
+  history: Dated.
+  resolution: —
+  coverage: Sites whose owner is not a Client.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: role.identity-steward
+  example: Rheinpark Hotels · Bauer Logistik
+  entities:
+  - ent.client
+  tags:
+  - V0.3 Baseline
+- local_id: pi_le
+  primary_asset: pa.legal-entity
+  name: Legal Entity
+  kind: Resolved master
+  summary: 'anchor: tax identifier'
+  identity: The company's tax identifier — the VAT number or the commercial register number. Grade A to D.
+  history: Legal name, status and address dated.
+  resolution: —
+  coverage: Owners at grade C or D.
+  owners:
+    meaning_owner: role.group-data-owner
+    steward: role.identity-steward
+  example: Rheinpark Hotels · grade A
+  systems_of_record:
+  - identity_registry
+  entities:
+  - ent.legal-entity
+  tags:
+  - V0.3 Baseline
+- local_id: pi_place
+  primary_asset: pa.place
+  name: Place
+  kind: Resolved master
+  summary: geocoded address
+  identity: Geocoded, normalised address — decided in Core360. A private home is never registered as a Place.
+  history: Dated.
+  resolution: —
+  coverage: Sites with no Place.
+  owners:
+    meaning_owner: role.group-data-owner
+    steward: null
+  example: 4 Riverside Road
+  systems_of_record:
+  - identity_registry
+  entities:
+  - ent.place
+  tags:
+  - V0.3 Baseline
+- local_id: pi_unit
+  primary_asset: pa.client-unit
+  name: Client Unit
+  kind: Resolved master
+  summary: the client's depot
+  identity: Unit ID; establishment tax number where one exists.
+  history: Dated.
+  resolution: —
+  coverage: Depot sites with no unit.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: Bauer Logistik depot
+  entities:
+  - ent.client-unit
+  tags:
+  - V0.3 Baseline
+- local_id: pi_ap
+  primary_asset: pa.acceptance-point
+  name: Acceptance Point
+  kind: Resolved master
+  summary: from Merchant360
+  identity: Acceptor key; terminal keys dated.
+  history: Status dated.
+  resolution: —
+  coverage: —
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: Fuel-card acceptance point at the same car park
+  entities:
+  - ent.acceptance-point
+  tags:
+  - V0.3 Baseline
+- local_id: pi_signal
+  primary_asset: pa.business-signal
+  name: Business Signal
+  kind: Resolved event
+  summary: charger offline and other alerts
+  identity: Business Signal ID; its type, origin and source.
+  history: New → acknowledged → closed, dated.
+  resolution: Subject → EVSE → site, as of the time observed.
+  coverage: Signals with no charging point.
+  owners:
+    meaning_owner: role.group-data-owner
+    steward: null
+  example: EVSE 7 offline, 14 October 18:40 · alert raised
+  entities:
+  - ent.business-signal
+  tags:
+  - V0.3 Baseline
+- local_id: pi_txn
+  primary_asset: pa.transaction
+  name: Transaction
+  kind: Resolved event
+  summary: card payments on the spot
+  identity: 'Source transaction ID; type: charging payment.'
+  history: Append-only; a reversal points to its original.
+  resolution: Payment → EVSE → site, as of the payment.
+  coverage: Payments with no charge.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: €22.40 paid by card at EVSE 7
+  entities:
+  - ent.transaction
+  tags:
+  - V0.3 Baseline
+- local_id: pi_invoice
+  primary_asset: pa.client-invoice
+  name: Client Invoice
+  kind: Resolved document
+  summary: charging billed to clients
+  identity: Fiscal document ID.
+  history: Issued → paid → cancelled, dated.
+  resolution: Client, as of the issue date; each line to its charges.
+  coverage: Charges billed on no invoice.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: Client Invoice of October to Bauer Logistik, 214 charges
+  entities:
+  - ent.client-invoice
+  tags:
+  - V0.3 Baseline
+- local_id: ri_tariff
+  value_sets:
+  - vs.energy-tariffs-time-of-use-prices-grid-fees
+  name: Tariffs
+  kind: Shared reference list
+  summary: energy tariffs, time-of-use prices, grid fees
+  identity: Tariff × power class × validity, by version.
+  history: Every version kept.
+  resolution: —
+  coverage: Charges with no tariff in force.
+  owners:
+    meaning_owner: role.pricing-owner
+    business_line: Mobility
+    steward: null
+  example: 150 kW · €0.59 per kWh · from 1 October
+  systems_of_record:
+  - reference_data_register
+  entities: []
+  tags:
+  - V0.3 Baseline
+- local_id: ri_co2
+  value_sets:
+  - vs.co2-factors
+  name: CO₂ factors
+  kind: Shared reference list
+  summary: per fuel, and per kWh by country and hour
+  identity: Factor by version.
+  history: Every version kept.
+  resolution: —
+  coverage: Hours with no grid factor.
+  owners:
+    steward: role.register-steward
+    meaning_owner: null
+  example: One country's grid, October, 18:00
+  systems_of_record:
+  - reference_data_register
+  entities: []
+  tags:
+  - V0.3 Baseline
+- local_id: ri_ref
+  value_sets:
+  - vs.charging-connector-standard
+  - vs.evse-status
+  - vs.unit-of-measure
+  name: Reference lists
+  kind: Shared reference list
+  summary: connector standard · EVSE status · unit of measure
+  identity: Codes of the Edenred Reference Framework, by version.
+  history: Every version kept; codes never reused.
+  resolution: Each system's codes mapped by crosswalk.
+  coverage: Unmapped codes.
+  owners:
+    steward: role.register-steward
+    meaning_owner: null
+  example: CCS · faulted · kWh
+  systems_of_record:
+  - reference_data_register
+  entities: []
+  tags:
+  - V0.3 Baseline
+- local_id: bi_place
+  bridge: brg.bi_place
+- local_id: bi_owner
+  bridge: brg.bi_owner
+- local_id: bi_evse
+  bridge: brg.bi_evse
+- local_id: bi_token
+  bridge: brg.bi_token
+- local_id: bi_invoice
+  bridge: brg.bi_invoice
+- local_id: bi_unit
+  bridge: brg.bi_unit
+- local_id: bi_ap
+  bridge: brg.bi_ap
+- local_id: pi_status
+  primary_asset: pa.evse-status-change
+  name: EVSE Status Change
+  kind: Resolved event
+  summary: every change of status, timed, with its error code
+  identity: Status change ID.
+  history: Append-only.
+  resolution: EVSE → charge point → site, as of the change.
+  coverage: EVSEs with gaps in their history.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: 'EVSE 7: faulted 18:40 (ground failure), available 21:05'
+  entities:
+  - ent.evse-status-change
+  tags:
+  - V0.4 Baseline
+- local_id: pi_payout
+  primary_asset: pa.site-owner-payout
+  name: Site Owner Payout
+  kind: Resolved document
+  summary: what the site owner is paid
+  identity: Payout ID.
+  history: Calculated → approved → paid, dated.
+  resolution: Charging Site and its owner, per period.
+  coverage: Sites with charges and no payout.
+  owners:
+    meaning_owner: role.finance-owner
+    steward: null
+  example: 'Rheinpark Hotels, October: €2,100'
+  entities:
+  - ent.site-owner-payout
+  tags:
+  - V0.3 Baseline
+- local_id: pi_reimb
+  primary_asset: pa.home-charging-reimbursement
+  name: Home-Charging Reimbursement
+  kind: Resolved document
+  summary: home charging paid back
+  identity: Reimbursement ID.
+  history: Calculated → approved → paid, dated.
+  resolution: Employer and charge token; never the address.
+  coverage: Home charges with no reimbursement.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: 'Driver of Bauer Logistik, October: 210 kWh, €63'
+  entities:
+  - ent.home-charging-reimbursement
+  tags:
+  - V0.3 Baseline
+- local_id: pi_roamagr
+  primary_asset: pa.roaming-agreement
+  name: Roaming Agreement
+  kind: Resolved document
+  summary: the partner's contract and data rights
+  identity: Roaming agreement ID.
+  history: Draft → active → ended, dated.
+  resolution: Partner's Legal Entity.
+  coverage: Partner charges with no agreement.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: 'Partner network A: both directions; charges may be analysed in aggregate'
+  entities:
+  - ent.roaming-agreement
+  tags:
+  - V0.3 Baseline
+- local_id: pi_roamset
+  primary_asset: pa.roaming-settlement
+  name: Roaming Settlement
+  kind: Resolved document
+  summary: what we settle with partners
+  identity: Roaming settlement ID.
+  history: Calculated → agreed → paid, dated.
+  resolution: Roaming Agreement and the charges it settles.
+  coverage: Roaming charges with no settlement.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: 'October: we pay partner A €3,400'
+  entities:
+  - ent.roaming-settlement
+  tags:
+  - V0.3 Baseline
+- local_id: pi_energy
+  primary_asset: pa.energy-supply-invoice
+  name: Energy Supply Invoice
+  kind: Resolved document
+  summary: what the energy cost us
+  identity: Supplier invoice ID.
+  history: Received → approved → paid, dated.
+  resolution: Charging Site, per period.
+  coverage: Sites with no supplier invoice.
+  owners:
+    meaning_owner: role.finance-owner
+    steward: null
+  example: 'October: 31 MWh, €6,200'
+  entities:
+  - ent.energy-supply-invoice
+  tags:
+  - V0.3 Baseline
+- local_id: pi_pevent
+  primary_asset: pa.digital-usage-event
+  name: Digital Usage Event
+  kind: Resolved event
+  summary: charger searches in the app
+  identity: Event ID.
+  history: Append-only.
+  resolution: Pseudonymous account → area, counted only.
+  coverage: Searches with no area.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: charger_search × 1,300 around one business park
+  entities:
+  - ent.digital-usage-event
+  tags:
+  - V0.3 Baseline
+- local_id: pi_outage
+  primary_asset: pa.charger-outage
+  name: Charger Outage
+  kind: Resolved event
+  summary: one period a charging point could not charge
+  identity: Outage ID; one EVSE, from the status change that opened it to the one that closed it.
+  history: Open while it lasts; closed once, never rewritten. An exclusion is added with its reason, never by deleting the
+    outage.
+  resolution: EVSE → charge point → site, as of the start of the outage; the intervention that ended it.
+  coverage: Outages still open after a day; excluded outages with no reason.
+  example: 'EVSE 7: faulted 18:40 to 21:05, ground failure, ended by a remote reset'
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  entities:
+  - ent.evse-status-change
+  - ent.charger-intervention
+  tags:
+  - V0.4 Baseline
+- local_id: pi_visit
+  primary_asset: pa.charging-visit
+  name: Charging Visit
+  kind: Resolved event
+  summary: one driver's trip to a site · counted only
+  identity: Visit ID; built from the attempts of one charge token at one site within 30 minutes, or on one charging point
+    within 2 minutes when there is no token.
+  history: Built once the window closes; never rewritten. The token is read only to group the attempts and is never stored.
+  resolution: Site and charging point, as of the first attempt; no driver, no vehicle, no token.
+  coverage: Attempts that could not be grouped.
+  example: 'Rheinpark car park, 14 October 08:12: three attempts, success at the third — a troubled success'
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  entities:
+  - ent.charging-session
+  - ent.evse-status-change
+  - ent.charge-token
+  tags:
+  - V0.4 Baseline
+- local_id: pi_interv
+  primary_asset: pa.charger-intervention
+  name: Charger Intervention
+  kind: Resolved document
+  summary: the repair, remote or on site
+  identity: Intervention ID; the work order of the contractor as second key.
+  history: Requested → completed, dated; its outcome recorded once.
+  resolution: Charge point, charging point and the outage it answers, as of the request.
+  coverage: Outages ended with no intervention recorded; interventions with no outcome.
+  example: '14 October: remote reset of EVSE 7, resolved in 6 minutes'
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  entities:
+  - ent.charger-intervention
+  tags:
+  - V0.4 Baseline
+- local_id: pi_interval
+  primary_asset: pa.charging-energy-interval
+  name: Charging Energy Interval
+  kind: Resolved event
+  summary: the energy of each 15 minutes of a charge
+  identity: Session ID + start of the interval.
+  history: Append-only.
+  resolution: Charging Session, as of the interval.
+  coverage: Sessions with no intervals; intervals that do not add up to the session.
+  example: 'Charge of 14 October, 18:00–18:15: 11.2 kWh'
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  entities:
+  - ent.charging-energy-interval
+  tags:
+  - V0.4 Baseline
+tags:
+- V0.4 Baseline
+group: mobility
+anchor:
+  key: The EVSE uid with the operator party; the platform identity and serial for the charge point; the Place for the site
+  unique_id: 'one ID per level of the charging hierarchy: site, charge point, EVSE, connector'
+  entity: Charging Site
+identity:
+  subject: 'The charging hierarchy: a site, its charge points, each EVSE that charges one vehicle at a time, and its connectors.'
+  matching_order:
+  - 'EVSE: operator party (country code + party ID) and the OCPI uid, which is required and never changes'
+  - 'EVSE: the published EVSE ID (eMI3 format), as a second key when the operator publishes one'
+  - 'Charge point: identity at the charging platform plus the hardware serial number'
+  - 'Site: the site ID and its Place, the geocoded address'
+  supporting:
+  - Hardware model
+  - Firmware version
+  - Coordinates
+  - Commissioned date
+  grades: {}
+  grades_note: 'No grade ladder yet: it is an open proposal of the Infrastructure360 design.'
+  never_a_key:
+  - 'The published EVSE ID alone: it is optional, and missing before the operator publishes it'
+  - The street address as text
+  hard_part: Roaming partners know the EVSE ID; the charging platform knows the uid; a replaced charger keeps its place but
+    not its serial number.
+  example: 'A depot charger in Brazil not yet published by its operator: it has a uid and no EVSE ID, so its sessions are
+    keyed on the uid.'

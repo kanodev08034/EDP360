@@ -1,0 +1,17 @@
+id: sor.recommendation-log
+type: sor-type
+name: Recommendation log
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: recommendation_log
+group: Internal and data
+masters:
+- ent.recommendation
+domains:
+- dom.d03
+domains_text: D03 Enterprise Data & Referential
+tags:
+- V0.3 Baseline

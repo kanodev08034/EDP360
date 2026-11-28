@@ -1,0 +1,15 @@
+id: tool.prospect-profile
+type: tool
+name: Prospect profile
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d12
+tier: R0
+action: Get a lead's stage and status
+name_status: canonical
+zone: certified
+source: domains.md, C22 tool table

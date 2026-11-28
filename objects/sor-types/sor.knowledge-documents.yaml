@@ -1,0 +1,19 @@
+id: sor.knowledge-documents
+type: sor-type
+name: Knowledge & documents
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: knowledge_documents
+group: Internal and data
+masters:
+- ent.knowledge-article
+- ent.workplace-document
+domains:
+- dom.d01
+- dom.d04
+domains_text: D01 Knowledge & Content · D04 People & Collaboration
+tags:
+- V0.3 Baseline

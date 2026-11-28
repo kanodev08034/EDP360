@@ -1,0 +1,30 @@
+id: evt.cost-centre
+type: event-type
+name: Cost Centre changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  consulted:
+  - role.data-protection-officer
+  steward: null
+entity: ent.cost-centre
+sor_type: sor.general-ledger
+direction: from the source
+topic: '{instance}.general-ledger.cost-centre.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions: []
+privacy:
+  level: personal
+  fields:
+  - field: cost_centre_owner_employee_ref
+    handling: carried
+    basis: PII (via Employee)
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.cost-centre

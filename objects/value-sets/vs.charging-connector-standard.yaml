@@ -1,0 +1,361 @@
+id: vs.charging-connector-standard
+type: value-set
+name: Charging connector standard
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: 'the OCPI connector types: CHADEMO · CHAOJI · DOMESTIC_A to DOMESTIC_O · GBT_AC · GBT_DC · IEC_60309_2 (single 16,
+  three 16, 32, 64) · IEC_62196_T1 · IEC_62196_T1_COMBO · IEC_62196_T2 · IEC_62196_T2_COMBO · IEC_62196_T3A · IEC_62196_T3C
+  · MCS · NEMA (5-20, 6-30, 6-50, 10-30, 10-50, 14-30, 14-50) · PANTOGRAPH_BOTTOM_UP · PANTOGRAPH_TOP_DOWN · SAE_J3400 · TESLA_R
+  · TESLA_S'
+scope: global
+tier: 1
+used_by_text: Charging Connector
+standard: OCPI connector type (IEC 62196 and others)
+conformance: conforms
+review_date: null
+enumerated: true
+dimensions:
+- name: OCPI ConnectorType
+  values:
+  - code: CHADEMO
+    label:
+      en: CHADEMO
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CHAOJI
+    label:
+      en: CHAOJI
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: DOMESTIC_A
+    label:
+      en: DOMESTIC_A
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: DOMESTIC_B
+    label:
+      en: DOMESTIC_B
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: DOMESTIC_C
+    label:
+      en: DOMESTIC_C
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: DOMESTIC_D
+    label:
+      en: DOMESTIC_D
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: DOMESTIC_E
+    label:
+      en: DOMESTIC_E
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: DOMESTIC_F
+    label:
+      en: DOMESTIC_F
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: DOMESTIC_G
+    label:
+      en: DOMESTIC_G
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: DOMESTIC_H
+    label:
+      en: DOMESTIC_H
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: DOMESTIC_I
+    label:
+      en: DOMESTIC_I
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: DOMESTIC_J
+    label:
+      en: DOMESTIC_J
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: DOMESTIC_K
+    label:
+      en: DOMESTIC_K
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: DOMESTIC_L
+    label:
+      en: DOMESTIC_L
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: DOMESTIC_M
+    label:
+      en: DOMESTIC_M
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: DOMESTIC_N
+    label:
+      en: DOMESTIC_N
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: DOMESTIC_O
+    label:
+      en: DOMESTIC_O
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: GBT_AC
+    label:
+      en: GBT_AC
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: GBT_DC
+    label:
+      en: GBT_DC
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: IEC_60309_2_single_16
+    label:
+      en: IEC_60309_2_single_16
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: IEC_60309_2_three_16
+    label:
+      en: IEC_60309_2_three_16
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: IEC_60309_2_three_32
+    label:
+      en: IEC_60309_2_three_32
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: IEC_60309_2_three_64
+    label:
+      en: IEC_60309_2_three_64
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: IEC_62196_T1
+    label:
+      en: IEC_62196_T1
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: IEC_62196_T1_COMBO
+    label:
+      en: IEC_62196_T1_COMBO
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: IEC_62196_T2
+    label:
+      en: IEC_62196_T2
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: IEC_62196_T2_COMBO
+    label:
+      en: IEC_62196_T2_COMBO
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: IEC_62196_T3A
+    label:
+      en: IEC_62196_T3A
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: IEC_62196_T3C
+    label:
+      en: IEC_62196_T3C
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: MCS
+    label:
+      en: MCS
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: NEMA_5_20
+    label:
+      en: NEMA_5_20
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: NEMA_6_30
+    label:
+      en: NEMA_6_30
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: NEMA_6_50
+    label:
+      en: NEMA_6_50
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: NEMA_10_30
+    label:
+      en: NEMA_10_30
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: NEMA_10_50
+    label:
+      en: NEMA_10_50
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: NEMA_14_30
+    label:
+      en: NEMA_14_30
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: NEMA_14_50
+    label:
+      en: NEMA_14_50
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: PANTOGRAPH_BOTTOM_UP
+    label:
+      en: PANTOGRAPH_BOTTOM_UP
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: PANTOGRAPH_TOP_DOWN
+    label:
+      en: PANTOGRAPH_TOP_DOWN
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: SAE_J3400
+    label:
+      en: SAE_J3400
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: TESLA_R
+    label:
+      en: TESLA_R
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: TESLA_S
+    label:
+      en: TESLA_S
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

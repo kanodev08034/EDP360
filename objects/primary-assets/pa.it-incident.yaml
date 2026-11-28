@@ -1,0 +1,16 @@
+id: pa.it-incident
+type: primary-asset
+name: IT Incident
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  note: which function holds it is to confirm
+  steward: null
+scope: per-entity
+entity: ent.it-incident
+class: document
+kind: Resolved document
+re_keyed_to: —
+tags:
+- V0.3 Baseline

@@ -1,0 +1,17 @@
+id: sor.conversations
+type: sor-type
+name: Conversations (messaging and agent conversations)
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: conversations
+group: Customer lifecycle
+masters:
+- ent.written-conversation
+domains:
+- dom.d11
+domains_text: D11 Customer & Service
+tags:
+- V0.3 Baseline

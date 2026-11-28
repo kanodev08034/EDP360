@@ -1,0 +1,132 @@
+id: vs.co2-factors
+type: value-set
+name: CO₂ factors
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: role.register-steward
+kind: reference table
+summary: per litre of fuel; per kWh by country and hour
+scope: per country
+tier: 3
+used_by_text: Vehicle360, EVinfra360
+standard: ISO 14083; GHG Protocol
+conformance: not yet checked
+review_date: null
+enumerated: true
+note: 'a reference table: one factor per energy product, scope, country and validity — the energy products are the codes of
+  Energy and fuel product'
+proposal_basis: ISO 14083 (tank-to-wheel, well-to-tank, well-to-wheel) and the GHG Protocol (scopes; location- and market-based
+  electricity)
+dimensions:
+- name: scope of the factor
+  values:
+  - code: TANK_TO_WHEEL
+    label:
+      en: Tank to wheel
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: WELL_TO_TANK
+    label:
+      en: Well to tank
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: WELL_TO_WHEEL
+    label:
+      en: Well to wheel
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+- name: GHG Protocol scope
+  values:
+  - code: SCOPE_1
+    label:
+      en: Scope 1
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: SCOPE_2
+    label:
+      en: Scope 2
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: SCOPE_3
+    label:
+      en: Scope 3
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+- name: electricity method
+  values:
+  - code: LOCATION_BASED
+    label:
+      en: Location-based
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: MARKET_BASED
+    label:
+      en: Market-based
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+- name: unit
+  values:
+  - code: KGCO2E_PER_LTR
+    label:
+      en: kg CO₂e per litre
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: KGCO2E_PER_KWH
+    label:
+      en: kg CO₂e per kWh
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: KGCO2E_PER_KG
+    label:
+      en: kg CO₂e per kg
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+tags:
+- V0.3 Baseline

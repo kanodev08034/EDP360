@@ -1,0 +1,60 @@
+id: ent.workplace-document
+type: entity
+name: Workplace Document
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  note: which function holds it is to confirm
+  steward: null
+definition: A shared document or file.
+group: F
+class: document
+domain: dom.d04
+generic_sor: sor.knowledge-documents
+declared_sor: Microsoft 365
+business_line: Group
+key_fields:
+- field: workplace_document_id
+  holds: Identifier
+  type: id, key
+- field: document_title
+  holds: Title
+  type: text
+- field: document_file_type
+  holds: File format
+  type: meta
+- field: file_size_bytes
+  holds: Size
+  type: number
+- field: linked_record_ref
+  holds: The record it is attached to (a Client, a Service Case…)
+  type: ref, several entities
+- field: document_version_number
+  holds: Version
+  type: number
+- field: uploader_employee_ref
+  holds: The person who uploaded it, an Employee
+  type: ref
+- field: storage_uri
+  holds: Where the file is stored
+  type: uri
+- field: sensitivity_label
+  holds: Sensitivity label of the workplace suite
+  type: label
+  pii: governs PII handling
+- field: retention_class
+  holds: Retention policy
+  type: policy
+relations:
+- field: linked_record_ref
+  to: ent.client
+  kind: reference
+- field: linked_record_ref
+  to: ent.service-case
+  kind: reference
+- field: uploader_employee_ref
+  to: ent.employee
+  kind: reference
+tags:
+- V0.3 Baseline

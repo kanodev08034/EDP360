@@ -1,0 +1,83 @@
+id: ent.marketing-activation-event
+type: entity
+name: Marketing Activation Event
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: 'One step of one activation for one recipient: held back, sent, delivered, shown, opened, clicked, replied, unsubscribed,
+  bounced or converted. It is an outbound interaction, and the feedback loop of marketing and activation: joined to orders,
+  transactions and opportunities as of its date, it shows the impact of a campaign and checks the model that chose the recipient.'
+group: E
+class: event
+domain: dom.d12
+generic_sor: sor.marketing
+declared_sor: Marketing Cloud Next in the Home Org; Selligent or Braze per country
+assets:
+  a360.client360: reads
+  a360.user360: built_on
+  a360.vehicle360: reads
+  a360.merchant360: reads
+business_line: Both
+key_fields:
+- field: marketing_activation_event_id
+  holds: Identifier
+  type: id, key
+- field: marketing_campaign_ref
+  holds: The Marketing Campaign
+  type: ref
+- field: marketing_audience_ref
+  holds: The Marketing Audience
+  type: ref
+- field: recipient_type
+  holds: 'Who received it: client contact, prospect contact, user or merchant contact'
+  type: picklist
+- field: recipient_ref
+  holds: The recipient's record; pseudonymous for users
+  type: ref, several entities
+  pii: PII
+- field: activation_channel
+  holds: Email · SMS · WhatsApp · push · in-app
+  type: picklist
+  value_sets:
+  - vs.interaction-channel
+- field: marketing_activation_event_type
+  holds: Held back · sent · delivered · shown · opened · clicked · replied · unsubscribed · bounced · converted
+  type: picklist
+  value_sets:
+  - vs.marketing-activation-event-type
+- field: occurred_at
+  holds: When it happened
+  type: ts
+- field: marketing_offer_ref
+  holds: The Marketing Offer or message shown
+  type: ref
+- field: recommendation_ref
+  holds: The Recommendation it acted on, if any
+  type: ref
+relations:
+- field: marketing_campaign_ref
+  to: ent.marketing-campaign
+  kind: reference
+- field: marketing_audience_ref
+  to: ent.marketing-audience
+  kind: reference
+- field: marketing_offer_ref
+  to: ent.marketing-offer
+  kind: reference
+- field: recommendation_ref
+  to: ent.recommendation
+  kind: reference
+- field: recipient_ref
+  to: ent.client-contact
+  kind: reference
+- field: recipient_ref
+  to: ent.beneficiary
+  kind: reference
+- field: recipient_ref
+  to: ent.driver
+  kind: reference
+tags:
+- V0.3 Baseline

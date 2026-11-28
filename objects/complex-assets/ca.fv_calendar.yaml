@@ -1,0 +1,33 @@
+id: ca.fv_calendar
+type: complex-asset
+name: Taxes, inspections and fines calendar
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.vehicle360
+local_id: fv_calendar
+business_rules:
+- n: 1
+  text: 'One calendar of what is owed, and when: taxes and registration fees, inspections, unpaid fines.'
+  kind: calculation
+  as_of: false
+counted_per: vehicle × date
+coverage: Vehicles with their tax records and inspections
+example: 12 taxes due in March
+reads:
+- pa.vehicle
+- brg.bv3
+- pa.vehicle-tax-record
+- pa.vehicle-inspection
+- pa.traffic-fine
+reads_text:
+- Vehicle
+- Plate (dated)
+- Vehicle Tax Record
+- Vehicle Inspection
+- Traffic Fine
+tags:
+- V0.3 Baseline

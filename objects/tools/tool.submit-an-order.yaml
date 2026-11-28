@@ -1,0 +1,26 @@
+id: tool.submit-an-order
+type: tool
+name: Submit an order
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d08
+tier: W2
+action: Submit / confirm an order
+name_status: canonical
+zone: master
+definition: Submits the Sales Order, with approval and full audit.
+touches:
+- object: ent.sales-order
+  mode: write
+sor_types:
+- sor.order-capture
+rules:
+- B6.2
+- C55
+ask: Submit the order.
+example: Sales Order sent for approval.
+source: domains.md, C22 tool table

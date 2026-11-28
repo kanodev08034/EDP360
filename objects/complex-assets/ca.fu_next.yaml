@@ -1,0 +1,46 @@
+id: ca.fu_next
+type: complex-asset
+name: Next solution for this user
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.user360
+local_id: fu_next
+business_rules:
+- n: 1
+  text: Among the solutions the employer can fund, the one this user is most likely to value, from their use and from users
+    like them.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: Proposed to the employer first; shown in the app only once it is funded.
+  kind: filter
+  as_of: false
+counted_per: user × solution × month
+coverage: Users with 6 months of use
+example: Gift cards before Christmas
+why: 'The employer decides what is funded: the offer goes to the employer first, then to the user. Each proposal is recorded
+  as a Recommendation, and the app''s activation events show whether it worked.'
+reads:
+- pa.client-program
+- pa.solution
+- pa.transaction
+- pa.client
+- pa.recommendation
+- pa.marketing-activation-event
+- vs.merchant-category
+- vs.solution-family
+- vs.consent-purpose-and-channel
+reads_text:
+- Client Program
+- Solution
+- Transaction
+- Client
+- Recommendation
+- Marketing Activation Event
+- Reference lists
+tags:
+- V0.3 Baseline

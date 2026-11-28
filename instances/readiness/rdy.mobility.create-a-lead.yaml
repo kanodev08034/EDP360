@@ -1,0 +1,13 @@
+id: rdy.mobility.create-a-lead
+type: readiness
+name: Mobility — Create a lead
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+instance: inst.mobility
+tool: tool.create-a-lead
+ready_from: A2
+basis: Phases of mcp-servers-as-products §10, not a measured state

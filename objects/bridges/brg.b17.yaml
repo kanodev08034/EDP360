@@ -1,0 +1,26 @@
+id: brg.b17
+type: bridge
+name: Digital account
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.client360
+key: digital_account_key
+decides: Digital use counted per client, through its contacts.
+example: 4 accounts linked
+entities:
+- ent.digital-account
+tags:
+- V0.3 Baseline
+ends:
+  from: Client
+  to: the digital accounts of the client's contacts
+bridge_kind: source-key
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: null

@@ -1,0 +1,15 @@
+id: tool.complaint-details
+type: tool
+name: Complaint details
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d11
+tier: R1
+action: Access sensitive complaint / escalation details
+name_status: canonical
+zone: certified
+source: domains.md, C22 tool table

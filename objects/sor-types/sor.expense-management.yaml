@@ -1,0 +1,17 @@
+id: sor.expense-management
+type: sor-type
+name: Expense management
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: expense_management
+group: Money
+masters:
+- ent.expense-report
+domains:
+- dom.d10
+domains_text: D10 Finance & Invoicing
+tags:
+- V0.3 Baseline

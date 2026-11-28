@@ -1,0 +1,300 @@
+id: dom.d13
+type: domain
+name: D13 Fleet & Telematics
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: 'The Mobility artery: vehicles, telematics, tolls, EV charging and maintenance — the vehicle, its sensors and
+  its services.'
+family: Operations & Commerce
+family_definition: 'The regulated core: money moves, cards live, fleets run, bills recur. Most W2 actions sit here.'
+client360_bundle: false
+why: Vehicles and charging belong to Vehicle360 and EVinfra360; the bridge Client ↔ Vehicle is owned by Vehicle360
+rule_scope:
+  entities:
+  - ent.vehicle
+  - ent.telematics-device
+  - ent.charging-site
+  - ent.charge-point
+  - ent.evse
+  - ent.charging-connector
+  - ent.charging-session
+  - ent.maintenance-order
+  - ent.tyre-set
+  - ent.lease-contract
+  - ent.insurance-policy
+  - ent.vehicle-tax-record
+  - ent.vehicle-inspection
+  - ent.traffic-fine
+  - ent.evse-status-change
+  - ent.home-charging-reimbursement
+  - ent.charger-intervention
+  - ent.charging-energy-interval
+  delivered_by: fleet_management · telematics · ev_charging
+  bindings_to_check: 'the Mobility Platform; Fleetlink (telematics); Spirii; roaming data rights before partner sessions enter.
+    From the OCPP integration platform: status changes with their error codes, heartbeats and how a charger is judged offline,
+    attempts that never became a session, start and stop messages with their reason, meter values by 15 minutes. From the
+    CPMS: sessions with their stop reason, tariffs, payouts, repairs and their outcome.'
+mcp_server:
+  market_anchor: null
+  implementation: []
+  groups:
+  - name: Core actions
+    actions:
+    - tool: vehicle-profile
+      name: Vehicle profile
+      tier: R0
+      action: Get the vehicle profile
+      zone: certified
+      systems_of_record: []
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Mobility platform
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: fleet-cost-per-km
+      name: Fleet cost per km
+      tier: R0
+      action: Get TCO and cost per km for a vehicle or a fleet
+      zone: certified
+      systems_of_record:
+      - fleet_management
+      - transaction_processing
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Mobility platform
+        - Paytech
+        - Vouchers and rewards platforms
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: vehicles-above-benchmark
+      name: Vehicles above benchmark
+      tier: R0
+      action: List vehicles above the cost benchmark
+      zone: certified
+      systems_of_record: []
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Mobility platform
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: location-history
+      name: Location history
+      tier: R1
+      action: Get a vehicle's location history (quasi-personal data of the driver; purpose-logged)
+      zone: certified
+      systems_of_record: []
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Mobility platform
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: driver-assignment
+      name: Driver assignment
+      tier: R1
+      action: Get the driver assignment
+      zone: certified
+      systems_of_record: []
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Mobility platform
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: propose-a-service-visit
+      name: Propose a service visit
+      tier: W1
+      action: Propose a service visit (maintenance booking)
+      zone: master
+      systems_of_record: []
+      target:
+        products:
+        - Mobility platform
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Mobility platform
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: flag-a-suspicious-fill
+      name: Flag a suspicious fill
+      tier: W1
+      action: Flag a suspicious fill
+      zone: master
+      systems_of_record: []
+      target:
+        products:
+        - Mobility platform
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Mobility platform
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: reassign-a-vehicle
+      name: Reassign a vehicle
+      tier: W2
+      action: Reassign a vehicle to a driver or cost centre
+      zone: master
+      systems_of_record: []
+      target:
+        products:
+        - Mobility platform
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: merge-two-vehicle-records
+      name: Merge two vehicle records
+      tier: W2
+      action: Merge two vehicle records
+      zone: master
+      systems_of_record: []
+      target:
+        products:
+        - Mobility platform
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+  - name: Charger operations
+    actions:
+    - tool: charger-status
+      name: Charger status
+      tier: R0
+      action: Get the live status of one charging point
+      zone: certified
+      systems_of_record:
+      - charger_events
+      - ev_charging
+      target:
+        products:
+        - OCPP integration platform — to identify
+        - Databricks (Core360)
+        how: The live status of one charging point is read from the station events through the Gateway; its certified history
+          comes from Core360.
+      transitional: &id001
+      - option: Read the System of Record through its API product
+        products:
+        - Spirii
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: charger-reliability
+      name: Charger reliability
+      tier: R0
+      action: Get uptime, charging success and time to restore for a site
+      zone: certified
+      systems_of_record:
+      - charger_events
+      - ev_charging
+      target: &id002
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional: *id001
+      status: proposal
+    - tool: open-charger-outages
+      name: Open charger outages
+      tier: R0
+      action: List the open charger outages, ranked by site use
+      zone: certified
+      systems_of_record:
+      - charger_events
+      - ev_charging
+      target: *id002
+      transitional: *id001
+      status: proposal
+    - tool: charger-diagnostics
+      name: Charger diagnostics
+      tier: R0
+      action: Get the recent status changes and error codes of one charge point, from the station events (no personal data)
+      zone: certified
+      systems_of_record:
+      - charger_events
+      target: *id002
+      transitional: *id001
+      status: proposal
+    - tool: propose-a-charger-intervention
+      name: Propose a charger intervention
+      tier: W1
+      action: Propose a repair — remote or on site — for a person to approve
+      zone: master
+      systems_of_record:
+      - ev_charging
+      target:
+        products:
+        - Spirii
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Spirii
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: restart-or-unlock-a-charger
+      name: Restart or unlock a charger
+      tier: W1
+      action: Restart or unlock one charging point, through the charging platform
+      zone: master
+      systems_of_record:
+      - ev_charging
+      target:
+        products:
+        - Spirii
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional:
+      - option: 'Draft only: the agent prepares, a person acts'
+        products:
+        - Spirii
+        conditions: Nothing is sent by the agent; the operator runs the command.
+      status: proposal
+      tier_note: W1 when no charge is in progress; W2 when a charge is in progress, and for any firmware update. The D13 owner
+        sets the tiers.
+  source: 'domains.md (27 Oct 2026): tier tables, extensions (C68), C22 tool names'
+tags:
+- V0.4 Baseline

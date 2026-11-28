@@ -1,0 +1,18 @@
+id: sor.billing-subscription
+type: sor-type
+name: Billing & subscription
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: billing_subscription
+group: Money
+masters:
+- ent.billing-account
+- ent.subscription
+domains:
+- dom.d09
+domains_text: D09 Billing & Subscription
+tags:
+- V0.3 Baseline

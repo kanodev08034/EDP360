@@ -1,0 +1,28 @@
+id: tool.check-official-register
+type: tool
+name: Check official register
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+domain: dom.d03
+tier: R1
+action: licensed external register; directors are personal data
+name_status: canonical
+new_in_c22: true
+zone: outside
+definition: Confirms in the official register that a company exists and is active. Live call; a stored copy only if the licence
+  allows.
+touches:
+- object: ent.business-verification
+  mode: read
+sor_types:
+- sor.business-verification
+outside_source: Licensed national company register (approved list)
+rules:
+- B6.7
+- §3
+ask: Is the company real and active?
+example: Active since 2014, road transport. Two directors returned (personal data).
+source: domains.md, C22 tool table

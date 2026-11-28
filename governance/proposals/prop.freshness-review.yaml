@@ -1,0 +1,15 @@
+id: prop.freshness-review
+type: proposal
+name: Agent-facing tools pull freshness; faster bindings kept only when justified; the User360 wording
+raised_by: Head of Assets Engineering & Acceleration
+raised_on: '2026-10-31'
+status: ruled
+source: _inbox/reviews/review-freshness-consistency-20261031.md
+targets:
+- sor.sales
+- sor.customer-service
+- sor.consent
+- bind.mobility.merchant-acquiring-settlement
+- q.qu_held
+comments: []
+ruling: rul.freshness-review

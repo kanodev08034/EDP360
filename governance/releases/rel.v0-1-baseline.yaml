@@ -1,0 +1,54 @@
+id: rel.v0-1-baseline
+type: release
+name: V0.1 Baseline
+date: '2026-10-31'
+status: baseline
+decided_by: GC
+rulings:
+- rul.model-as-code
+- rul.values-checks-bindings
+- rul.standard-values
+- rul.agentic-lineage
+- rul.agentic-reconciliation
+- rul.freshness
+counts:
+  entities: 81
+  canonical_entities: 71
+  group_references: 10
+  by_class:
+    master: 28
+    document: 29
+    reference: 6
+    event: 18
+  generic_sor_types: 33
+  bundles: 9
+  entities_alone: 56
+  rules: 97
+  rules_by_kind:
+    bundle: 11
+    entity: 58
+    reference: 28
+  common_rules: 13
+previous: rel.v0-baseline
+summary: 'V0.1 Baseline applies six rulings made since V0 Baseline. It is still a proposal to test on real use cases: nothing
+  in it is certified until a business unit and its business line confirm it in use.'
+changes:
+- D04 is now called People & Collaboration. Its definition and the Knowledge & documents System of Record follow the new name
+  (rul.agentic-reconciliation).
+- 'Every 360 question says how fresh its answer must be: within minutes, daily, weekly or monthly. The strictest question
+  sets what each System of Record must deliver (rul.freshness).'
+- 'Each System of Record gets a target integration pattern that meets that need: an event stream only where minutes matter,
+  zero-copy or a connector sync elsewhere. Manual loads are never a target (rul.freshness).'
+- 'Three bindings now carry a proposed event stream, to confirm at SCOPE: EV charging and telematics in one Mobility instance,
+  consent in one Benefits & Engagement instance. They are marked unconfirmed (rul.freshness, F1).'
+- 'One gap is named: roaming charge records arrive monthly, while EVinfra360 needs them daily. The proposed action is to ask
+  roaming partners for a push of charge records (rul.freshness, F2).'
+- 'Agent tools and use cases are now part of the model: 48 tools on the thirteen domains, each with a risk tier per action,
+  and the Sparky Sales use case with its readiness per lane (rul.agentic-lineage).'
+- The tool that merges or splits client records is added to D03, as W2 (rul.agentic-reconciliation, C45).
+- Code lists use industry standards as they are, with local codes mapped to them; values, checks and bindings are held as
+  files and checked on every change (rul.standard-values, rul.values-checks-bindings, rul.model-as-code).
+feedback_focus:
+- 'Systems of Record: which product plays the role in your business unit, what it really masters, how fresh it can publish.'
+- 'Entities: names and definitions you recognise, the right System of Record, key fields and links.'
+- 'Reference lists: missing values, local codes and their mapping to the standard.'

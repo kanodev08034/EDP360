@@ -1,0 +1,11 @@
+id: role.productops-head
+type: role
+name: Head of ProductOps & Operating Model
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.productops-head
+  steward: null
+kind: ownership
+scoped_by_business_line: false
+definition: Owns the operating model, this role list among it.

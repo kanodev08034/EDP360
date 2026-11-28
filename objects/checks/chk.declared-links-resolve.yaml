@@ -1,0 +1,12 @@
+id: chk.declared-links-resolve
+type: check
+name: Declared links resolve
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+example: A billing account's CRM reference points to an existing Client; a card's holder reference points to an existing Beneficiary
+  or Driver; a toll tag's vehicle reference points to an existing Vehicle; a Digital Account's holder points to an existing
+  Client Contact, Partner Merchant, Beneficiary or Driver
+outcome: 'Match: declared link on the bridge. Miss: W1 to both owners'

@@ -1,0 +1,19 @@
+id: pa.price-list
+type: primary-asset
+name: Price List
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.price-list
+class: reference
+kind: Conformed reference
+versioning: Versioned; from its System of Record
+assets:
+  a360.client360: reads
+  a360.merchant360: reads
+tags:
+- V0.3 Baseline

@@ -1,0 +1,33 @@
+id: ca.fu_employer
+type: complex-asset
+name: Employer insight, anonymised
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.account-manager
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.user360
+local_id: fu_employer
+business_rules:
+- n: 1
+  text: Adoption, use rate and satisfaction per employer, shown only in aggregate and above the minimum size — never one employee.
+  kind: threshold
+  as_of: false
+counted_per: client × month
+coverage: Employers with enough users
+example: 'Maison Lemaire: 95% of employees use their card; they rate the app 4.3 of 5'
+reads:
+- pa.client
+- brg.bu_employer
+- pa.transaction
+- pa.sign-in
+- pa.survey-response
+reads_text:
+- Client
+- Employer (dated)
+- Transaction
+- Sign-in
+- Survey Response
+tags:
+- V0.3 Baseline

@@ -1,0 +1,144 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "primary-asset",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "type",
+  "name",
+  "status",
+  "release",
+  "owners",
+  "scope",
+  "kind"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^pa\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "type": {
+   "const": "primary-asset"
+  },
+  "name": {
+   "type": "string"
+  },
+  "status": {
+   "enum": [
+    "draft",
+    "proposed",
+    "baseline",
+    "canonical",
+    "retired"
+   ]
+  },
+  "release": {
+   "type": "string"
+  },
+  "owners": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "meaning_owner",
+    "steward"
+   ],
+   "properties": {
+    "meaning_owner": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^role\\.[a-z0-9\\-]+$"
+    },
+    "business_line": {
+     "enum": [
+      "Mobility",
+      "Benefits & Engagement",
+      "each",
+      null
+     ]
+    },
+    "consulted": {
+     "type": "array",
+     "items": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "pattern": "^role\\.[a-z0-9\\-]+$"
+     }
+    },
+    "steward": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^role\\.[a-z0-9\\-]+$"
+    },
+    "note": {
+     "type": "string"
+    }
+   }
+  },
+  "tags": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "scope": {
+   "enum": [
+    "per-entity",
+    "across-entities"
+   ]
+  },
+  "entity": {
+   "type": "string",
+   "pattern": "^ent\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "class": {
+   "type": "string"
+  },
+  "kind": {
+   "type": "string"
+  },
+  "anchor": {
+   "type": "string"
+  },
+  "re_keyed_to": {
+   "type": "string"
+  },
+  "versioning": {
+   "type": "string"
+  },
+  "assets": {
+   "type": "object"
+  },
+  "built_from": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^ent\\.[A-Za-z0-9_.\\-]+$"
+   }
+  },
+  "identity": {
+   "type": "string"
+  },
+  "history": {
+   "type": "string"
+  },
+  "resolution": {
+   "type": "string"
+  },
+  "common_fields": {
+   "type": "string"
+  },
+  "coverage": {
+   "type": "string"
+  },
+  "example": {
+   "type": "string"
+  }
+ }
+}

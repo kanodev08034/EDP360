@@ -1,0 +1,22 @@
+id: q.q_who
+type: question
+name: Who is this client, and how sure are we?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+asked_by: Account manager, data steward
+decision: Which record to trust before any figure is shown
+example_answer: Maison Lemaire — one client, identity grade A
+reads:
+- ca.f_identity
+- ca.f_group
+- ca.f_seniority
+freshness:
+  cadence: once a day
+  class: batch
+  when: Once a day, when a new contract or order comes in
+  basis: The Four 360s

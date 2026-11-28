@@ -1,0 +1,18 @@
+id: pa.charging-energy-interval
+type: primary-asset
+name: Charging Energy Interval
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+scope: per-entity
+entity: ent.charging-energy-interval
+class: event
+kind: Resolved event
+re_keyed_to: Charging Session → EVSE → site, as of the interval
+assets:
+  a360.infrastructure360: built_on
+tags:
+- V0.4 Baseline

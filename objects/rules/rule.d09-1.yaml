@@ -1,0 +1,26 @@
+id: rule.d09-1
+type: rule
+name: D09.1
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d09
+rule: The billing account number is unique in the instance.
+severity: block
+kind: entity
+entities:
+- ent.billing-account
+- ent.subscription
+checks:
+- n: 1
+  text: The billing account number is unique in the instance.
+  kind: uniqueness
+  targets:
+  - ent.subscription#subscription_id
+  - ent.subscription#subscription_number
+  - ent.subscription#billing_account_ref
+  derived: true

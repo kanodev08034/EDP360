@@ -1,0 +1,52 @@
+id: vs.marketing-campaign-type
+type: value-set
+name: Marketing campaign type
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: email · paid media · event · journey
+scope: global
+tier: 1
+used_by_text: Marketing Campaign
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: EMAIL
+    label:
+      en: email
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: PAID_MEDIA
+    label:
+      en: paid media
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: EVENT
+    label:
+      en: event
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: JOURNEY
+    label:
+      en: journey
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

@@ -1,0 +1,20 @@
+id: q.qi_use
+type: question
+name: How much is each site used?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.infrastructure360
+asked_by: Network manager, site owner
+decision: Add chargers, move them or close the site
+example_answer: 1,920 charges and 31 MWh in October; chargers busy 22% of the time
+reads:
+- ca.fi_util
+freshness:
+  cadence: once a day
+  class: batch
+  when: Once a day, for network planning
+  basis: The Four 360s

@@ -1,0 +1,19 @@
+id: pa.prospect
+type: primary-asset
+name: Prospect
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.prospect
+class: master
+kind: Resolved master
+anchor: 'The company: its Legal Entity when the tax identifier is known, CRM record ID otherwise. The person we talk to is
+  a Client Contact'
+assets:
+  a360.client360: reads
+tags:
+- V0.3 Baseline

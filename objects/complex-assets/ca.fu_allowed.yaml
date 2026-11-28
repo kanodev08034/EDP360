@@ -1,0 +1,36 @@
+id: ca.fu_allowed
+type: complex-asset
+name: Use check
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.data-protection-officer
+  consulted:
+  - role.bl-data-owner
+  steward: null
+asset_360: a360.user360
+local_id: fu_allowed
+business_rules:
+- n: 1
+  text: 'Before any activation or sharing: consent for the purpose is recorded, the purpose is logged, the audience or group
+    is above the minimum size, and nothing crosses to another business line.'
+  kind: privacy
+  as_of: false
+counted_per: use × date
+coverage: Uses checked before activation
+example: Allowed — consent, size 18,400, one business line
+why: 'Trust is the product: a use that fails the check is stopped, whatever its value.'
+reads:
+- pa.consent
+- brg.bu_consent
+- pa.marketing-audience
+- vs.merchant-category
+- vs.solution-family
+- vs.consent-purpose-and-channel
+reads_text:
+- Consent
+- Consent (dated)
+- Marketing Audience
+- Reference lists
+tags:
+- V0.3 Baseline

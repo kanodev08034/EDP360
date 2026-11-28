@@ -1,0 +1,70 @@
+id: ent.partner-merchant
+type: entity
+name: Partner Merchant
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: A business that accepts Edenred solutions as payment, under a contract with Edenred — restaurants and retailers
+  in Benefits & Engagement; fuel networks, workshops and toll operators in Mobility. Its outlets (stores, stations, workshops)
+  are its Acceptance Points, and together they form the acceptance network (closed, filtered or open loop).
+group: A
+class: master
+domain: dom.d06
+generic_sor: sor.merchant-acquiring-settlement
+declared_sor: Paytech
+assets:
+  a360.user360: reads
+  a360.vehicle360: reads
+  a360.merchant360: built_on
+  a360.finance360: built_on
+business_line: Both
+standard: ISO 18245 merchant category codes
+conformance: conforms
+key_fields:
+- field: partner_merchant_id
+  holds: Network identifier
+  type: id, key
+- field: legal_name
+  holds: Registered name
+  type: text
+- field: tax_identifier
+  holds: Tax identifier
+  type: text
+  pii: PII if sole trader
+- field: tax_identifier_type
+  holds: Kind of tax identifier
+  type: picklist
+  value_sets:
+  - vs.tax-identifier-type
+- field: accepted_solution_families
+  holds: Which Edenred solutions it accepts
+  type: multi-select
+  value_sets:
+  - vs.solution-family
+- field: network_membership_status
+  holds: Active · suspended
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+- field: merchant_address
+  holds: Address
+  type: address
+- field: settlement_account_key
+  holds: Payout bank account, masked
+  type: masked
+  pii: business-sensitive · kept only in the Core Issuing & Payments Platform
+- field: acceptance_point_refs
+  holds: Its outlets, each an Acceptance Point
+  type: refs
+relations:
+- field: acceptance_point_refs
+  to: ent.acceptance-point
+  kind: reference
+- to: ent.legal-entity
+  kind: role
+  note: A role of the Legal Entity, linked by a dated bridge at Primary.
+tags:
+- V0.3 Baseline

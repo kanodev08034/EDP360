@@ -1,0 +1,21 @@
+id: q.q_partners
+type: question
+name: Which partners bring us clients, and what do we owe them?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+asked_by: Partner manager, Finance
+decision: Commission payments, and which partners to invest in
+example_answer: Two brokers brought 14% of new clients this year; commission is due to 6 partners in October
+reads:
+- ca.f_partner_clients
+- ca.f_commission
+freshness:
+  cadence: once a month
+  class: batch
+  when: Once a month, for the commission run
+  basis: proposed

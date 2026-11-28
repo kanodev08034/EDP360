@@ -1,0 +1,15 @@
+id: pat.batch-extract
+type: integration-pattern
+name: Batch extract
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+tools: scheduled file or ETL extract
+freshness_classes:
+- batch
+source_tier: any
+when: The last resort, when no connector or event feed is possible. As a target it needs a written justification.
+target_allowed: with justification
+source: salesforce-target-architecture — batch/ETL, last resort

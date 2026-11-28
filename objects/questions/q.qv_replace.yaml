@@ -1,0 +1,27 @@
+id: q.qv_replace
+type: question
+name: Should I keep or replace this vehicle?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.vehicle360
+asked_by: Fleet manager
+decision: Replacement plan
+example_answer: 'Replace pickup 004521 in March: maintenance up 40% in a year, resale value falling'
+reads:
+- ca.fv_replace
+freshness:
+  cadence: once a month
+  class: batch
+  when: Once a month, for the replacement plan
+  basis: proposed
+  outside:
+  - entity: ent.lease-contract
+    why: leasing companies send monthly files
+    cadence: once a month
+  - entity: ent.maintenance-order
+    why: workshops send daily invoices
+    cadence: once a day

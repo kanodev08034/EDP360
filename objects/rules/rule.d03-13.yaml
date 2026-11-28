@@ -1,0 +1,32 @@
+id: rule.d03-13
+type: rule
+name: D03.13
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: domain
+domain: dom.d03
+rule: A Residual Value Reference and an Energy Price Index carry their source, version and validity dates.
+severity: block
+kind: entity
+entities:
+- ent.solution
+- ent.business-verification
+- ent.metric-definition
+- ent.business-unit
+- ent.business-signal
+- ent.recommendation
+- ent.legal-entity
+- ent.place
+- ent.residual-value-reference
+- ent.energy-price-index
+checks:
+- n: 1
+  text: A Residual Value Reference and an Energy Price Index carry their source, version and validity dates.
+  kind: policy
+  targets:
+  - ent.residual-value-reference
+  - ent.energy-price-index
+  derived: true

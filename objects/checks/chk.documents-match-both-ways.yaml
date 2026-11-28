@@ -1,0 +1,10 @@
+id: chk.documents-match-both-ways
+type: check
+name: Documents match both ways
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+example: Sales Order ↔ Final Order; Final Order ↔ Client Invoice; Charging Session ↔ Client Invoice or payout
+outcome: Orphans reported to both owners

@@ -1,0 +1,12 @@
+id: rule.rd9
+type: rule
+name: RD9
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: register
+rule: 'A published standard is adopted as it is, then mapped: where a list or an entity follows an industry standard, its
+  codes and names are the standard''s, and local codes map to them.'
+severity: warn

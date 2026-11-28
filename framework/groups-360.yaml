@@ -1,0 +1,19 @@
+groups_360:
+  across_business_lines:
+    name: Across business lines
+    meaning: The same design, built in each business line — one instance per line, never merged.
+    assets:
+    - client360
+    - finance360
+  benefits_engagement:
+    name: Benefits & Engagement
+    meaning: Users, and the merchants that accept our solutions.
+    assets:
+    - user360
+    - merchant360
+  mobility:
+    name: Mobility
+    meaning: Vehicles, and the chargers they use.
+    assets:
+    - vehicle360
+    - infrastructure360

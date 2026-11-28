@@ -1,0 +1,38 @@
+id: vs.charging-connector-format
+type: value-set
+name: Charging connector format
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: SOCKET · CABLE (OCPI)
+scope: global
+tier: 1
+used_by_text: Charging Connector
+standard: OCPI connector format
+conformance: conforms
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: SOCKET
+    label:
+      en: SOCKET
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CABLE
+    label:
+      en: CABLE
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

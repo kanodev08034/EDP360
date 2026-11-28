@@ -1,0 +1,56 @@
+id: ent.evse-status-change
+type: entity
+name: EVSE Status Change
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+definition: 'Each change of status of a charging point, with its time: available, charging, faulted, offline. It gives the
+  availability of every charger.'
+group: D
+class: event
+domain: dom.d13
+generic_sor: sor.charger-events
+declared_sor: OCPP integration platform — to identify
+assets:
+  a360.infrastructure360: built_on
+business_line: Mobility
+standard: OCPP 2.1 status notifications, per connector
+conformance: conforms
+key_fields:
+- field: evse_status_change_id
+  holds: Identifier
+  type: id, key
+- field: evse_ref
+  holds: The EVSE
+  type: ref
+- field: charging_connector_ref
+  holds: The Charging Connector reported
+  type: ref
+- field: charging_connector_status
+  holds: 'OCPP status: available · occupied · reserved · unavailable · faulted'
+  type: lifecycle
+  value_sets:
+  - vs.charging-connector-status
+- field: connector_error_code
+  holds: The error the charger reports with the status, as the standard names it
+  type: picklist
+  value_sets:
+  - vs.charger-error-code
+- field: vendor_error_code
+  holds: The manufacturer's own error code, kept as sent (the standard's name)
+  type: text
+- field: occurred_at
+  holds: When the status changed
+  type: ts
+relations:
+- field: evse_ref
+  to: ent.evse
+  kind: reference
+- field: charging_connector_ref
+  to: ent.charging-connector
+  kind: reference
+tags:
+- V0.4 Baseline

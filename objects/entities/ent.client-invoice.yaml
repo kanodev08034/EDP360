@@ -1,0 +1,115 @@
+id: ent.client-invoice
+type: entity
+name: Client Invoice
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: A billing document issued to a Client.
+group: C
+class: document
+domain: dom.d10
+generic_sor: sor.invoicing-receivables
+declared_sor: Oracle Cloud ERP (SAXO)
+assets:
+  a360.client360: built_on
+  a360.vehicle360: reads
+  a360.infrastructure360: reads
+  a360.finance360: built_on
+business_line: Both
+standard: EN 16931 European e-invoice (Peppol BIS)
+conformance: conforms
+key_fields:
+- field: client_invoice_id
+  holds: Identifier
+  type: id, key
+- field: client_invoice_number
+  holds: The fiscal number printed on the invoice
+  type: text
+- field: invoice_type_code
+  holds: 380 invoice · 381 credit note · 384 corrected · 386 prepayment
+  type: code
+  value_sets:
+  - vs.invoice-type
+- field: invoice_issue_date
+  holds: Issue date; the as-of date for re-keying
+  type: date
+- field: invoice_due_date
+  holds: Payment due date
+  type: date
+- field: client_ref
+  holds: The Client
+  type: ref
+- field: billing_account_ref
+  holds: The Billing Account
+  type: ref
+- field: buyer_reference
+  holds: The client's own order or cost-centre reference (EN 16931)
+  type: text
+- field: seller_vat_identifier
+  holds: Seller's VAT identifier, as printed
+  type: identifier
+- field: buyer_vat_identifier
+  holds: Buyer's VAT identifier, as printed
+  type: identifier
+- field: billing_period_start_date
+  holds: Start of the billing period
+  type: date
+- field: billing_period_end_date
+  holds: End of the billing period
+  type: date
+- field: invoice_net_amount
+  holds: Total excluding VAT
+  type: currency
+- field: invoice_vat_amount
+  holds: Total VAT
+  type: currency
+- field: invoice_gross_amount
+  holds: Total including VAT
+  type: currency
+- field: invoice_due_amount
+  holds: Amount due for payment
+  type: currency
+- field: vat_breakdown
+  holds: 'Per VAT category: taxable amount, rate, VAT'
+  type: code
+  value_sets:
+  - vs.vat-category
+- field: invoice_lines
+  holds: 'Per line: line ID, quantity, unit, net amount, VAT category, item name, line type (face value · commission · fee)'
+  type: lines
+  value_sets:
+  - vs.invoice-line-type
+  - vs.vat-category
+- field: invoice_currency
+  holds: Currency of the invoice
+  type: code
+  value_sets:
+  - vs.currency
+- field: client_invoice_status
+  holds: Issued → paid → overdue → disputed
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+- field: payment_reference
+  holds: The payment reference the client quotes when paying
+  type: identifier
+- field: collections_stage
+  holds: Collections stage
+  type: picklist
+  value_sets:
+  - vs.collections-stage
+- field: invoice_document_uri
+  holds: Where the invoice document is stored
+  type: uri
+relations:
+- field: client_ref
+  to: ent.client
+  kind: reference
+- field: billing_account_ref
+  to: ent.billing-account
+  kind: reference
+tags:
+- V0.3 Baseline

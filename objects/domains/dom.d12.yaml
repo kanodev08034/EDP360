@@ -1,0 +1,449 @@
+id: dom.d12
+type: domain
+name: D12 Marketing, Prospects & Leads
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: 'Before the relationship: prospects, campaigns, consent and outreach.'
+family: Customer Lifecycle
+family_definition: 'The revenue engine: from first touch to signed commerce, with a different privacy regime at each stage.'
+client360_bundle: false
+why: Prospects and campaigns; 'client or prospect' is answered by the D03 Enterprise Data & Referential tool from Core360
+  identity
+rule_scope:
+  entities:
+  - ent.prospect
+  - ent.marketing-campaign
+  - ent.consent
+  - ent.marketing-audience
+  - ent.marketing-activation-event
+  - ent.marketing-offer
+  delivered_by: sales · marketing · consent
+  bindings_to_check: Salesforce (outbound Lead; Account in prospect status for self-serve); Marketing Cloud Next in the Home
+    Org; HubSpot while transitional.
+mcp_server:
+  market_anchor: Salesforce Marketing Cloud, Hubspot.
+  implementation: []
+  groups:
+  - name: Core actions
+    actions:
+    - tool: find-prospects
+      name: Find prospects
+      tier: R0
+      action: Search leads by firmographic criteria and score
+      zone: certified
+      systems_of_record: []
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Braze
+        - Marketing Cloud Next
+        - Selligent
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d12-get-campaign-performance-metrics
+      name: Get campaign performance metrics
+      tier: R0
+      action: Get campaign performance metrics
+      zone: certified
+      systems_of_record:
+      - marketing
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Braze
+        - Marketing Cloud Next
+        - Selligent
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d12-get-segment-definitions
+      name: Get segment definitions
+      tier: R0
+      action: Get segment definitions
+      zone: certified
+      systems_of_record:
+      - marketing
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Braze
+        - Marketing Cloud Next
+        - Selligent
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: prospect-profile
+      name: Prospect profile
+      tier: R0
+      action: Get a lead's stage and status
+      zone: certified
+      systems_of_record: []
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Braze
+        - Marketing Cloud Next
+        - Selligent
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d12-get-channel-or-engagement-analytics
+      name: Get channel or engagement analytics
+      tier: R0
+      action: Get channel / engagement analytics
+      zone: certified
+      systems_of_record:
+      - marketing
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Braze
+        - Marketing Cloud Next
+        - Selligent
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d12-access-enriched-prospect-data
+      name: Access enriched prospect data
+      tier: R1
+      action: Access enriched prospect data (external sources)
+      zone: certified
+      systems_of_record:
+      - marketing
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Braze
+        - Marketing Cloud Next
+        - Selligent
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: check-consent
+      name: Check consent
+      tier: R1
+      action: Retrieve individual lead PII and consent status
+      zone: certified
+      systems_of_record:
+      - consent
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Didomi
+        - OneTrust
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: engagement-history
+      name: Engagement history
+      tier: R1
+      action: Access behavioural / engagement profiles
+      zone: certified
+      systems_of_record: []
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Braze
+        - Marketing Cloud Next
+        - Selligent
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d12-retrieve-suppression-or-opt-out-lists
+      name: Retrieve suppression or opt-out lists
+      tier: R1
+      action: Retrieve suppression / opt-out lists
+      zone: certified
+      systems_of_record:
+      - marketing
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Braze
+        - Marketing Cloud Next
+        - Selligent
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d12-access-scoring-model-inputs
+      name: Access scoring-model inputs
+      tier: R1
+      action: Access scoring-model inputs (individual)
+      zone: certified
+      systems_of_record:
+      - marketing
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Braze
+        - Marketing Cloud Next
+        - Selligent
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: draft-outreach
+      name: Draft outreach
+      tier: W1
+      action: Create or propose an outreach sequence
+      zone: master
+      systems_of_record:
+      - sales
+      target:
+        products:
+        - Salesforce
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Salesforce
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d12-draft-campaign-content
+      name: Draft campaign content
+      tier: W1
+      action: Draft campaign content (routes to review)
+      zone: master
+      systems_of_record:
+      - marketing
+      target:
+        products:
+        - Braze
+        - Marketing Cloud Next
+        - Selligent
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Braze
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d12-update-a-lead-stage-or-score
+      name: Update a lead stage or score
+      tier: W1
+      action: Update a lead stage / score
+      zone: master
+      systems_of_record:
+      - marketing
+      target:
+        products:
+        - Braze
+        - Marketing Cloud Next
+        - Selligent
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Braze
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d12-propose-a-segment-or-audience
+      name: Propose a segment or audience
+      tier: W1
+      action: Propose a segment / audience
+      zone: master
+      systems_of_record:
+      - marketing
+      target:
+        products:
+        - Braze
+        - Marketing Cloud Next
+        - Selligent
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Braze
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d12-draft-a-nurture-or-journey-flow
+      name: Draft a nurture or journey flow
+      tier: W1
+      action: Draft a nurture / journey flow
+      zone: master
+      systems_of_record:
+      - marketing
+      target:
+        products:
+        - Braze
+        - Marketing Cloud Next
+        - Selligent
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Braze
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: launch-a-campaign
+      name: Launch a campaign
+      tier: W2
+      action: Launch a campaign to an external audience
+      zone: master
+      systems_of_record: []
+      target:
+        products:
+        - Braze
+        - Marketing Cloud Next
+        - Selligent
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d12-send-marketing-communications-externally
+      name: Send marketing communications externally
+      tier: W2
+      action: Send marketing communications externally
+      zone: master
+      systems_of_record:
+      - marketing
+      target:
+        products:
+        - Braze
+        - Marketing Cloud Next
+        - Selligent
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d12-sync-or-export-an-audience-to-an-ad-platform
+      name: Sync or export an audience to an ad platform
+      tier: W2
+      action: Sync / export an audience to an ad platform
+      zone: master
+      systems_of_record:
+      - marketing
+      target:
+        products:
+        - Braze
+        - Marketing Cloud Next
+        - Selligent
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d12-activate-a-journey-or-automation
+      name: Activate a journey or automation
+      tier: W2
+      action: Activate a journey / automation
+      zone: master
+      systems_of_record:
+      - marketing
+      target:
+        products:
+        - Braze
+        - Marketing Cloud Next
+        - Selligent
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d12-modify-a-lead-scoring-model
+      name: Modify a lead-scoring model
+      tier: W2
+      action: Modify a lead-scoring model
+      zone: master
+      systems_of_record:
+      - marketing
+      target:
+        products:
+        - Braze
+        - Marketing Cloud Next
+        - Selligent
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: create-a-lead
+      name: Create a lead
+      tier: W1
+      action: Outbound leads only
+      zone: master
+      systems_of_record:
+      - sales
+      target:
+        products:
+        - Salesforce
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Salesforce
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+  source: 'domains.md (27 Oct 2026): tier tables, extensions (C68), C22 tool names'

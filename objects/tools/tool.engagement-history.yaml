@@ -1,0 +1,15 @@
+id: tool.engagement-history
+type: tool
+name: Engagement history
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d12
+tier: R1
+action: Access behavioural / engagement profiles
+name_status: canonical
+zone: certified
+source: domains.md, C22 tool table

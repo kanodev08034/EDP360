@@ -1,0 +1,11 @@
+id: rul.evinfra360-name
+type: ruling
+name: The charging-infrastructure 360 is EVinfra360
+decided_by: GC
+decided_on: '2026-10-31'
+option: as asked
+proposals:
+- prop.evinfra360-name
+decision_record: _inbox/reviews/review-vehicle360-evinfra360-20261031.md
+register_number: null
+applied_in: rel.v0-2-baseline

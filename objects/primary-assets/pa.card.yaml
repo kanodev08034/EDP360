@@ -1,0 +1,20 @@
+id: pa.card
+type: primary-asset
+name: Card
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.card
+class: master
+kind: Resolved master
+anchor: Card token (never the full number)
+assets:
+  a360.client360: reads
+  a360.user360: built_on
+  a360.vehicle360: built_on
+tags:
+- V0.3 Baseline

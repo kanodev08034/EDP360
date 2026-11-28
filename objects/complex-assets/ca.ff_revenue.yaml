@@ -1,0 +1,54 @@
+id: ca.ff_revenue
+type: complex-asset
+name: Revenue by business unit
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  note: Business-unit finance (D10 Finance & Invoicing)
+  steward: null
+asset_360: a360.finance360
+local_id: ff_revenue
+business_rules:
+- n: 1
+  text: 'Invoiced revenue of the Edenred Companies that run the business unit: client invoices net of credit notes, excluding
+    tax, by issue date, converted at the month''s rate.'
+  kind: calculation
+  as_of: false
+- n: 2
+  text: In Mobility, add the commission kept on merchant settlements, where the business unit earns it.
+  kind: calculation
+  as_of: false
+- n: 3
+  text: Revenue between Edenred Companies is removed once the ledger carries the counterparty (to confirm with Finance).
+  kind: calculation
+  as_of: false
+- n: 4
+  text: The same rule in both business lines; each line's figure comes from its own instance.
+  kind: calculation
+  as_of: false
+counted_per: business unit × month
+coverage: Share of invoice value linked to a client and a solution
+example: 'October: Benefits & Engagement 1.20 million · Mobility 2.35 million'
+why: One revenue figure, whichever screen it comes from — and each euro traced to an invoice or a settlement.
+reads:
+- pa.client-invoice
+- pa.merchant-settlement
+- pa.edenred-company
+- pa.business-unit
+- brg.bf_bu_company
+- pa.client
+- brg.b2
+- brg.b16
+reads_text:
+- Client Invoice
+- Merchant Settlement
+- Edenred Company
+- Business Unit
+- Business unit ↔ Edenred Company (dated)
+- Client
+- Billing account
+- Finance customer
+- Reference lists
+tags:
+- V0.4 Baseline

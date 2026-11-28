@@ -1,0 +1,13 @@
+id: term.core-issuing-payments-platform
+type: term
+name: Core Issuing & Payments Platform
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Sources
+plain: Edenred's processing platform, where programs and cards are issued and every transaction happens — loads, payments,
+  merchant acceptance and settlement. It is Paytech, in every country and both business lines.
+example: A meal card is loaded on the 1st and used in a restaurant on the 3rd — both happen in Paytech.
+not: Core360, which holds certified data.

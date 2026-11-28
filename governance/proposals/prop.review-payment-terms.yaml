@@ -1,0 +1,14 @@
+id: prop.review-payment-terms
+type: proposal
+name: Review the proposed values of Payment terms (8)
+raised_by: Head of Assets Engineering & Acceleration
+raised_on: '2026-10-30'
+status: ruled
+review_by: role.finance-owner
+business_line: null
+source: 'the proposal basis of the list: usual B2B terms; Directive 2011/7/EU caps business terms at 60 days unless expressly
+  agreed'
+targets:
+- vs.payment-terms
+comments: []
+ruling: rul.reference-values-baseline

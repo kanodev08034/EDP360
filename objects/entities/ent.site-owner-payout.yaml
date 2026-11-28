@@ -1,0 +1,55 @@
+id: ent.site-owner-payout
+type: entity
+name: Site Owner Payout
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+definition: 'What we pay a site owner for hosting chargers, for a period: the charges it covers, the share agreed and the
+  amount.'
+group: C
+class: document
+domain: dom.d10
+generic_sor: sor.ev-charging
+declared_sor: Spirii, to confirm
+assets:
+  a360.infrastructure360: built_on
+  a360.finance360: built_on
+business_line: Mobility
+key_fields:
+- field: site_owner_payout_id
+  holds: Identifier
+  type: id, key
+- field: charging_site_ref
+  holds: The Charging Site
+  type: ref
+- field: site_owner_client_ref
+  holds: The site owner, a Client
+  type: ref
+- field: payout_period
+  holds: The month paid for (YYYY-MM)
+  type: period
+- field: payout_amount
+  holds: Amount
+  type: number
+- field: payout_currency
+  holds: Currency of the amount
+  type: code
+  value_sets:
+  - vs.currency
+- field: payout_status
+  holds: Calculated · approved · paid
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+relations:
+- field: charging_site_ref
+  to: ent.charging-site
+  kind: reference
+- field: site_owner_client_ref
+  to: ent.client
+  kind: reference
+tags:
+- V0.3 Baseline

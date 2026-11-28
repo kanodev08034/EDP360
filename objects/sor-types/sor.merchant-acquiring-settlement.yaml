@@ -1,0 +1,20 @@
+id: sor.merchant-acquiring-settlement
+type: sor-type
+name: Merchant acquiring & settlement
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: merchant_acquiring_settlement
+group: Instruments, programs and operations
+masters:
+- ent.partner-merchant
+- ent.acceptance-point
+- ent.merchant-settlement
+- ent.basket-line
+domains:
+- dom.d06
+domains_text: D06 Payments & Settlement
+tags:
+- V0.3 Baseline

@@ -1,0 +1,267 @@
+id: vs.vehicle-class-powertrain-emission-class
+type: value-set
+name: Vehicle class, powertrain, emission class
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: UNECE category (M1 · M2 · M3 · N1 · N2 · N3 · L · O) · powertrain (combustion · hybrid · plug-in hybrid · battery
+  electric · fuel cell · flex-fuel) · Euro emission class; national classes beneath
+scope: per country
+tier: 2
+used_by_text: Vehicle
+standard: UNECE vehicle categories; Euro emission classes
+conformance: conforms
+review_date: null
+enumerated: true
+local_beneath: national classes
+proposal_basis: Euro classes for light vehicles (Euro 1 to 7) and heavy-duty engines (Euro I to VI)
+dimensions:
+- name: UNECE category
+  values:
+  - code: M1
+    label:
+      en: M1
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: M2
+    label:
+      en: M2
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: M3
+    label:
+      en: M3
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: N1
+    label:
+      en: N1
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: N2
+    label:
+      en: N2
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: N3
+    label:
+      en: N3
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: L
+    label:
+      en: L
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: O
+    label:
+      en: O
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: powertrain
+  values:
+  - code: COMBUSTION
+    label:
+      en: combustion
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: HYBRID
+    label:
+      en: hybrid
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: PLUG_IN_HYBRID
+    label:
+      en: plug-in hybrid
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: BATTERY_ELECTRIC
+    label:
+      en: battery electric
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: FUEL_CELL
+    label:
+      en: fuel cell
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: FLEX_FUEL
+    label:
+      en: flex-fuel
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: emission class
+  values:
+  - code: EURO_1
+    label:
+      en: Euro 1
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: EURO_2
+    label:
+      en: Euro 2
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: EURO_3
+    label:
+      en: Euro 3
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: EURO_4
+    label:
+      en: Euro 4
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: EURO_5
+    label:
+      en: Euro 5
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: EURO_6
+    label:
+      en: Euro 6
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: EURO_7
+    label:
+      en: Euro 7
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: HD_EURO_I
+    label:
+      en: Euro I
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: HD_EURO_II
+    label:
+      en: Euro II
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: HD_EURO_III
+    label:
+      en: Euro III
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: HD_EURO_IV
+    label:
+      en: Euro IV
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: HD_EURO_V
+    label:
+      en: Euro V
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: HD_EURO_VI
+    label:
+      en: Euro VI
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ZERO_EMISSION
+    label:
+      en: Zero emission
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+tags:
+- V0.3 Baseline

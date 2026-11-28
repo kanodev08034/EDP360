@@ -1,0 +1,11 @@
+id: rule.u1
+type: rule
+name: U1
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: common
+rule: The envelope is complete; source_record_id is unique and not null within its instance.
+severity: block

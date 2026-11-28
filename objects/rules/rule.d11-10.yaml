@@ -1,0 +1,34 @@
+id: rule.d11-10
+type: rule
+name: D11.10
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d11
+rule: A Digital Usage Event's name is in the tracking plan of its portal, by version.
+severity: quarantine
+kind: entity
+entities:
+- ent.client
+- ent.client-group
+- ent.client-unit
+- ent.client-contact
+- ent.distribution-partner
+- ent.opportunity
+- ent.voice-call
+- ent.written-conversation
+- ent.sales-activity
+- ent.service-case
+- ent.survey-response
+- ent.digital-usage-event
+checks:
+- n: 1
+  text: A Digital Usage Event's name is in the tracking plan of its portal, by version.
+  kind: policy
+  targets:
+  - ent.digital-usage-event#portal_or_app
+  derived: true

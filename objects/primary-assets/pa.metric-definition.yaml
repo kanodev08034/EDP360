@@ -1,0 +1,21 @@
+id: pa.metric-definition
+type: primary-asset
+name: Metric Definition
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+scope: per-entity
+entity: ent.metric-definition
+class: reference
+kind: Conformed reference
+versioning: Versioned; from the register
+assets:
+  a360.client360: reads
+  a360.user360: reads
+  a360.vehicle360: reads
+  a360.merchant360: reads
+  a360.infrastructure360: reads
+tags:
+- V0.3 Baseline

@@ -1,0 +1,27 @@
+id: rule.d04-5
+type: rule
+name: D04.5
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  steward: null
+rule_family: domain
+domain: dom.d04
+rule: An Employee's Organisation Unit exists in the same run.
+severity: quarantine
+kind: bundle
+entities:
+- ent.workplace-document
+- ent.employee
+- ent.organisation-unit
+- ent.office
+checks:
+- n: 1
+  text: An Employee's Organisation Unit exists in the same run.
+  kind: reference
+  targets:
+  - ent.employee#organisation_unit_ref
+  - ent.organisation-unit
+  derived: true
+bundle: Organisation

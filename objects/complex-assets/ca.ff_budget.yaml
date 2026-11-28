@@ -1,0 +1,40 @@
+id: ca.ff_budget
+type: complex-asset
+name: Actual against budget and forecast
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  note: Business-unit finance; Group Finance owns the plan versions
+  steward: null
+asset_360: a360.finance360
+local_id: ff_budget
+business_rules:
+- n: 1
+  text: Certified actual revenue, margin and cost per business unit, account and month, against the approved budget and the
+    latest approved forecast.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: The actual side is always the certified figure that ties to the close; the plan side is only compared, never added
+    to it.
+  kind: calculation
+  as_of: false
+counted_per: business unit × account × month
+coverage: Accounts with an approved plan figure, of accounts with actuals
+example: 'Benefits & Engagement: −2% against budget · Mobility: +4%'
+why: 'The comparison is only as good as its actual side: a plan compared with an untied figure explains nothing.'
+reads:
+- ca.ff_revenue
+- ca.ff_margin
+- pa.plan-figure
+- pa.gl-account
+- pa.business-unit
+reads_text:
+- Revenue by business unit
+- Margin by solution and client
+- Plan Figure
+- GL Account
+- Business Unit
+tags:
+- V0.4 Baseline

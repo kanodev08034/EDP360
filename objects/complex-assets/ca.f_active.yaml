@@ -1,0 +1,50 @@
+id: ca.f_active
+type: complex-asset
+name: Active client status
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  note: with one named person who decides between product lines
+  steward: null
+asset_360: a360.client360
+local_id: f_active
+business_rules:
+- n: 1
+  text: Two signals, both required, in each month of the window.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: 'The client orders again and again: a load or an order every month.'
+  kind: calculation
+  as_of: false
+- n: 3
+  text: 'Its people use what it buys: purchases, redemptions or fill-ups, counted per client, never per person.'
+  kind: calculation
+  as_of: false
+- n: 4
+  text: The window (for example 3 months) and the minimum share of active users are set per business line.
+  kind: calculation
+  as_of: false
+counted_per: client × month
+coverage: Share of loads, orders and purchases resolved to a client
+example: Yes — an order in each of the last 3 months; 1,180 of 1,240 employees used their card in October
+why: A client that still orders while its employees stop using the cards is at risk. A client whose employees still spend,
+  but which stopped ordering, is leaving. One signal alone misses both.
+reads:
+- pa.client
+- pa.client-program
+- pa.sales-order
+- pa.transaction
+- brg.b3
+- brg.b4
+reads_text:
+- Client
+- Client Program
+- Sales Order & Final Order
+- Transaction
+- Core Issuing & Payments client ID
+- Platform client code
+tags:
+- V0.3 Baseline

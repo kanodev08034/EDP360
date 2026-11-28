@@ -1,0 +1,11 @@
+id: term.run-and-run-status
+type: term
+name: Run and run status
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Delivery
+plain: One delivery of an entity or a bundle, checked against its contract and published as certified, certified with known
+  gaps, or not fit for use.

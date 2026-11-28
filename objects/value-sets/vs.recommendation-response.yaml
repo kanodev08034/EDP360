@@ -1,0 +1,52 @@
+id: vs.recommendation-response
+type: value-set
+name: Recommendation response
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: accepted · rejected · ignored · expired
+scope: global
+tier: 1
+used_by_text: Recommendation
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: ACCEPTED
+    label:
+      en: accepted
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: REJECTED
+    label:
+      en: rejected
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: IGNORED
+    label:
+      en: ignored
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: EXPIRED
+    label:
+      en: expired
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

@@ -1,0 +1,26 @@
+id: brg.bv5
+type: bridge
+name: Site and cost centre
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.vehicle360
+key: client_unit_id
+decides: Roll costs up the way the fleet manager is measured.
+example: Vehicle 004521 → North depot, since 2025
+entities:
+- ent.client-unit
+tags:
+- V0.3 Baseline
+ends:
+  from: Vehicle
+  to: the client's site and cost centre
+bridge_kind: relationship
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: null

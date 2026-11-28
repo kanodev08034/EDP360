@@ -1,0 +1,11 @@
+id: rul.agentic-lineage
+type: ruling
+name: Agentic lineage as objects of the model
+decided_by: GC
+decided_on: '2026-10-30'
+option: A
+proposals:
+- prop.agentic-lineage
+decision_record: claude/dr-2026-10-agentic-lineage.md
+register_number: null
+applied_in: rel.v0-1-baseline

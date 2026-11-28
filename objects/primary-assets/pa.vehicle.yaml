@@ -1,0 +1,20 @@
+id: pa.vehicle
+type: primary-asset
+name: Vehicle
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+scope: per-entity
+entity: ent.vehicle
+class: master
+kind: Resolved master
+anchor: VIN; registry number as second anchor; grade A–D
+assets:
+  a360.client360: reads
+  a360.vehicle360: built_on
+  a360.infrastructure360: reads
+tags:
+- V0.3 Baseline

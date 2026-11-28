@@ -1,0 +1,18 @@
+id: pa.merchant-settlement
+type: primary-asset
+name: Merchant Settlement
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.merchant-settlement
+class: event
+kind: Resolved event
+re_keyed_to: Partner Merchant, Acceptance Point
+assets:
+  a360.merchant360: built_on
+tags:
+- V0.3 Baseline

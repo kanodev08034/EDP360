@@ -1,0 +1,26 @@
+id: brg.bi_unit
+type: bridge
+name: Client depot
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.infrastructure360
+key: client_unit_id
+decides: A depot site seen as part of its client.
+example: Not fed yet
+entities:
+- ent.client-unit
+tags:
+- V0.3 Baseline
+ends:
+  from: Charging site
+  to: the client depot the site belongs to
+bridge_kind: relationship
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: null

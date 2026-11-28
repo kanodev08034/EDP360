@@ -1,0 +1,31 @@
+id: rule.d10-18
+type: rule
+name: D10.18
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: null
+rule_family: domain
+domain: dom.d10
+rule: 'A Plan Figure belongs to one Business Unit, one GL Account and one month, in one scenario and one version. An approved
+  version is never changed: a change is a new version.'
+severity: block
+kind: entity
+tags:
+- V0.4 Baseline
+entities:
+- ent.client-invoice
+- ent.client-payment
+- ent.gl-account
+- ent.edenred-company
+- ent.cost-allocation
+- ent.accounting-entry
+- ent.site-owner-payout
+- ent.energy-supply-invoice
+- ent.cost-centre
+- ent.supplier
+- ent.purchase-order
+- ent.supplier-invoice
+- ent.expense-report
+- ent.plan-figure

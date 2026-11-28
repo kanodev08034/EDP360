@@ -1,0 +1,11 @@
+id: rule.rd4
+type: rule
+name: RD4
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: register
+rule: Every label exists in the group's four languages before a value is published for use in that language.
+severity: warn

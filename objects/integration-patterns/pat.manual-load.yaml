@@ -1,0 +1,15 @@
+id: pat.manual-load
+type: integration-pattern
+name: Manual load
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+tools: spreadsheet or file loaded by a person
+freshness_classes:
+- batch
+source_tier: any
+when: Tactical only, while the real feed is built. Never a target; always transitional, with an end date or a migration trigger.
+target_allowed: false
+source: 'GC, 30 Oct 2026 (decision 3 A): a current, transitional pattern only, never a target'

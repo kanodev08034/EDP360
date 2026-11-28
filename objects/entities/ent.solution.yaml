@@ -1,0 +1,50 @@
+id: ent.solution
+type: entity
+name: Solution
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+definition: An Edenred offer in the catalogue — a meal or food card, a gift card, a fuel or multi-energy card, a toll tag,
+  maintenance, EV charging, a SaaS plan — as sold in one country and business line.
+group: B
+class: master
+domain: dom.d03
+generic_sor: sor.product-catalogue
+declared_sor: Product master
+assets:
+  a360.client360: reads
+  a360.user360: reads
+  a360.merchant360: reads
+  a360.finance360: built_on
+business_line: Both
+key_fields:
+- field: solution_id
+  holds: Product-master identifier
+  type: id, key
+- field: solution_name
+  holds: Commercial name
+  type: text
+- field: solution_family
+  holds: Meal · food · gift · fuel · toll · charging · SaaS…
+  type: picklist
+  value_sets:
+  - vs.solution-family
+- field: business_line
+  holds: Benefits & Engagement · Mobility · Complementary Solutions
+  type: picklist
+  value_sets:
+  - vs.business-line
+- field: solution_fulfilment_type
+  holds: Card · digital · tag · service
+  type: picklist
+  value_sets:
+  - vs.solution-fulfilment-type
+- field: pricing_model
+  holds: Commission · fee · subscription
+  type: picklist
+  value_sets:
+  - vs.price-type
+tags:
+- V0.3 Baseline

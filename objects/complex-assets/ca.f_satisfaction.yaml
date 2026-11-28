@@ -1,0 +1,33 @@
+id: ca.f_satisfaction
+type: complex-asset
+name: Satisfaction score
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.service-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+local_id: f_satisfaction
+business_rules:
+- n: 1
+  text: NPS or CSAT from survey answers, per client and quarter.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: Covers only the contacts who answer.
+  kind: filter
+  as_of: false
+counted_per: client × quarter
+coverage: Clients with at least one answer
+example: CSAT 2 of 5 after the last case
+reads:
+- pa.survey-response
+- pa.client-contact
+- brg.b9
+reads_text:
+- Survey Response
+- Client Contact
+- Contact (dated, personal data)
+tags:
+- V0.3 Baseline

@@ -1,0 +1,11 @@
+id: term.reference-data-register
+type: term
+name: Reference-data register
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Reference data
+plain: The single home of every internal pick list — segment, reason codes, statuses. Systems copy the lists; they never edit
+  them.

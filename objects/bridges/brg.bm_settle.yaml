@@ -1,0 +1,25 @@
+id: brg.bm_settle
+type: bridge
+name: Settlement line
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.merchant360
+key: merchant_settlement_ref
+decides: Which payments each settlement pays.
+example: Payment of 14 October → settlement of 15 October
+entities:
+- ent.merchant-settlement
+- ent.transaction
+ends:
+  from: Each payment
+  to: the settlement that pays each payment
+bridge_kind: source-key
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: null

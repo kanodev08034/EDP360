@@ -1,0 +1,600 @@
+id: dom.d10
+type: domain
+name: D10 Finance & Invoicing
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: Fiscal invoices, payments received, receivables, the general ledger and the company structure.
+family: Operations & Commerce
+family_definition: 'The regulated core: money moves, cards live, fleets run, bills recur. Most W2 actions sit here.'
+client360_bundle: true
+why: Invoices and client payments
+rule_scope:
+  entities:
+  - ent.client-invoice
+  - ent.client-payment
+  - ent.gl-account
+  - ent.edenred-company
+  - ent.cost-allocation
+  - ent.accounting-entry
+  - ent.site-owner-payout
+  - ent.energy-supply-invoice
+  - ent.cost-centre
+  - ent.supplier
+  - ent.purchase-order
+  - ent.supplier-invoice
+  - ent.expense-report
+  - ent.plan-figure
+  delivered_by: invoicing_receivables · general_ledger · procurement · expense_management · performance_management (plan figures).
+    The billing system never delivers Invoices
+  bindings_to_check: Oracle Cloud ERP (SAXO) per Edenred legal entity; Oracle EPM for the Business Units; the finance customer
+    key on invoices (bridge 16). Evalua for suppliers and purchase orders; the expense tool, to identify.
+mcp_server:
+  market_anchor: Oracle Cloud ERP (SAXO) suite.
+  implementation: []
+  groups:
+  - name: Core actions
+    actions:
+    - tool: d10-search-invoices-by-status-and-criteria
+      name: Search invoices by status and criteria
+      tier: R0
+      action: Search invoices by status and criteria
+      zone: certified
+      systems_of_record:
+      - invoicing_receivables
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Oracle Cloud ERP (SAXO)
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d10-get-ar-or-ap-aging-and-balances
+      name: Get AR or AP aging and balances
+      tier: R0
+      action: Get AR / AP aging and balances
+      zone: certified
+      systems_of_record:
+      - invoicing_receivables
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Oracle Cloud ERP (SAXO)
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d10-get-gl-account-or-cost-centre-data
+      name: Get GL account or cost-centre data
+      tier: R0
+      action: Get GL account / cost-centre data
+      zone: certified
+      systems_of_record:
+      - invoicing_receivables
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Oracle Cloud ERP (SAXO)
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d10-get-a-payment-s-status
+      name: Get a payment's status
+      tier: R0
+      action: Get a payment's status
+      zone: certified
+      systems_of_record:
+      - invoicing_receivables
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Oracle Cloud ERP (SAXO)
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d10-get-tax-or-withholding-rates
+      name: Get tax or withholding rates
+      tier: R0
+      action: Get tax / withholding rates
+      zone: certified
+      systems_of_record:
+      - invoicing_receivables
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Oracle Cloud ERP (SAXO)
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d10-access-pii-linked-invoice-or-payment-details
+      name: Access PII-linked invoice or payment details
+      tier: R1
+      action: Access PII-linked invoice / payment details
+      zone: certified
+      systems_of_record:
+      - invoicing_receivables
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Oracle Cloud ERP (SAXO)
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d10-retrieve-bank-or-payment-instruction-data
+      name: Retrieve bank or payment-instruction data
+      tier: R1
+      action: Retrieve bank / payment-instruction data
+      zone: certified
+      systems_of_record:
+      - invoicing_receivables
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Oracle Cloud ERP (SAXO)
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d10-access-tax-sensitive-records
+      name: Access tax-sensitive records
+      tier: R1
+      action: Access tax-sensitive records
+      zone: certified
+      systems_of_record:
+      - invoicing_receivables
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Oracle Cloud ERP (SAXO)
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d10-retrieve-vendor-or-customer-bank-accounts
+      name: Retrieve vendor or customer bank accounts
+      tier: R1
+      action: Retrieve vendor / customer bank accounts
+      zone: certified
+      systems_of_record:
+      - invoicing_receivables
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Oracle Cloud ERP (SAXO)
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d10-access-restricted-financial-statements
+      name: Access restricted financial statements
+      tier: R1
+      action: Access restricted financial statements (pre-close)
+      zone: certified
+      systems_of_record:
+      - invoicing_receivables
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Oracle Cloud ERP (SAXO)
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d10-propose-an-invoice-draft
+      name: Propose an invoice draft
+      tier: W1
+      action: Propose an invoice draft (routes to approval)
+      zone: master
+      systems_of_record:
+      - invoicing_receivables
+      target:
+        products:
+        - Oracle Cloud ERP (SAXO)
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Oracle Cloud ERP (SAXO)
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d10-draft-a-journal-entry
+      name: Draft a journal entry
+      tier: W1
+      action: Draft a journal entry
+      zone: master
+      systems_of_record:
+      - invoicing_receivables
+      target:
+        products:
+        - Oracle Cloud ERP (SAXO)
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Oracle Cloud ERP (SAXO)
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d10-propose-a-payment-run
+      name: Propose a payment run
+      tier: W1
+      action: Propose a payment run
+      zone: master
+      systems_of_record:
+      - invoicing_receivables
+      target:
+        products:
+        - Oracle Cloud ERP (SAXO)
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Oracle Cloud ERP (SAXO)
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d10-draft-a-credit-or-debit-memo
+      name: Draft a credit or debit memo
+      tier: W1
+      action: Draft a credit / debit memo
+      zone: master
+      systems_of_record:
+      - invoicing_receivables
+      target:
+        products:
+        - Oracle Cloud ERP (SAXO)
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Oracle Cloud ERP (SAXO)
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d10-propose-a-gl-reclassification
+      name: Propose a GL reclassification
+      tier: W1
+      action: Propose a GL reclassification
+      zone: master
+      systems_of_record:
+      - invoicing_receivables
+      target:
+        products:
+        - Oracle Cloud ERP (SAXO)
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Oracle Cloud ERP (SAXO)
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d10-issue-or-post-an-invoice
+      name: Issue or post an invoice
+      tier: W2
+      action: Issue / post an invoice
+      zone: master
+      systems_of_record:
+      - invoicing_receivables
+      target:
+        products:
+        - Oracle Cloud ERP (SAXO)
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d10-execute-a-payment-run
+      name: Execute a payment run
+      tier: W2
+      action: Execute a payment run
+      zone: master
+      systems_of_record:
+      - invoicing_receivables
+      target:
+        products:
+        - Oracle Cloud ERP (SAXO)
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d10-post-or-close-a-gl-period
+      name: Post or close a GL period
+      tier: W2
+      action: Post / close a GL period
+      zone: master
+      systems_of_record:
+      - invoicing_receivables
+      target:
+        products:
+        - Oracle Cloud ERP (SAXO)
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d10-approve-and-release-a-payment
+      name: Approve and release a payment
+      tier: W2
+      action: Approve and release a payment
+      zone: master
+      systems_of_record:
+      - invoicing_receivables
+      target:
+        products:
+        - Oracle Cloud ERP (SAXO)
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d10-post-a-manual-journal-entry-to-the-ledger
+      name: Post a manual journal entry to the ledger
+      tier: W2
+      action: Post a manual journal entry to the ledger
+      zone: master
+      systems_of_record:
+      - invoicing_receivables
+      target:
+        products:
+        - Oracle Cloud ERP (SAXO)
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+  - name: Edenred's own books, purchases and expenses
+    actions:
+    - tool: d10-get-budget-against-actuals-per-cost-centre
+      name: Get budget against actuals per cost centre
+      tier: R0
+      action: Get budget against actuals per cost centre
+      zone: certified
+      systems_of_record:
+      - general_ledger
+      - performance_management
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Oracle Cloud ERP (SAXO)
+        - Oracle EPM
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d10-get-supplier-spend-by-category-legal-entity-and-period
+      name: Get supplier spend by category, legal entity and period
+      tier: R0
+      action: Get supplier spend by category, legal entity and period
+      zone: certified
+      systems_of_record:
+      - procurement
+      - general_ledger
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Evalua
+        - Oracle Cloud ERP (SAXO)
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d10-get-a-purchase-order-s-or-a-supplier-invoice-s-status
+      name: Get a purchase order's or a supplier invoice's status
+      tier: R0
+      action: Get a purchase order's or a supplier invoice's status
+      zone: certified
+      systems_of_record:
+      - procurement
+      - general_ledger
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Evalua
+        - Oracle Cloud ERP (SAXO)
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d10-access-one-employee-s-expense-report
+      name: Access one employee's expense report
+      tier: R1
+      action: Access one employee's expense report
+      zone: certified
+      systems_of_record:
+      - expense_management
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - The expense tool (to identify)
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d10-access-a-supplier-s-bank-details
+      name: Access a supplier's bank details
+      tier: R1
+      action: Access a supplier's bank details
+      zone: certified
+      systems_of_record:
+      - procurement
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Evalua
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d10-propose-a-purchase-order
+      name: Propose a purchase order
+      tier: W1
+      action: Propose a purchase order
+      zone: master
+      systems_of_record:
+      - procurement
+      target:
+        products: &id001
+        - Evalua
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products: *id001
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products: *id001
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d10-propose-a-budget-reforecast
+      name: Propose a budget reforecast
+      tier: W1
+      action: Propose a budget reforecast
+      zone: master
+      systems_of_record:
+      - performance_management
+      target:
+        products: &id002
+        - Oracle EPM
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products: *id002
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products: *id002
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d10-draft-an-invoice-matching-exception
+      name: Draft an invoice-matching exception
+      tier: W1
+      action: Draft an invoice-matching exception
+      zone: master
+      systems_of_record:
+      - general_ledger
+      - procurement
+      target:
+        products: &id003
+        - Oracle Cloud ERP (SAXO)
+        - Evalua
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products: *id003
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products: *id003
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d10-approve-a-purchase-order-above-its-threshold
+      name: Approve a purchase order above its threshold
+      tier: W2
+      action: Approve a purchase order above its threshold
+      zone: master
+      systems_of_record:
+      - procurement
+      target:
+        products:
+        - Evalua
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d10-onboard-or-block-a-supplier
+      name: Onboard or block a supplier
+      tier: W2
+      action: Onboard or block a supplier
+      zone: master
+      systems_of_record:
+      - procurement
+      target:
+        products:
+        - Evalua
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d10-approve-an-expense-report
+      name: Approve an expense report
+      tier: W2
+      action: Approve an expense report
+      zone: master
+      systems_of_record:
+      - expense_management
+      target:
+        products:
+        - The expense tool (to identify)
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+  source: 'domains.md (27 Oct 2026): tier tables, extensions (C68), C22 tool names'

@@ -1,0 +1,456 @@
+id: dom.d03
+type: domain
+name: D03 Enterprise Data & Referential
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+definition: 'The group''s shared data: who companies and places are, the reference lists, the product catalogue, certified
+  metrics and the data catalogue.'
+family: Internal & Knowledge
+family_definition: 'What the organisation knows and how it works: content, shared data, collaboration and work management.'
+client360_bundle: true
+why: Business Verification, register observations, reference data
+rule_scope:
+  entities:
+  - ent.solution
+  - ent.business-verification
+  - ent.metric-definition
+  - ent.business-unit
+  - ent.business-signal
+  - ent.recommendation
+  - ent.legal-entity
+  - ent.place
+  - ent.residual-value-reference
+  - ent.energy-price-index
+  delivered_by: product_catalogue · business_verification · metric_semantic_catalogue · performance_management (Business Unit)
+    · official_register
+  bindings_to_check: the product master per BL (to confirm); the KYB provider per country (Creditsafe and/or Pappers, to confirm)
+    and the KYB file the CRM mirrors; Unity Catalog and Atlan; the register supplier per country (licence terms).
+  note: register observations. Legal Entity and Place are decided at Primary, in Core360
+mcp_server:
+  market_anchor: Databricks, Atlan, Data360.
+  implementation: []
+  groups:
+  - name: Core actions
+    actions:
+    - tool: d03-query-certified-kpis-and-aggregated-metrics
+      name: Query certified KPIs and aggregated metrics
+      tier: R0
+      action: Query certified KPIs and aggregated metrics
+      zone: certified
+      systems_of_record:
+      - identity_registry
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Core360 registry
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: company-reference
+      name: Company reference
+      tier: R0
+      action: Get product catalog and referential data
+      zone: certified
+      systems_of_record:
+      - identity_registry
+      - business_verification
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: The licensed register API answers it too
+        products:
+        - Licensed register API
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production. Cost per call; directors are personal data.
+      - option: Read the System of Record through its API product
+        products:
+        - Core360 registry
+        - KYB and company-data providers
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d03-browse-the-data-catalog-and-lineage
+      name: Browse the data catalog and lineage
+      tier: R0
+      action: Browse the data catalog and lineage
+      zone: certified
+      systems_of_record:
+      - identity_registry
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Core360 registry
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d03-get-an-asset-s-certification-tier-and-freshness
+      name: Get an asset's certification tier and freshness
+      tier: R0
+      action: Get an asset's certification tier and freshness
+      zone: certified
+      systems_of_record:
+      - identity_registry
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Core360 registry
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d03-search-the-business-glossary-or-semantic-layer
+      name: Search the business glossary or semantic layer
+      tier: R0
+      action: Search the business glossary / semantic layer
+      zone: certified
+      systems_of_record:
+      - identity_registry
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Core360 registry
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d03-access-individual-level-user360-or-client360
+      name: Access individual-level User360 or Client360
+      tier: R1
+      action: Access individual-level User360 / Client360 (PII)
+      zone: certified
+      systems_of_record:
+      - identity_registry
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Core360 registry
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d03-retrieve-row-level-secured-datasets
+      name: Retrieve row-level-secured datasets
+      tier: R1
+      action: Retrieve row-level-secured datasets
+      zone: certified
+      systems_of_record:
+      - identity_registry
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Core360 registry
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d03-access-pii-linked-lineage
+      name: Access PII-linked lineage
+      tier: R1
+      action: Access PII-linked lineage
+      zone: certified
+      systems_of_record:
+      - identity_registry
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Core360 registry
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d03-access-a-restricted-or-regulated-dataset
+      name: Access a restricted or regulated dataset
+      tier: R1
+      action: Access a restricted or regulated dataset
+      zone: certified
+      systems_of_record:
+      - identity_registry
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Core360 registry
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d03-retrieve-unmasked-sensitive-attributes
+      name: Retrieve unmasked sensitive attributes
+      tier: R1
+      action: Retrieve unmasked sensitive attributes
+      zone: certified
+      systems_of_record:
+      - identity_registry
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Core360 registry
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d03-propose-a-new-kpi-or-metric-definition
+      name: Propose a new KPI or metric definition
+      tier: W1
+      action: Propose a new KPI / metric definition (routes to certification)
+      zone: master
+      systems_of_record:
+      - identity_registry
+      target:
+        products:
+        - Core360 registry
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Core360 registry
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d03-draft-a-data-product-spec
+      name: Draft a data-product spec
+      tier: W1
+      action: Draft a data-product spec
+      zone: master
+      systems_of_record:
+      - identity_registry
+      target:
+        products:
+        - Core360 registry
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Core360 registry
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d03-request-access-to-a-governed-dataset
+      name: Request access to a governed dataset
+      tier: W1
+      action: Request access to a governed dataset
+      zone: master
+      systems_of_record:
+      - identity_registry
+      target:
+        products:
+        - Core360 registry
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Core360 registry
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d03-propose-a-glossary-or-definition-change
+      name: Propose a glossary or definition change
+      tier: W1
+      action: Propose a glossary / definition change
+      zone: master
+      systems_of_record:
+      - identity_registry
+      target:
+        products:
+        - Core360 registry
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Core360 registry
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: report-a-data-error
+      name: Report a data error
+      tier: W1
+      action: Flag a data-quality issue on an asset
+      zone: master
+      systems_of_record: []
+      target:
+        products:
+        - Core360 registry
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Core360 registry
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d03-certify-or-publish-a-primary-or-complex-asset
+      name: Certify or publish a Primary or Complex asset
+      tier: W2
+      action: Certify / publish a Primary or Complex asset
+      zone: people
+      systems_of_record:
+      - identity_registry
+      target:
+        products:
+        - Unity Catalog
+        how: A people-only action in the data plane; not offered to agents.
+      transitional: []
+      status: proposal
+    - tool: d03-modify-a-certified-kpi-definition
+      name: Modify a certified KPI definition
+      tier: W2
+      action: Modify a certified KPI definition
+      zone: master
+      systems_of_record:
+      - identity_registry
+      target:
+        products:
+        - Core360 registry
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d03-change-row-or-column-level-security
+      name: Change row or column-level security
+      tier: W2
+      action: Change row / column-level security
+      zone: master
+      systems_of_record:
+      - identity_registry
+      target:
+        products:
+        - Core360 registry
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d03-deprecate-or-retire-a-certified-asset
+      name: Deprecate or retire a certified asset
+      tier: W2
+      action: Deprecate / retire a certified asset
+      zone: master
+      systems_of_record:
+      - identity_registry
+      target:
+        products:
+        - Core360 registry
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: merge-or-split-two-client-records
+      name: Merge or split two client records
+      tier: W2
+      action: Merge or split two client records (a person approves; reversible — C45)
+      zone: master
+      systems_of_record:
+      - identity_registry
+      target:
+        products:
+        - Core360 registry
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d03-approve-a-dataset-access-grant
+      name: Approve a dataset access grant
+      tier: W2
+      action: Approve a dataset access grant
+      zone: master
+      systems_of_record:
+      - identity_registry
+      target:
+        products:
+        - Core360 registry
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: identify-client-or-prospect
+      name: 'Identify: client or prospect'
+      tier: R0
+      action: From Core360 identity resolution
+      zone: certified
+      systems_of_record:
+      - identity_registry
+      - sales
+      - business_verification
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      - option: Read the System of Record through its API product
+        products:
+        - Core360 registry
+        - KYB and company-data providers
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: check-official-register
+      name: Check official register
+      tier: R1
+      action: Licensed external register; directors are personal data
+      zone: outside
+      systems_of_record:
+      - business_verification
+      target:
+        products:
+        - KYB and company-data providers
+        how: An approved outside source, through the domain tool; companies only, always cited.
+      transitional: []
+      status: proposal
+  source: 'domains.md (27 Oct 2026): tier tables, extensions (C68), C22 tool names'

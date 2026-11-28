@@ -1,0 +1,18 @@
+id: pa.tyre-set
+type: primary-asset
+name: Tyre Set
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+scope: per-entity
+entity: ent.tyre-set
+class: master
+kind: Resolved master
+anchor: Tyre set ID; its Vehicle, dated
+assets:
+  a360.vehicle360: built_on
+tags:
+- V0.3 Baseline

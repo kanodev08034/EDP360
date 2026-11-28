@@ -1,0 +1,16 @@
+id: pat.internal
+type: integration-pattern
+name: Played by EDP 360
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+tools: Core360 · the model repository
+freshness_classes:
+- near-real-time
+- batch
+source_tier: none
+when: The role is played by EDP 360 itself; nothing is integrated.
+target_allowed: true
+source: semantic-entities — identity registry, signal register, recommendation log

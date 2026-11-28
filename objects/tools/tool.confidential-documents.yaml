@@ -1,0 +1,14 @@
+id: tool.confidential-documents
+type: tool
+name: Confidential documents
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+domain: dom.d01
+tier: R1
+action: Access confidential HR / Legal / Security documents
+name_status: canonical
+zone: content
+source: domains.md, C22 tool table

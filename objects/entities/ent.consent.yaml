@@ -1,0 +1,57 @@
+id: ent.consent
+type: entity
+name: Consent
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: A person's permission per purpose and channel (GDPR, LGPD), including the WhatsApp opt-in — honoured by agents
+  and marketing.
+group: E
+class: master
+domain: dom.d12
+generic_sor: sor.consent
+declared_sor: OneTrust, the standard; Didomi in a few places
+assets:
+  a360.client360: reads
+  a360.user360: reads
+business_line: Both
+key_fields:
+- field: consent_id
+  holds: Identifier
+  type: id, key
+- field: consenting_person_ref
+  holds: The person who gave or withdrew it
+  type: ref, several entities
+  pii: PII
+- field: consent_purpose
+  holds: Marketing · service · data sharing
+  type: picklist
+  value_sets:
+  - vs.consent-purpose-and-channel
+  pii: PII (preference)
+- field: consent_channel
+  holds: WhatsApp · email · SMS · voice
+  type: picklist
+  value_sets:
+  - vs.consent-purpose-and-channel
+- field: consent_status
+  holds: Granted · withdrawn
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+  pii: PII (preference)
+- field: consent_captured_at
+  holds: When it was given
+  type: ts
+- field: consent_capture_source
+  holds: Where it was given
+  type: text
+relations:
+- field: consenting_person_ref
+  to: ent.client-contact
+  kind: reference
+tags:
+- V0.3 Baseline

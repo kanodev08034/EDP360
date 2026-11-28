@@ -1,0 +1,21 @@
+id: q.qv_price
+type: question
+name: Am I paying too much per litre or per kWh?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.vehicle360
+asked_by: Fleet manager, purchasing
+decision: Which stations to steer drivers to
+example_answer: 4% above the regional average at five stations
+reads:
+- ca.fv_pricesite
+- ca.fv_index
+freshness:
+  cadence: once a week
+  class: batch
+  when: Once a week, to send drivers to cheaper stations
+  basis: The Four 360s

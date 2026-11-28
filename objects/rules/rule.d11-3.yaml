@@ -1,0 +1,37 @@
+id: rule.d11-3
+type: rule
+name: D11.3
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d11
+rule: A tax identifier delivered on a Client's or a Distribution Partner's record matches the format of its type and country.
+severity: warn
+kind: entity
+effect: the grade stays C or D
+entities:
+- ent.client
+- ent.client-group
+- ent.client-unit
+- ent.client-contact
+- ent.distribution-partner
+- ent.opportunity
+- ent.voice-call
+- ent.written-conversation
+- ent.sales-activity
+- ent.service-case
+- ent.survey-response
+- ent.digital-usage-event
+checks:
+- n: 1
+  text: A tax identifier delivered on a Client's or a Distribution Partner's record matches the format of its type and country.
+  kind: validity
+  targets:
+  - ent.client#country
+  - ent.client#business_line
+  - ent.distribution-partner
+  derived: true

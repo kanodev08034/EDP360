@@ -1,0 +1,11 @@
+id: inst.group
+type: instance
+name: Group
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+country: null
+business_line: null
+source: semantic-entities — the group-level roles are mapped once for the group

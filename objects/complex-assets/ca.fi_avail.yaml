@@ -1,0 +1,51 @@
+id: ca.fi_avail
+type: complex-asset
+name: Charger availability
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.charging-operations
+  business_line: Mobility
+  steward: null
+asset_360: a360.infrastructure360
+local_id: fi_avail
+business_rules:
+- n: 1
+  text: 'Uptime: the share of commissioned time each charging point (EVSE) could charge, counted from the commissioned date
+    of its charge point, per site and month.'
+  kind: calculation
+  as_of: false
+- n: 2
+  text: Outages come from the Charger Outage periods; offline counts as unavailable.
+  kind: calculation
+  as_of: false
+- n: 3
+  text: 'Uptime is shown twice: raw, and excluding the outages that carry a recorded exclusion reason (planned maintenance,
+    site closed by its owner, grid outage, damage by a third party), so an exclusion never hides a fault.'
+  kind: calculation
+  as_of: false
+- n: 4
+  text: Offline alerts arrive as Signals.
+  kind: calculation
+  as_of: false
+counted_per: EVSE × month
+coverage: EVSEs with a commissioned date and a status history for the whole month
+example: Uptime 91% of commissioned time in October; 94% excluding a planned maintenance day
+reads:
+- pa.charger-outage
+- pa.evse
+- pa.charge-point
+- pa.charging-site
+- pa.business-signal
+- pa.evse-status-change
+reads_text:
+- Charger Outage
+- EVSE
+- Charge Point
+- Charging Site
+- Business Signal
+- EVSE Status Change
+tags:
+- V0.4 Baseline
+why: Counting from commissioning, and showing the excluded time beside the raw figure, keeps uptime comparable between sites
+  and honest.

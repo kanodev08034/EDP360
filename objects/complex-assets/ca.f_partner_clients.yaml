@@ -1,0 +1,29 @@
+id: ca.f_partner_clients
+type: complex-asset
+name: Clients brought by partners
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+local_id: f_partner_clients
+business_rules:
+- n: 1
+  text: New and existing clients per partner, from the partner link on each client, as of the date the client signed.
+  kind: calculation
+  as_of: true
+counted_per: partner × month
+coverage: Clients with a partner link, against all new clients
+example: Two brokers brought 14% of new clients this year
+reads:
+- pa.distribution-partner
+- brg.b11
+- pa.client
+- pa.client-contract
+reads_text:
+- Distribution Partner
+- Distribution partner (reseller, broker)
+- Client
+- Client Contract

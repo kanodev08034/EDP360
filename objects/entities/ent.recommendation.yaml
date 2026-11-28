@@ -1,0 +1,112 @@
+id: ent.recommendation
+type: entity
+name: Recommendation
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+definition: 'One recommendation made by one of our models, rule cards or agents to one recipient about one subject: what was
+  proposed, by which model and version, with which score and explanation, and how the recipient responded. With the outcome
+  that followed, it is how a model is checked against reality. Example: "Propose gift cards to Maison Lemaire", cross-sell
+  score version 3, shown to the account manager, accepted, followed by an opportunity won.'
+group: E
+class: event
+domain: dom.d03
+generic_sor: sor.recommendation-log
+declared_sor: Core360, where models and agents record what they recommend
+assets:
+  a360.client360: reads
+  a360.user360: reads
+  a360.vehicle360: reads
+  a360.merchant360: reads
+  a360.infrastructure360: reads
+business_line: Both
+key_fields:
+- field: recommendation_id
+  holds: Identifier
+  type: id, key
+- field: recommendation_subject_type
+  holds: What it is about
+  type: picklist
+  value_sets:
+  - vs.tracked-subject-type
+- field: recommendation_subject_ref
+  holds: The record it is about
+  type: ref, several entities
+  pii: PII when the subject is a person
+- field: recommended_action
+  holds: The offer, solution or action proposed
+  type: text
+- field: decision_metric_definition_ref
+  holds: The model or rule card behind it, a Metric Definition
+  type: ref
+- field: decision_model_version
+  holds: Its version
+  type: text
+- field: recommendation_score
+  holds: The score behind it
+  type: number
+- field: recommendation_explanation
+  holds: The main criteria and their weights
+  type: text
+- field: occurred_at
+  holds: When it was issued
+  type: ts
+- field: recipient_ref
+  holds: 'Who received it: a Client Contact, a user or a Driver; or an employee identifier'
+  type: ref, several entities
+  pii: PII
+- field: recommendation_response
+  holds: Accepted · rejected · ignored · expired
+  type: picklist
+  value_sets:
+  - vs.recommendation-response
+- field: responded_at
+  holds: When the recipient responded
+  type: ts
+- field: outcome_record_ref
+  holds: The order, Opportunity or Transaction that followed
+  type: ref, several entities
+relations:
+- field: decision_metric_definition_ref
+  to: ent.metric-definition
+  kind: reference
+- field: recipient_ref
+  to: ent.client-contact
+  kind: reference
+- field: recipient_ref
+  to: ent.beneficiary
+  kind: reference
+- field: recipient_ref
+  to: ent.driver
+  kind: reference
+- field: recommendation_subject_ref
+  to: ent.client
+  kind: reference
+- field: recommendation_subject_ref
+  to: ent.beneficiary
+  kind: reference
+- field: recommendation_subject_ref
+  to: ent.driver
+  kind: reference
+- field: recommendation_subject_ref
+  to: ent.vehicle
+  kind: reference
+- field: recommendation_subject_ref
+  to: ent.partner-merchant
+  kind: reference
+- field: recommendation_subject_ref
+  to: ent.charging-site
+  kind: reference
+- field: outcome_record_ref
+  to: ent.opportunity
+  kind: reference
+- field: outcome_record_ref
+  to: ent.sales-order
+  kind: reference
+- field: outcome_record_ref
+  to: ent.transaction
+  kind: reference
+tags:
+- V0.3 Baseline

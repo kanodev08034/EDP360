@@ -1,0 +1,37 @@
+id: rule.d06-5
+type: rule
+name: D06.5
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d06
+rule: A Merchant Settlement's merchant exists; net amount = gross amount − fees.
+severity: quarantine
+kind: bundle
+bundle: Merchant
+entities:
+- ent.transaction
+- ent.partner-merchant
+- ent.acceptance-point
+- ent.merchant-settlement
+- ent.basket-line
+- ent.roaming-settlement
+checks:
+- n: 1
+  text: A Merchant Settlement's merchant exists
+  kind: reference
+  targets:
+  - ent.merchant-settlement#partner_merchant_ref
+  derived: true
+- n: 2
+  text: net amount = gross amount − fees.
+  kind: policy
+  targets:
+  - ent.merchant-settlement#gross_settlement_amount
+  - ent.merchant-settlement#settlement_fee_amount
+  - ent.merchant-settlement#net_settlement_amount
+  derived: true

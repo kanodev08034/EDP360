@@ -1,0 +1,12 @@
+binding,role,masters,current_system,current_platform_instance,current_pattern,current_freshness,current_label,current_end_date,current_migration_trigger,target_system,target_pattern,target_freshness,target_by,target_basis,candidates,owner
+bind.group.expense-management,Expense management,Expense Report,,,,,discovery,,,,,,,,,Finance owner
+bind.group.human-resources,Human resources,Employee · Organisation Unit,Workday,,,,discovery,,,,,,,,Workday,Group function owner
+bind.group.identity-registry,Identity registry,Legal Entity · Place,Core360 registry,,Played by EDP 360,,permanent,,,Core360 registry,Played by EDP 360,,,,,Group data owner
+bind.group.knowledge-documents,Knowledge & documents,Knowledge Article · Workplace Document,Confluence & SharePoint · Microsoft 365,,,,discovery,,,,,,,,,Group data owner
+bind.group.metric-semantic-catalogue,Metric & semantic catalogue,Metric Definition,Unity Catalog + Atlan,,,,transitional,,The Design Authority rules on the amendment of B5a.,Model repository,Played by EDP 360,,,,,Group data owner
+bind.group.procurement,Procurement,Supplier · Purchase Order,Evalua,,,,discovery,,,,,,,,Evalua,Finance owner
+bind.group.recommendation-log,Recommendation log,Recommendation,Core360,,Played by EDP 360,,permanent,,,Core360,Played by EDP 360,,,,,Group data owner
+bind.group.reference-data-register,Reference-data register,Residual Value Reference · Energy Price Index,Unity Catalog + Atlan,,,,transitional,,The Design Authority rules on the amendment of B5a.,Model repository,Played by EDP 360,,,,,Group data owner
+bind.group.signal-register,Signal register,Business Signal,Core360,,Played by EDP 360,,permanent,,,Core360,Played by EDP 360,,,,,Group data owner
+bind.group.work-it-service-management,Work & IT service management,Work Item · IT Incident · IT Problem · IT Change · Application · Device · Software Licence,Jira,,,,discovery,,,,,,,,,Group data owner
+bind.group.workplace-facilities,Workplace & facilities,Office,Workday,,,,discovery,,,,,,,,Workday,Group function owner

@@ -1,0 +1,13 @@
+id: prop.bridges-network-review
+type: proposal
+name: Bridges reclassified and completed; Merchant360 drafted; partners in Client360
+raised_by: Head of Assets Engineering & Acceleration
+raised_on: '2026-10-31'
+status: ruled
+source: _inbox/reviews/review-bridges-network-20261031.md
+targets:
+- a360.merchant360
+- brg.b11
+- q.q_partners
+comments: []
+ruling: rul.bridges-network-review

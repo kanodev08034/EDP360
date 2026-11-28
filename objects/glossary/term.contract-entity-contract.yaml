@@ -1,0 +1,12 @@
+id: term.contract-entity-contract
+type: term
+name: Contract (entity contract)
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Canonical model
+plain: What an entity's data must meet to be certified — its fields, its keys, its rules and its freshness.
+example: A billing account has a unique number and at least one link to a client.
+not: The commercial Client Contract with a client, which is an entity of its own.

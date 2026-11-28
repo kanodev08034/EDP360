@@ -1,0 +1,15 @@
+id: tool.client-pricing
+type: tool
+name: Client pricing
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d08
+tier: R1
+action: Access customer-specific pricing and margins
+name_status: canonical
+zone: certified
+source: domains.md, C22 tool table

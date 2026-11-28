@@ -1,0 +1,66 @@
+id: evt.expense-report
+type: event-type
+name: Expense Report changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  consulted:
+  - role.data-protection-officer
+  steward: null
+entity: ent.expense-report
+sor_type: sor.expense-management
+direction: from the source
+topic: group.expense-management.expense-report.v1
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: expense-report.draft
+  name: Expense Report draft
+  field: expense_report_status
+  value_set: vs.entity-status
+  dimension: Expense Report
+  to: DRAFT
+- event: expense-report.submitted
+  name: Expense Report submitted
+  field: expense_report_status
+  value_set: vs.entity-status
+  dimension: Expense Report
+  to: SUBMITTED
+- event: expense-report.approved
+  name: Expense Report approved
+  field: expense_report_status
+  value_set: vs.entity-status
+  dimension: Expense Report
+  to: APPROVED
+- event: expense-report.rejected
+  name: Expense Report rejected
+  field: expense_report_status
+  value_set: vs.entity-status
+  dimension: Expense Report
+  to: REJECTED
+- event: expense-report.paid
+  name: Expense Report paid
+  field: expense_report_status
+  value_set: vs.entity-status
+  dimension: Expense Report
+  to: PAID
+privacy:
+  level: personal
+  fields:
+  - field: employee_ref
+    handling: carried
+    basis: PII (via Employee)
+  - field: expense_lines
+    handling: carried
+    basis: PII possible in receipts
+  - field: approver_employee_ref
+    handling: carried
+    basis: PII (via Employee)
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.expense-report

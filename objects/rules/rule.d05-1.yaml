@@ -1,0 +1,28 @@
+id: rule.d05-1
+type: rule
+name: D05.1
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  note: which function holds it is to confirm
+  steward: null
+rule_family: domain
+domain: dom.d05
+rule: An IT Incident's problem and an IT Problem's change, when set, exist in the same instance.
+severity: warn
+kind: reference
+entities:
+- ent.work-item
+- ent.it-incident
+- ent.it-problem
+- ent.it-change
+checks:
+- n: 1
+  text: An IT Incident's problem and an IT Problem's change, when set, exist in the same instance.
+  kind: reference
+  targets:
+  - ent.it-incident#it_problem_ref
+  - ent.it-incident#it_change_ref
+  - ent.it-problem
+  derived: true

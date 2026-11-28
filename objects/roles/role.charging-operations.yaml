@@ -1,0 +1,11 @@
+id: role.charging-operations
+type: role
+name: Charging operations lead
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.productops-head
+  steward: null
+kind: ownership
+scoped_by_business_line: true
+definition: Owns the operation of charging sites.

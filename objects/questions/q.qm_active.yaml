@@ -1,0 +1,20 @@
+id: q.qm_active
+type: question
+name: Is the merchant active, and is its volume growing or falling?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.merchant360
+asked_by: Network manager
+decision: Which merchants to visit this quarter
+example_answer: Active in 38 of 40 restaurants; meal-card volume down 6% over three months
+reads:
+- ca.fm_active
+freshness:
+  cadence: once a month
+  class: batch
+  when: Once a month, for the network review
+  basis: proposed

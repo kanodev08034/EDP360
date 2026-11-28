@@ -1,0 +1,54 @@
+id: vs.collective-labour-agreement
+type: value-set
+name: Collective labour agreement
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: each country's labour agreements (joint committees), mapped
+scope: per country
+tier: 3
+used_by_text: Client
+review_date: null
+enumerated: true
+local_beneath: each country's agreements (joint committee numbers, sector agreements)
+proposal_basis: usual levels of collective bargaining
+dimensions:
+- name: agreement level
+  values:
+  - code: NATIONAL_CROSS_INDUSTRY
+    label:
+      en: National cross-industry
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: SECTOR
+    label:
+      en: Sector
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: COMPANY
+    label:
+      en: Company
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: NONE
+    label:
+      en: None
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+tags:
+- V0.3 Baseline

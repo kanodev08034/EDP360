@@ -1,0 +1,21 @@
+id: q.q_pay
+type: question
+name: Does the client pay on time, and is it solvent?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+asked_by: Finance, credit
+decision: Credit limits and collection effort
+example_answer: Pays in 47 days; no insolvency; credit score 71 out of 100
+reads:
+- ca.f_payment
+- ca.f_solvency
+freshness:
+  cadence: once a week
+  class: batch
+  when: Once a week, before the collection call
+  basis: The Four 360s

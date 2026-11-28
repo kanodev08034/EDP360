@@ -1,0 +1,30 @@
+id: q.qi_margin
+type: question
+name: Does each site make money, by Edenred's role, and is its price right?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.infrastructure360
+asked_by: Business line management, pricing
+decision: The tariff and the contract renewal of each site
+example_answer: Revenue €14,300 in October; margin 18% after energy, roaming fees and the site owner's share
+reads:
+- ca.fi_revenue
+- ca.fi_price
+- ca.fi_cost
+- ca.fi_margin
+freshness:
+  cadence: once a month
+  class: batch
+  when: Once a month, for tariffs and renewals
+  basis: proposed
+  outside:
+  - entity: ent.roaming-settlement
+    why: roaming partners settle monthly
+    cadence: once a month
+  - entity: ent.energy-supply-invoice
+    why: energy suppliers invoice monthly
+    cadence: once a month

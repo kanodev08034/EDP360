@@ -1,0 +1,83 @@
+id: ent.vehicle
+type: entity
+name: Vehicle
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+definition: A vehicle in a managed fleet, anchored on its VIN, with the national registry number as second anchor. Its plate,
+  client, cost centre and contract are dated, so a changed plate never splits one vehicle into two.
+group: D
+class: master
+domain: dom.d13
+generic_sor: sor.fleet-management
+declared_sor: Mobility Platform
+assets:
+  a360.client360: reads
+  a360.vehicle360: built_on
+  a360.infrastructure360: reads
+business_line: Mobility
+standard: ISO 3779 Vehicle Identification Number (VIN)
+conformance: conforms
+key_fields:
+- field: vehicle_id
+  holds: Identifier
+  type: uuid, key
+- field: registration_plate
+  holds: Registration plate
+  type: text
+  pii: quasi-PII (identifies the driver in small fleets)
+- field: vin
+  holds: Chassis number, 17 characters (ISO 3779)
+  type: text, unique
+- field: vehicle_make_model_year
+  holds: Make, model and year
+  type: text
+- field: fleet_client_ref
+  holds: The Client that owns or runs it
+  type: ref
+- field: assigned_driver_ref
+  holds: The Driver currently assigned
+  type: ref
+  pii: (PII via Driver)
+- field: energy_product
+  holds: 'Fuel or energy: group level and EN 16942 label'
+  type: picklist
+  value_sets:
+  - vs.energy-and-fuel-product
+- field: vehicle_class
+  holds: UNECE category; national classes beneath
+  type: picklist
+  value_sets:
+  - vs.vehicle-class-powertrain-emission-class
+- field: powertrain_type
+  holds: Combustion · hybrid · plug-in hybrid · battery electric · fuel cell · flex-fuel
+  type: picklist
+  value_sets:
+  - vs.vehicle-class-powertrain-emission-class
+- field: emission_class
+  holds: Euro emission class; national classes beneath
+  type: picklist
+  value_sets:
+  - vs.vehicle-class-powertrain-emission-class
+- field: distance_source
+  holds: Telematics or declared at the pump
+  type: picklist
+  value_sets:
+  - vs.vehicle-distance-source
+- field: vehicle_status
+  holds: Active · in maintenance · retired
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+relations:
+- field: fleet_client_ref
+  to: ent.client
+  kind: reference
+- field: assigned_driver_ref
+  to: ent.driver
+  kind: reference
+tags:
+- V0.3 Baseline

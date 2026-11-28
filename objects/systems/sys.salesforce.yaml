@@ -1,0 +1,50 @@
+id: sys.salesforce
+type: system
+name: Salesforce
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: Salesforce
+plays:
+- sor_type: sor.sales
+- sor_type: sor.customer-service
+- sor_type: sor.contract-management
+- sor_type: sor.order-capture
+- sor_type: sor.pricing-rating
+  note: self-serve price books
+- sor_type: sor.billing-subscription
+  note: simpler cases
+- sor_type: sor.conversations
+  note: human-handled messaging, where no conversation runtime runs
+default_integration:
+  status: baseline
+  source_instance: the org ID; one integration per org, whatever roles the org plays
+  modes:
+  - use: changes
+    pattern: pat.event-stream
+    tools: Salesforce Change Data Capture, read through the Pub/Sub API into Kafka
+    freshness: near-real-time
+    note: one change feed per object; each role's entities publish on their own topic (see objects/event-types)
+  - use: full run
+    pattern: pat.connector-sync
+    tools: Bulk API 2.0
+    freshness: batch
+    note: the first load, and the periodic full runs that find records not received; a change feed never says a record is missing
+  - use: platform share
+    pattern: pat.zero-copy
+    tools: Data360 zero copy · Delta Sharing
+    freshness: near-real-time
+    optional: true
+    note: what Data360 already holds; it still enters Raw through Layer 6, never by reverse ETL
+  rules:
+  - The object-to-entity mapping (which object is the Client, the Prospect, the Contract…) is written per org in the binding, never in the connector.
+  - Named transitions are derived in EDP 360 from the change feed; no Platform Event is built in the org for EDP 360, unless the meaning is in no field.
+  - Read only. Nothing is written back to the org (commandment 3).
+  - Formula fields do not reach the change feed; a field EDP 360 needs is either computed in EDP 360 from its rule card or read on the full run.
+  limits:
+  - Change Data Capture keeps events 72 hours; a consumer down longer catches up from a full run.
+  - Daily event delivery allocations depend on the org's edition and add-ons; to size per org at SCOPE.
+  - Change Data Capture is switched on object by object; the number of objects without the add-on is limited.
+  proposal: prop.events-and-integration-profiles

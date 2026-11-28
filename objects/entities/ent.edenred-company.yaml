@@ -1,0 +1,61 @@
+id: ent.edenred-company
+type: entity
+name: Edenred Company
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+definition: 'One of Edenred''s own legal companies: it signs contracts, issues invoices and keeps the books. A role of a Legal
+  Entity. Each invoicing instance in D10 Finance & Invoicing is one Edenred Company. Example: the Edenred company that issues
+  Maison Lemaire''s invoices.'
+group: F
+class: master
+domain: dom.d10
+generic_sor: sor.general-ledger
+declared_sor: Oracle Cloud ERP (SAXO), legal entity management
+assets:
+  a360.client360: reads
+  a360.merchant360: reads
+  a360.finance360: built_on
+business_line: Group
+key_fields:
+- field: edenred_company_id
+  holds: Identifier
+  type: id, key
+- field: legal_entity_ref
+  holds: The Legal Entity it is
+  type: ref
+- field: country_of_incorporation
+  holds: Country of incorporation
+  type: code
+  value_sets:
+  - vs.country
+- field: functional_currency
+  holds: ISO 4217
+  type: code
+  value_sets:
+  - vs.currency
+- field: parent_edenred_company_ref
+  holds: Its parent in the group structure
+  type: ref
+- field: business_unit_refs
+  holds: The Business Units it serves
+  type: refs
+- field: edenred_company_status
+  holds: Active · merged · closed
+  type: picklist
+  value_sets:
+  - vs.entity-status
+relations:
+- field: legal_entity_ref
+  to: ent.legal-entity
+  kind: reference
+- field: parent_edenred_company_ref
+  to: ent.edenred-company
+  kind: reference
+- field: business_unit_refs
+  to: ent.business-unit
+  kind: reference
+tags:
+- V0.3 Baseline

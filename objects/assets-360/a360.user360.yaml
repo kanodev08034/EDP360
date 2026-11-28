@@ -1,0 +1,445 @@
+id: a360.user360
+type: asset-360
+name: User360
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+business_line: Benefits & Engagement
+purpose: Who uses our benefits, how and where — to grow the use of every solution, and to build retail media and data products
+  that protect privacy.
+primary_assets:
+- local_id: pu_ben
+  primary_asset: pa.beneficiary
+  name: Beneficiary
+  kind: Resolved master
+  summary: one person, within the business line
+  identity: 'The Edenred user ID: one physical person within Benefits & Engagement and one country, across employers. Matched
+    on the national identity number where the law allows, then a verified sign-in identifier with the name. The national identity
+    number is never shown. Grade A to D.'
+  history: 'Employer, program and status dated: a user who changes jobs keeps one history.'
+  resolution: —
+  coverage: Cards with no beneficiary.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: role.identity-steward
+  example: Beneficiary B-55102 · employee of Maison Lemaire · grade A
+  entities:
+  - ent.beneficiary
+  tags:
+  - V0.4 Baseline
+- local_id: pu_card
+  primary_asset: pa.card
+  name: Card
+  kind: Resolved master
+  summary: token, never the full number
+  identity: Card token.
+  history: Status dated.
+  resolution: —
+  coverage: Cards with no beneficiary.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Card **** 2207 · meal vouchers
+  entities:
+  - ent.card
+  tags:
+  - V0.3 Baseline
+- local_id: pu_program
+  primary_asset: pa.client-program
+  name: Client Program
+  kind: Resolved master
+  summary: what the employer funds
+  identity: Client Program ID.
+  history: Funding and solution dated.
+  resolution: —
+  coverage: Programs with no client.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Meal vouchers and eco-cheques, funded by Maison Lemaire
+  entities:
+  - ent.client-program
+  tags:
+  - V0.3 Baseline
+- local_id: pu_client
+  primary_asset: pa.client
+  name: Client
+  kind: Resolved master
+  summary: the employer, from Client360
+  identity: Its Legal Entity, from Client360.
+  history: Dated.
+  resolution: —
+  coverage: Users with no employer.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Maison Lemaire
+  entities:
+  - ent.client
+  tags:
+  - V0.3 Baseline
+- local_id: pu_solution
+  primary_asset: pa.solution
+  name: Solution
+  kind: Resolved master
+  summary: the product catalogue
+  identity: Product-master code.
+  history: Versions dated.
+  resolution: —
+  coverage: Programs with no solution.
+  owners:
+    meaning_owner: role.group-data-owner
+    steward: null
+  example: Meal vouchers · eco-cheques · gift cards
+  entities:
+  - ent.solution
+  tags:
+  - V0.3 Baseline
+- local_id: pu_dacc
+  primary_asset: pa.digital-account
+  name: Digital Account
+  kind: Resolved master
+  summary: one login per app
+  identity: Login identifier per app; a pseudonymous ID for analytics.
+  history: Status dated.
+  resolution: —
+  coverage: Accounts whose holder is unknown.
+  owners:
+    meaning_owner: role.group-data-owner
+    steward: null
+  example: Benefits app account, since 2024
+  entities:
+  - ent.digital-account
+  tags:
+  - V0.3 Baseline
+- local_id: pu_ap
+  primary_asset: pa.acceptance-point
+  name: Acceptance Point
+  kind: Resolved master
+  summary: where users spend
+  identity: Acceptor key; terminal keys dated.
+  history: Status dated.
+  resolution: —
+  coverage: Purchases with no acceptance point.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Restaurant on Rue Neuve, 3 terminals
+  entities:
+  - ent.acceptance-point
+  - ent.partner-merchant
+  tags:
+  - V0.3 Baseline
+- local_id: pu_place
+  primary_asset: pa.place
+  name: Place
+  kind: Resolved master
+  summary: geocoded address
+  identity: Geocoded address — decided in Core360. A private home is never registered.
+  history: Dated.
+  resolution: —
+  coverage: Acceptance points with no Place.
+  owners:
+    meaning_owner: role.group-data-owner
+    steward: null
+  example: 12 Main Street
+  systems_of_record:
+  - identity_registry
+  entities:
+  - ent.place
+  tags:
+  - V0.3 Baseline
+- local_id: pu_reco
+  primary_asset: pa.recommendation
+  name: Recommendation
+  kind: Resolved event
+  summary: what our models proposed, and the response
+  identity: Recommendation ID; model and version.
+  history: Issued → responded → closed, dated.
+  resolution: Subject → user, pseudonymous; outcome → Transaction.
+  coverage: Recommendations with no response.
+  owners:
+    meaning_owner: role.group-data-owner
+    steward: null
+  example: Gift cards proposed to the employer · accepted
+  entities:
+  - ent.recommendation
+  tags:
+  - V0.3 Baseline
+- local_id: pu_txn
+  primary_asset: pa.transaction
+  name: Transaction
+  kind: Resolved event
+  summary: loads, purchases, declines
+  identity: Source transaction ID.
+  history: Append-only; a reversal points to its original.
+  resolution: Card → user, acceptance point → Place, as of the transaction.
+  coverage: Purchases with no user.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Purchase of €11.40 at 12:47 on 14 October
+  entities:
+  - ent.transaction
+  tags:
+  - V0.3 Baseline
+- local_id: pu_signin
+  primary_asset: pa.sign-in
+  name: Sign-in
+  kind: Resolved event
+  summary: app log-ins
+  identity: Sign-in ID.
+  history: Append-only.
+  resolution: Digital Account → user.
+  coverage: Sign-ins with no user.
+  owners:
+    meaning_owner: role.group-data-owner
+    steward: null
+  example: 12 sign-ins in October
+  entities:
+  - ent.sign-in
+  tags:
+  - V0.3 Baseline
+- local_id: pu_pevent
+  primary_asset: pa.digital-usage-event
+  name: Digital Usage Event
+  kind: Resolved event
+  summary: app events, pseudonymous
+  identity: Event ID.
+  history: Append-only.
+  resolution: Pseudonymous account → user, counted only.
+  coverage: Events with no account.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: wallet_added · offer_opened
+  entities:
+  - ent.digital-usage-event
+  tags:
+  - V0.3 Baseline
+- local_id: pu_feedback
+  primary_asset: pa.survey-response
+  name: Survey Response
+  kind: Resolved event
+  summary: survey answers
+  identity: Survey Response ID.
+  history: Append-only.
+  resolution: Respondent → user, pseudonymous.
+  coverage: Answers with no user.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: App rating 4 of 5
+  entities:
+  - ent.survey-response
+  tags:
+  - V0.3 Baseline
+- local_id: pu_consent
+  primary_asset: pa.consent
+  name: Consent
+  kind: Resolved master
+  summary: per purpose and channel
+  identity: Person × purpose × channel.
+  history: Granted and withdrawn, dated.
+  resolution: —
+  coverage: Users with no consent record.
+  owners:
+    meaning_owner: role.data-protection-officer
+    consulted:
+    - role.bl-data-owner
+    steward: null
+  example: 'Personalised offers: granted 3 March 2026'
+  entities:
+  - ent.consent
+  tags:
+  - V0.3 Baseline
+- local_id: ru_ref
+  value_sets:
+  - vs.merchant-category
+  - vs.solution-family
+  - vs.consent-purpose-and-channel
+  name: Reference lists
+  kind: Shared reference list
+  summary: merchant category · solution family · consent purpose
+  identity: Codes of the Edenred Reference Framework, by version.
+  history: Every version kept.
+  resolution: Each system's codes mapped by crosswalk.
+  coverage: Unmapped codes.
+  owners:
+    steward: role.register-steward
+    meaning_owner: null
+  example: Restaurants; meal vouchers; personalised offers
+  systems_of_record:
+  - reference_data_register
+  entities: []
+  tags:
+  - V0.3 Baseline
+- local_id: bu_card
+  bridge: brg.bu_card
+- local_id: bu_employer
+  bridge: brg.bu_employer
+- local_id: bu_dacc
+  bridge: brg.bu_dacc
+- local_id: bu_consent
+  bridge: brg.bu_consent
+- local_id: bu_ap
+  bridge: brg.bu_ap
+- local_id: pu_balance
+  primary_asset: pa.card-balance-snapshot
+  name: Card Balance Snapshot
+  kind: Resolved event
+  summary: balance left, dated
+  identity: Snapshot ID.
+  history: Append-only.
+  resolution: Card → user, as of the snapshot.
+  coverage: Cards with no snapshot this month.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: €86 left on eco-cheques, 1 October
+  systems_of_record:
+  - program_card_management
+  entities:
+  - ent.card-balance-snapshot
+  tags:
+  - V0.3 Baseline
+- local_id: pu_offer
+  primary_asset: pa.marketing-offer
+  name: Marketing Offer
+  kind: Resolved document
+  summary: a brand's sponsored offer
+  identity: Marketing Offer ID.
+  history: Draft → live → ended, dated.
+  resolution: Sponsor and Marketing Audience.
+  coverage: Offers with no audience.
+  owners:
+    meaning_owner: role.retail-media-lead
+    business_line: Benefits & Engagement
+    steward: null
+  example: 10% off at a bakery chain, weekday lunch
+  entities:
+  - ent.marketing-offer
+  tags:
+  - V0.3 Baseline
+- local_id: pu_activation
+  primary_asset: pa.marketing-activation-event
+  name: Marketing Activation Event
+  kind: Resolved event
+  summary: held back · shown · clicked · converted
+  identity: Activation event ID.
+  history: Append-only.
+  resolution: Recipient → user, pseudonymous; campaign and audience, as of the event.
+  coverage: Events with no audience.
+  owners:
+    meaning_owner: role.retail-media-lead
+    business_line: Benefits & Engagement
+    steward: null
+  example: Marketing Offer shown in the app on 14 October, then clicked
+  entities:
+  - ent.marketing-activation-event
+  tags:
+  - V0.3 Baseline
+- local_id: pu_audience
+  primary_asset: pa.marketing-audience
+  name: Marketing Audience
+  kind: Resolved document
+  summary: the unit we activate
+  identity: Marketing Audience ID, with its selection rule and version.
+  history: Draft → approved → active → retired, dated.
+  resolution: —
+  coverage: Audiences below the minimum size or with no control group.
+  owners:
+    meaning_owner: role.retail-media-lead
+    business_line: Benefits & Engagement
+    steward: null
+  example: '“Weekday lunch, city centre”: 18,400 users, 10% held back'
+  entities:
+  - ent.marketing-audience
+  tags:
+  - V0.3 Baseline
+- local_id: pu_basket
+  primary_asset: pa.basket-line
+  name: Basket Line
+  kind: Resolved event
+  summary: what was bought, under contract
+  identity: Basket line ID.
+  history: Append-only.
+  resolution: Transaction → acceptance point, counted in groups only.
+  coverage: Purchases with no basket.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Sandwich and drink, €11.40
+  entities:
+  - ent.basket-line
+  tags:
+  - V0.3 Baseline
+tags:
+- V0.3 Baseline
+- V0.4 Baseline
+group: benefits_engagement
+anchor:
+  key: National identity number where the law allows, used only to match
+  unique_id: 'the Edenred user ID: one physical person within Benefits & Engagement and one country, pseudonymous outside
+    Core360'
+  entity: Beneficiary
+identity:
+  subject: The physical person behind the benefit records, not the employee record. One person can hold beneficiary records
+    with two employers at once, change jobs, and hold several cards and app accounts.
+  matching_order:
+  - National identity number, validated (for example the CPF in Brazil), where the country allows us to hold it
+  - Sign-in identifier verified by the app (email or phone), with the name
+  - Name plus the same employer and the same card, with their dates
+  supporting:
+  - Full name
+  - Verified email
+  - Verified phone
+  - Employer (dated)
+  - Card token (dated)
+  - App account (dated)
+  grades:
+    A:
+      rule: 'National identity number valid and confirmed by a second source: the employer file and the app agree'
+      unlocks: One person across employers and job changes; consented personalised offers
+    B:
+      rule: National identity number present and valid, from one source
+      unlocks: One person across employers, for counts and use analysis
+    C:
+      rule: 'No national identity number; name plus two of: verified email, verified phone, same employer, same card'
+      unlocks: Counts per person, flagged. No merge across employers
+    D:
+      rule: 'One record only: a beneficiary record, a card or an app account'
+      unlocks: Reporting on that record. Not yet a person
+  never_a_key:
+  - 'The employee reference: each employer numbers its own people'
+  - 'The work email: it changes with the job'
+  - 'The phone number: carriers give it to someone else'
+  - The name
+  - The card
+  hard_part: Each employer sends its own file with its own employee numbers. A person who changes jobs, or works for two employers,
+    arrives as two or three records. The only strong key, the national identity number, is often missing, is sensitive, and
+    must never travel.
+  privacy: 'Resolved only in Core360, within Benefits & Engagement and one country. The national identity number is used to
+    match and is never shown or sent; outside Core360 the person is the pseudonymous user ID. One role only: a user is never
+    joined to a Driver or a Client Contact. People are shown as counts above the minimum size.'
+  enrichment:
+  - Ask employers for the national identity number in the enrolment file, where the law allows
+  - Verify email or phone when the app is activated
+  example: 'Ana works for Maison Lemaire and part time for a second client. Two employer files, two cards, one app account:
+    one person at grade A when both files carry her validated national number.'
+  decision: dr-2026-11-user360-one-person (option A, 22 Nov 2026, proposed)
+  condition: Before any build, the data protection officer checks per country whether we may hold the national identity number
+    for this purpose and match one person across employers. Where not, the country's ladder starts at grade C.

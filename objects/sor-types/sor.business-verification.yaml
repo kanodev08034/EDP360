@@ -1,0 +1,17 @@
+id: sor.business-verification
+type: sor-type
+name: Business verification (KYB)
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: business_verification
+group: Customer lifecycle
+masters:
+- ent.business-verification
+domains:
+- dom.d03
+domains_text: D03 Enterprise Data & Referential
+tags:
+- V0.3 Baseline

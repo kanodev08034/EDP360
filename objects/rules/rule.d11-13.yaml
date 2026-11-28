@@ -1,0 +1,34 @@
+id: rule.d11-13
+type: rule
+name: D11.13
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d11
+rule: 'One analytics source per portal and instance: a second product''s run for the same portal is not promoted.'
+severity: block
+kind: entity
+entities:
+- ent.client
+- ent.client-group
+- ent.client-unit
+- ent.client-contact
+- ent.distribution-partner
+- ent.opportunity
+- ent.voice-call
+- ent.written-conversation
+- ent.sales-activity
+- ent.service-case
+- ent.survey-response
+- ent.digital-usage-event
+checks:
+- n: 1
+  text: 'One analytics source per portal and instance: a second product''s run for the same portal is not promoted.'
+  kind: policy
+  targets:
+  - ent.digital-usage-event#portal_or_app
+  derived: true

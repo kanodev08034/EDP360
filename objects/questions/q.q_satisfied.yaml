@@ -1,0 +1,21 @@
+id: q.q_satisfied
+type: question
+name: Are they satisfied?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+asked_by: Service manager
+decision: Whether to escalate the account
+example_answer: Satisfaction 2 of 5 after the last case
+reads:
+- ca.f_satisfaction
+- ca.f_service
+freshness:
+  cadence: once a day
+  class: batch
+  when: Once a day, so a detractor or an escalation is seen the next morning
+  basis: proposed

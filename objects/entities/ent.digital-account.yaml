@@ -1,0 +1,66 @@
+id: ent.digital-account
+type: entity
+name: Digital Account
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+definition: 'One person''s login on an Edenred portal or app: a client''s administrator (an HR manager, a fleet manager),
+  a partner merchant''s user, a beneficiary or a driver. It is not the person: the person is the Client Contact, the Beneficiary
+  or the Driver, and one person can hold several Digital Accounts, one per portal.'
+group: E
+class: master
+domain: dom.d02
+generic_sor: sor.customer-identity-access
+declared_sor: The core products authentication service
+assets:
+  a360.client360: built_on
+  a360.user360: reads
+  a360.merchant360: reads
+business_line: Both
+key_fields:
+- field: digital_account_id
+  holds: Identifier
+  type: id, key
+- field: account_holder_type
+  holds: Client contact · merchant user · beneficiary · driver
+  type: picklist
+  value_sets:
+  - vs.person-type
+- field: account_holder_ref
+  holds: The person's record in its own entity
+  type: ref, several entities
+  pii: PII
+- field: portal_or_app
+  holds: Portal or app
+  type: picklist
+  value_sets:
+  - vs.portal-and-app
+- field: sign_in_identifier
+  holds: Email or phone used to sign in
+  type: text
+  pii: PII
+- field: digital_account_status
+  holds: Invited · active · locked · closed
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+- field: account_created_at
+  holds: Created
+  type: ts
+- field: account_closed_at
+  holds: Closed
+  type: ts
+relations:
+- field: account_holder_ref
+  to: ent.client-contact
+  kind: reference
+- field: account_holder_ref
+  to: ent.beneficiary
+  kind: reference
+- field: account_holder_ref
+  to: ent.driver
+  kind: reference
+tags:
+- V0.3 Baseline

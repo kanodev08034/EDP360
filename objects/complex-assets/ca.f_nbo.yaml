@@ -1,0 +1,50 @@
+id: ca.f_nbo
+type: complex-asset
+name: Next best offer
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+local_id: f_nbo
+business_rules:
+- n: 1
+  text: The solution to propose next, from the cross-sell score, past offers and how they ended (opportunity stages and reason
+    codes), and the recommendations already made and how the account manager and the client responded.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: Each proposal is recorded as a Recommendation, so the model is checked against what followed.
+  kind: calculation
+  as_of: false
+- n: 3
+  text: Outside company data enters as observed Signals.
+  kind: calculation
+  as_of: false
+counted_per: client × month
+coverage: Clients with a cross-sell score
+example: Propose gift cards before December
+reads:
+- pa.opportunity
+- pa.quote
+- pa.sales-order
+- pa.solution
+- pa.recommendation
+- pa.marketing-activation-event
+- pa.business-signal
+- vs.client-segment
+- vs.solution-family
+- vs.reason-code
+reads_text:
+- Opportunity
+- Quote
+- Sales Order & Final Order
+- Solution
+- Recommendation
+- Marketing Activation Event
+- Business Signal
+- Reference lists
+tags:
+- V0.3 Baseline

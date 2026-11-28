@@ -1,0 +1,77 @@
+id: ent.charger-intervention
+type: entity
+name: Charger Intervention
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+definition: 'A repair on a charger — remote or on site — with the outage it answers, its outcome and its cost. It is the twin
+  of the Maintenance Order, for chargers: without it no one can measure the time to restore a charger or learn which fixes
+  work.'
+group: D
+class: document
+domain: dom.d13
+generic_sor: sor.ev-charging
+declared_sor: Spirii — to confirm
+assets:
+  a360.infrastructure360: built_on
+business_line: Mobility
+key_fields:
+- field: charger_intervention_id
+  holds: Identifier
+  type: id, key
+- field: charge_point_ref
+  holds: The Charge Point repaired
+  type: ref
+- field: evse_ref
+  holds: The EVSE repaired, when the repair is on one charging point
+  type: ref
+- field: charger_intervention_type
+  holds: Remote reset · remote unlock · firmware update · on-site repair · part replacement · inspection
+  type: picklist
+  value_sets:
+  - vs.charger-intervention-type
+- field: charger_intervention_channel
+  holds: Remote · on site
+  type: picklist
+  value_sets:
+  - vs.charger-intervention-channel
+- field: requested_at
+  holds: When the repair was asked for
+  type: ts
+- field: completed_at
+  holds: When it was done
+  type: ts
+- field: charger_intervention_outcome
+  holds: Resolved · not resolved · no fault found
+  type: picklist
+  value_sets:
+  - vs.charger-intervention-outcome
+- field: is_planned
+  holds: Planned in advance, such as maintenance
+  type: boolean
+- field: work_order_key
+  holds: The contractor's work order
+  type: identifier
+- field: contractor_key
+  holds: The company that did the work
+  type: identifier
+- field: charger_intervention_cost_amount
+  holds: What the repair cost
+  type: currency
+- field: charger_intervention_cost_currency
+  holds: Currency of the cost
+  type: code
+  value_sets:
+  - vs.currency
+relations:
+- field: charge_point_ref
+  to: ent.charge-point
+  kind: reference
+- field: evse_ref
+  to: ent.evse
+  kind: reference
+tags:
+- V0.4 Baseline

@@ -1,0 +1,55 @@
+id: ent.device
+type: entity
+name: Device
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  steward: null
+definition: A laptop, phone or other device Edenred owns, with the person it is assigned to, dated.
+group: F
+class: master
+domain: dom.d05
+generic_sor: sor.work-it-service-management
+declared_sor: Jira (service management assets) — to confirm
+assets: {}
+business_line: Group
+key_fields:
+- field: device_id
+  holds: Identifier
+  type: id, key
+- field: it_device_type
+  holds: Laptop · desktop · phone · tablet · monitor · other
+  type: picklist
+  value_sets:
+  - vs.it-device-type
+- field: device_model
+  holds: Model
+  type: text
+- field: serial_number
+  holds: Hardware serial number
+  type: text
+- field: owning_edenred_company_ref
+  holds: The Edenred Company that owns it
+  type: ref
+- field: assigned_employee_ref
+  holds: The person it is assigned to, an Employee, dated
+  type: ref
+  pii: PII (via Employee)
+- field: assignment_start_date
+  holds: Date assigned
+  type: date
+- field: device_status
+  holds: In stock · assigned · in repair · retired
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+relations:
+- field: owning_edenred_company_ref
+  to: ent.edenred-company
+  kind: reference
+- field: assigned_employee_ref
+  to: ent.employee
+  kind: reference
+tags:
+- V0.3 Baseline

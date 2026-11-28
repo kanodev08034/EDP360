@@ -1,0 +1,44 @@
+id: vs.payment-channel
+type: value-set
+name: Payment channel
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: in store · online · app
+scope: global
+tier: 1
+used_by_text: Transaction
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: IN_STORE
+    label:
+      en: in store
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: ONLINE
+    label:
+      en: online
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: APP
+    label:
+      en: app
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

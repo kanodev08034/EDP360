@@ -1,0 +1,110 @@
+id: vs.interaction-purpose
+type: value-set
+name: Interaction purpose
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: role.register-steward
+kind: value set
+summary: 'group frame: commercial · care; detail beneath — commercial: prospecting · sale · renewal · onboarding; care: request
+  · complaint · incident · collections'
+scope: per BL
+tier: 2
+used_by_text: Voice Call, Written Conversation, Sales Activity
+review_date: null
+enumerated: true
+dimensions:
+- name: group frame
+  values:
+  - code: COMMERCIAL
+    label:
+      en: commercial
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: PROSPECTING
+    label:
+      en: prospecting
+      fr: null
+      es: null
+      pt: null
+    parent: COMMERCIAL
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: SALE
+    label:
+      en: sale
+      fr: null
+      es: null
+      pt: null
+    parent: COMMERCIAL
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: RENEWAL
+    label:
+      en: renewal
+      fr: null
+      es: null
+      pt: null
+    parent: COMMERCIAL
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: ONBOARDING
+    label:
+      en: onboarding
+      fr: null
+      es: null
+      pt: null
+    parent: COMMERCIAL
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CARE
+    label:
+      en: care
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: REQUEST
+    label:
+      en: request
+      fr: null
+      es: null
+      pt: null
+    parent: CARE
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: COMPLAINT
+    label:
+      en: complaint
+      fr: null
+      es: null
+      pt: null
+    parent: CARE
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: INCIDENT
+    label:
+      en: incident
+      fr: null
+      es: null
+      pt: null
+    parent: CARE
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: COLLECTIONS
+    label:
+      en: collections
+      fr: null
+      es: null
+      pt: null
+    parent: CARE
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

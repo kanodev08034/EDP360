@@ -1,0 +1,45 @@
+id: ent.evse
+type: entity
+name: EVSE
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+definition: One point that charges one vehicle at a time — the level roaming partners use.
+group: D
+class: master
+domain: dom.d13
+generic_sor: sor.ev-charging
+declared_sor: Spirii
+assets:
+  a360.vehicle360: reads
+  a360.infrastructure360: built_on
+business_line: Mobility
+standard: OCPI EVSE (uid, status); EVSE ID in the eMI3 format
+conformance: conforms
+key_fields:
+- field: evse_operator_party_key
+  holds: 'The operator''s party: country code and party ID'
+  type: identifier, key
+- field: evse_uid
+  holds: The EVSE's OCPI uid, which never changes
+  type: text, key
+- field: published_evse_key
+  holds: The published EVSE ID, eMI3 format, when the operator publishes one
+  type: text, unique
+- field: charge_point_ref
+  holds: The Charge Point
+  type: ref
+- field: evse_status
+  holds: 'OCPI status: available · blocked · charging · inoperative · out of order · planned · removed · reserved · unknown'
+  type: lifecycle
+  value_sets:
+  - vs.evse-status
+relations:
+- field: charge_point_ref
+  to: ent.charge-point
+  kind: reference
+tags:
+- V0.3 Baseline

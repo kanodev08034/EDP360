@@ -1,0 +1,86 @@
+id: vs.payment-terms
+type: value-set
+name: Payment terms
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: role.register-steward
+kind: value set
+summary: 'group frame: days to pay; local terms beneath'
+scope: per country
+tier: 2
+used_by_text: Billing Account, Supplier
+review_date: null
+enumerated: true
+local_beneath: local terms
+proposal_basis: usual B2B terms; Directive 2011/7/EU caps business terms at 60 days unless expressly agreed
+dimensions:
+- name: days to pay
+  values:
+  - code: PREPAID
+    label:
+      en: Prepaid
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: ON_RECEIPT
+    label:
+      en: On receipt
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: NET_15
+    label:
+      en: Net 15
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: NET_30
+    label:
+      en: Net 30
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: NET_45
+    label:
+      en: Net 45
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: NET_60
+    label:
+      en: Net 60
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: END_OF_MONTH_30
+    label:
+      en: End of month 30
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: END_OF_MONTH_45
+    label:
+      en: End of month 45
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+tags:
+- V0.3 Baseline

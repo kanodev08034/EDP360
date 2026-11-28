@@ -1,0 +1,21 @@
+id: q.qu_uplift
+type: question
+name: Did a sponsored offer change spending?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.user360
+asked_by: Retail media lead, the brand
+decision: Whether the brand renews, and at what price
+example_answer: Users who saw the offer spent 12% more at the brand's merchants than the control group
+reads:
+- ca.fu_uplift
+- ca.fu_allowed
+freshness:
+  cadence: once a week
+  class: batch
+  when: Once a week during a campaign, final at its end
+  basis: proposed

@@ -1,0 +1,11 @@
+id: term.stop-hold-flag
+type: term
+name: Stop · Hold · Flag
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Delivery
+plain: What a broken rule does. Stop — the whole run is not used and yesterday's trusted data stays. Hold — the row waits
+  for correction. Flag — the row goes through and the number shows lower coverage.

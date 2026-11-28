@@ -1,0 +1,21 @@
+id: pa.service-case
+type: primary-asset
+name: Service Case
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.service-case
+class: document
+kind: Resolved document
+re_keyed_to: Client, Client Contact
+assets:
+  a360.client360: built_on
+  a360.user360: reads
+  a360.vehicle360: reads
+  a360.merchant360: reads
+tags:
+- V0.3 Baseline

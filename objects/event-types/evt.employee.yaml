@@ -1,0 +1,60 @@
+id: evt.employee
+type: event-type
+name: Employee changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  consulted:
+  - role.data-protection-officer
+  steward: null
+entity: ent.employee
+sor_type: sor.human-resources
+direction: from the source
+topic: group.human-resources.employee.v1
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: employee.active
+  name: Employee active
+  field: employee_status
+  value_set: vs.entity-status
+  dimension: Employee
+  to: ACTIVE
+- event: employee.on-leave
+  name: Employee on leave
+  field: employee_status
+  value_set: vs.entity-status
+  dimension: Employee
+  to: ON_LEAVE
+- event: employee.left
+  name: Employee left
+  field: employee_status
+  value_set: vs.entity-status
+  dimension: Employee
+  to: LEFT
+privacy:
+  level: personal
+  fields:
+  - field: employee_full_name
+    handling: carried
+    basis: PII
+  - field: work_email_address
+    handling: carried
+    basis: PII
+  - field: directory_account_key
+    handling: carried
+    basis: PII
+  - field: manager_employee_ref
+    handling: carried
+    basis: PII (via the manager)
+  - field: employee_status
+    handling: carried
+    basis: PII (leave)
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.employee

@@ -1,0 +1,50 @@
+id: evt.business-verification
+type: event-type
+name: Business Verification changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+entity: ent.business-verification
+sor_type: sor.business-verification
+direction: from the source
+topic: '{instance}.business-verification.business-verification.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: business-verification.unverified
+  name: Business Verification unverified
+  field: verification_decision
+  value_set: vs.business-verification-status
+  to: UNVERIFIED
+- event: business-verification.pending
+  name: Business Verification pending
+  field: verification_decision
+  value_set: vs.business-verification-status
+  to: PENDING
+- event: business-verification.verified
+  name: Business Verification verified
+  field: verification_decision
+  value_set: vs.business-verification-status
+  to: VERIFIED
+- event: business-verification.rejected
+  name: Business Verification rejected
+  field: verification_decision
+  value_set: vs.business-verification-status
+  to: REJECTED
+- event: business-verification.suspended
+  name: Business Verification suspended
+  field: verification_decision
+  value_set: vs.business-verification-status
+  to: SUSPENDED
+privacy:
+  level: none
+  fields: []
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.business-verification

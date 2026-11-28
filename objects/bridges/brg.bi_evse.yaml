@@ -1,0 +1,26 @@
+id: brg.bi_evse
+type: bridge
+name: Published EVSE ID
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.infrastructure360
+key: published_evse_key · evse_uid
+decides: The same charging point, seen by roaming partners and by us.
+example: EVSE 7 ↔ DE*…*E0012345*1
+entities:
+- ent.evse
+tags:
+- V0.3 Baseline
+ends:
+  from: Charging site
+  to: the published EVSE ID that roaming partners use
+bridge_kind: source-key
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: null

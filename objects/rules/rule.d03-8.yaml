@@ -1,0 +1,43 @@
+id: rule.d03-8
+type: rule
+name: D03.8
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: domain
+domain: dom.d03
+rule: A Business Signal's type is in the signal frame; its origin is set; a derived Business Signal names its model and version.
+severity: quarantine
+kind: entity
+entities:
+- ent.solution
+- ent.business-verification
+- ent.metric-definition
+- ent.business-unit
+- ent.business-signal
+- ent.recommendation
+- ent.legal-entity
+- ent.place
+- ent.residual-value-reference
+- ent.energy-price-index
+checks:
+- n: 1
+  text: A Business Signal's type is in the signal frame
+  kind: policy
+  targets:
+  - ent.business-signal#signal_type
+  derived: true
+- n: 2
+  text: its origin is set
+  kind: completeness
+  targets:
+  - ent.business-signal#signal_origin
+  derived: true
+- n: 3
+  text: a derived Business Signal names its model and version.
+  kind: completeness
+  targets:
+  - ent.business-signal
+  derived: true

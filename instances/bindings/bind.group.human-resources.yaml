@@ -1,0 +1,32 @@
+id: bind.group.human-resources
+type: binding
+name: Group — Human resources
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  steward: null
+instance: inst.group
+sor_type: sor.human-resources
+entities:
+- ent.employee
+- ent.organisation-unit
+current:
+  system: sys.workday
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: discovery
+  end_date: null
+  migration_trigger: null
+  note: null
+target:
+  system: null
+  pattern: null
+  freshness: null
+  by: null
+  basis: null
+  confirmed: false
+source: seeded from the notes
+candidates:
+- sys.workday

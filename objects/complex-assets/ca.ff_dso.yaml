@@ -1,0 +1,27 @@
+id: ca.ff_dso
+type: complex-asset
+name: Days sales outstanding
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  note: Business-unit finance (D10 Finance & Invoicing)
+  steward: null
+asset_360: a360.finance360
+local_id: ff_dso
+business_rules:
+- n: 1
+  text: Open receivables at month end divided by the revenue of the last three months, times the days in those months.
+  kind: calculation
+  as_of: false
+counted_per: business unit × month
+coverage: As receivables ageing
+example: Benefits & Engagement 38 days · Mobility 47 days
+reads:
+- ca.ff_ageing
+- ca.ff_revenue
+reads_text:
+- Receivables ageing
+- Revenue by business unit
+tags:
+- V0.4 Baseline

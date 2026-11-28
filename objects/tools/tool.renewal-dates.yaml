@@ -1,0 +1,25 @@
+id: tool.renewal-dates
+type: tool
+name: Renewal dates
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d08
+tier: R0
+action: Get contract terms and renewal dates
+name_status: canonical
+zone: certified
+definition: When the client's contracts come up for renewal.
+touches:
+- object: ent.client-contract
+  mode: read
+sor_types:
+- sor.contract-management
+rules:
+- B6.1
+ask: When does the contract renew?
+example: Fuel card contract renews in four months.
+source: domains.md, C22 tool table

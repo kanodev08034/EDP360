@@ -1,0 +1,26 @@
+id: brg.bu_employer
+type: bridge
+name: Employer (dated)
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.user360
+key: Beneficiary.employer_client_ref
+decides: Aggregates per employer; one history when a user changes jobs.
+example: B-55102 → Maison Lemaire, since 2021
+entities:
+- ent.beneficiary
+tags:
+- V0.3 Baseline
+ends:
+  from: User
+  to: the employer that funds the user — the client
+bridge_kind: relationship
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: null

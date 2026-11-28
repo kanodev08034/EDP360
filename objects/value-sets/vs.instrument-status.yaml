@@ -1,0 +1,60 @@
+id: vs.instrument-status
+type: value-set
+name: Instrument status
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: issued · active · blocked · expired · cancelled
+scope: global
+tier: 1
+used_by_text: Card, Charge Token, Toll Tag
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: ISSUED
+    label:
+      en: issued
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: ACTIVE
+    label:
+      en: active
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: BLOCKED
+    label:
+      en: blocked
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: EXPIRED
+    label:
+      en: expired
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CANCELLED
+    label:
+      en: cancelled
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

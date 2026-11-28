@@ -1,0 +1,17 @@
+id: bnd.client-account
+type: bundle
+name: Client account
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+sor_role: sor.sales
+entities:
+- ent.client
+- ent.client-contact
+- ent.client-group
+rules:
+- rule.d11-1
+- rule.d11-2
+why: A client is created with its contacts; a merge or closure moves them all

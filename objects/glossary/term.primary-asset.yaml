@@ -1,0 +1,12 @@
+id: term.primary-asset
+type: term
+name: Primary asset
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Assets
+plain: One trusted record per thing or per fact, with one Edenred ID, linked to every system, dated and graded. Primary assets
+  are derived from the canonical model, not designed per question.
+example: Maison Lemaire's four records in four systems become client 000184.

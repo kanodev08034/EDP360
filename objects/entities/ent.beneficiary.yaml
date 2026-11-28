@@ -1,0 +1,91 @@
+id: ent.beneficiary
+type: entity
+name: Beneficiary
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+definition: A person entitled to a Benefits & Engagement program (meal, gift, wellbeing), funded by an employer.
+group: A
+class: master
+domain: dom.d07
+generic_sor: sor.beneficiary-management
+declared_sor: The Benefits & Engagement platform; entitlement in Paytech
+assets:
+  a360.client360: reads
+  a360.user360: built_on
+business_line: B&E
+key_fields:
+- field: beneficiary_id
+  holds: Core identifier
+  type: uuid, key
+- field: beneficiary_full_name
+  holds: The person's full name
+  type: text
+  pii: PII
+- field: national_identity_number
+  holds: National identity number (for example the CPF)
+  type: text, validated
+  pii: PII — sensitive
+- field: email_address
+  holds: Email, for app invitations
+  type: email
+  pii: PII
+- field: phone_number
+  holds: Phone, for app invitations
+  type: phone
+  pii: PII
+- field: employer_client_ref
+  holds: The Client that funds the benefit
+  type: ref
+- field: client_program_ref
+  holds: The Client Program the person is enrolled in
+  type: ref
+- field: monthly_entitlement_amount
+  holds: Monthly load
+  type: currency
+- field: entitlement_currency
+  holds: Currency of the entitlement
+  type: code
+  value_sets:
+  - vs.currency
+- field: card_ref
+  holds: The Card, tokenised
+  type: token
+  pii: PII-adjacent
+- field: beneficiary_status
+  holds: Enrolled → active → suspended → off-boarded
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+- field: country
+  holds: Country scope
+  type: code
+  value_sets:
+  - vs.country
+- field: business_line
+  holds: Business line scope
+  type: code
+  value_sets:
+  - vs.business-line
+- field: consent_ref
+  holds: The person's Consent record
+  type: ref
+  pii: PII (consent)
+relations:
+- field: employer_client_ref
+  to: ent.client
+  kind: reference
+- field: client_program_ref
+  to: ent.client-program
+  kind: reference
+- field: card_ref
+  to: ent.card
+  kind: reference
+- field: consent_ref
+  to: ent.consent
+  kind: reference
+tags:
+- V0.3 Baseline

@@ -1,0 +1,11 @@
+id: sys.pricing-engine
+type: system
+name: Pricing engine
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: Pricing engine
+plays:
+- sor_type: sor.pricing-rating

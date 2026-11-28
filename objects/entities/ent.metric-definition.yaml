@@ -1,0 +1,63 @@
+id: ent.metric-definition
+type: entity
+name: Metric Definition
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+definition: A certified KPI or metric definition, with its rule card — the measure layer of the One Edenred Language. Means
+  the same thing in every country and business line.
+group: F
+class: reference
+domain: dom.d03
+generic_sor: sor.metric-semantic-catalogue
+declared_sor: Unity Catalog + Atlan
+assets:
+  a360.client360: reads
+  a360.user360: reads
+  a360.vehicle360: reads
+  a360.merchant360: reads
+  a360.infrastructure360: reads
+business_line: Group
+key_fields:
+- field: metric_definition_id
+  holds: Identifier
+  type: id, key
+- field: metric_name
+  holds: Business name
+  type: text, unique
+- field: metric_business_definition
+  holds: Plain-language meaning
+  type: text
+- field: metric_formula
+  holds: Certified calculation
+  type: expression
+- field: metric_grain
+  holds: 'Level: client · client program · country · business line'
+  type: picklist
+  value_sets:
+  - vs.metric-level
+- field: metric_owner_employee_ref
+  holds: Accountable owner, an Employee
+  type: ref
+- field: metric_certification_status
+  holds: Certified · draft · deprecated
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+- field: source_asset_key
+  holds: The catalogued data asset it is computed from
+  type: identifier
+- field: refresh_service_level
+  holds: How fresh it must be
+  type: duration
+- field: metric_scope
+  holds: One country and one business line
+  type: scope tag
+tags:
+- V0.3 Baseline
+relations:
+- field: metric_owner_employee_ref
+  to: ent.employee
+  kind: reference

@@ -1,0 +1,284 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "binding",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "type",
+  "name",
+  "status",
+  "release",
+  "owners",
+  "instance",
+  "sor_type",
+  "current",
+  "target"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^bind\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "type": {
+   "const": "binding"
+  },
+  "name": {
+   "type": "string"
+  },
+  "status": {
+   "enum": [
+    "draft",
+    "proposed",
+    "baseline",
+    "canonical",
+    "retired"
+   ]
+  },
+  "release": {
+   "type": "string"
+  },
+  "owners": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "meaning_owner",
+    "steward"
+   ],
+   "properties": {
+    "meaning_owner": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^role\\.[a-z0-9\\-]+$"
+    },
+    "business_line": {
+     "enum": [
+      "Mobility",
+      "Benefits & Engagement",
+      "each",
+      null
+     ]
+    },
+    "consulted": {
+     "type": "array",
+     "items": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "pattern": "^role\\.[a-z0-9\\-]+$"
+     }
+    },
+    "steward": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^role\\.[a-z0-9\\-]+$"
+    },
+    "note": {
+     "type": "string"
+    }
+   }
+  },
+  "tags": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "instance": {
+   "type": "string",
+   "pattern": "^inst\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "sor_type": {
+   "type": "string",
+   "pattern": "^sor\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "entities": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^ent\\.[A-Za-z0-9_.\\-]+$"
+   }
+  },
+  "current": {
+   "type": "object",
+   "required": [
+    "system",
+    "pattern",
+    "label"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "system": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "platform_instance": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "pattern": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "freshness": {
+     "enum": [
+      "batch",
+      "near-real-time",
+      "real-time",
+      null
+     ]
+    },
+    "label": {
+     "enum": [
+      "permanent",
+      "transitional",
+      "discovery"
+     ]
+    },
+    "end_date": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "migration_trigger": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "note": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "by": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "basis": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "confirmed": {
+     "type": "boolean"
+    },
+    "justification": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  },
+  "target": {
+   "type": "object",
+   "required": [
+    "system",
+    "pattern",
+    "freshness"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "system": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "platform_instance": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "pattern": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "freshness": {
+     "enum": [
+      "batch",
+      "near-real-time",
+      "real-time",
+      null
+     ]
+    },
+    "label": {
+     "enum": [
+      "permanent",
+      "transitional",
+      "discovery"
+     ]
+    },
+    "end_date": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "migration_trigger": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "note": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "by": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "basis": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "confirmed": {
+     "type": "boolean"
+    },
+    "justification": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  },
+  "candidates": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^sys\\.[A-Za-z0-9_.\\-]+$"
+   }
+  },
+  "source": {
+   "type": "string"
+  }
+ }
+}

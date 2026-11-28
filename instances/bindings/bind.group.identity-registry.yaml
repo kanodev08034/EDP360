@@ -1,0 +1,30 @@
+id: bind.group.identity-registry
+type: binding
+name: Group — Identity registry
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+instance: inst.group
+sor_type: sor.identity-registry
+entities:
+- ent.legal-entity
+- ent.place
+current:
+  system: sys.core360-registry
+  platform_instance: null
+  pattern: pat.internal
+  freshness: null
+  label: permanent
+  end_date: null
+  migration_trigger: null
+  note: 'Fixed: decided in Core360, never a source system (C16, C45).'
+target:
+  system: sys.core360-registry
+  pattern: pat.internal
+  freshness: null
+  by: null
+  basis: null
+  confirmed: false
+source: seeded from the notes

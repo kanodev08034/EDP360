@@ -1,0 +1,26 @@
+id: rel.v0-baseline
+type: release
+name: V0 Baseline
+date: '2026-10-29'
+status: baseline
+decided_by: GC
+rulings:
+- rul.standards-conformance
+counts:
+  entities: 81
+  canonical_entities: 71
+  group_references: 10
+  by_class:
+    master: 28
+    document: 29
+    reference: 6
+    event: 18
+  generic_sor_types: 33
+  bundles: 9
+  entities_alone: 56
+  rules: 97
+  rules_by_kind:
+    bundle: 11
+    entity: 58
+    reference: 28
+  common_rules: 13

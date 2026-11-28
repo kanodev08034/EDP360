@@ -1,0 +1,62 @@
+id: vs.charging-session-status
+type: value-set
+name: Charging session status
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: PENDING · RESERVATION · ACTIVE · COMPLETED · INVALID (OCPI)
+scope: global
+tier: 1
+used_by_text: Charging Session
+standard: OCPI session status
+conformance: conforms
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: PENDING
+    label:
+      en: PENDING
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: RESERVATION
+    label:
+      en: RESERVATION
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: ACTIVE
+    label:
+      en: ACTIVE
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: COMPLETED
+    label:
+      en: COMPLETED
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: INVALID
+    label:
+      en: INVALID
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

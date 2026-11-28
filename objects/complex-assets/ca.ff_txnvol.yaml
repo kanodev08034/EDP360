@@ -1,0 +1,42 @@
+id: ca.ff_txnvol
+type: complex-asset
+name: Transaction volume
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  note: The business line
+  steward: null
+asset_360: a360.finance360
+local_id: ff_txnvol
+business_rules:
+- n: 1
+  text: Value of the payments made with our instruments — fuel fill-ups, toll passages, charging sessions — by transaction
+    date.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: A reversal cancels its payment.
+  kind: calculation
+  as_of: false
+- n: 3
+  text: It applies to the solutions that are not preloaded, mostly in Mobility.
+  kind: calculation
+  as_of: false
+counted_per: business unit × solution × month
+coverage: Share of payments linked to a client program
+example: 'Mobility, October: 61.2 million — fuel 52.3 · tolls 8.1 · charging 0.8'
+reads:
+- pa.transaction
+- pa.client-program
+- brg.b3
+- pa.client
+reads_text:
+- Transaction
+- Client Program
+- Core Issuing & Payments client ID
+- Client
+- Reference lists
+tags:
+- V0.4 Baseline

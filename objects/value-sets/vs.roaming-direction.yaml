@@ -1,0 +1,62 @@
+id: vs.roaming-direction
+type: value-set
+name: Roaming direction
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: our drivers on their network · their drivers on ours · both; we pay · we are paid
+scope: global
+tier: 1
+used_by_text: Roaming Agreement, Roaming Settlement
+review_date: null
+enumerated: true
+dimensions:
+- name: scope
+  values:
+  - code: OUR_DRIVERS_ON_THEIR_NETWORK
+    label:
+      en: our drivers on their network
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: THEIR_DRIVERS_ON_OURS
+    label:
+      en: their drivers on ours
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: BOTH
+    label:
+      en: both
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: money
+  values:
+  - code: WE_PAY
+    label:
+      en: we pay
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: WE_ARE_PAID
+    label:
+      en: we are paid
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

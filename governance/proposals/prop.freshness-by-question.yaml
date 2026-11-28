@@ -1,0 +1,14 @@
+id: prop.freshness-by-question
+type: proposal
+name: Freshness and integration pattern for each question
+raised_by: Head of Assets Engineering & Acceleration
+raised_on: '2026-10-31'
+status: ruled
+source: claude/freshness-integration-by-question.md
+targets:
+- q.qi_money
+- q.qv_misuse
+- pat.event-stream
+- pat.zero-copy
+comments: []
+ruling: rul.freshness

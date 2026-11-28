@@ -1,0 +1,27 @@
+id: tool.draft-outreach
+type: tool
+name: Draft outreach
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d12
+tier: W1
+action: Create or propose an outreach sequence
+name_status: canonical
+zone: master
+definition: Drafts outreach for a person to send. Only after Check consent. If an agent ever sends it itself, the customer-facing
+  conditions of C43 apply.
+touches:
+- object: ent.sales-activity
+  mode: write
+sor_types:
+- sor.sales
+rules:
+- B6.2
+- C43
+ask: Draft my first message.
+example: Draft email ready for the user to edit and send.
+source: domains.md, C22 tool table

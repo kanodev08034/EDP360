@@ -1,0 +1,56 @@
+id: ca.fi_golive
+type: complex-asset
+name: Go-live check
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.charging-operations
+  business_line: Mobility
+  consulted:
+  - role.account-manager
+  steward: null
+asset_360: a360.infrastructure360
+local_id: fi_golive
+business_rules:
+- n: 1
+  text: 'A charge point goes live when: its site points to a Place; the site owner is a Client whose Legal Entity is at grade
+    A or B; each EVSE has a published, unique ID; each connector has its standard and maximum power; a tariff is in force
+    for its power; and the country''s legal checks are done.'
+  kind: calculation
+  as_of: false
+- n: 2
+  text: The last condition sits outside the data and is recorded by its owner.
+  kind: calculation
+  as_of: false
+counted_per: charge point
+coverage: Charge points waiting to go live
+example: 'CP-0417: not ready — no tariff in force for 150 kW'
+why: One gate, written once, so a charger never takes money before it can bill it correctly.
+reads:
+- pa.charge-point
+- pa.charging-site
+- pa.evse
+- pa.charging-connector
+- pa.place
+- brg.bi_place
+- pa.client
+- brg.bi_owner
+- pa.legal-entity
+- vs.energy-tariffs-time-of-use-prices-grid-fees
+- vs.charging-connector-standard
+- vs.evse-status
+- vs.unit-of-measure
+reads_text:
+- Charge Point
+- Charging Site
+- EVSE
+- Charging Connector
+- Place
+- Place (dated)
+- Client
+- Site owner (dated)
+- Legal Entity
+- Tariffs
+- Reference lists
+tags:
+- V0.3 Baseline

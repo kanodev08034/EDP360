@@ -1,0 +1,74 @@
+id: ent.price-list
+type: entity
+name: Price List
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: The prices at which a Solution is sold in one country and business line — fees, commissions, subscription rates
+  — with their validity. Quotes and Subscriptions take their prices from it; Client pricing (D08 B2B Commerce & Contracts,
+  R1) reads it.
+group: B
+class: reference
+domain: dom.d08
+generic_sor: sor.pricing-rating
+declared_sor: 'Per instance: Zuora rating or the pricing engine; Salesforce price books in self-serve orgs — to confirm per
+  BL'
+assets:
+  a360.client360: reads
+  a360.merchant360: reads
+business_line: Both
+key_fields:
+- field: price_list_id
+  holds: Identifier
+  type: id, key
+- field: solution_ref
+  holds: The Solution priced
+  type: ref
+- field: country
+  holds: Country scope
+  type: code
+  value_sets:
+  - vs.country
+- field: business_line
+  holds: Business line scope
+  type: code
+  value_sets:
+  - vs.business-line
+- field: client_segment
+  holds: SME · Middle Market · Key Account
+  type: picklist
+  value_sets:
+  - vs.client-segment
+- field: price_currency
+  holds: ISO 4217
+  type: code
+  value_sets:
+  - vs.currency
+- field: price_type
+  holds: Fee · commission · subscription rate
+  type: picklist
+  value_sets:
+  - vs.price-type
+- field: price_amount_or_percent
+  holds: The price
+  type: currency or %
+- field: valid_from
+  holds: Valid from
+  type: date
+- field: valid_to
+  holds: Valid to
+  type: date
+- field: price_approval_status
+  holds: Draft · approved
+  type: lifecycle
+  value_sets:
+  - vs.approval-status
+relations:
+- field: solution_ref
+  to: ent.solution
+  kind: reference
+tags:
+- V0.3 Baseline

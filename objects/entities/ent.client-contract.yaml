@@ -1,0 +1,81 @@
+id: ent.client-contract
+type: entity
+name: Client Contract
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: A signed commercial agreement with a Client.
+group: B
+class: document
+domain: dom.d08
+generic_sor: sor.contract-management
+declared_sor: Salesforce
+assets:
+  a360.client360: built_on
+  a360.vehicle360: reads
+  a360.merchant360: reads
+business_line: Both
+key_fields:
+- field: client_contract_id
+  holds: Identifier
+  type: id, key
+- field: client_contract_number
+  holds: The number on the signed contract
+  type: text
+- field: client_ref
+  holds: The Client
+  type: ref, required
+- field: client_contract_status
+  holds: Draft → in approval → activated → terminated
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+- field: contract_start_date
+  holds: Start
+  type: date
+- field: contract_term_months
+  holds: Term, in months
+  type: number
+- field: contract_signed_date
+  holds: Signature date
+  type: date
+- field: signer_client_contact_ref
+  holds: The Client Contact who signed
+  type: ref
+  pii: PII (signer)
+- field: e_signature_envelope_key
+  holds: The electronic-signature envelope, for the audit trail
+  type: external id
+- field: compliance_check_status
+  holds: Know-your-customer and compliance verification state
+  type: checklist
+- field: is_auto_renewing
+  holds: Renews automatically
+  type: boolean
+- field: contract_terms_version
+  holds: Version of the contract template
+  type: version
+- field: sales_order_ref
+  holds: The Sales Order that followed
+  type: ref
+- field: client_program_ref
+  holds: The Client Program that followed
+  type: ref
+relations:
+- field: client_ref
+  to: ent.client
+  kind: reference
+- field: signer_client_contact_ref
+  to: ent.client-contact
+  kind: reference
+- field: sales_order_ref
+  to: ent.sales-order
+  kind: reference
+- field: client_program_ref
+  to: ent.client-program
+  kind: reference
+tags:
+- V0.3 Baseline

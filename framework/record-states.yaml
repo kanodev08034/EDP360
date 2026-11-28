@@ -1,0 +1,5 @@
+record_states:
+  closed: The source deleted or closed the record (closed_at).
+  inactive: The source keeps the record with an inactive status.
+  not_received: Present in the previous full run, absent from this one, with no closure; flagged, never treated as deleted.
+  unmatched: Received but linked to no client at Primary (check X6).

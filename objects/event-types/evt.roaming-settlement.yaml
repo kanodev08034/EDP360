@@ -1,0 +1,44 @@
+id: evt.roaming-settlement
+type: event-type
+name: Roaming Settlement changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+entity: ent.roaming-settlement
+sor_type: sor.ev-charging
+direction: from the source
+topic: '{instance}.ev-charging.roaming-settlement.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: roaming-settlement.calculated
+  name: Roaming Settlement calculated
+  field: roaming_settlement_status
+  value_set: vs.entity-status
+  dimension: Roaming Settlement
+  to: CALCULATED
+- event: roaming-settlement.agreed
+  name: Roaming Settlement agreed
+  field: roaming_settlement_status
+  value_set: vs.entity-status
+  dimension: Roaming Settlement
+  to: AGREED
+- event: roaming-settlement.paid
+  name: Roaming Settlement paid
+  field: roaming_settlement_status
+  value_set: vs.entity-status
+  dimension: Roaming Settlement
+  to: PAID
+privacy:
+  level: none
+  fields: []
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.roaming-settlement

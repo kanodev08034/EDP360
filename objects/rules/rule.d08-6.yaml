@@ -1,0 +1,30 @@
+id: rule.d08-6
+type: rule
+name: D08.6
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d08
+rule: A Price List's validity periods do not overlap for the same solution, segment and currency.
+severity: block
+kind: entity
+entities:
+- ent.price-list
+- ent.quote
+- ent.client-contract
+- ent.sales-order
+- ent.final-order
+- ent.roaming-agreement
+checks:
+- n: 1
+  text: A Price List's validity periods do not overlap for the same solution, segment and currency.
+  kind: policy
+  targets:
+  - ent.price-list#solution_ref
+  - ent.price-list#client_segment
+  - ent.price-list#price_currency
+  derived: true

@@ -1,0 +1,37 @@
+id: rule.d12-5
+type: rule
+name: D12.5
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d12
+rule: A Marketing Audience has a purpose, a size above the minimum and a control share; its selection rule is a certified
+  Metric Definition.
+severity: block
+kind: entity
+entities:
+- ent.prospect
+- ent.marketing-campaign
+- ent.consent
+- ent.marketing-audience
+- ent.marketing-activation-event
+- ent.marketing-offer
+checks:
+- n: 1
+  text: A Marketing Audience has a purpose, a size above the minimum and a control share
+  kind: completeness
+  targets:
+  - ent.marketing-audience#consent_purpose
+  - ent.marketing-audience#member_count
+  - ent.marketing-audience#control_group_percent
+  derived: true
+- n: 2
+  text: its selection rule is a certified Metric Definition.
+  kind: policy
+  targets:
+  - ent.metric-definition
+  derived: true

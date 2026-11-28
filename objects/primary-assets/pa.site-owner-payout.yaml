@@ -1,0 +1,18 @@
+id: pa.site-owner-payout
+type: primary-asset
+name: Site Owner Payout
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+scope: per-entity
+entity: ent.site-owner-payout
+class: document
+kind: Resolved document
+re_keyed_to: Charging Site and its owner (a Client), per period
+assets:
+  a360.infrastructure360: built_on
+tags:
+- V0.3 Baseline

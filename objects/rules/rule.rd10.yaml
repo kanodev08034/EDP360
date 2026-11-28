@@ -1,0 +1,14 @@
+id: rule.rd10
+type: rule
+name: RD10
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: register
+rule: 'An entity or list conforms to its standard when its identifiers are the standard''s, its codes are the standard''s
+  (our labels are display names only), and every key field kept maps one-to-one to a field of the standard, in the standard''s
+  unit. The full message stays in Raw; we carry the standard''s required identifying fields plus what a 360 needs. Each standard
+  carries a level: conforms, partial, or not yet checked.'
+severity: warn

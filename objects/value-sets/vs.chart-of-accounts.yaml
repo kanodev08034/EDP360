@@ -1,0 +1,127 @@
+id: vs.chart-of-accounts
+type: value-set
+name: Chart of accounts
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: role.register-steward
+kind: value set
+summary: 'group frame: the group chart; each company''s accounts mapped beneath'
+scope: per country
+tier: 2
+used_by_text: GL Account
+review_date: null
+enumerated: true
+local_beneath: each company's accounts
+proposal_basis: 'IFRS statement lines, with the issuer-specific lines of a prepaid business: restricted cash, funds to be
+  redeemed (vouchers in circulation) and float income. To confirm with Group Finance'
+dimensions:
+- name: group account class
+  values:
+  - code: NON_CURRENT_ASSETS
+    label:
+      en: Non-current assets
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: CURRENT_ASSETS
+    label:
+      en: Current assets
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: RESTRICTED_CASH
+    label:
+      en: Restricted cash
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: CASH_AND_CASH_EQUIVALENTS
+    label:
+      en: Cash and cash equivalents
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: EQUITY
+    label:
+      en: Equity
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: NON_CURRENT_LIABILITIES
+    label:
+      en: Non-current liabilities
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: CURRENT_LIABILITIES
+    label:
+      en: Current liabilities
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: FUNDS_TO_BE_REDEEMED
+    label:
+      en: Funds to be redeemed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: OPERATING_REVENUE
+    label:
+      en: Operating revenue
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: OTHER_REVENUE_FLOAT_INCOME
+    label:
+      en: Other revenue (float income)
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: OPERATING_EXPENSES
+    label:
+      en: Operating expenses
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: FINANCIAL_RESULT
+    label:
+      en: Financial result
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: INCOME_TAX
+    label:
+      en: Income tax
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+tags:
+- V0.3 Baseline

@@ -1,0 +1,21 @@
+id: q.qv_ev
+type: question
+name: What are my emissions, and what changes if I electrify?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.vehicle360
+asked_by: Fleet manager, sustainability
+decision: Which vehicles to electrify first
+example_answer: Electric vans cost 35% less per km on depot charging
+reads:
+- ca.fv_co2
+- ca.fv_ev
+freshness:
+  cadence: once a month
+  class: batch
+  when: Once a month, for the fleet plan
+  basis: The Four 360s

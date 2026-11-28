@@ -1,0 +1,33 @@
+id: rule.d07-7
+type: rule
+name: D07.7
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d07
+rule: A Beneficiary resolves to one person within its business line and country, across employers; never across business lines
+  or roles. The national identity number is used to match and is never shown.
+severity: block
+kind: entity
+entities:
+- ent.client-program
+- ent.card
+- ent.beneficiary
+- ent.driver
+- ent.toll-tag
+- ent.charge-token
+- ent.card-balance-snapshot
+checks:
+- n: 1
+  text: A Beneficiary is matched within its employer and business line only, never across employers or business lines.
+  kind: policy
+  targets:
+  - ent.beneficiary#employer_client_ref
+  derived: true
+decision: dr-2026-11-user360-one-person
+tags:
+- V0.4 Baseline

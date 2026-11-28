@@ -1,0 +1,66 @@
+id: evt.purchase-order
+type: event-type
+name: Purchase Order changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  consulted:
+  - role.data-protection-officer
+  steward: null
+entity: ent.purchase-order
+sor_type: sor.procurement
+direction: from the source
+topic: group.procurement.purchase-order.v1
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: purchase-order.draft
+  name: Purchase Order draft
+  field: purchase_order_status
+  value_set: vs.entity-status
+  dimension: Purchase Order
+  to: DRAFT
+- event: purchase-order.approved
+  name: Purchase Order approved
+  field: purchase_order_status
+  value_set: vs.entity-status
+  dimension: Purchase Order
+  to: APPROVED
+- event: purchase-order.ordered
+  name: Purchase Order ordered
+  field: purchase_order_status
+  value_set: vs.entity-status
+  dimension: Purchase Order
+  to: ORDERED
+- event: purchase-order.received
+  name: Purchase Order received
+  field: purchase_order_status
+  value_set: vs.entity-status
+  dimension: Purchase Order
+  to: RECEIVED
+- event: purchase-order.closed
+  name: Purchase Order closed
+  field: purchase_order_status
+  value_set: vs.entity-status
+  dimension: Purchase Order
+  to: CLOSED
+- event: purchase-order.cancelled
+  name: Purchase Order cancelled
+  field: purchase_order_status
+  value_set: vs.entity-status
+  dimension: Purchase Order
+  to: CANCELLED
+privacy:
+  level: personal
+  fields:
+  - field: requester_employee_ref
+    handling: carried
+    basis: PII (via Employee)
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.purchase-order

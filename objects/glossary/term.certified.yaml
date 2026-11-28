@@ -1,0 +1,11 @@
+id: term.certified
+type: term
+name: Certified
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Assets
+plain: Data that met its contract, one system at a time. It is not yet joined with any other system.
+not: Said of people — people earn belts and habilitations.

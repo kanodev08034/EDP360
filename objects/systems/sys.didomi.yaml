@@ -1,0 +1,12 @@
+id: sys.didomi
+type: system
+name: Didomi
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: Didomi
+plays:
+- sor_type: sor.consent
+  note: in a few places

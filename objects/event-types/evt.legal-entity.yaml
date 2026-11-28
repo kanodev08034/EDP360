@@ -1,0 +1,30 @@
+id: evt.legal-entity
+type: event-type
+name: Legal Entity changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  consulted:
+  - role.data-protection-officer
+  steward: null
+entity: ent.legal-entity
+sor_type: sor.identity-registry
+direction: published by EDP 360
+topic: group.identity-registry.legal-entity.v1
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions: []
+privacy:
+  level: personal
+  fields:
+  - field: tax_identifier
+    handling: carried
+    basis: PII if sole trader
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.legal-entity

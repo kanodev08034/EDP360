@@ -1,0 +1,53 @@
+id: ent.business-verification
+type: entity
+name: Business Verification
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+definition: The check of a Client's or Partner Merchant's identity and legitimacy (KYB) and its decision — automated first,
+  a person by exception.
+group: B
+class: document
+domain: dom.d03
+generic_sor: sor.business-verification
+declared_sor: The KYB provider — Creditsafe and/or Pappers, to confirm; the CRM shows the decision
+assets:
+  a360.client360: built_on
+  a360.merchant360: reads
+business_line: Both
+key_fields:
+- field: business_verification_id
+  holds: Identifier
+  type: id, key
+- field: verified_party_ref
+  holds: The Client or Partner Merchant verified
+  type: ref, several entities
+- field: verification_level
+  holds: Light · full
+  type: picklist
+  value_sets:
+  - vs.business-verification-level
+- field: verification_decision
+  holds: Verified · rejected · pending · suspended
+  type: lifecycle
+  value_sets:
+  - vs.business-verification-status
+- field: decided_by_handler_type
+  holds: Agent · person (by exception)
+  type: picklist
+  value_sets:
+  - vs.handler-type
+- field: verification_decision_date
+  holds: Decision date
+  type: date
+relations:
+- field: verified_party_ref
+  to: ent.client
+  kind: reference
+- field: verified_party_ref
+  to: ent.partner-merchant
+  kind: reference
+tags:
+- V0.3 Baseline

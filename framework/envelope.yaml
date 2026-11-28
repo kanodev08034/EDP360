@@ -1,0 +1,40 @@
+envelope:
+  record_id:
+  - source_system
+  - source_instance
+  - source_record_id
+  fields:
+    source_system:
+      type: code
+      value_set: generic_sor
+      note: one row = one generic SoR type; a product playing several types delivers one run per type
+    source_product:
+      type: code
+      value_set: source_product
+    source_instance:
+      type: text
+      note: an org, a tenant, a platform per country
+    source_record_id:
+      type: text
+      note: the record's own ID in that instance
+    country:
+      type: code
+      standard: ISO-3166-1-alpha-2
+    business_line:
+      type: code
+      value_set: business_line
+    source_updated_at:
+      type: timestamp
+      tz: UTC
+    closed_at:
+      type: timestamp
+      tz: UTC
+      note: delete or closure in the source; empty if live
+    run_id:
+      type: text
+    extracted_at:
+      type: timestamp
+      tz: UTC
+      note: the run's watermark
+  canonical_id_note: Canonical IDs (client_id, client_program_id, transaction_id…) are never assigned at Certified; masters
+    get theirs at Primary through the bridges, documents and events from the envelope.

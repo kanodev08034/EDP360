@@ -1,0 +1,60 @@
+id: ent.software-licence
+type: entity
+name: Software Licence
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  steward: null
+definition: Seats bought for an Application, from a Supplier, for a period, against the seats in use.
+group: F
+class: reference
+domain: dom.d05
+generic_sor: sor.work-it-service-management
+declared_sor: Jira (service management assets) — to confirm
+assets: {}
+business_line: Group
+key_fields:
+- field: software_licence_id
+  holds: Identifier
+  type: id, key
+- field: application_ref
+  holds: The Application licensed
+  type: ref
+- field: licence_supplier_ref
+  holds: The Supplier that sells it
+  type: ref
+- field: seats_bought_count
+  holds: Seats bought
+  type: number
+- field: seats_used_count
+  holds: Seats in use
+  type: number
+- field: licence_start_date
+  holds: Start
+  type: date
+- field: licence_end_date
+  holds: End
+  type: date
+- field: annual_cost_amount
+  holds: Cost per year
+  type: currency
+- field: annual_cost_currency
+  holds: Currency of the cost
+  type: code
+  value_sets:
+  - vs.currency
+- field: software_licence_status
+  holds: Active · expired
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+relations:
+- field: application_ref
+  to: ent.application
+  kind: reference
+- field: licence_supplier_ref
+  to: ent.supplier
+  kind: reference
+tags:
+- V0.3 Baseline

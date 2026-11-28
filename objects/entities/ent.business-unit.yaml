@@ -1,0 +1,56 @@
+id: ent.business-unit
+type: entity
+name: Business Unit
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+definition: 'How Edenred organises and owns: a business line in a country, or a group of countries (for example a Benefits
+  & Engagement business unit). It is a management view, not a legal one; it is linked, with dates, to the Edenred Companies
+  that run it. Ownership runs Group → business line → Business Unit. It is not the operational business unit of the finance
+  system, which processes transactions; where a source delivers one, it is kept as a source attribute only.'
+group: F
+class: reference
+domain: dom.d03
+generic_sor: sor.performance-management
+declared_sor: Oracle EPM — to confirm with Group Finance
+assets:
+  a360.client360: reads
+  a360.user360: reads
+  a360.vehicle360: reads
+  a360.merchant360: reads
+  a360.infrastructure360: reads
+  a360.finance360: reads
+business_line: Group
+key_fields:
+- field: business_unit_id
+  holds: Identifier
+  type: id, key
+- field: business_unit_name
+  holds: Name, for example one business unit of Benefits & Engagement
+  type: text
+- field: business_line
+  holds: Benefits & Engagement · Mobility · Complementary Solutions
+  type: picklist
+  value_sets:
+  - vs.business-line
+- field: country_codes
+  holds: The countries it covers
+  type: codes
+  value_sets:
+  - vs.country
+- field: edenred_company_refs
+  holds: The Edenred Companies that run it, each link dated
+  type: refs
+- field: business_unit_status
+  holds: Active · merged · closed
+  type: picklist
+  value_sets:
+  - vs.entity-status
+tags:
+- V0.3 Baseline
+relations:
+- field: edenred_company_refs
+  to: ent.edenred-company
+  kind: reference

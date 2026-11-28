@@ -1,0 +1,44 @@
+id: vs.contact-validation
+type: value-set
+name: Contact validation
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: unverified · channel verified · identity verified
+scope: global
+tier: 1
+used_by_text: Client Contact
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: UNVERIFIED
+    label:
+      en: unverified
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CHANNEL_VERIFIED
+    label:
+      en: channel verified
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: IDENTITY_VERIFIED
+    label:
+      en: identity verified
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

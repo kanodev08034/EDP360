@@ -1,0 +1,58 @@
+id: evt.driver
+type: event-type
+name: Driver changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  consulted:
+  - role.data-protection-officer
+  steward: null
+entity: ent.driver
+sor_type: sor.fleet-management
+direction: from the source
+topic: '{instance}.fleet-management.driver.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: driver.active
+  name: Driver active
+  field: driver_status
+  value_set: vs.entity-status
+  dimension: Driver
+  to: ACTIVE
+- event: driver.suspended
+  name: Driver suspended
+  field: driver_status
+  value_set: vs.entity-status
+  dimension: Driver
+  to: SUSPENDED
+- event: driver.off-boarded
+  name: Driver off-boarded
+  field: driver_status
+  value_set: vs.entity-status
+  dimension: Driver
+  to: OFF_BOARDED
+privacy:
+  level: sensitive
+  fields:
+  - field: driver_full_name
+    handling: carried
+    basis: PII
+  - field: driving_licence_number
+    handling: tokenised
+    basis: PII — sensitive
+  - field: card_ref
+    handling: carried
+    basis: PII-adjacent
+  - field: telematics_consent_ref
+    handling: carried
+    basis: PII (consent)
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.driver

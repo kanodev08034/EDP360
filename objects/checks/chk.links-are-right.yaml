@@ -1,0 +1,10 @@
+id: chk.links-are-right
+type: check
+name: Links are right
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+example: The identity steward reviews a monthly sample of links per match method
+outcome: Precision published per method; a method below threshold stops proposing links until reviewed

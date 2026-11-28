@@ -1,0 +1,38 @@
+id: evt.vehicle-tax-record
+type: event-type
+name: Vehicle Tax Record changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+entity: ent.vehicle-tax-record
+sor_type: sor.fleet-management
+direction: from the source
+topic: '{instance}.fleet-management.vehicle-tax-record.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: vehicle-tax-record.due
+  name: Vehicle Tax Record due
+  field: tax_record_status
+  value_set: vs.entity-status
+  dimension: Vehicle Tax Record
+  to: DUE
+- event: vehicle-tax-record.paid
+  name: Vehicle Tax Record paid
+  field: tax_record_status
+  value_set: vs.entity-status
+  dimension: Vehicle Tax Record
+  to: PAID
+privacy:
+  level: none
+  fields: []
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.vehicle-tax-record

@@ -1,0 +1,57 @@
+id: ent.sign-in
+type: entity
+name: Sign-in
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+definition: One attempt to sign in to an Edenred portal or app with a Digital Account — successful or not. It is a digital
+  log-in, not an employee's or an agent's access, which stay with the platform's own identity services.
+group: E
+class: event
+domain: dom.d02
+generic_sor: sor.customer-identity-access
+declared_sor: The core products authentication service
+assets:
+  a360.client360: built_on
+  a360.user360: reads
+  a360.merchant360: reads
+business_line: Both
+key_fields:
+- field: sign_in_id
+  holds: Identifier
+  type: id, key
+- field: digital_account_ref
+  holds: The Digital Account used
+  type: ref
+  pii: PII (via the account)
+- field: portal_or_app
+  holds: Portal or app
+  type: picklist
+  value_sets:
+  - vs.portal-and-app
+- field: occurred_at
+  holds: When the person signed in
+  type: ts
+- field: sign_in_method
+  holds: Password · single sign-on · one-time code · biometric
+  type: picklist
+  value_sets:
+  - vs.sign-in-method-and-result
+- field: sign_in_result
+  holds: Success · failure · locked
+  type: picklist
+  value_sets:
+  - vs.sign-in-method-and-result
+- field: digital_device_type
+  holds: Web · iOS · Android
+  type: picklist
+  value_sets:
+  - vs.digital-device-type
+relations:
+- field: digital_account_ref
+  to: ent.digital-account
+  kind: reference
+tags:
+- V0.3 Baseline

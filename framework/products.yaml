@@ -1,0 +1,44 @@
+products:
+  note: examples, per country and business line
+  plays:
+    Salesforce: sales · customer_service · contract_management · order_capture · pricing_rating (self-serve price books) ·
+      billing_subscription (simpler cases) · conversations (human-handled messaging, where no conversation runtime runs)
+    KYB and company-data providers — Creditsafe, Pappers (to confirm per country): business_verification (the CRM shows the
+      decision; it does not master it)
+    Marketing Cloud Next (Home Org): marketing (campaigns and journeys)
+    Selligent: marketing (campaigns and activation, per country)
+    Braze: marketing (customer engagement and activation, per country)
+    Genesys — the standard: contact_centre (calls and call routing)
+    Zendesk: contact_centre (in a few places)
+    OneTrust — the standard: consent
+    Didomi: consent (in a few places)
+    Cloud-Native conversation runtime: conversations (agent conversations, e.g. Moonshot)
+    Product master: product_catalogue
+    Pricing engine: pricing_rating
+    Back-office OMS: order_management
+    Paytech — the Core Issuing & Payments Platform, every country and both business lines: program_card_management · transaction_processing
+      · merchant_acquiring_settlement
+    Vouchers and rewards platforms: program_card_management · transaction_processing (per instance — the rewards platform
+      of one Engagement business unit, to confirm with the BL)
+    Benefits & Engagement platform: beneficiary_management (the employer's HR files feed it)
+    Mobility platform: fleet_management
+    Fleetlink — Edenred's telematics programme: telematics
+    Toll platform: toll_services
+    Spirii: ev_charging
+    Zuora — the standard: billing_subscription · pricing_rating (rating)
+    Oracle Cloud ERP — known internally as SAXO: invoicing_receivables · general_ledger (the ledger, receivables and payables)
+    Oracle EPM: 'performance_management (the management structure: Business Units and their Edenred Companies)'
+    Core products authentication service: customer_identity_access (the digital log-ins of clients, merchants and users)
+    Medallia: customer_feedback (merchants, users and clients)
+    Mixpanel — the reference (Smarter, Summit…): product_analytics
+    Piano: product_analytics (a portal or app that does not run Mixpanel; one analytics source per portal)
+    Confluence & SharePoint · Microsoft 365: knowledge_documents
+    Jira: work_it_service_management
+    Core360 registry: identity_registry — Legal Entity and Place (played by EDP 360 itself, never by a source system)
+    Core360: 'signal_register · recommendation_log (played by EDP 360 itself: the signals it records and the recommendations
+      its models and agents make)'
+    Unity Catalog + Atlan: metric_semantic_catalogue · reference_data_register (the authored catalogue)
+    Workday: human_resources · workplace_facilities (work locations, to confirm)
+    Evalua: procurement (suppliers and purchase orders)
+    OCPP integration platform — to identify: 'charger_events (the stations'' OCPP messages: status, errors, meter readings,
+      start and stop, heartbeats)'

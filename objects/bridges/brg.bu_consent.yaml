@@ -1,0 +1,26 @@
+id: brg.bu_consent
+type: bridge
+name: Consent (dated)
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.user360
+key: consenting_person_ref
+decides: Which purposes are allowed, as of the date of use.
+example: 'Personalised offers: granted since March 2026'
+entities:
+- ent.consent
+tags:
+- V0.3 Baseline
+ends:
+  from: User
+  to: the user's consents, per purpose and channel — personal data
+bridge_kind: relationship
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R1
+scope_rule: null

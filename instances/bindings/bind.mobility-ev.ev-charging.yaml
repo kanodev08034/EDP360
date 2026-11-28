@@ -1,0 +1,40 @@
+id: bind.mobility-ev.ev-charging
+type: binding
+name: Mobility EV charging — EV charging
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+instance: inst.mobility-ev
+sor_type: sor.ev-charging
+entities:
+- ent.charging-site
+- ent.charge-point
+- ent.evse
+- ent.charging-connector
+- ent.charging-session
+- ent.charge-token
+- ent.site-owner-payout
+- ent.roaming-settlement
+- ent.charger-intervention
+current:
+  system: sys.spirii
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: discovery
+  end_date: null
+  migration_trigger: null
+  note: null
+target:
+  system: sys.spirii
+  pattern: pat.event-stream
+  freshness: near-real-time
+  by: null
+  basis: 'Proposed under F1 (rul.freshness): q.qi_up needs charger status within minutes; to confirm at SCOPE'
+  confirmed: false
+candidates:
+- sys.spirii
+source: GC ruling R1 A (31 Oct 2026); Spirii is the System of Record for charge points, EVSEs and sessions (C6)

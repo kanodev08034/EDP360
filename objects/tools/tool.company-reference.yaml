@@ -1,0 +1,29 @@
+id: tool.company-reference
+type: tool
+name: Company reference
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+domain: dom.d03
+tier: R0
+action: Get product catalog and referential data
+name_status: canonical
+zone: certified
+definition: Legal details of a company, from certified reference data.
+touches:
+- object: pa.legal-entity
+  mode: read
+sor_types:
+- sor.identity-registry
+- sor.business-verification
+shortcut:
+  text: The licensed register API also answers "Company reference". Cost per call; directors are personal data.
+  system: sys.kyb-and-company-data-providers
+rules:
+- B6.1
+- §8
+ask: What are its legal details?
+example: Legal name, tax ID, address, activity code.
+source: domains.md, C22 tool table

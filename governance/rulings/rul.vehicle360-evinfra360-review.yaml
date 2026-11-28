@@ -1,0 +1,12 @@
+id: rul.vehicle360-evinfra360-review
+type: ruling
+name: EV charging bound in its own Mobility instance; Energy cost per km and Cost per km; go-live once a day; two Vehicle360 questions next
+  release
+decided_by: GC
+decided_on: '2026-10-31'
+option: 'R1 A · R2 A · R3 A · R4 A (R4: in the next release, after the first feedback round)'
+proposals:
+- prop.vehicle360-evinfra360-review
+decision_record: _inbox/reviews/review-vehicle360-evinfra360-20261031.md
+register_number: null
+applied_in: rel.v0-2-baseline

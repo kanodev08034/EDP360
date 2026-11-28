@@ -1,0 +1,28 @@
+id: q.qi_money
+type: question
+name: Does every charge turn into the right money?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.infrastructure360
+asked_by: Finance
+decision: Close the month with no lost or double-counted charge
+example_answer: 'October: 2,104 charges — 12 with no tariff, 31 not billed yet'
+reads:
+- ca.fi_cdr
+- ca.fi_recon
+freshness:
+  cadence: once a day
+  class: batch
+  when: Once a day, so the month closes with no lost or double charge
+  basis: proposed
+  outside:
+  - entity: ent.roaming-settlement
+    why: roaming partners settle monthly
+    cadence: once a month
+  gap: 'Roaming partners settle monthly, so the daily answer covers our own network only. Decision F2 A: ask roaming partners
+    and hubs for charge detail records pushed as they are created (OCPI CDR push); until then roaming closes at month end.'
+  decision: F2 A — rul.freshness

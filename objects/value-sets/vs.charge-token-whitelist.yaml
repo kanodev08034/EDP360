@@ -1,0 +1,54 @@
+id: vs.charge-token-whitelist
+type: value-set
+name: Charge token whitelist
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: ALWAYS · ALLOWED · ALLOWED_OFFLINE · NEVER (OCPI)
+scope: global
+tier: 1
+used_by_text: Charge Token
+standard: OCPI whitelist type
+conformance: conforms
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: ALWAYS
+    label:
+      en: ALWAYS
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: ALLOWED
+    label:
+      en: ALLOWED
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: ALLOWED_OFFLINE
+    label:
+      en: ALLOWED_OFFLINE
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: NEVER
+    label:
+      en: NEVER
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

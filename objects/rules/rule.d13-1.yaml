@@ -1,0 +1,39 @@
+id: rule.d13-1
+type: rule
+name: D13.1
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d13
+rule: A Vehicle's VIN, when present, is 17 characters and unique in the instance.
+severity: warn
+kind: entity
+effect: the grade drops
+entities:
+- ent.vehicle
+- ent.telematics-device
+- ent.charging-site
+- ent.charge-point
+- ent.evse
+- ent.charging-connector
+- ent.charging-session
+- ent.maintenance-order
+- ent.tyre-set
+- ent.lease-contract
+- ent.insurance-policy
+- ent.vehicle-tax-record
+- ent.vehicle-inspection
+- ent.traffic-fine
+- ent.evse-status-change
+- ent.home-charging-reimbursement
+checks:
+- n: 1
+  text: A Vehicle's VIN, when present, is 17 characters and unique in the instance.
+  kind: uniqueness
+  targets:
+  - ent.vehicle#vin
+  derived: true

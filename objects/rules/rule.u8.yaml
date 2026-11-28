@@ -1,0 +1,12 @@
+id: rule.u8
+type: rule
+name: U8
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: common
+rule: The run meets its freshness class; three misses in a row block certification of what is built on it.
+severity: warn
+escalates_to: block

@@ -1,0 +1,49 @@
+id: ent.charge-point
+type: entity
+name: Charge Point
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+definition: One physical charging station.
+group: D
+class: master
+domain: dom.d13
+generic_sor: sor.ev-charging
+declared_sor: Spirii
+assets:
+  a360.vehicle360: reads
+  a360.infrastructure360: built_on
+business_line: Mobility
+standard: OCPP 2.1 (IEC 63584-210) charging station
+conformance: not yet checked
+key_fields:
+- field: charge_point_id
+  holds: Edenred identifier
+  type: id, key
+- field: charge_point_platform_key
+  holds: Identity at the charging platform
+  type: text
+- field: serial_number
+  holds: Hardware serial number
+  type: text
+- field: hardware_model
+  holds: Hardware model
+  type: text
+- field: firmware_version
+  holds: Firmware version
+  type: text
+- field: charging_site_ref
+  holds: The Charging Site (dated)
+  type: ref
+- field: commissioned_date
+  holds: 'The day the charge point went live: uptime is counted from it'
+  type: date
+relations:
+- field: charging_site_ref
+  to: ent.charging-site
+  kind: reference
+tags:
+- V0.4 Baseline

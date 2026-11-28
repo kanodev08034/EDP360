@@ -1,0 +1,13 @@
+id: rdy.mobility.close-a-deal-as-won
+type: readiness
+name: Mobility — Close a deal as won
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+instance: inst.mobility
+tool: tool.close-a-deal-as-won
+ready_from: B
+basis: Phases of mcp-servers-as-products §10, not a measured state

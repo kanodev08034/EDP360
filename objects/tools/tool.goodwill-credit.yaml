@@ -1,0 +1,15 @@
+id: tool.goodwill-credit
+type: tool
+name: Goodwill credit
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d11
+tier: W2
+action: Apply a goodwill credit / concession
+name_status: canonical
+zone: master
+source: domains.md, C22 tool table

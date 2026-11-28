@@ -1,0 +1,56 @@
+id: ent.cost-centre
+type: entity
+name: Cost Centre
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: null
+definition: A unit that collects costs in the books of an Edenred Company, with its owner and its dates. Budgets, purchases,
+  expenses and people's costs are counted per cost centre.
+group: F
+class: reference
+domain: dom.d10
+generic_sor: sor.general-ledger
+declared_sor: Oracle Cloud ERP (SAXO)
+assets:
+  a360.finance360: reads
+business_line: Group
+key_fields:
+- field: cost_centre_code
+  holds: The cost-centre code, unique within its Edenred Company
+  type: code, key
+- field: cost_centre_name
+  holds: Name
+  type: text
+- field: edenred_company_ref
+  holds: The Edenred Company whose books it belongs to
+  type: ref
+- field: organisation_unit_ref
+  holds: The Organisation Unit it serves, dated
+  type: ref
+- field: cost_centre_owner_employee_ref
+  holds: The person accountable for it, an Employee
+  type: ref
+  pii: PII (via Employee)
+- field: is_cost_centre_active
+  holds: In use
+  type: boolean
+- field: valid_from
+  holds: Valid from
+  type: date
+- field: valid_to
+  holds: Valid to
+  type: date
+relations:
+- field: edenred_company_ref
+  to: ent.edenred-company
+  kind: reference
+- field: organisation_unit_ref
+  to: ent.organisation-unit
+  kind: reference
+- field: cost_centre_owner_employee_ref
+  to: ent.employee
+  kind: reference
+tags:
+- V0.3 Baseline

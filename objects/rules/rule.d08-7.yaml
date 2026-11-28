@@ -1,0 +1,29 @@
+id: rule.d08-7
+type: rule
+name: D08.7
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d08
+rule: A Roaming Agreement states the data rights of each party before partner charges enter a 360.
+severity: block
+kind: entity
+entities:
+- ent.price-list
+- ent.quote
+- ent.client-contract
+- ent.sales-order
+- ent.final-order
+- ent.roaming-agreement
+checks:
+- n: 1
+  text: A Roaming Agreement states the data rights of each party before partner charges enter a 360.
+  kind: privacy
+  targets:
+  - ent.roaming-agreement#roaming_partner_ref
+  - ent.roaming-agreement#data_use_rights
+  derived: true

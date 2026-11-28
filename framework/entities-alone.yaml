@@ -1,0 +1,68 @@
+entities_alone:
+- Distribution Partner
+- Prospect
+- Beneficiary
+- Solution
+- Price List
+- Client Contract
+- Sales Order
+- Final Order
+- Business Verification
+- Toll Tag
+- Charge Token
+- Transaction
+- Telematics Device
+- Charging Session
+- Voice Call
+- Written Conversation
+- Service Case
+- Survey Response
+- Sales Activity
+- Marketing Offer
+- Roaming Agreement
+- Card Balance Snapshot
+- Basket Line
+- Cost Allocation
+- Accounting Entry
+- Site Owner Payout
+- Energy Supply Invoice
+- Roaming Settlement
+- Maintenance Order
+- Tyre Set
+- Lease Contract
+- Insurance Policy
+- Vehicle Tax Record
+- Vehicle Inspection
+- Traffic Fine
+- EVSE Status Change
+- Home-Charging Reimbursement
+- Residual Value Reference
+- Energy Price Index
+- Marketing Campaign
+- Consent
+- Marketing Audience
+- Marketing Activation Event
+- Digital Account
+- Sign-in
+- Digital Usage Event
+- Recommendation
+- Business Signal
+- GL Account
+- Metric Definition
+- Knowledge Article
+- Workplace Document
+- Work Item
+- IT Incident
+- IT Problem
+- IT Change
+- Edenred Company
+- Business Unit
+- Office
+- Cost Centre
+- Supplier Invoice
+- Expense Report
+- Application
+- Device
+- Software Licence
+- Charger Intervention
+- Charging Energy Interval

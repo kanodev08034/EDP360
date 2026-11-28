@@ -1,0 +1,22 @@
+commandments:
+- n: 1
+  rule: Name things in Edenred language. Vendors appear only in bindings.
+- n: 2
+  rule: One System of Record per entity, per country and business line. Authority is set by entity, never by attribute.
+- n: 3
+  rule: Link, never merge silently, never write back. A merge is W2, approved and reversible.
+- n: 4
+  rule: The key is the Edenred ID; the tax identifier is the anchor, and the grade travels with every number.
+- n: 5
+  rule: 'Every record keeps its source identity: system, instance, record ID.'
+- n: 6
+  rule: Never overwrite history. Every link is dated; closed, inactive, not received and unmatched are four different states.
+- n: 7
+  rule: One country, one business line. Instances are never merged; another line learns at most "known to Edenred".
+- n: 8
+  rule: Certify each source's runs on their own; a bundle arrives whole. A failing source blocks only the answers that need
+    it.
+- n: 9
+  rule: One word, one rule card, one owner, one arbitrator. "Revenue" says which revenue.
+- n: 10
+  rule: Every answer shows its as-of date, its coverage, its grade and the owner of its gaps.

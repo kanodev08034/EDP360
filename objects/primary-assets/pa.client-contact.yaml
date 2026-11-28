@@ -1,0 +1,18 @@
+id: pa.client-contact
+type: primary-asset
+name: Client Contact
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.client-contact
+class: master
+kind: Resolved master
+anchor: Normalised email or phone within the same client or prospect (never across them)
+assets:
+  a360.client360: built_on
+tags:
+- V0.3 Baseline

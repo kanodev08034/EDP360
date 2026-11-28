@@ -1,0 +1,26 @@
+id: brg.b11
+type: bridge
+name: Distribution partner (reseller, broker)
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.client360
+key: distribution_partner_id
+decides: Which clients came through a reseller or a broker, and who to involve at renewal.
+example: Not fed yet
+entities:
+- ent.distribution-partner
+tags:
+- V0.3 Baseline
+ends:
+  from: Client
+  to: the reseller or broker that brought the client
+bridge_kind: relationship
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: null

@@ -1,0 +1,26 @@
+id: brg.b2
+type: bridge
+name: Billing account
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.client360
+key: billing_account_key · crm_client_key
+decides: Revenue and its trend per client.
+example: 000184 ↔ ML-1001, since March 2024
+entities:
+- ent.billing-account
+tags:
+- V0.3 Baseline
+ends:
+  from: Client
+  to: each billing account in the billing system
+bridge_kind: source-key
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: null

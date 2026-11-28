@@ -1,0 +1,48 @@
+id: ent.energy-price-index
+type: entity
+name: Energy Price Index
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+definition: The average price of fuel or energy by area and day, from an outside source, by version. It tells a fleet manager
+  whether a price paid is high.
+group: D
+class: reference
+domain: dom.d03
+generic_sor: sor.reference-data-register
+declared_sor: The register, from a licensed price provider
+assets:
+  a360.vehicle360: built_on
+business_line: Mobility
+standard: EN 16942 fuel labels, per product
+conformance: conforms
+key_fields:
+- field: energy_price_index_id
+  holds: Energy product, area and day
+  type: text, key
+- field: energy_product
+  holds: Fuel or energy product, at the EN 16942 label
+  type: picklist
+  value_sets:
+  - vs.energy-and-fuel-product
+- field: price_area
+  holds: Area
+  type: text
+- field: average_price_amount
+  holds: Average price
+  type: number
+- field: price_currency
+  holds: Currency of the price
+  type: code
+  value_sets:
+  - vs.currency
+- field: valid_from
+  holds: Valid from
+  type: date
+- field: valid_to
+  holds: Valid to
+  type: date
+tags:
+- V0.3 Baseline

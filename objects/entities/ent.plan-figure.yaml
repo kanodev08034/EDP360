@@ -1,0 +1,69 @@
+id: ent.plan-figure
+type: entity
+name: Plan Figure
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: 'One planned amount: a budget or forecast figure for one business unit, account and month, in one scenario and
+  version. It holds the plan only. Actual figures always come from the ledger and the other systems of record; a plan figure
+  is compared with them, never used to build them.'
+group: C
+class: document
+domain: dom.d10
+generic_sor: sor.performance-management
+declared_sor: Oracle EPM or Anaplan, to confirm with Group Finance
+assets:
+  a360.finance360: built_on
+business_line: Both
+key_fields:
+- field: plan_figure_id
+  holds: Identifier
+  type: id, key
+- field: plan_scenario
+  holds: Budget · forecast · strategic plan
+  type: picklist
+  value_sets:
+  - vs.plan-scenario
+- field: plan_version
+  holds: The version label, for example Budget 2027 v2
+  type: text
+- field: plan_version_status
+  holds: Draft · submitted · approved · superseded
+  type: picklist
+  value_sets:
+  - vs.plan-version-status
+- field: plan_period
+  holds: The month planned (YYYY-MM)
+  type: period
+- field: business_unit_ref
+  holds: The Business Unit
+  type: ref
+- field: gl_account_ref
+  holds: The GL Account, at the level the plan is made
+  type: ref
+- field: solution_ref
+  holds: The Solution, where the plan is made by solution
+  type: ref
+- field: plan_amount
+  holds: The planned amount
+  type: number
+- field: plan_currency
+  holds: Currency of the amount
+  type: code
+  value_sets:
+  - vs.currency
+relations:
+- field: business_unit_ref
+  to: ent.business-unit
+  kind: reference
+- field: gl_account_ref
+  to: ent.gl-account
+  kind: reference
+- field: solution_ref
+  to: ent.solution
+  kind: reference
+tags:
+- V0.4 Baseline

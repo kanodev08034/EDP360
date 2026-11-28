@@ -1,0 +1,44 @@
+id: vs.charging-context
+type: value-set
+name: Charging context
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: public · depot · home
+scope: global
+tier: 1
+used_by_text: Charging Session
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: PUBLIC
+    label:
+      en: public
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: DEPOT
+    label:
+      en: depot
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: HOME
+    label:
+      en: home
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

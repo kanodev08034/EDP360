@@ -1,0 +1,137 @@
+id: vs.feedback-theme
+type: value-set
+name: Feedback theme
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: role.register-steward
+kind: value set
+summary: the themes and sentiment classified at the source, versioned
+scope: per BL
+tier: 2
+used_by_text: Survey Response
+review_date: null
+enumerated: true
+local_beneath: business-line themes
+proposal_basis: usual voice-of-the-customer taxonomies for payment and benefits products
+dimensions:
+- name: theme
+  values:
+  - code: CARD_AND_ACCEPTANCE
+    label:
+      en: Card and acceptance
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: APP_AND_PORTAL
+    label:
+      en: App and portal
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: CUSTOMER_SERVICE
+    label:
+      en: Customer service
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: ONBOARDING
+    label:
+      en: Onboarding
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: BILLING_AND_INVOICING
+    label:
+      en: Billing and invoicing
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: PRICING_AND_FEES
+    label:
+      en: Pricing and fees
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: MERCHANT_NETWORK
+    label:
+      en: Merchant network
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: ORDER_AND_DELIVERY
+    label:
+      en: Order and delivery
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: PRODUCT_FEATURES
+    label:
+      en: Product features
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: RELIABILITY
+    label:
+      en: Reliability
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+- name: sentiment
+  values:
+  - code: POSITIVE
+    label:
+      en: Positive
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: NEUTRAL
+    label:
+      en: Neutral
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: NEGATIVE
+    label:
+      en: Negative
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: MIXED
+    label:
+      en: Mixed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+tags:
+- V0.3 Baseline

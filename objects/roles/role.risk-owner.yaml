@@ -1,0 +1,11 @@
+id: role.risk-owner
+type: role
+name: Risk owner
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.productops-head
+  steward: null
+kind: ownership
+scoped_by_business_line: true
+definition: Owns credit and fraud risk of a business line.

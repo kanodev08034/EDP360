@@ -1,0 +1,94 @@
+id: vs.evse-status
+type: value-set
+name: EVSE status
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: AVAILABLE · BLOCKED · CHARGING · INOPERATIVE · OUTOFORDER · PLANNED · REMOVED · RESERVED · UNKNOWN (OCPI)
+scope: global
+tier: 1
+used_by_text: EVSE
+standard: OCPI EVSE status
+conformance: conforms
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: AVAILABLE
+    label:
+      en: AVAILABLE
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: BLOCKED
+    label:
+      en: BLOCKED
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CHARGING
+    label:
+      en: CHARGING
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: INOPERATIVE
+    label:
+      en: INOPERATIVE
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: OUTOFORDER
+    label:
+      en: OUTOFORDER
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: PLANNED
+    label:
+      en: PLANNED
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: REMOVED
+    label:
+      en: REMOVED
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: RESERVED
+    label:
+      en: RESERVED
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: UNKNOWN
+    label:
+      en: UNKNOWN
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

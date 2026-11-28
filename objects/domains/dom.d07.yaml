@@ -1,0 +1,415 @@
+id: dom.d07
+type: domain
+name: D07 Cards, Programs & Users
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: 'What a client sets up and who uses it: programs, cards, tags and tokens; beneficiaries in Benefits & Engagement
+  and drivers in Mobility — two canonical models, never merged.'
+family: Operations & Commerce
+family_definition: 'The regulated core: money moves, cards live, fleets run, bills recur. Most W2 actions sit here.'
+client360_bundle: true
+why: Programs; Cards, Beneficiaries and Drivers belong to User360
+rule_scope:
+  entities:
+  - ent.client-program
+  - ent.card
+  - ent.beneficiary
+  - ent.driver
+  - ent.toll-tag
+  - ent.charge-token
+  - ent.card-balance-snapshot
+  delivered_by: program_card_management · beneficiary_management · fleet_management (Driver) · toll_services · ev_charging
+    (Charge Token)
+  bindings_to_check: Paytech; the Benefits & Engagement platform per country; the Mobility platform (Driver); the toll platform
+    per country (to confirm); Spirii (Charge Token, to confirm).
+mcp_server:
+  market_anchor: Edenred core.
+  implementation: []
+  groups:
+  - name: Core actions
+    actions:
+    - tool: d07-get-card-or-program-status-and-balance
+      name: Get card or program status and balance
+      tier: R0
+      action: Get card / program status and balance
+      zone: certified
+      systems_of_record:
+      - program_card_management
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d07-search-programs-by-client-and-country
+      name: Search programs by client and country
+      tier: R0
+      action: Search programs by client and country
+      zone: certified
+      systems_of_record:
+      - program_card_management
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d07-get-beneficiary-eligibility-or-enrolment-status
+      name: Get beneficiary eligibility or enrolment status
+      tier: R0
+      action: Get beneficiary eligibility / enrolment status
+      zone: certified
+      systems_of_record:
+      - program_card_management
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d07-get-a-program-s-rules-and-limits
+      name: Get a program's rules and limits
+      tier: R0
+      action: Get a program's rules and limits
+      zone: certified
+      systems_of_record:
+      - program_card_management
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d07-get-card-lifecycle-status
+      name: Get card lifecycle status
+      tier: R0
+      action: Get card lifecycle status (issued / active / expired)
+      zone: certified
+      systems_of_record:
+      - program_card_management
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d07-access-beneficiary-pii-and-entitlements
+      name: Access beneficiary PII and entitlements
+      tier: R1
+      action: Access beneficiary PII and entitlements
+      zone: certified
+      systems_of_record:
+      - program_card_management
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d07-retrieve-a-card-level-usage-profile
+      name: Retrieve a card-level usage profile
+      tier: R1
+      action: Retrieve a card-level usage profile
+      zone: certified
+      systems_of_record:
+      - program_card_management
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d07-access-employer-beneficiary-linkage
+      name: Access employer ↔ beneficiary linkage
+      tier: R1
+      action: Access employer ↔ beneficiary linkage
+      zone: certified
+      systems_of_record:
+      - program_card_management
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d07-access-driver-vehicle-assignment
+      name: Access driver ↔ vehicle assignment
+      tier: R1
+      action: Access driver ↔ vehicle assignment (Mobility)
+      zone: certified
+      systems_of_record:
+      - program_card_management
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d07-retrieve-sensitive-entitlement-or-eligibility-attributes
+      name: Retrieve sensitive entitlement or eligibility attributes
+      tier: R1
+      action: Retrieve sensitive entitlement / eligibility attributes
+      zone: certified
+      systems_of_record:
+      - program_card_management
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: Read the System of Record through its API product
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d07-propose-card-issuance-or-replacement
+      name: Propose card issuance or replacement
+      tier: W1
+      action: Propose card issuance / replacement (user confirms)
+      zone: master
+      systems_of_record:
+      - program_card_management
+      target:
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Paytech
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d07-draft-a-program-rule-change
+      name: Draft a program-rule change
+      tier: W1
+      action: Draft a program-rule change
+      zone: master
+      systems_of_record:
+      - program_card_management
+      target:
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Paytech
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d07-propose-a-load-or-top-up
+      name: Propose a load or top-up
+      tier: W1
+      action: Propose a load / top-up
+      zone: master
+      systems_of_record:
+      - program_card_management
+      target:
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Paytech
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d07-propose-an-enrolment-or-eligibility-change
+      name: Propose an enrolment or eligibility change
+      tier: W1
+      action: Propose an enrolment / eligibility change
+      zone: master
+      systems_of_record:
+      - program_card_management
+      target:
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Paytech
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d07-draft-a-bulk-beneficiary-update
+      name: Draft a bulk beneficiary update
+      tier: W1
+      action: Draft a bulk beneficiary update
+      zone: master
+      systems_of_record:
+      - program_card_management
+      target:
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Paytech
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d07-issue-or-activate-or-cancel-a-card
+      name: Issue or activate or cancel a card
+      tier: W2
+      action: Issue / activate / cancel a card
+      zone: master
+      systems_of_record:
+      - program_card_management
+      target:
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d07-modify-program-rules-or-limits
+      name: Modify program rules or limits
+      tier: W2
+      action: Modify program rules or limits
+      zone: master
+      systems_of_record:
+      - program_card_management
+      target:
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d07-execute-a-bulk-load-to-beneficiaries
+      name: Execute a bulk load to beneficiaries
+      tier: W2
+      action: Execute a bulk load to beneficiaries
+      zone: master
+      systems_of_record:
+      - program_card_management
+      target:
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d07-activate-or-deactivate-a-program
+      name: Activate or deactivate a program
+      tier: W2
+      action: Activate / deactivate a program
+      zone: master
+      systems_of_record:
+      - program_card_management
+      target:
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d07-reassign-a-card-or-vehicle-or-entitlement
+      name: Reassign a card or vehicle or entitlement
+      tier: W2
+      action: Reassign a card / vehicle (Mobility) or entitlement (B&E)
+      zone: master
+      systems_of_record:
+      - program_card_management
+      target:
+        products:
+        - Paytech
+        - Vouchers and rewards platforms
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+  source: 'domains.md (27 Oct 2026): tier tables, extensions (C68), C22 tool names'

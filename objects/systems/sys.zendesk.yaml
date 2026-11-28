@@ -1,0 +1,12 @@
+id: sys.zendesk
+type: system
+name: Zendesk
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: Zendesk
+plays:
+- sor_type: sor.contact-centre
+  note: in a few places

@@ -1,0 +1,13 @@
+id: prop.review-feedback-theme
+type: proposal
+name: Review the proposed values of Feedback theme (14)
+raised_by: Head of Assets Engineering & Acceleration
+raised_on: '2026-10-30'
+status: ruled
+review_by: role.bl-data-owner
+business_line: each
+source: 'the proposal basis of the list: usual voice-of-the-customer taxonomies for payment and benefits products'
+targets:
+- vs.feedback-theme
+comments: []
+ruling: rul.reference-values-baseline

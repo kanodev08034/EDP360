@@ -1,0 +1,102 @@
+id: ent.service-case
+type: entity
+name: Service Case
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: A customer service interaction record on a Client.
+group: E
+class: document
+domain: dom.d11
+generic_sor: sor.customer-service
+declared_sor: Salesforce
+assets:
+  a360.client360: built_on
+  a360.user360: reads
+  a360.vehicle360: reads
+  a360.merchant360: reads
+business_line: Both
+key_fields:
+- field: service_case_id
+  holds: Identifier
+  type: id, key
+- field: service_case_number
+  holds: The number shown to the client
+  type: text
+- field: client_ref
+  holds: The Client
+  type: ref
+- field: client_contact_ref
+  holds: The Client Contact who raised it
+  type: ref
+  pii: (PII via Client Contact)
+- field: service_case_channel
+  holds: WhatsApp · email · phone · web
+  type: picklist
+  value_sets:
+  - vs.interaction-channel
+- field: service_case_subject
+  holds: Headline of the issue
+  type: text
+  pii: PII possible in free text
+- field: service_case_description
+  holds: Description of the issue
+  type: text
+  pii: PII possible in free text
+- field: service_case_type
+  holds: 'Classification: card, invoice, access…'
+  type: picklist
+  value_sets:
+  - vs.service-case-taxonomy
+- field: service_case_subtype
+  holds: Detail of the classification
+  type: picklist
+  value_sets:
+  - vs.service-case-taxonomy
+- field: service_case_status
+  holds: Workflow status
+  type: picklist
+  value_sets:
+  - vs.entity-status
+- field: service_case_priority
+  holds: Priority
+  type: picklist
+  value_sets:
+  - vs.work-priority
+- field: card_ref
+  holds: The Card concerned, tokenised; never the card number
+  type: token
+  pii: PII-adjacent (tokenised)
+- field: agent_summary
+  holds: Summary and root cause, written by an agent
+  type: text, generated
+- field: suggested_resolution
+  holds: An agent's proposal; a person confirms
+  type: text, generated
+- field: is_escalated
+  holds: Handed over to a person
+  type: boolean
+- field: case_owner_employee_ref
+  holds: The person who owns it, an Employee
+  type: ref
+- field: service_level_targets
+  holds: First response and resolution targets
+  type: milestones
+relations:
+- field: client_ref
+  to: ent.client
+  kind: reference
+- field: client_contact_ref
+  to: ent.client-contact
+  kind: reference
+- field: card_ref
+  to: ent.card
+  kind: reference
+- field: case_owner_employee_ref
+  to: ent.employee
+  kind: reference
+tags:
+- V0.3 Baseline

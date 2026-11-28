@@ -1,0 +1,225 @@
+id: vs.card-response-code
+type: value-set
+name: Card response code
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: the ISO 8583 response codes, with each network's codes mapped
+scope: global
+tier: 1
+used_by_text: Transaction
+standard: ISO 8583 response code (DE 39)
+conformance: conforms
+review_date: null
+enumerated: true
+external:
+  standard: ISO 8583 DE 39
+  version: '1987'
+note: the code keeps the two digits after RC, because a code must start with a letter or digit and stay unique across versions
+proposal_basis: the common ISO 8583:1987 response codes; each network's codes map to them
+dimensions:
+- name: ISO 8583 response code (DE 39)
+  values:
+  - code: RC00
+    label:
+      en: 00 — Approved
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: RC01
+    label:
+      en: 01 — Refer to card issuer
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: RC03
+    label:
+      en: 03 — Invalid merchant
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: RC04
+    label:
+      en: 04 — Pick up card
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: RC05
+    label:
+      en: 05 — Do not honour
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: RC12
+    label:
+      en: 12 — Invalid transaction
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: RC13
+    label:
+      en: 13 — Invalid amount
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: RC14
+    label:
+      en: 14 — Invalid card number
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: RC30
+    label:
+      en: 30 — Format error
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: RC41
+    label:
+      en: 41 — Lost card
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: RC43
+    label:
+      en: 43 — Stolen card
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: RC51
+    label:
+      en: 51 — Insufficient funds
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: RC54
+    label:
+      en: 54 — Expired card
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: RC55
+    label:
+      en: 55 — Incorrect PIN
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: RC57
+    label:
+      en: 57 — Transaction not permitted to cardholder
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: RC58
+    label:
+      en: 58 — Transaction not permitted to terminal
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: RC61
+    label:
+      en: 61 — Exceeds amount limit
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: RC62
+    label:
+      en: 62 — Restricted card
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: RC65
+    label:
+      en: 65 — Exceeds frequency limit
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: RC75
+    label:
+      en: 75 — PIN tries exceeded
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: RC91
+    label:
+      en: 91 — Issuer or switch unavailable
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: RC96
+    label:
+      en: 96 — System malfunction
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+tags:
+- V0.3 Baseline

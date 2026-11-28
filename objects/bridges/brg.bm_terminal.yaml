@@ -1,0 +1,24 @@
+id: brg.bm_terminal
+type: bridge
+name: Terminal (dated)
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.merchant360
+key: terminal_key
+decides: Which terminal a payment came from; a terminal moved to another outlet.
+example: Terminal T-8812 → restaurant 12, since March
+entities:
+- ent.acceptance-point
+ends:
+  from: The outlet
+  to: each payment terminal at the outlet, as terminals move
+bridge_kind: source-key
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: null

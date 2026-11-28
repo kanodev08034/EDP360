@@ -1,0 +1,21 @@
+id: q.qm_next
+type: question
+name: Which merchants should acquisition call next?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.merchant360
+asked_by: Merchant-acquisition lead
+decision: The call list for the month
+example_answer: 12 restaurants near the two business parks, none with an open deal
+reads:
+- ca.fm_next
+- ca.fm_gaps
+freshness:
+  cadence: once a week
+  class: batch
+  when: Once a week, for the acquisition call list
+  basis: proposed

@@ -1,0 +1,44 @@
+id: evt.site-owner-payout
+type: event-type
+name: Site Owner Payout changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+entity: ent.site-owner-payout
+sor_type: sor.ev-charging
+direction: from the source
+topic: '{instance}.ev-charging.site-owner-payout.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: site-owner-payout.calculated
+  name: Site Owner Payout calculated
+  field: payout_status
+  value_set: vs.entity-status
+  dimension: Site Owner Payout
+  to: CALCULATED
+- event: site-owner-payout.approved
+  name: Site Owner Payout approved
+  field: payout_status
+  value_set: vs.entity-status
+  dimension: Site Owner Payout
+  to: APPROVED
+- event: site-owner-payout.paid
+  name: Site Owner Payout paid
+  field: payout_status
+  value_set: vs.entity-status
+  dimension: Site Owner Payout
+  to: PAID
+privacy:
+  level: none
+  fields: []
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.site-owner-payout

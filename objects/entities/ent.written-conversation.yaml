@@ -1,0 +1,72 @@
+id: ent.written-conversation
+type: entity
+name: Written Conversation
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: One written conversation with a Client Contact, a user or a Prospect — WhatsApp, web chat, email — handled by
+  an agent, a flow or a person.
+group: E
+class: event
+domain: dom.d11
+generic_sor: sor.conversations
+declared_sor: 'Per instance: the Cloud-Native runtime for agent conversations; Salesforce messaging where no runtime runs
+  — to confirm'
+assets:
+  a360.client360: reads
+  a360.user360: reads
+  a360.merchant360: reads
+business_line: Both
+key_fields:
+- field: written_conversation_id
+  holds: Identifier
+  type: id, key
+- field: conversation_channel
+  holds: WhatsApp · chat · email
+  type: picklist
+  value_sets:
+  - vs.interaction-channel
+- field: conversation_direction
+  holds: Inbound · outbound
+  type: picklist
+  value_sets:
+  - vs.interaction-direction
+- field: conversation_purpose
+  holds: Commercial or care, with its detail
+  type: picklist
+  value_sets:
+  - vs.interaction-purpose
+- field: counterpart_ref
+  holds: 'The person on the other side: a Client Contact (of a Client or a Prospect) or a user'
+  type: ref, several entities
+  pii: PII
+- field: started_at
+  holds: Start
+  type: ts
+- field: ended_at
+  holds: End
+  type: ts
+- field: handler_type
+  holds: Agent · digital flow · person
+  type: picklist
+  value_sets:
+  - vs.handler-type
+- field: handling_team
+  holds: Service · sales
+  type: picklist
+  value_sets:
+  - vs.handling-team
+- field: conversation_outcome
+  holds: Resolved · escalated · converted
+  type: picklist
+  value_sets:
+  - vs.interaction-outcome
+relations:
+- field: counterpart_ref
+  to: ent.client-contact
+  kind: reference
+tags:
+- V0.3 Baseline

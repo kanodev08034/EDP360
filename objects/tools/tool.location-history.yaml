@@ -1,0 +1,15 @@
+id: tool.location-history
+type: tool
+name: Location history
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d13
+tier: R1
+action: Get a vehicle's location history (quasi-personal data of the driver; purpose-logged)
+name_status: working
+zone: certified
+source: domains.md tier table (action without a C22 tool name yet; named when its domain product is defined — R3 A)

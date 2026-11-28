@@ -1,0 +1,2269 @@
+id: vs.country
+type: value-set
+name: Country
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: ISO 3166-1 alpha-2 — also the data-space partition key
+scope: global
+tier: 1
+used_by_text: Beneficiary, Business Unit, Client, Client Program, Driver, Edenred Company, Employee, Legal Entity, Office,
+  Place, Price List
+standard: ISO 3166-1
+conformance: conforms
+review_date: null
+enumerated: true
+external:
+  standard: ISO 3166-1 alpha-2
+  version: iso-codes, as installed
+  note: also the data-space partition key
+proposal_basis: ISO 3166-1, from the iso-codes package; labels from Unicode CLDR
+dimensions:
+- name: ISO 3166-1 alpha-2
+  values:
+  - code: AW
+    label:
+      en: Aruba
+      fr: Aruba
+      es: Aruba
+      pt: Aruba
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: AF
+    label:
+      en: Afghanistan
+      fr: Afghanistan
+      es: Afganistán
+      pt: Afeganistão
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: AO
+    label:
+      en: Angola
+      fr: Angola
+      es: Angola
+      pt: Angola
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: AI
+    label:
+      en: Anguilla
+      fr: Anguilla
+      es: Anguila
+      pt: Anguila
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: AX
+    label:
+      en: Åland Islands
+      fr: Îles Åland
+      es: Islas Aland
+      pt: Ilhas Aland
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: AL
+    label:
+      en: Albania
+      fr: Albanie
+      es: Albania
+      pt: Albânia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: AD
+    label:
+      en: Andorra
+      fr: Andorre
+      es: Andorra
+      pt: Andorra
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: AE
+    label:
+      en: United Arab Emirates
+      fr: Émirats arabes unis
+      es: Emiratos Árabes Unidos
+      pt: Emirados Árabes Unidos
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: AR
+    label:
+      en: Argentina
+      fr: Argentine
+      es: Argentina
+      pt: Argentina
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: AM
+    label:
+      en: Armenia
+      fr: Arménie
+      es: Armenia
+      pt: Armênia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: AS
+    label:
+      en: American Samoa
+      fr: Samoa américaines
+      es: Samoa Americana
+      pt: Samoa Americana
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: AQ
+    label:
+      en: Antarctica
+      fr: Antarctique
+      es: Antártida
+      pt: Antártida
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: TF
+    label:
+      en: French Southern Territories
+      fr: Terres australes françaises
+      es: Territorios Australes Franceses
+      pt: Territórios Franceses do Sul
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: AG
+    label:
+      en: Antigua & Barbuda
+      fr: Antigua-et-Barbuda
+      es: Antigua y Barbuda
+      pt: Antígua e Barbuda
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: AU
+    label:
+      en: Australia
+      fr: Australie
+      es: Australia
+      pt: Austrália
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: AT
+    label:
+      en: Austria
+      fr: Autriche
+      es: Austria
+      pt: Áustria
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: AZ
+    label:
+      en: Azerbaijan
+      fr: Azerbaïdjan
+      es: Azerbaiyán
+      pt: Azerbaijão
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: BI
+    label:
+      en: Burundi
+      fr: Burundi
+      es: Burundi
+      pt: Burundi
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: BE
+    label:
+      en: Belgium
+      fr: Belgique
+      es: Bélgica
+      pt: Bélgica
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: BJ
+    label:
+      en: Benin
+      fr: Bénin
+      es: Benín
+      pt: Benin
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: BQ
+    label:
+      en: Caribbean Netherlands
+      fr: Pays-Bas caribéens
+      es: Caribe neerlandés
+      pt: Países Baixos Caribenhos
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: BF
+    label:
+      en: Burkina Faso
+      fr: Burkina Faso
+      es: Burkina Faso
+      pt: Burquina Faso
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: BD
+    label:
+      en: Bangladesh
+      fr: Bangladesh
+      es: Bangladés
+      pt: Bangladesh
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: BG
+    label:
+      en: Bulgaria
+      fr: Bulgarie
+      es: Bulgaria
+      pt: Bulgária
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: BH
+    label:
+      en: Bahrain
+      fr: Bahreïn
+      es: Baréin
+      pt: Barein
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: BS
+    label:
+      en: Bahamas
+      fr: Bahamas
+      es: Bahamas
+      pt: Bahamas
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: BA
+    label:
+      en: Bosnia & Herzegovina
+      fr: Bosnie-Herzégovine
+      es: Bosnia y Herzegovina
+      pt: Bósnia e Herzegovina
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: BL
+    label:
+      en: St. Barthélemy
+      fr: Saint-Barthélemy
+      es: San Bartolomé
+      pt: São Bartolomeu
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: BY
+    label:
+      en: Belarus
+      fr: Biélorussie
+      es: Bielorrusia
+      pt: Bielorrússia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: BZ
+    label:
+      en: Belize
+      fr: Belize
+      es: Belice
+      pt: Belize
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: BM
+    label:
+      en: Bermuda
+      fr: Bermudes
+      es: Bermudas
+      pt: Bermudas
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: BO
+    label:
+      en: Bolivia
+      fr: Bolivie
+      es: Bolivia
+      pt: Bolívia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: BR
+    label:
+      en: Brazil
+      fr: Brésil
+      es: Brasil
+      pt: Brasil
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: BB
+    label:
+      en: Barbados
+      fr: Barbade
+      es: Barbados
+      pt: Barbados
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: BN
+    label:
+      en: Brunei
+      fr: Brunei
+      es: Brunéi
+      pt: Brunei
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: BT
+    label:
+      en: Bhutan
+      fr: Bhoutan
+      es: Bután
+      pt: Butão
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: BV
+    label:
+      en: Bouvet Island
+      fr: Île Bouvet
+      es: Isla Bouvet
+      pt: Ilha Bouvet
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: BW
+    label:
+      en: Botswana
+      fr: Botswana
+      es: Botsuana
+      pt: Botsuana
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: CF
+    label:
+      en: Central African Republic
+      fr: République centrafricaine
+      es: República Centroafricana
+      pt: República Centro-Africana
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: CA
+    label:
+      en: Canada
+      fr: Canada
+      es: Canadá
+      pt: Canadá
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: CC
+    label:
+      en: Cocos (Keeling) Islands
+      fr: Îles Cocos
+      es: Islas Cocos
+      pt: Ilhas Cocos (Keeling)
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: CH
+    label:
+      en: Switzerland
+      fr: Suisse
+      es: Suiza
+      pt: Suíça
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: CL
+    label:
+      en: Chile
+      fr: Chili
+      es: Chile
+      pt: Chile
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: CN
+    label:
+      en: China
+      fr: Chine
+      es: China
+      pt: China
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: CI
+    label:
+      en: Côte d’Ivoire
+      fr: Côte d’Ivoire
+      es: Côte d’Ivoire
+      pt: Costa do Marfim
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: CM
+    label:
+      en: Cameroon
+      fr: Cameroun
+      es: Camerún
+      pt: Camarões
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: CD
+    label:
+      en: Congo - Kinshasa
+      fr: Congo-Kinshasa
+      es: República Democrática del Congo
+      pt: Congo - Kinshasa
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: CG
+    label:
+      en: Congo - Brazzaville
+      fr: Congo-Brazzaville
+      es: Congo
+      pt: República do Congo
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: CK
+    label:
+      en: Cook Islands
+      fr: Îles Cook
+      es: Islas Cook
+      pt: Ilhas Cook
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: CO
+    label:
+      en: Colombia
+      fr: Colombie
+      es: Colombia
+      pt: Colômbia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: KM
+    label:
+      en: Comoros
+      fr: Comores
+      es: Comoras
+      pt: Comores
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: CV
+    label:
+      en: Cape Verde
+      fr: Cap-Vert
+      es: Cabo Verde
+      pt: Cabo Verde
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: CR
+    label:
+      en: Costa Rica
+      fr: Costa Rica
+      es: Costa Rica
+      pt: Costa Rica
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: CU
+    label:
+      en: Cuba
+      fr: Cuba
+      es: Cuba
+      pt: Cuba
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: CW
+    label:
+      en: Curaçao
+      fr: Curaçao
+      es: Curazao
+      pt: Curaçao
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: CX
+    label:
+      en: Christmas Island
+      fr: Île Christmas
+      es: Isla de Navidad
+      pt: Ilha Christmas
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: KY
+    label:
+      en: Cayman Islands
+      fr: Îles Caïmans
+      es: Islas Caimán
+      pt: Ilhas Cayman
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: CY
+    label:
+      en: Cyprus
+      fr: Chypre
+      es: Chipre
+      pt: Chipre
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: CZ
+    label:
+      en: Czechia
+      fr: Tchéquie
+      es: Chequia
+      pt: Tchéquia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: DE
+    label:
+      en: Germany
+      fr: Allemagne
+      es: Alemania
+      pt: Alemanha
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: DJ
+    label:
+      en: Djibouti
+      fr: Djibouti
+      es: Yibuti
+      pt: Djibuti
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: DM
+    label:
+      en: Dominica
+      fr: Dominique
+      es: Dominica
+      pt: Dominica
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: DK
+    label:
+      en: Denmark
+      fr: Danemark
+      es: Dinamarca
+      pt: Dinamarca
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: DO
+    label:
+      en: Dominican Republic
+      fr: République dominicaine
+      es: República Dominicana
+      pt: República Dominicana
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: DZ
+    label:
+      en: Algeria
+      fr: Algérie
+      es: Argelia
+      pt: Argélia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: EC
+    label:
+      en: Ecuador
+      fr: Équateur
+      es: Ecuador
+      pt: Equador
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: EG
+    label:
+      en: Egypt
+      fr: Égypte
+      es: Egipto
+      pt: Egito
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ER
+    label:
+      en: Eritrea
+      fr: Érythrée
+      es: Eritrea
+      pt: Eritreia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: EH
+    label:
+      en: Western Sahara
+      fr: Sahara occidental
+      es: Sáhara Occidental
+      pt: Saara Ocidental
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ES
+    label:
+      en: Spain
+      fr: Espagne
+      es: España
+      pt: Espanha
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: EE
+    label:
+      en: Estonia
+      fr: Estonie
+      es: Estonia
+      pt: Estônia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ET
+    label:
+      en: Ethiopia
+      fr: Éthiopie
+      es: Etiopía
+      pt: Etiópia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: FI
+    label:
+      en: Finland
+      fr: Finlande
+      es: Finlandia
+      pt: Finlândia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: FJ
+    label:
+      en: Fiji
+      fr: Fidji
+      es: Fiyi
+      pt: Fiji
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: FK
+    label:
+      en: Falkland Islands
+      fr: Îles Malouines
+      es: Islas Malvinas
+      pt: Ilhas Malvinas
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: FR
+    label:
+      en: France
+      fr: France
+      es: Francia
+      pt: França
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: FO
+    label:
+      en: Faroe Islands
+      fr: Îles Féroé
+      es: Islas Feroe
+      pt: Ilhas Faroé
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: FM
+    label:
+      en: Micronesia
+      fr: Micronésie
+      es: Micronesia
+      pt: Micronésia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: GA
+    label:
+      en: Gabon
+      fr: Gabon
+      es: Gabón
+      pt: Gabão
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: GB
+    label:
+      en: United Kingdom
+      fr: Royaume-Uni
+      es: Reino Unido
+      pt: Reino Unido
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: GE
+    label:
+      en: Georgia
+      fr: Géorgie
+      es: Georgia
+      pt: Geórgia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: GG
+    label:
+      en: Guernsey
+      fr: Guernesey
+      es: Guernesey
+      pt: Guernsey
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: GH
+    label:
+      en: Ghana
+      fr: Ghana
+      es: Ghana
+      pt: Gana
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: GI
+    label:
+      en: Gibraltar
+      fr: Gibraltar
+      es: Gibraltar
+      pt: Gibraltar
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: GN
+    label:
+      en: Guinea
+      fr: Guinée
+      es: Guinea
+      pt: Guiné
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: GP
+    label:
+      en: Guadeloupe
+      fr: Guadeloupe
+      es: Guadalupe
+      pt: Guadalupe
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: GM
+    label:
+      en: Gambia
+      fr: Gambie
+      es: Gambia
+      pt: Gâmbia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: GW
+    label:
+      en: Guinea-Bissau
+      fr: Guinée-Bissau
+      es: Guinea-Bisáu
+      pt: Guiné-Bissau
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: GQ
+    label:
+      en: Equatorial Guinea
+      fr: Guinée équatoriale
+      es: Guinea Ecuatorial
+      pt: Guiné Equatorial
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: GR
+    label:
+      en: Greece
+      fr: Grèce
+      es: Grecia
+      pt: Grécia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: GD
+    label:
+      en: Grenada
+      fr: Grenade
+      es: Granada
+      pt: Granada
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: GL
+    label:
+      en: Greenland
+      fr: Groenland
+      es: Groenlandia
+      pt: Groenlândia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: GT
+    label:
+      en: Guatemala
+      fr: Guatemala
+      es: Guatemala
+      pt: Guatemala
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: GF
+    label:
+      en: French Guiana
+      fr: Guyane française
+      es: Guayana Francesa
+      pt: Guiana Francesa
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: GU
+    label:
+      en: Guam
+      fr: Guam
+      es: Guam
+      pt: Guam
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: GY
+    label:
+      en: Guyana
+      fr: Guyana
+      es: Guyana
+      pt: Guiana
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: HK
+    label:
+      en: Hong Kong SAR China
+      fr: R.A.S. chinoise de Hong Kong
+      es: RAE de Hong Kong (China)
+      pt: Hong Kong, RAE da China
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: HM
+    label:
+      en: Heard & McDonald Islands
+      fr: Îles Heard-et-MacDonald
+      es: Islas Heard y McDonald
+      pt: Ilhas Heard e McDonald
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: HN
+    label:
+      en: Honduras
+      fr: Honduras
+      es: Honduras
+      pt: Honduras
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: HR
+    label:
+      en: Croatia
+      fr: Croatie
+      es: Croacia
+      pt: Croácia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: HT
+    label:
+      en: Haiti
+      fr: Haïti
+      es: Haití
+      pt: Haiti
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: HU
+    label:
+      en: Hungary
+      fr: Hongrie
+      es: Hungría
+      pt: Hungria
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ID
+    label:
+      en: Indonesia
+      fr: Indonésie
+      es: Indonesia
+      pt: Indonésia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: IM
+    label:
+      en: Isle of Man
+      fr: Île de Man
+      es: Isla de Man
+      pt: Ilha de Man
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: IN
+    label:
+      en: India
+      fr: Inde
+      es: India
+      pt: Índia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: IO
+    label:
+      en: British Indian Ocean Territory
+      fr: Territoire britannique de l’océan Indien
+      es: Territorio Británico del Océano Índico
+      pt: Território Britânico do Oceano Índico
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: IE
+    label:
+      en: Ireland
+      fr: Irlande
+      es: Irlanda
+      pt: Irlanda
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: IR
+    label:
+      en: Iran
+      fr: Iran
+      es: Irán
+      pt: Irã
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: IQ
+    label:
+      en: Iraq
+      fr: Irak
+      es: Irak
+      pt: Iraque
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: IS
+    label:
+      en: Iceland
+      fr: Islande
+      es: Islandia
+      pt: Islândia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: IL
+    label:
+      en: Israel
+      fr: Israël
+      es: Israel
+      pt: Israel
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: IT
+    label:
+      en: Italy
+      fr: Italie
+      es: Italia
+      pt: Itália
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: JM
+    label:
+      en: Jamaica
+      fr: Jamaïque
+      es: Jamaica
+      pt: Jamaica
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: JE
+    label:
+      en: Jersey
+      fr: Jersey
+      es: Jersey
+      pt: Jersey
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: JO
+    label:
+      en: Jordan
+      fr: Jordanie
+      es: Jordania
+      pt: Jordânia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: JP
+    label:
+      en: Japan
+      fr: Japon
+      es: Japón
+      pt: Japão
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: KZ
+    label:
+      en: Kazakhstan
+      fr: Kazakhstan
+      es: Kazajistán
+      pt: Cazaquistão
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: KE
+    label:
+      en: Kenya
+      fr: Kenya
+      es: Kenia
+      pt: Quênia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: KG
+    label:
+      en: Kyrgyzstan
+      fr: Kirghizstan
+      es: Kirguistán
+      pt: Quirguistão
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: KH
+    label:
+      en: Cambodia
+      fr: Cambodge
+      es: Camboya
+      pt: Camboja
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: KI
+    label:
+      en: Kiribati
+      fr: Kiribati
+      es: Kiribati
+      pt: Quiribati
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: KN
+    label:
+      en: St. Kitts & Nevis
+      fr: Saint-Christophe-et-Niévès
+      es: San Cristóbal y Nieves
+      pt: São Cristóvão e Névis
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: KR
+    label:
+      en: South Korea
+      fr: Corée du Sud
+      es: Corea del Sur
+      pt: Coreia do Sul
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: KW
+    label:
+      en: Kuwait
+      fr: Koweït
+      es: Kuwait
+      pt: Kuwait
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: LA
+    label:
+      en: Laos
+      fr: Laos
+      es: Laos
+      pt: Laos
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: LB
+    label:
+      en: Lebanon
+      fr: Liban
+      es: Líbano
+      pt: Líbano
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: LR
+    label:
+      en: Liberia
+      fr: Liberia
+      es: Liberia
+      pt: Libéria
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: LY
+    label:
+      en: Libya
+      fr: Libye
+      es: Libia
+      pt: Líbia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: LC
+    label:
+      en: St. Lucia
+      fr: Sainte-Lucie
+      es: Santa Lucía
+      pt: Santa Lúcia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: LI
+    label:
+      en: Liechtenstein
+      fr: Liechtenstein
+      es: Liechtenstein
+      pt: Liechtenstein
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: LK
+    label:
+      en: Sri Lanka
+      fr: Sri Lanka
+      es: Sri Lanka
+      pt: Sri Lanka
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: LS
+    label:
+      en: Lesotho
+      fr: Lesotho
+      es: Lesoto
+      pt: Lesoto
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: LT
+    label:
+      en: Lithuania
+      fr: Lituanie
+      es: Lituania
+      pt: Lituânia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: LU
+    label:
+      en: Luxembourg
+      fr: Luxembourg
+      es: Luxemburgo
+      pt: Luxemburgo
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: LV
+    label:
+      en: Latvia
+      fr: Lettonie
+      es: Letonia
+      pt: Letônia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: MO
+    label:
+      en: Macao SAR China
+      fr: R.A.S. chinoise de Macao
+      es: RAE de Macao (China)
+      pt: Macau, RAE da China
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: MF
+    label:
+      en: St. Martin
+      fr: Saint-Martin
+      es: San Martín
+      pt: São Martinho
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: MA
+    label:
+      en: Morocco
+      fr: Maroc
+      es: Marruecos
+      pt: Marrocos
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: MC
+    label:
+      en: Monaco
+      fr: Monaco
+      es: Mónaco
+      pt: Mônaco
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: MD
+    label:
+      en: Moldova
+      fr: Moldavie
+      es: Moldavia
+      pt: Moldávia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: MG
+    label:
+      en: Madagascar
+      fr: Madagascar
+      es: Madagascar
+      pt: Madagascar
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: MV
+    label:
+      en: Maldives
+      fr: Maldives
+      es: Maldivas
+      pt: Maldivas
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: MX
+    label:
+      en: Mexico
+      fr: Mexique
+      es: México
+      pt: México
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: MH
+    label:
+      en: Marshall Islands
+      fr: Îles Marshall
+      es: Islas Marshall
+      pt: Ilhas Marshall
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: MK
+    label:
+      en: North Macedonia
+      fr: Macédoine du Nord
+      es: Macedonia del Norte
+      pt: Macedônia do Norte
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ML
+    label:
+      en: Mali
+      fr: Mali
+      es: Mali
+      pt: Mali
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: MT
+    label:
+      en: Malta
+      fr: Malte
+      es: Malta
+      pt: Malta
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: MM
+    label:
+      en: Myanmar (Burma)
+      fr: Myanmar (Birmanie)
+      es: Myanmar (Birmania)
+      pt: Mianmar (Birmânia)
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ME
+    label:
+      en: Montenegro
+      fr: Monténégro
+      es: Montenegro
+      pt: Montenegro
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: MN
+    label:
+      en: Mongolia
+      fr: Mongolie
+      es: Mongolia
+      pt: Mongólia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: MP
+    label:
+      en: Northern Mariana Islands
+      fr: Îles Mariannes du Nord
+      es: Islas Marianas del Norte
+      pt: Ilhas Marianas do Norte
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: MZ
+    label:
+      en: Mozambique
+      fr: Mozambique
+      es: Mozambique
+      pt: Moçambique
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: MR
+    label:
+      en: Mauritania
+      fr: Mauritanie
+      es: Mauritania
+      pt: Mauritânia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: MS
+    label:
+      en: Montserrat
+      fr: Montserrat
+      es: Montserrat
+      pt: Montserrat
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: MQ
+    label:
+      en: Martinique
+      fr: Martinique
+      es: Martinica
+      pt: Martinica
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: MU
+    label:
+      en: Mauritius
+      fr: Maurice
+      es: Mauricio
+      pt: Maurício
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: MW
+    label:
+      en: Malawi
+      fr: Malawi
+      es: Malaui
+      pt: Malaui
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: MY
+    label:
+      en: Malaysia
+      fr: Malaisie
+      es: Malasia
+      pt: Malásia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: YT
+    label:
+      en: Mayotte
+      fr: Mayotte
+      es: Mayotte
+      pt: Mayotte
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: NA
+    label:
+      en: Namibia
+      fr: Namibie
+      es: Namibia
+      pt: Namíbia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: NC
+    label:
+      en: New Caledonia
+      fr: Nouvelle-Calédonie
+      es: Nueva Caledonia
+      pt: Nova Caledônia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: NE
+    label:
+      en: Niger
+      fr: Niger
+      es: Níger
+      pt: Níger
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: NF
+    label:
+      en: Norfolk Island
+      fr: Île Norfolk
+      es: Isla Norfolk
+      pt: Ilha Norfolk
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: NG
+    label:
+      en: Nigeria
+      fr: Nigeria
+      es: Nigeria
+      pt: Nigéria
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: NI
+    label:
+      en: Nicaragua
+      fr: Nicaragua
+      es: Nicaragua
+      pt: Nicarágua
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: NU
+    label:
+      en: Niue
+      fr: Niue
+      es: Niue
+      pt: Niue
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: NL
+    label:
+      en: Netherlands
+      fr: Pays-Bas
+      es: Países Bajos
+      pt: Países Baixos
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: 'NO'
+    label:
+      en: Norway
+      fr: Norvège
+      es: Noruega
+      pt: Noruega
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: NP
+    label:
+      en: Nepal
+      fr: Népal
+      es: Nepal
+      pt: Nepal
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: NR
+    label:
+      en: Nauru
+      fr: Nauru
+      es: Nauru
+      pt: Nauru
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: NZ
+    label:
+      en: New Zealand
+      fr: Nouvelle-Zélande
+      es: Nueva Zelanda
+      pt: Nova Zelândia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: OM
+    label:
+      en: Oman
+      fr: Oman
+      es: Omán
+      pt: Omã
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PK
+    label:
+      en: Pakistan
+      fr: Pakistan
+      es: Pakistán
+      pt: Paquistão
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PA
+    label:
+      en: Panama
+      fr: Panama
+      es: Panamá
+      pt: Panamá
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PN
+    label:
+      en: Pitcairn Islands
+      fr: Îles Pitcairn
+      es: Islas Pitcairn
+      pt: Ilhas Pitcairn
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PE
+    label:
+      en: Peru
+      fr: Pérou
+      es: Perú
+      pt: Peru
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PH
+    label:
+      en: Philippines
+      fr: Philippines
+      es: Filipinas
+      pt: Filipinas
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PW
+    label:
+      en: Palau
+      fr: Palaos
+      es: Palaos
+      pt: Palau
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PG
+    label:
+      en: Papua New Guinea
+      fr: Papouasie-Nouvelle-Guinée
+      es: Papúa Nueva Guinea
+      pt: Papua-Nova Guiné
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PL
+    label:
+      en: Poland
+      fr: Pologne
+      es: Polonia
+      pt: Polônia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PR
+    label:
+      en: Puerto Rico
+      fr: Porto Rico
+      es: Puerto Rico
+      pt: Porto Rico
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: KP
+    label:
+      en: North Korea
+      fr: Corée du Nord
+      es: Corea del Norte
+      pt: Coreia do Norte
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PT
+    label:
+      en: Portugal
+      fr: Portugal
+      es: Portugal
+      pt: Portugal
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PY
+    label:
+      en: Paraguay
+      fr: Paraguay
+      es: Paraguay
+      pt: Paraguai
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PS
+    label:
+      en: Palestinian Territories
+      fr: Territoires palestiniens
+      es: Territorios Palestinos
+      pt: Territórios palestinos
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PF
+    label:
+      en: French Polynesia
+      fr: Polynésie française
+      es: Polinesia Francesa
+      pt: Polinésia Francesa
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: QA
+    label:
+      en: Qatar
+      fr: Qatar
+      es: Catar
+      pt: Catar
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: RE
+    label:
+      en: Réunion
+      fr: La Réunion
+      es: Reunión
+      pt: Reunião
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: RO
+    label:
+      en: Romania
+      fr: Roumanie
+      es: Rumanía
+      pt: Romênia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: RU
+    label:
+      en: Russia
+      fr: Russie
+      es: Rusia
+      pt: Rússia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: RW
+    label:
+      en: Rwanda
+      fr: Rwanda
+      es: Ruanda
+      pt: Ruanda
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: SA
+    label:
+      en: Saudi Arabia
+      fr: Arabie saoudite
+      es: Arabia Saudí
+      pt: Arábia Saudita
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: SD
+    label:
+      en: Sudan
+      fr: Soudan
+      es: Sudán
+      pt: Sudão
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: SN
+    label:
+      en: Senegal
+      fr: Sénégal
+      es: Senegal
+      pt: Senegal
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: SG
+    label:
+      en: Singapore
+      fr: Singapour
+      es: Singapur
+      pt: Singapura
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: GS
+    label:
+      en: South Georgia & South Sandwich Islands
+      fr: Géorgie du Sud-et-les Îles Sandwich du Sud
+      es: Islas Georgia del Sur y Sandwich del Sur
+      pt: Ilhas Geórgia do Sul e Sandwich do Sul
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: SH
+    label:
+      en: St. Helena
+      fr: Sainte-Hélène
+      es: Santa Elena
+      pt: Santa Helena
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: SJ
+    label:
+      en: Svalbard & Jan Mayen
+      fr: Svalbard et Jan Mayen
+      es: Svalbard y Jan Mayen
+      pt: Svalbard e Jan Mayen
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: SB
+    label:
+      en: Solomon Islands
+      fr: Îles Salomon
+      es: Islas Salomón
+      pt: Ilhas Salomão
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: SL
+    label:
+      en: Sierra Leone
+      fr: Sierra Leone
+      es: Sierra Leona
+      pt: Serra Leoa
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: SV
+    label:
+      en: El Salvador
+      fr: Salvador
+      es: El Salvador
+      pt: El Salvador
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: SM
+    label:
+      en: San Marino
+      fr: Saint-Marin
+      es: San Marino
+      pt: San Marino
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: SO
+    label:
+      en: Somalia
+      fr: Somalie
+      es: Somalia
+      pt: Somália
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PM
+    label:
+      en: St. Pierre & Miquelon
+      fr: Saint-Pierre-et-Miquelon
+      es: San Pedro y Miquelón
+      pt: São Pedro e Miquelão
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: RS
+    label:
+      en: Serbia
+      fr: Serbie
+      es: Serbia
+      pt: Sérvia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: SS
+    label:
+      en: South Sudan
+      fr: Soudan du Sud
+      es: Sudán del Sur
+      pt: Sudão do Sul
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ST
+    label:
+      en: São Tomé & Príncipe
+      fr: Sao Tomé-et-Principe
+      es: Santo Tomé y Príncipe
+      pt: São Tomé e Príncipe
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: SR
+    label:
+      en: Suriname
+      fr: Suriname
+      es: Surinam
+      pt: Suriname
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: SK
+    label:
+      en: Slovakia
+      fr: Slovaquie
+      es: Eslovaquia
+      pt: Eslováquia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: SI
+    label:
+      en: Slovenia
+      fr: Slovénie
+      es: Eslovenia
+      pt: Eslovênia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: SE
+    label:
+      en: Sweden
+      fr: Suède
+      es: Suecia
+      pt: Suécia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: SZ
+    label:
+      en: Eswatini
+      fr: Eswatini
+      es: Esuatini
+      pt: Essuatíni
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: SX
+    label:
+      en: Sint Maarten
+      fr: Saint-Martin (partie néerlandaise)
+      es: Sint Maarten
+      pt: Sint Maarten
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: SC
+    label:
+      en: Seychelles
+      fr: Seychelles
+      es: Seychelles
+      pt: Seicheles
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: SY
+    label:
+      en: Syria
+      fr: Syrie
+      es: Siria
+      pt: Síria
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: TC
+    label:
+      en: Turks & Caicos Islands
+      fr: Îles Turques-et-Caïques
+      es: Islas Turcas y Caicos
+      pt: Ilhas Turcas e Caicos
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: TD
+    label:
+      en: Chad
+      fr: Tchad
+      es: Chad
+      pt: Chade
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: TG
+    label:
+      en: Togo
+      fr: Togo
+      es: Togo
+      pt: Togo
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: TH
+    label:
+      en: Thailand
+      fr: Thaïlande
+      es: Tailandia
+      pt: Tailândia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: TJ
+    label:
+      en: Tajikistan
+      fr: Tadjikistan
+      es: Tayikistán
+      pt: Tadjiquistão
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: TK
+    label:
+      en: Tokelau
+      fr: Tokelau
+      es: Tokelau
+      pt: Tokelau
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: TM
+    label:
+      en: Turkmenistan
+      fr: Turkménistan
+      es: Turkmenistán
+      pt: Turcomenistão
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: TL
+    label:
+      en: Timor-Leste
+      fr: Timor oriental
+      es: Timor-Leste
+      pt: Timor-Leste
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: TO
+    label:
+      en: Tonga
+      fr: Tonga
+      es: Tonga
+      pt: Tonga
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: TT
+    label:
+      en: Trinidad & Tobago
+      fr: Trinité-et-Tobago
+      es: Trinidad y Tobago
+      pt: Trinidad e Tobago
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: TN
+    label:
+      en: Tunisia
+      fr: Tunisie
+      es: Túnez
+      pt: Tunísia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: TR
+    label:
+      en: Türkiye
+      fr: Turquie
+      es: Turquía
+      pt: Turquia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: TV
+    label:
+      en: Tuvalu
+      fr: Tuvalu
+      es: Tuvalu
+      pt: Tuvalu
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: TW
+    label:
+      en: Taiwan
+      fr: Taïwan
+      es: Taiwán
+      pt: Taiwan
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: TZ
+    label:
+      en: Tanzania
+      fr: Tanzanie
+      es: Tanzania
+      pt: Tanzânia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: UG
+    label:
+      en: Uganda
+      fr: Ouganda
+      es: Uganda
+      pt: Uganda
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: UA
+    label:
+      en: Ukraine
+      fr: Ukraine
+      es: Ucrania
+      pt: Ucrânia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: UM
+    label:
+      en: U.S. Outlying Islands
+      fr: Îles mineures éloignées des États-Unis
+      es: Islas menores alejadas de EE. UU.
+      pt: Ilhas Menores Distantes dos EUA
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: UY
+    label:
+      en: Uruguay
+      fr: Uruguay
+      es: Uruguay
+      pt: Uruguai
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: US
+    label:
+      en: United States
+      fr: États-Unis
+      es: Estados Unidos
+      pt: Estados Unidos
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: UZ
+    label:
+      en: Uzbekistan
+      fr: Ouzbékistan
+      es: Uzbekistán
+      pt: Uzbequistão
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: VA
+    label:
+      en: Vatican City
+      fr: État de la Cité du Vatican
+      es: Ciudad del Vaticano
+      pt: Cidade do Vaticano
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: VC
+    label:
+      en: St. Vincent & Grenadines
+      fr: Saint-Vincent-et-les Grenadines
+      es: San Vicente y las Granadinas
+      pt: São Vicente e Granadinas
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: VE
+    label:
+      en: Venezuela
+      fr: Venezuela
+      es: Venezuela
+      pt: Venezuela
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: VG
+    label:
+      en: British Virgin Islands
+      fr: Îles Vierges britanniques
+      es: Islas Vírgenes Británicas
+      pt: Ilhas Virgens Britânicas
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: VI
+    label:
+      en: U.S. Virgin Islands
+      fr: Îles Vierges des États-Unis
+      es: Islas Vírgenes de EE. UU.
+      pt: Ilhas Virgens Americanas
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: VN
+    label:
+      en: Vietnam
+      fr: Viêt Nam
+      es: Vietnam
+      pt: Vietnã
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: VU
+    label:
+      en: Vanuatu
+      fr: Vanuatu
+      es: Vanuatu
+      pt: Vanuatu
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: WF
+    label:
+      en: Wallis & Futuna
+      fr: Wallis-et-Futuna
+      es: Wallis y Futuna
+      pt: Wallis e Futuna
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: WS
+    label:
+      en: Samoa
+      fr: Samoa
+      es: Samoa
+      pt: Samoa
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: YE
+    label:
+      en: Yemen
+      fr: Yémen
+      es: Yemen
+      pt: Iêmen
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ZA
+    label:
+      en: South Africa
+      fr: Afrique du Sud
+      es: Sudáfrica
+      pt: África do Sul
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ZM
+    label:
+      en: Zambia
+      fr: Zambie
+      es: Zambia
+      pt: Zâmbia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ZW
+    label:
+      en: Zimbabwe
+      fr: Zimbabwe
+      es: Zimbabue
+      pt: Zimbábue
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+tags:
+- V0.3 Baseline

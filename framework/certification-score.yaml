@@ -1,0 +1,469 @@
+certification_score:
+  status: baseline
+  decision_record: claude/dr-2026-11-primary-asset-certification-score.md
+  summary: A score from A to E on each Primary asset, in one country and one business line. It comes from twelve published
+    checks. Each use states the lowest score it needs.
+  applies_to: Primary assets. A Complex asset cannot claim more than the lowest Primary asset it reads.
+  letters:
+  - letter: A
+    name: Ready for money and customers
+    certified: true
+    allows: Anything that commits money, speaks to a customer or goes to a regulator; W2 actions
+    rule: All twelve checks proven
+  - letter: B
+    name: Ready for daily work
+    certified: true
+    allows: Reports and lists people act on; agent reads (R0, R1) and W1 proposals
+    rule: All twelve checks working
+  - letter: C
+    name: Ready for analysis
+    certified: true
+    allows: Exploring and analysing inside the company, with coverage shown
+    rule: All twelve checks started
+  - letter: D
+    name: Not ready — tests only
+    certified: false
+    allows: Tests only; every answer carries the "not certified" label
+    rule: No Edenred ID yet, or another check not started
+  - letter: E
+    name: Do not use
+    certified: false
+    allows: Nothing
+    rule: An owner, the System of Record or a certified source is missing
+  computation: The lowest check gives the letter. The steps also add up to a total out of 36 points, shown beside the letter;
+    it shows progress inside a letter.
+  steps:
+  - Started
+  - Working
+  - Proven
+  criteria:
+  - id: business-ownership
+    group: People
+    name: A business owner is named
+    key: false
+    per_use: false
+    test: null
+    steps:
+    - Domain data owner named
+    - Owner confirms the definitions; steward named
+    - Owner signs each change
+  - id: tech-ownership
+    group: People
+    name: A technical owner is named
+    key: false
+    per_use: false
+    test: null
+    steps:
+    - Team named in Unity Catalog
+    - On-call and incident route in place
+    - Service level agreed
+  - id: confirmed-in-use
+    group: People
+    name: A real use confirms the data
+    key: false
+    per_use: false
+    test: null
+    steps:
+    - One use named, with its owner
+    - One use live, with feedback
+    - Confirmed by the business unit and the business line
+  - id: ingestion
+    group: Delivery
+    name: The data arrives every time
+    key: false
+    per_use: false
+    test: null
+    steps:
+    - Runs observed; success rate measured
+    - Success rate above the threshold; time to restore tracked
+    - Threshold kept over a full period; no open incident
+  - id: freshness
+    group: Delivery
+    name: The data is recent enough
+    key: false
+    per_use: true
+    test: null
+    steps:
+    - Measured and published
+    - Meets the need of the uses it feeds
+    - Meets it under a service level
+  - id: sor-consistency
+    group: Delivery
+    name: The data matches its source system
+    key: false
+    per_use: false
+    test: null
+    steps:
+    - One System of Record named per entity
+    - Counts and totals compared with the source at each delivery
+    - Reconciled within a tolerance; fixes made at source
+  - id: source-agnostic
+    group: Content
+    name: Same data language in every system
+    key: true
+    per_use: false
+    test: Could the source system be replaced without changing anything for those who use the data?
+    steps:
+    - Mapped to the canonical model; gaps listed
+    - The validator reports that it conforms; reference lists mapped; the System of Record bound as a role
+    - No local field or code; the source product could be replaced with no change for users
+  - id: data-quality
+    group: Content
+    name: Quality rules are applied
+    key: false
+    per_use: false
+    test: null
+    steps:
+    - Contract checks run; results published
+    - Critical checks stop or hold; issues have an age limit
+    - Issues fixed at source; trend stable
+  - id: unifying-id
+    group: Content
+    name: One Edenred ID for each record
+    key: true
+    per_use: true
+    test: Is the same client, vehicle or user recognised across every system, with one Edenred ID?
+    steps:
+    - Edenred ID assigned; identity grades measured
+    - A dated bridge to every source key of the instance; thresholds met for the use
+    - Merges and splits audited
+  - id: history
+    group: Protection
+    name: The history is kept, with dates
+    key: false
+    per_use: true
+    test: null
+    steps:
+    - From the load date
+    - Over the window the use needs
+    - Full, never overwritten
+  - id: lineage
+    group: Protection
+    name: The origin of the data is written down
+    key: false
+    per_use: false
+    test: null
+    steps:
+    - Card published
+    - Lineage to source in Unity Catalog
+    - Audit trail kept
+  - id: privacy
+    group: Protection
+    name: Personal data is protected
+    key: false
+    per_use: false
+    test: null
+    steps:
+    - Personal data classified
+    - R1 reads carry a recorded reason
+    - Access reviewed on a schedule
+  key_criteria:
+    why: These two checks separate a Primary asset from certified data that still has the shape of one system. They are needed
+      for any advanced use and for any use beyond the business unit.
+    effects:
+    - Without one Edenred ID the score is D.
+    - Without both key checks working, the score is never above C.
+    - 'The asset is marked "Local use only" until both key checks are working. Then it can be compared across countries: a
+      business-line view, a regional hub, a group reference.'
+    limit: Compared across countries never means mixed. Instances stay one per country and business line. Across business
+      lines the most another line learns is "known to Edenred — contact the owner".
+  reach:
+  - mark: Local use only
+    meaning: Read inside its business unit
+  - mark: Comparable across countries
+    meaning: May be compared side by side with the same asset of other countries of the business line
+  rules:
+  - The use pulls the score. Each question or agent tool states the lowest score it needs; the asset's target is the strictest
+    use it feeds in its business line.
+  - Three checks depend on the use — how recent the data is, the links and identity grades it needs, how much history. They
+    are done again for each use, at its promotion gate.
+  - 'A score can carry a scope: "B for clients at identity grade A or B".'
+  - A Complex asset cannot claim more than the lowest Primary asset it reads.
+  - The data that decides needs the score of the use. Data read only for context may be one letter lower, never below C.
+  - Information a client sees in a product needs B, with its coverage shown; A when it sets a price, an invoice or a contract
+    term.
+  - 'The score is earned and kept: up is slow, down is fast with a warning first, and a check that no system measures stays
+    at Started.'
+  - A score has an end date and is reviewed before it.
+  - The certification score is on a data asset; the identity grade A–D is on one record. Both are always named in full.
+  - The domain data owner proposes the score; the owner of the promotion gate confirms it.
+  - The proof comes from systems, not from statements.
+  needed_by_use:
+  - use: Understand
+    example: A sales manager studies how revenue changes.
+    score: C
+  - use: Work every day
+    example: A team calls the clients on a list.
+    score: B
+  - use: Act with money or customers
+    example: An offer is sent to a client.
+    score: A
+  use_rule:
+    intro: Four questions about the use. The highest answer wins.
+    questions:
+    - q: Does it commit money, send a message to a customer in our name, change an official record, or report to an authority?
+      score: A
+      technical: Any W2 action; external messages and their targeting data (C43); merging or splitting records (C45)
+    - q: Do people or assistants act on it in their daily work, or does a client see it in a product?
+      score: B
+      technical: Operational reports and lists; agent reads (R0, R1) and W1 proposals; entry to Lane B
+    - q: Is it used to understand, inside the company?
+      score: C
+      technical: Analysis; entry to Lane A
+    - q: Is it a test on sample data?
+      score: null
+      technical: Lane 0; answers carry the "not certified" label
+    reach: If the use compares several countries, the data must also carry the mark "Comparable across countries".
+    client_view: Information a client sees in a product needs B, with its coverage shown. It needs A only when it sets a price,
+      an invoice or a contract term.
+    decides: The data that decides needs the score of the use. Data read only for context may be one letter lower, never below
+      C.
+    extra:
+    - name: Several countries
+      text: If the use compares several countries, the data must also carry the mark "Comparable across countries". Countries
+        are compared side by side; their data is never mixed.
+    - name: What a client sees
+      text: Information a client sees in a product needs B, with its coverage shown. It needs A only when it sets a price,
+        an invoice or a contract term.
+    - name: Data that decides, data for context
+      text: The data that decides needs the score of the use. Data read only for context may be one letter lower, never below
+        C.
+  use_card:
+  - line: What it does
+    example: The retention team calls the clients on the list
+  - line: Score needed
+    example: B
+  - line: Data that decides
+    example: Client, Client Program, Transaction, Invoice
+  - line: Data for context
+    example: Case, Feedback
+  - line: How recent
+    example: Once a day
+  - line: Links and identity
+    example: Clients at identity grade A or B; 90% of invoices linked to a client (invented)
+  - line: History and reach
+    example: 12 months; local use only
+  use_examples:
+  - use: Is revenue going up or down?
+    who: A country manager
+    what: Reads a trend and asks questions
+    score: C
+    badge: null
+  - use: Is the client still active?
+    who: An account manager
+    what: Reads a status before a meeting
+    score: C
+    badge: null
+  - use: Cost per km in three countries
+    who: The Mobility business line
+    what: Compares countries, side by side
+    score: C
+    badge: 'Needs: comparable across countries'
+  - use: Which clients are likely to leave?
+    who: The retention team
+    what: Calls the clients on the list
+    score: B
+    badge: null
+  - use: What should we offer this client next?
+    who: Anna, account manager
+    what: Prepares the renewal herself
+    score: B
+    badge: null
+  - use: Who is this user?
+    who: A service agent
+    what: Answers a call and sees personal data
+    score: B
+    badge: null
+  - use: Is every charger working?
+    who: The charging operations team
+    what: An assistant proposes a repair; a person confirms
+    score: B
+    badge: Data a few minutes old at most
+  - use: A suspicious fuel payment
+    who: The fraud team
+    what: An assistant flags the payment; a person checks it
+    score: B
+    badge: null
+  - use: Monthly cost report of a fleet
+    who: A fleet manager, our client
+    what: Reads the report in our product
+    score: B
+    badge: 'A client sees it: B, with coverage shown'
+  - use: Cross-selling campaign
+    who: Marketing
+    what: Sends a message to clients
+    score: A
+    badge: 'Data for context: one letter lower'
+    split:
+    - score: A
+      text: Client and consent data decide
+    - score: B
+      text: Survey answers are context
+  - use: Blocking a fuel card
+    who: The fraud team
+    what: The card stops working for the driver
+    score: A
+    badge: null
+  - use: A small fleet buys by chat
+    who: A sales assistant
+    what: Gives a price and checks the company
+    score: A
+    badge: null
+  - use: Paying the owners of charging sites
+    who: Finance
+    what: Money is paid
+    score: A
+    badge: null
+  - use: Two client records become one
+    who: The identity steward
+    what: The official client list changes
+    score: A
+    badge: null
+  - use: A prototype
+    who: A project team
+    what: Tests an idea on sample data
+    score: null
+    badge: No score needed; every answer is marked "not certified"
+  story:
+    title: One use, over time — the retention list
+    invented: true
+    steps:
+    - score: null
+      need: B
+      a: The team wants a list to call
+      b: Their use needs B
+    - score: C
+      a: The client data is at C
+      b: The label says what is missing
+    - score: C
+      a: Four gaps are closed
+      b: The checks hold for months
+    - score: B
+      a: The score reaches B
+      b: The list goes live
+    - score: B
+      risk: true
+      a: 'An alert: one feed stops'
+      b: Repaired in time — B is kept
+    - score: B
+      need: A
+      a: Marketing wants to write to the same clients
+      b: Their use needs A — the same work starts again
+    moral: Up is slow. Down is fast. Monitoring keeps the score true.
+  process:
+  - step: Ask
+    who: The owner of the use
+    what: Fills the card and states the score needed
+  - step: Measure
+    who: The data team
+    what: Connects each of the twelve checks to a system that reads it all the time
+  - step: Propose
+    who: The business owner of the data
+    what: Proposes the score
+  - step: Confirm
+    who: The person who approves the use going live
+    what: Confirms the score for this use
+  - step: Publish
+    who: The data team
+    what: Shows the label on the data, with what to do next
+  - step: Watch
+    who: The data team and the business owner of the data
+    what: Follow the alerts; repair a check at risk before the score falls
+  - step: Review
+    who: The business owner of the data
+    what: Reviews the score at its end date
+  open_items:
+  - 'The limits: "rare failures", "recent enough" and "within a set limit" have no number yet.'
+  - 'The periods: how long a check must hold before it counts, and how long "at risk" lasts.'
+  - Checks with no automatic signal stay at Started until a system can read them.
+  - How long a score lasts before its review.
+  - Who measures where the systems cannot give the proof yet.
+  architects:
+  - - Data asset
+    - Primary asset, one per entity, per country and business line
+  - - An answer built from several data assets
+    - Complex asset
+  - - A test on sample data
+    - Lane 0
+  - - Used to understand, inside the company
+    - Analysis; entry to Lane A
+  - - Daily work; an assistant proposes, a person confirms
+    - Agent reads (R0, R1) and W1 proposals; entry to Lane B
+  - - Commits money, speaks to a customer, changes an official record
+    - W2 actions; external messages and their targeting data (C43); merging or splitting records (C45)
+  - - The person who approves the use going live
+    - The owner of the promotion gate (C41)
+  - - Same data language in every system
+    - Source-system agnostic; conformance to the canonical model
+  - - One Edenred ID for each record
+    - The unifying ID; identity decided in Core360 (C16)
+  - - How sure we are of an identity
+    - Identity grade A–D (C38)
+  - - A score may cover a part of the data
+    - Coverage rule (C46)
+  - - Countries compared, never mixed
+    - One instance per country and business line; cross-BL limits (C19)
+  monitoring:
+    title: The score is earned and kept
+    principle: A step counts only while a system keeps proving it. Each check is read from a system all the time, and its
+      history is kept. The score can go up, and it can go down.
+    rules:
+    - name: Up is slow
+      text: A check moves to Working only after it has held for a set period, and to Proven after a longer one. One good week
+        does not raise a score.
+    - name: Down is fast, with a warning first
+      text: When a check starts to fail, the label shows "At risk". If it is not repaired in the set time, the score falls.
+        A serious failure makes it fall at once.
+    - name: No monitoring, no step
+      text: A check that no system measures stays at Started. Data that is not monitored is never above C.
+    states:
+    - label: B · stable since March
+      state: stable
+      meaning: Every check has held
+    - label: B · rising
+      state: rising
+      meaning: Checks are holding at the next step; A is possible if they last
+    - label: B · at risk
+      state: at risk
+      meaning: One check is failing; the score falls on a set date unless it is repaired
+    - label: C · fell from B on 3 November
+      state: fell
+      meaning: It fell; the label gives the reason and what to repair
+    needs:
+    - need: One measure for each check
+      meaning: Each check has a named signal, read automatically
+    - need: History
+      meaning: The score and each check are kept with dates, so a use can see what was true on any day
+    - need: Alerts
+      meaning: The owner of the data and the owners of the uses are told when a check is at risk or falls
+    - need: One place to look
+      meaning: The label, its trend and its history are visible to everyone who uses the data
+    live_use: 'When data falls below the score a live use needs: a use that needs A stops at once; a use that needs B continues
+      with a visible warning for a set time, then stops.'
+    example: The charging operations team sends technicians using charger data scored B. One night the status feed stops for
+      two hours. The label turns "at risk" and the team is told. The feed is repaired in the allowed time, so the score stays
+      B. If the feed stops every week, the check "The data arrives every time" loses a step and the score falls to C until
+      it holds again. (Invented.)
+    open: The periods — how long a check must hold, how long "at risk" lasts — have no number yet.
+  example:
+    invented: true
+    asset: Client
+    instance: Benefits & Engagement, one country
+    label: C · 21 points of 36 · Local use only
+    trend: stable since September
+    steps:
+      business-ownership: 3
+      tech-ownership: 2
+      ingestion: 2
+      freshness: 2
+      sor-consistency: 1
+      source-agnostic: 1
+      data-quality: 2
+      unifying-id: 2
+      history: 2
+      lineage: 2
+      privacy: 1
+      confirmed-in-use: 1
+    next: 'To get a B: compare the data with its source system at each delivery, finish the move to the same data language,
+      write down why personal data is read, and start one real use.'
+  not_yet: No asset is scored in this draft, and no threshold is set. Each threshold needs a first measure on a first asset.

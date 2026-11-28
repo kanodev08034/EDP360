@@ -1,0 +1,20 @@
+id: pa.legal-entity
+type: primary-asset
+name: Legal Entity
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+scope: per-entity
+entity: ent.legal-entity
+class: master
+kind: Resolved master
+anchor: Tax identifier; grade A–D. Holds the legal name, industry, registered address and verification status
+assets:
+  a360.client360: built_on
+  a360.vehicle360: reads
+  a360.merchant360: built_on
+  a360.infrastructure360: reads
+tags:
+- V0.3 Baseline

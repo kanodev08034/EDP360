@@ -1,0 +1,18 @@
+id: pa.toll-tag
+type: primary-asset
+name: Toll Tag
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+scope: per-entity
+entity: ent.toll-tag
+class: master
+kind: Resolved master
+anchor: Tag ID
+assets:
+  a360.vehicle360: built_on
+tags:
+- V0.3 Baseline

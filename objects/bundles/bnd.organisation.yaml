@@ -1,0 +1,15 @@
+id: bnd.organisation
+type: bundle
+name: Organisation
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+sor_role: sor.human-resources
+entities:
+- ent.employee
+- ent.organisation-unit
+rules:
+- rule.d04-5
+why: A reorganisation moves people and units on the same date

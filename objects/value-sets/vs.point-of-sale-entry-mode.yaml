@@ -1,0 +1,126 @@
+id: vs.point-of-sale-entry-mode
+type: value-set
+name: Point-of-sale entry mode
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: the ISO 8583 point-of-service entry modes (chip · contactless · magnetic stripe · manual · e-commerce · wallet…)
+scope: global
+tier: 1
+used_by_text: Transaction
+standard: ISO 8583 POS entry mode (DE 22)
+conformance: conforms
+review_date: null
+enumerated: true
+external:
+  standard: ISO 8583 DE 22
+  version: '1987'
+proposal_basis: ISO 8583 DE 22 PAN entry modes as the card networks use them; meanings differ slightly between networks —
+  confirm per network. Mobile wallet is a group value, read from the token data
+dimensions:
+- name: ISO 8583 POS entry mode (DE 22)
+  values:
+  - code: PE00
+    label:
+      en: Unknown
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PE01
+    label:
+      en: Manual key entry
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PE02
+    label:
+      en: Magnetic stripe, partial
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PE05
+    label:
+      en: Chip (contact)
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PE07
+    label:
+      en: Contactless chip
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PE10
+    label:
+      en: Credential on file
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PE80
+    label:
+      en: Chip fallback to magnetic stripe
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PE81
+    label:
+      en: E-commerce
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PE90
+    label:
+      en: Magnetic stripe, full
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PE91
+    label:
+      en: Contactless magnetic stripe
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: WALLET
+    label:
+      en: Mobile wallet (tokenised)
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+tags:
+- V0.3 Baseline

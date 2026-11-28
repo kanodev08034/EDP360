@@ -1,0 +1,35 @@
+id: ca.f_lastcontact
+type: complex-asset
+name: Last sales contact
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.sales-lead
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+local_id: f_lastcontact
+business_rules:
+- n: 1
+  text: The latest date, per client and product, of an exchange with the sales team — a call, a conversation, an email or
+    a meeting — or of a change of stage on an Opportunity.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: Whether an opportunity is open on the product.
+  kind: calculation
+  as_of: false
+counted_per: client × product
+coverage: Exchanges resolved to a client and tagged with a team
+example: Last sales meeting 5 months ago; no open opportunity on gift cards
+why: Every exchange comes from the Interaction timeline. For emails and meetings only the facts cross, never the content.
+reads:
+- pa.interaction
+- pa.opportunity
+- pa.client
+reads_text:
+- Interaction
+- Opportunity
+- Client
+tags:
+- V0.3 Baseline

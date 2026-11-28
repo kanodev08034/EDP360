@@ -1,0 +1,29 @@
+id: rule.d02-3
+type: rule
+name: D02.3
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: domain
+domain: dom.d02
+rule: No password, secret, token or one-time code crosses; only the method and the result.
+severity: block
+kind: entity
+entities:
+- ent.digital-account
+- ent.sign-in
+checks:
+- n: 1
+  text: No password, secret, token or one-time code crosses
+  kind: privacy
+  targets: []
+  derived: true
+- n: 2
+  text: only the method and the result.
+  kind: privacy
+  targets:
+  - ent.sign-in#sign_in_method
+  - ent.sign-in#sign_in_result
+  derived: true

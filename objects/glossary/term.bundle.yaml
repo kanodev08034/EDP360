@@ -1,0 +1,13 @@
+id: term.bundle
+type: term
+name: Bundle
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Canonical model
+plain: A few entities from one system that must arrive together to stay consistent — created, changed and closed as one, and
+  accepted whole or not at all. Most entities travel alone.
+example: A program and its 1,200 cards close in the same delivery, so no report shows a closed program with active cards.
+not: A domain.

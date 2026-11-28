@@ -1,0 +1,34 @@
+id: q.qv_top10
+type: question
+name: What are the 10 most expensive vehicles in my fleet?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.vehicle360
+asked_by: Fleet manager
+decision: Where to act first
+example_answer: Pickup 004521 tops the list at twice the fleet average per km; 7 of the 10 are more than 5 years old
+reads:
+- ca.fv_tco
+- ca.fv_cpk_full
+freshness:
+  cadence: once a month
+  class: batch
+  when: Once a month, for the fleet review
+  basis: The Four 360s
+  outside:
+  - entity: ent.lease-contract
+    why: leasing companies send monthly files
+    cadence: once a month
+  - entity: ent.insurance-policy
+    why: insurers send monthly files
+    cadence: once a month
+  - entity: ent.vehicle-tax-record
+    why: tax notices are yearly, entered within a week of receipt
+    cadence: once a week
+  - entity: ent.maintenance-order
+    why: workshops send daily invoices
+    cadence: once a day

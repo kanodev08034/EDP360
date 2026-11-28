@@ -1,0 +1,87 @@
+id: ent.survey-response
+type: entity
+name: Survey Response
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: 'One answer to an Edenred survey, given by a merchant''s user, a user (a beneficiary or a driver) or a client''s
+  contact: a score, the survey and the moment it followed, and the themes classified at the source. Example: after a case
+  is closed, an HR manager in Benefits & Engagement gives a CSAT of 2 out of 5, with the theme slow load correction.'
+group: E
+class: event
+domain: dom.d11
+generic_sor: sor.customer-feedback
+declared_sor: Medallia
+assets:
+  a360.client360: reads
+  a360.user360: reads
+  a360.merchant360: reads
+business_line: Both
+key_fields:
+- field: survey_response_id
+  holds: Identifier
+  type: id, key
+- field: survey_name
+  holds: The survey, from the register
+  type: picklist
+  value_sets:
+  - vs.survey-and-touchpoint
+- field: survey_touchpoint
+  holds: The moment it follows
+  type: picklist
+  value_sets:
+  - vs.survey-and-touchpoint
+- field: respondent_type
+  holds: Client contact · merchant user · beneficiary · driver
+  type: picklist
+  value_sets:
+  - vs.person-type
+- field: respondent_ref
+  holds: The Client Contact or merchant user; a pseudonymous identifier for a beneficiary or driver
+  type: ref, several entities
+  pii: PII
+- field: survey_score_type
+  holds: NPS · CSAT · effort score
+  type: picklist
+  value_sets:
+  - vs.survey-score-type
+- field: survey_score
+  holds: The score given
+  type: number
+- field: survey_themes
+  holds: Themes, classified at the source
+  type: picklist
+  value_sets:
+  - vs.feedback-theme
+- field: survey_sentiment
+  holds: Sentiment, classified at the source
+  type: picklist
+  value_sets:
+  - vs.feedback-theme
+- field: related_record_ref
+  holds: The Service Case, Voice Call, Written Conversation or Transaction it follows
+  type: ref, several entities
+- field: occurred_at
+  holds: When the person answered
+  type: ts
+relations:
+- field: respondent_ref
+  to: ent.client-contact
+  kind: reference
+- field: related_record_ref
+  to: ent.service-case
+  kind: reference
+- field: related_record_ref
+  to: ent.voice-call
+  kind: reference
+- field: related_record_ref
+  to: ent.written-conversation
+  kind: reference
+- field: related_record_ref
+  to: ent.transaction
+  kind: reference
+tags:
+- V0.3 Baseline

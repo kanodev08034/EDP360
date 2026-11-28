@@ -1,0 +1,15 @@
+id: bnd.billing
+type: bundle
+name: Billing
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+sor_role: sor.billing-subscription
+entities:
+- ent.billing-account
+- ent.subscription
+rules:
+- rule.d09-2
+why: A subscription never exists without its account

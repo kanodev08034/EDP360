@@ -1,0 +1,14 @@
+id: inst.mobility
+type: instance
+name: Mobility
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+country: null
+business_line: Mobility
+hub: null
+source: 'The reference instance of Mobility, where Moonshot runs (C32: SME Mobility in the self-serve companion org). Its
+  country is set when a business unit takes it up (C19).'

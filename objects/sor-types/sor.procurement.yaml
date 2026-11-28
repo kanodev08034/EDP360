@@ -1,0 +1,18 @@
+id: sor.procurement
+type: sor-type
+name: Procurement
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: procurement
+group: Money
+masters:
+- ent.supplier
+- ent.purchase-order
+domains:
+- dom.d10
+domains_text: D10 Finance & Invoicing
+tags:
+- V0.3 Baseline

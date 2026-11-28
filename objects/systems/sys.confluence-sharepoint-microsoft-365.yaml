@@ -1,0 +1,25 @@
+id: sys.confluence-sharepoint-microsoft-365
+type: system
+name: Confluence & SharePoint · Microsoft 365
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: Confluence & SharePoint · Microsoft 365
+plays:
+- sor_type: sor.knowledge-documents
+default_integration:
+  status: baseline
+  source_instance: the Atlassian site, or the Microsoft 365 tenant; group level
+  modes:
+  - use: full run
+    pattern: pat.connector-sync
+    tools: Confluence REST API, or the Airbyte Confluence connector · Microsoft Graph for SharePoint
+    freshness: batch
+    note: one standard for the role, whichever product holds the content
+  rules:
+  - Page and site permissions travel with every document; a reader never sees through EDP 360 what the source would not show them.
+  - Knowledge is indexed for search and agents; it is not read into Client360 (D01, D04).
+  - Read only (commandment 3).
+  proposal: prop.events-and-integration-profiles

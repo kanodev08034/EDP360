@@ -1,0 +1,37 @@
+id: ca.f_explain
+type: complex-asset
+name: Score explanation
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+local_id: f_explain
+business_rules:
+- n: 1
+  text: Shows the weight of each criterion next to the score, so a salesperson can explain the offer in one sentence.
+  kind: calculation
+  as_of: false
+counted_per: client × product × month
+coverage: Scores with every criterion present
+example: 'Gift cards: business volume 35% · funded population 25% · seniority 20% · solvency 20%'
+reads:
+- pa.transaction
+- pa.client-program
+- pa.client-invoice
+- pa.legal-entity
+- pa.solution
+- vs.client-segment
+- vs.solution-family
+- vs.reason-code
+reads_text:
+- Transaction
+- Client Program
+- Client Invoice
+- Legal Entity
+- Solution
+- Reference lists
+tags:
+- V0.3 Baseline

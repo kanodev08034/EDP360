@@ -1,0 +1,17 @@
+id: pa.energy-price-index
+type: primary-asset
+name: Energy Price Index
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+scope: per-entity
+entity: ent.energy-price-index
+class: reference
+kind: Conformed reference
+versioning: Versioned; from the register
+assets:
+  a360.vehicle360: built_on
+tags:
+- V0.3 Baseline

@@ -1,0 +1,29 @@
+id: ca.f_service
+type: complex-asset
+name: Service health
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.service-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+local_id: f_service
+business_rules:
+- n: 1
+  text: Open and escalated cases, contacts per month and resolution time.
+  kind: calculation
+  as_of: false
+counted_per: client × month
+coverage: Cases linked to a client
+example: 3 escalated cases this quarter
+reads:
+- pa.service-case
+- pa.interaction
+- brg.b10
+reads_text:
+- Service Case
+- Interaction
+- Service case
+tags:
+- V0.3 Baseline

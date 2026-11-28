@@ -1,0 +1,28 @@
+id: rule.d06-2
+type: rule
+name: D06.2
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d06
+rule: A Transaction's type maps to the register, load included.
+severity: quarantine
+kind: entity
+entities:
+- ent.transaction
+- ent.partner-merchant
+- ent.acceptance-point
+- ent.merchant-settlement
+- ent.basket-line
+- ent.roaming-settlement
+checks:
+- n: 1
+  text: A Transaction's type maps to the register, load included.
+  kind: validity
+  targets:
+  - ent.transaction#transaction_type
+  derived: true

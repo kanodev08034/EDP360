@@ -1,0 +1,34 @@
+id: bind.mobility.pricing-rating
+type: binding
+name: Mobility — Pricing & rating
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+instance: inst.mobility
+sor_type: sor.pricing-rating
+entities:
+- ent.price-list
+current:
+  system: null
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: discovery
+  end_date: null
+  migration_trigger: null
+  note: null
+target:
+  system: null
+  pattern: null
+  freshness: null
+  by: null
+  basis: null
+  confirmed: false
+candidates:
+- sys.salesforce
+- sys.pricing-engine
+- sys.zuora
+source: to fill at SCOPE

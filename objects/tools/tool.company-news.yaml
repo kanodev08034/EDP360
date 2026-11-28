@@ -1,0 +1,28 @@
+id: tool.company-news
+type: tool
+name: Company news
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+domain: dom.d01
+tier: R0
+action: Search allowlisted external sources with citations (companies only)
+name_status: canonical
+zone: outside
+definition: Recent news about a company, always cited, companies only.
+touches:
+- label: Company news
+  mode: read
+sor_types: []
+outside_source: LinkUp (approved list)
+shortcut:
+  text: The news supplier's own connector, behind the Gateway. Watch hidden instructions in web pages; no people searches.
+  label: Supplier connector
+rules:
+- B6.7
+- §8
+ask: What happened lately?
+example: Opened a second depot; fleet growing. Two cited articles.
+source: domains.md, C22 tool table

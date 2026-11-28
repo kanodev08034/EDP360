@@ -1,0 +1,23 @@
+id: q.qi_up
+type: question
+name: Is every charger working, and where do we lose charges?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.infrastructure360
+asked_by: Charging operations
+decision: Which sites get a technician first
+example_answer: 'Rheinpark car park: 2 of 16 charging points faulted 9% of October; 4% of charges ended with no energy'
+reads:
+- ca.fi_avail
+- ca.fi_failed
+freshness:
+  cadence: within minutes
+  class: near-real-time
+  when: Within minutes, before drivers arrive
+  basis: The Four 360s
+  pace:
+  - sor.ev-charging

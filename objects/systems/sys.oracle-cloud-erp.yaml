@@ -1,0 +1,12 @@
+id: sys.oracle-cloud-erp
+type: system
+name: Oracle Cloud ERP (SAXO)
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: 'Oracle Cloud ERP, known internally as SAXO: general ledger, receivables and payables'
+plays:
+- sor_type: sor.invoicing-receivables
+- sor_type: sor.general-ledger

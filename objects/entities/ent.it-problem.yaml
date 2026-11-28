@@ -1,0 +1,52 @@
+id: ent.it-problem
+type: entity
+name: IT Problem
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  note: which function holds it is to confirm
+  steward: null
+definition: The root cause behind one or more Incidents.
+group: F
+class: document
+domain: dom.d05
+generic_sor: sor.work-it-service-management
+declared_sor: Jira (service management)
+business_line: Group
+key_fields:
+- field: it_problem_id
+  holds: Identifier
+  type: id, key
+- field: problem_statement
+  holds: Problem statement
+  type: text
+- field: root_cause
+  holds: Root cause, from the analysis
+  type: text
+- field: it_problem_status
+  holds: Open → known error → resolved
+  type: lifecycle
+  value_sets:
+  - local list
+- field: it_incident_refs
+  holds: The IT Incidents it explains
+  type: refs
+- field: workaround
+  holds: Interim fix
+  type: text
+- field: fix_it_change_ref
+  holds: The IT Change that resolves it
+  type: ref
+- field: owner_group_key
+  holds: The team accountable
+  type: identifier
+relations:
+- field: it_incident_refs
+  to: ent.it-incident
+  kind: reference
+- field: fix_it_change_ref
+  to: ent.it-change
+  kind: reference
+tags:
+- V0.3 Baseline

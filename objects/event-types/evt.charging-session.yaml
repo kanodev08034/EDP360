@@ -1,0 +1,59 @@
+id: evt.charging-session
+type: event-type
+name: Charging Session changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  consulted:
+  - role.data-protection-officer
+  steward: null
+entity: ent.charging-session
+sor_type: sor.ev-charging
+direction: from the source
+topic: '{instance}.ev-charging.charging-session.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: charging-session.pending
+  name: Charging Session pending
+  field: charging_session_status
+  value_set: vs.charging-session-status
+  to: PENDING
+- event: charging-session.reservation
+  name: Charging Session reservation
+  field: charging_session_status
+  value_set: vs.charging-session-status
+  to: RESERVATION
+- event: charging-session.active
+  name: Charging Session active
+  field: charging_session_status
+  value_set: vs.charging-session-status
+  to: ACTIVE
+- event: charging-session.completed
+  name: Charging Session completed
+  field: charging_session_status
+  value_set: vs.charging-session-status
+  to: COMPLETED
+- event: charging-session.invalid
+  name: Charging Session invalid
+  field: charging_session_status
+  value_set: vs.charging-session-status
+  to: INVALID
+privacy:
+  level: personal
+  fields:
+  - field: charge_token_ref
+    handling: carried
+    basis: PII-adjacent
+  - field: charging_context
+    handling: carried
+    basis: home sessions are personal data, read with a recorded reason
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.charging-session

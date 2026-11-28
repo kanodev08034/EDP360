@@ -1,0 +1,554 @@
+id: a360.finance360
+type: asset-360
+name: Finance360
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: null
+business_line: Benefits & Engagement · Mobility
+purpose: What each business unit earns, spends and holds — in Benefits & Engagement and in Mobility — each figure traced to
+  the invoice, the payment or the posting behind it, and tied to the close.
+primary_assets:
+- local_id: pf_client
+  primary_asset: pa.client
+  name: Client
+  kind: Resolved master
+  summary: a role of the Legal Entity
+  identity: 'Its Legal Entity, through the role bridge. The role is true on relationship evidence: a contract, an active program
+    or accepted terms.'
+  history: Segment, owner, group and relationship status (onboarding, live, suspended, terminated) dated.
+  resolution: —
+  coverage: Clients with no link to a billing account (so no revenue) or to the payment platform (so no activity).
+  example: Client 000184 in Benefits & Engagement
+  reuses: p_client
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: each
+    note: The business line (D11 Customer & Service); identity steward
+    steward: role.identity-steward
+  entities:
+  - ent.client
+  tags: &id001
+  - V0.4 Baseline
+- local_id: pf_program
+  primary_asset: pa.client-program
+  name: Client Program
+  kind: Resolved master
+  summary: one client × one solution
+  identity: Client Program ID from the Core Issuing & Payments Platform; its client through the payment-platform link or the
+    platform-code link.
+  history: Status, funding model and load cycle dated.
+  resolution: —
+  coverage: Programs with no client reference.
+  example: Client Program P-221 · meal · monthly loads
+  reuses: p_program
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: each
+    note: The business line (D07 Cards, Programs & Users)
+    steward: null
+  entities:
+  - ent.client-program
+  tags: *id001
+- local_id: pf_solution
+  primary_asset: pa.solution
+  name: Solution
+  kind: Resolved master
+  summary: the product catalogue
+  identity: Product-master code.
+  history: Versions dated.
+  resolution: —
+  coverage: Programs with no solution.
+  example: Meal · Gift · Fuel
+  reuses: p_solution
+  owners:
+    meaning_owner: role.group-data-owner
+    note: Group (D03 Enterprise Data & Referential)
+    steward: null
+  entities:
+  - ent.solution
+  tags: *id001
+- local_id: pf_txn
+  primary_asset: pa.transaction
+  name: Transaction
+  kind: Resolved event
+  summary: loads and payments
+  identity: Source transaction ID.
+  history: Append-only; a reversal points to its original.
+  resolution: Client Program → Client, as of the transaction timestamp.
+  coverage: Loads resolved to no client.
+  example: Load of 1 October → Client Program P-221 → Client 000184
+  reuses: p_txn
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: each
+    note: The business line (D06 Payments & Settlement)
+    steward: null
+  entities:
+  - ent.transaction
+  tags: *id001
+- local_id: pf_invoice
+  primary_asset: pa.client-invoice
+  name: Client Invoice
+  kind: Resolved document
+  summary: fiscal document
+  identity: Client Invoice number, and the e-invoice number where the country has one.
+  history: Issued → paid → cancelled, dated.
+  resolution: Client through the billing-account link or the finance-customer link, as of the issue date.
+  coverage: Invoices resolved to no client.
+  example: Client Invoice F-2210 of 3 September → Client 000184
+  reuses: p_invoice
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: each
+    note: The business line (D10 Finance & Invoicing)
+    steward: null
+  entities:
+  - ent.client-invoice
+  tags: *id001
+- local_id: pf_payment
+  primary_asset: pa.client-payment
+  name: Client Payment
+  kind: Resolved event
+  summary: payments received
+  identity: Payment ID.
+  history: Append-only.
+  resolution: Client Invoice → Client, as of the payment date.
+  coverage: Payments with no invoice.
+  example: Payment of 20 September → Client Invoice F-2210
+  reuses: p_payment
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: each
+    note: The business line (D10 Finance & Invoicing)
+    steward: null
+  entities:
+  - ent.client-payment
+  tags: *id001
+- local_id: pf_finalorder
+  primary_asset: pa.sales-order
+  name: Sales Order & Final Order
+  kind: Resolved document
+  summary: ordered, then fulfilled
+  identity: Order IDs; each Sales Order matched to its Final Order.
+  history: States dated.
+  resolution: Client, as of the order date.
+  coverage: Orders matched one way only.
+  example: Monthly load order
+  reuses: p_salesorder
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: each
+    note: The business line (D08 B2B Commerce & Contracts)
+    steward: null
+  entities:
+  - ent.sales-order
+  - ent.final-order
+  tags: *id001
+- local_id: pf_costalloc
+  primary_asset: pa.cost-allocation
+  name: Cost Allocation
+  kind: Resolved document
+  summary: cost to serve, per period
+  identity: Allocation ID; its rule and period.
+  history: Each period closed, never edited after.
+  resolution: Client, Solution or site, per period.
+  coverage: Clients with no allocation.
+  example: 'Service and funding cost, September: €1,150'
+  reuses: p_costalloc
+  owners:
+    meaning_owner: role.finance-owner
+    note: Finance (D10 Finance & Invoicing)
+    steward: null
+  entities:
+  - ent.cost-allocation
+  tags: *id001
+- local_id: bf_billacc
+  bridge: brg.b2
+  reuses: b2
+- local_id: bf_fincust
+  bridge: brg.b16
+  reuses: b16
+- local_id: bf_cip
+  bridge: brg.b3
+  reuses: b3
+- local_id: pf_bu
+  primary_asset: pa.business-unit
+  name: Business Unit
+  kind: Shared reference list
+  summary: management view
+  identity: Business unit code from the performance-management system (Oracle EPM, to confirm with Group Finance).
+  history: Every version kept; its links to Edenred Companies are dated.
+  resolution: —
+  coverage: Edenred Companies linked to no business unit.
+  example: BU-BE-01 · Benefits & Engagement · BU-MO-02 · Mobility
+  systems_of_record:
+  - performance_management
+  owners:
+    meaning_owner: role.finance-owner
+    note: Group Finance (D03 Enterprise Data & Referential)
+    steward: null
+  entities:
+  - ent.business-unit
+  tags: *id001
+- local_id: pf_company
+  primary_asset: pa.edenred-company
+  name: Edenred Company
+  kind: Resolved master
+  summary: 'anchor: its Legal Entity'
+  identity: Its Legal Entity, through the tax identifier. One Edenred Company per invoicing instance.
+  history: Parent company, functional currency and business units, dated.
+  resolution: —
+  coverage: Companies with no Legal Entity; postings to a company no business unit owns.
+  example: Edenred company 0012 · functional currency EUR
+  systems_of_record:
+  - general_ledger
+  owners:
+    meaning_owner: role.finance-owner
+    note: Group Finance (D10 Finance & Invoicing)
+    steward: null
+  entities:
+  - ent.edenred-company
+  - ent.legal-entity
+  tags: *id001
+- local_id: pf_entry
+  primary_asset: pa.accounting-entry
+  name: Accounting Entry
+  kind: Resolved event
+  summary: one posting
+  identity: Ledger entry ID (system + company + entry number).
+  history: Append-only; corrections are reversing postings.
+  resolution: Re-keyed to its Edenred Company, GL Account, and to the Client and Solution where the ledger carries them, as
+    of the posting date.
+  coverage: Revenue postings with no solution; postings with no client.
+  example: Entry 2026-10-004512 · 1.62 million · revenue · fuel cards
+  systems_of_record:
+  - general_ledger
+  owners:
+    meaning_owner: role.finance-owner
+    note: Business-unit finance (D10 Finance & Invoicing)
+    steward: null
+  entities:
+  - ent.accounting-entry
+  tags: *id001
+- local_id: pf_gl
+  primary_asset: pa.gl-account
+  name: GL Account
+  kind: Shared reference list
+  summary: chart of accounts
+  identity: Account code in its version.
+  history: Every version kept.
+  resolution: —
+  coverage: Postings to an inactive account (rule D10.7).
+  example: 706100 · revenue
+  systems_of_record:
+  - general_ledger
+  owners:
+    meaning_owner: role.finance-owner
+    note: Group Finance; chart-of-accounts steward
+    steward: null
+  entities:
+  - ent.gl-account
+  tags: *id001
+- local_id: pf_cc
+  primary_asset: pa.cost-centre
+  name: Cost Centre
+  kind: Shared reference list
+  summary: where costs are counted
+  identity: Cost-centre code in its version.
+  history: Valid from and to; owner dated.
+  resolution: —
+  coverage: Supplier invoices and allocations with no cost centre.
+  example: 'CC-4120 · client service · owner: head of service'
+  systems_of_record:
+  - general_ledger
+  owners:
+    meaning_owner: role.finance-owner
+    note: Business-unit finance
+    steward: null
+  entities:
+  - ent.cost-centre
+  tags: *id001
+- local_id: pf_supplier
+  primary_asset: pa.supplier
+  name: Supplier
+  kind: Resolved master
+  summary: 'anchor: tax identifier'
+  identity: Its Legal Entity (role), anchored on the tax identifier.
+  history: Status and terms dated.
+  resolution: —
+  coverage: Supplier invoices whose supplier has no Legal Entity.
+  example: Supplier S-0091 · software · 3 companies
+  systems_of_record:
+  - procurement
+  owners:
+    meaning_owner: role.group-function-owner
+    note: Procurement lead
+    steward: null
+  entities:
+  - ent.supplier
+  - ent.legal-entity
+  tags: *id001
+- local_id: pf_po
+  primary_asset: pa.purchase-order
+  name: Purchase Order
+  kind: Resolved document
+  summary: an order we place
+  identity: Purchase order ID.
+  history: State history, dated.
+  resolution: Re-keyed to its Supplier, Edenred Company and Cost Centre, as of the order date.
+  coverage: Orders with no cost centre.
+  example: PO 2026-0871 · software licences
+  systems_of_record:
+  - procurement
+  owners:
+    meaning_owner: role.group-function-owner
+    note: Procurement lead
+    steward: null
+  entities:
+  - ent.purchase-order
+  tags: *id001
+- local_id: pf_supinv
+  primary_asset: pa.supplier-invoice
+  name: Supplier Invoice
+  kind: Resolved document
+  summary: an invoice we receive
+  identity: Payables invoice ID.
+  history: State history, dated.
+  resolution: Re-keyed to its Supplier, Edenred Company, Purchase Order and Cost Centre, as of the issue date.
+  coverage: Invoices with no purchase order; invoices with no cost centre.
+  example: SI-77812 · 40 thousand · matched
+  systems_of_record:
+  - general_ledger
+  owners:
+    meaning_owner: role.finance-owner
+    note: Business-unit finance
+    steward: null
+  entities:
+  - ent.supplier-invoice
+  tags: *id001
+- local_id: pf_settle
+  primary_asset: pa.merchant-settlement
+  name: Merchant Settlement
+  kind: Resolved event
+  summary: what we pay a merchant
+  identity: Settlement ID.
+  history: Append-only.
+  resolution: Re-keyed to the Partner Merchant, as of the settlement date; transactions point to it.
+  coverage: Accepted transactions with no settlement after the period.
+  example: Settlement 31 Oct · 2.4 million net
+  systems_of_record:
+  - merchant_acquiring_settlement
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: each
+    note: Settlement owner (D06 Payments & Settlement)
+    steward: null
+  entities:
+  - ent.merchant-settlement
+  tags: *id001
+- local_id: pf_merchant
+  primary_asset: pa.partner-merchant
+  name: Partner Merchant
+  kind: Resolved master
+  summary: a merchant that accepts us
+  identity: Its Legal Entity (role), anchored on the tax identifier.
+  history: Status and terms dated.
+  resolution: —
+  coverage: Settlements to a merchant with no Legal Entity.
+  example: Merchant M-2201 · fuel stations
+  systems_of_record:
+  - merchant_acquiring_settlement
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: each
+    note: Business line (D06 Payments & Settlement)
+    steward: null
+  entities:
+  - ent.partner-merchant
+  - ent.legal-entity
+  tags: *id001
+- local_id: pf_site
+  primary_asset: pa.charging-site
+  name: Charging Site
+  kind: Resolved master
+  summary: a place with chargers
+  identity: Site ID on the charging platform.
+  history: Owner and access dated.
+  resolution: —
+  coverage: Sessions with no site.
+  example: Site CS-0412 · public car park
+  systems_of_record:
+  - ev_charging
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    note: Mobility (D13 Fleet & Telematics)
+    steward: null
+  entities:
+  - ent.charging-site
+  tags: *id001
+- local_id: pf_session
+  primary_asset: pa.charging-session
+  name: Charging Session
+  kind: Resolved event
+  summary: one charge, with its money
+  identity: Charge detail record key.
+  history: Append-only.
+  resolution: Re-keyed to its connector, site and charge token, as of the start of the charge.
+  coverage: Sessions with no price; sessions with no charge detail record.
+  example: CDR 7f2… · 28 kWh · 11.40
+  systems_of_record:
+  - ev_charging
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    note: Mobility (D13 Fleet & Telematics)
+    steward: null
+  entities:
+  - ent.charging-session
+  tags: *id001
+- local_id: pf_energyinv
+  primary_asset: pa.energy-supply-invoice
+  name: Energy Supply Invoice
+  kind: Resolved document
+  summary: the energy a site used
+  identity: Energy supply invoice ID, linked to its Supplier Invoice.
+  history: State history, dated.
+  resolution: Re-keyed to the Charging Site and the supplier, per period.
+  coverage: Sites with sessions and no energy invoice.
+  example: ESI-2210 · CS-0412 · October
+  systems_of_record:
+  - general_ledger
+  owners:
+    meaning_owner: role.finance-owner
+    business_line: Mobility
+    note: Mobility finance
+    steward: null
+  entities:
+  - ent.energy-supply-invoice
+  tags: *id001
+- local_id: pf_payout
+  primary_asset: pa.site-owner-payout
+  name: Site Owner Payout
+  kind: Resolved document
+  summary: what a site owner earns
+  identity: Payout ID.
+  history: State history, dated.
+  resolution: Re-keyed to the Charging Site and its owner (a Client), per period.
+  coverage: Sites owned by a client with no payout.
+  example: SOP-0412-10 · 160 euros
+  systems_of_record:
+  - ev_charging
+  owners:
+    meaning_owner: role.finance-owner
+    business_line: Mobility
+    note: Mobility finance
+    steward: null
+  entities:
+  - ent.site-owner-payout
+  tags: *id001
+- local_id: pf_roaming
+  primary_asset: pa.roaming-settlement
+  name: Roaming Settlement
+  kind: Resolved document
+  summary: money with roaming partners
+  identity: Roaming settlement ID.
+  history: State history, dated.
+  resolution: Re-keyed to the roaming agreement and the charges it settles.
+  coverage: Roaming charges with no settlement after the period.
+  example: RS-10-04 · in our favour · 2,300 euros
+  systems_of_record:
+  - ev_charging
+  owners:
+    meaning_owner: role.finance-owner
+    business_line: Mobility
+    note: Mobility finance
+    steward: null
+  entities:
+  - ent.roaming-settlement
+  tags: *id001
+- local_id: pf_close
+  value_sets: []
+  name: Close figures (control totals)
+  kind: Shared reference list
+  summary: checks, never builds
+  identity: Business unit × month × figure, as closed.
+  history: Each close kept.
+  resolution: —
+  coverage: Months closed with no figure for the business unit.
+  example: October close · revenue 1.23 million
+  systems_of_record:
+  - performance_management
+  owners:
+    meaning_owner: role.finance-owner
+    note: Group Finance
+    steward: null
+  entities: []
+  tags: *id001
+- local_id: pf_plan
+  primary_asset: pa.plan-figure
+  name: Plan Figure
+  kind: Resolved document
+  summary: budget and forecast
+  identity: Plan figure ID; unique per scenario × version × business unit × account × month (rule D10.18).
+  history: Versions kept; an approved version is frozen.
+  resolution: Re-keyed to its Business Unit and GL Account, valid in its period (rule D10.20).
+  coverage: Accounts with actuals and no approved plan figure.
+  example: Budget 2027 v2 · BU-MO-02 · 706200 · 2027-03
+  systems_of_record:
+  - performance_management
+  owners:
+    meaning_owner: role.finance-owner
+    note: Group Finance (D10 Finance & Invoicing)
+    steward: null
+  entities:
+  - ent.plan-figure
+  tags: *id001
+- local_id: rf_ref
+  value_sets: []
+  name: Reference lists
+  kind: Shared reference list
+  summary: shared codes
+  identity: List × code × version.
+  history: Every version kept.
+  resolution: —
+  coverage: Source codes not mapped to a list value.
+  example: Invoice type · 380 invoice · 381 credit note
+  systems_of_record:
+  - reference_data_register
+  owners:
+    meaning_owner: role.register-steward
+    note: D03 Enterprise Data & Referential
+    steward: null
+  entities: []
+  tags: *id001
+- local_id: bf_bu_company
+  bridge: brg.bf_bu_company
+- local_id: bf_supplier_le
+  bridge: brg.bf_supplier_le
+group: across_business_lines
+anchor:
+  key: Business-unit code from the general ledger, with its Edenred Companies
+  unique_id: the business unit, with the Edenred Companies that run it
+  entity: Business Unit
+instances: One instance per business line, never merged. Across business lines, at most "known to Edenred — contact the owner".
+identity:
+  subject: The business unit, and the Edenred Companies that run it.
+  matching_order:
+  - 'Not matched: the codes are given by the general ledger'
+  - Each ERP's and the EPM's own codes are mapped once to them, with dates
+  supporting:
+  - Edenred Company
+  - Country
+  - Business line
+  grades: {}
+  grades_note: 'Not graded: business units and Edenred Companies are reference data, given rather than matched.'
+  never_a_key:
+  - Cost-centre names
+  - An ERP's local code
+  hard_part: 'The same business unit has a code in each ERP and in the EPM, and a reorganisation moves companies between business
+    units: the link is dated, so last year compares with this year.'
+  example: BE-01 is run by two Edenred Companies; one moved in from another business unit in 2025.
+tags: *id001

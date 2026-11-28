@@ -1,0 +1,26 @@
+id: sor.sales
+type: sor-type
+name: Sales
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: sales
+group: Customer lifecycle
+masters:
+- ent.prospect
+- ent.client
+- ent.client-group
+- ent.client-contact
+- ent.distribution-partner
+- ent.opportunity
+- ent.quote
+- ent.sales-activity
+domains:
+- dom.d08
+- dom.d11
+- dom.d12
+domains_text: D11 Customer & Service · D12 Marketing, Prospects & Leads · D08 B2B Commerce & Contracts
+tags:
+- V0.3 Baseline

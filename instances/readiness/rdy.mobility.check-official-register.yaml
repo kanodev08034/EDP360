@@ -1,0 +1,15 @@
+id: rdy.mobility.check-official-register
+type: readiness
+name: Mobility — Check official register
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+instance: inst.mobility
+tool: tool.check-official-register
+ready_from: A1
+notes:
+  A1: Live call to a licensed provider, purpose logged.
+basis: Phases of mcp-servers-as-products §10, not a measured state

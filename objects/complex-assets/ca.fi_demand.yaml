@@ -1,0 +1,33 @@
+id: ca.fi_demand
+type: complex-asset
+name: Demand with no charger
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.network-manager
+  business_line: Mobility
+  steward: null
+asset_360: a360.infrastructure360
+local_id: fi_demand
+business_rules:
+- n: 1
+  text: Failed start attempts and charger searches in the app, by area, where we have no charger.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: Counted by area only, on pseudonymous accounts.
+  kind: privacy
+  as_of: false
+counted_per: area × month
+coverage: Searches with a known area
+example: 1,300 searches a month around one business park
+reads:
+- pa.digital-usage-event
+- pa.charging-session
+- pa.place
+reads_text:
+- Digital Usage Event
+- Charging Session
+- Place
+tags:
+- V0.3 Baseline

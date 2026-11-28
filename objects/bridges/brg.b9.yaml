@@ -1,0 +1,26 @@
+id: brg.b9
+type: bridge
+name: Contact (dated, personal data)
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.client360
+key: Client Contact.represented_organisation_ref
+decides: Who may sign; a sponsor who left before a renewal.
+example: HR manager since 2023
+entities:
+- ent.client-contact
+tags:
+- V0.3 Baseline
+ends:
+  from: Client
+  to: the people at the client — personal data
+bridge_kind: relationship
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R1
+scope_rule: null

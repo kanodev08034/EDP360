@@ -1,0 +1,568 @@
+id: a360.vehicle360
+type: asset-360
+name: Vehicle360
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+business_line: Mobility
+purpose: What each vehicle really costs, where the money goes, and what to decide — keep, replace or electrify.
+primary_assets:
+- local_id: pv_vehicle
+  primary_asset: pa.vehicle
+  name: Vehicle
+  kind: Resolved master
+  summary: 'anchor: VIN · grade A–D'
+  identity: 'Anchor: the VIN; the national registry number as second anchor. Match on VIN, then registry, then plate + date,
+    then card or tag + date. Grade A to D.'
+  history: Plate, client, cost centre and contract dated — a moved plate never splits a vehicle.
+  resolution: —
+  coverage: Share of vehicles at each grade; cards with no vehicle (grade D).
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: role.identity-steward
+  example: Vehicle 004521 · pickup · grade C
+  entities:
+  - ent.vehicle
+  tags:
+  - V0.3 Baseline
+- local_id: pv_client
+  primary_asset: pa.client
+  name: Client
+  kind: Resolved master
+  summary: a role of the Legal Entity · from Client360
+  identity: Its Legal Entity, anchored on the tax identifier — read from Client360, owned there.
+  history: Dated.
+  resolution: —
+  coverage: Vehicles with no client.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: Transportes Aurora
+  systems_of_record:
+  - identity_registry
+  entities:
+  - ent.client
+  tags:
+  - V0.3 Baseline
+- local_id: pv_unit
+  primary_asset: pa.client-unit
+  name: Client Unit
+  kind: Resolved master
+  summary: site and cost centre
+  identity: Unit ID; the establishment tax number.
+  history: Dated.
+  resolution: —
+  coverage: Vehicles with no unit.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    note: the client defines the tree
+    steward: null
+  example: North depot
+  entities:
+  - ent.client-unit
+  tags:
+  - V0.3 Baseline
+- local_id: pv_driver
+  primary_asset: pa.driver
+  name: Driver
+  kind: Resolved master
+  summary: within the role only · personal data
+  identity: Fleet client + driver reference, within the role; never matched across roles.
+  history: Assignments dated.
+  resolution: —
+  coverage: Fill-ups with no driver.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: Driver D-118
+  entities:
+  - ent.driver
+  tags:
+  - V0.3 Baseline
+- local_id: pv_card
+  primary_asset: pa.card
+  name: Card
+  kind: Resolved master
+  summary: token, never the full number
+  identity: Card token.
+  history: Status dated; reassignments close one link and open another.
+  resolution: —
+  coverage: Cards with no vehicle.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: Card **** 4471
+  entities:
+  - ent.card
+  tags:
+  - V0.3 Baseline
+- local_id: pv_tolltag
+  primary_asset: pa.toll-tag
+  name: Toll Tag
+  kind: Resolved master
+  summary: tag ID
+  identity: Tag ID.
+  history: Status dated.
+  resolution: —
+  coverage: Tags with no vehicle.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: Tag 88-2019
+  entities:
+  - ent.toll-tag
+  tags:
+  - V0.3 Baseline
+- local_id: pv_chargetoken
+  primary_asset: pa.charge-token
+  name: Charge Token
+  kind: Resolved master
+  summary: token UID
+  identity: Token UID.
+  history: Status dated.
+  resolution: —
+  coverage: Tokens with no vehicle.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: RFID 04A7…
+  entities:
+  - ent.charge-token
+  tags:
+  - V0.3 Baseline
+- local_id: pv_device
+  primary_asset: pa.telematics-device
+  name: Telematics Device
+  kind: Resolved master
+  summary: device serial
+  identity: Device serial.
+  history: Vehicle links dated, never overlapping.
+  resolution: —
+  coverage: Vehicles with no device — no trusted distance.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: Device TD-5521
+  entities:
+  - ent.telematics-device
+  tags:
+  - V0.3 Baseline
+- local_id: pv_ap
+  primary_asset: pa.acceptance-point
+  name: Acceptance Point
+  kind: Resolved master
+  summary: the station or workshop
+  identity: Acceptor key; terminal keys dated.
+  history: Status dated.
+  resolution: —
+  coverage: Fill-ups with no acceptance point.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: Station 0412, 6 terminals
+  entities:
+  - ent.acceptance-point
+  - ent.partner-merchant
+  tags:
+  - V0.3 Baseline
+- local_id: pv_place
+  primary_asset: pa.place
+  name: Place
+  kind: Resolved master
+  summary: geocoded address
+  identity: Geocoded, normalised address — decided in Core360.
+  history: Dated.
+  resolution: —
+  coverage: Acceptance points with no Place.
+  owners:
+    meaning_owner: role.group-data-owner
+    steward: null
+  example: Rodovia Anhanguera km 32
+  systems_of_record:
+  - identity_registry
+  entities:
+  - ent.place
+  tags:
+  - V0.3 Baseline
+- local_id: pv_site
+  primary_asset: pa.charging-site
+  name: Charging infrastructure
+  kind: Resolved master
+  summary: site → charge point → EVSE → connector
+  identity: Site ID; charge point identity and serial; EVSE uid.
+  history: Dated.
+  resolution: —
+  coverage: Sessions with no EVSE.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: Depot charging site, 8 charge points
+  entities:
+  - ent.charging-site
+  - ent.charge-point
+  - ent.evse
+  - ent.charging-connector
+  tags:
+  - V0.3 Baseline
+- local_id: pv_signal
+  primary_asset: pa.business-signal
+  name: Business Signal
+  kind: Resolved event
+  summary: faults, blocked cards, flags
+  identity: Business Signal ID; its type, origin and source.
+  history: New → acknowledged → closed, dated.
+  resolution: Subject → Vehicle or Card, as of the time observed.
+  coverage: Signals with no vehicle.
+  owners:
+    meaning_owner: role.group-data-owner
+    steward: null
+  example: Engine fault reported by the tracker, 2 October
+  entities:
+  - ent.business-signal
+  tags:
+  - V0.3 Baseline
+- local_id: pv_txn
+  primary_asset: pa.transaction
+  name: Transaction
+  kind: Resolved event
+  summary: fill-ups, toll passages, charging payments
+  identity: Source transaction ID.
+  history: Append-only; a reversal points to its original.
+  resolution: Card → Vehicle, Acceptance Point → Place, as of the transaction timestamp.
+  coverage: Fill-ups resolved to no vehicle.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: Fill-up of 3 September → card **** 4471 → Vehicle 004521
+  entities:
+  - ent.transaction
+  tags:
+  - V0.3 Baseline
+- local_id: pv_session
+  primary_asset: pa.charging-session
+  name: Charging Session
+  kind: Resolved event
+  summary: one charge, with its energy
+  identity: Session ID.
+  history: Append-only; Edenred's role recorded.
+  resolution: EVSE and token → Vehicle, as of the session start.
+  coverage: Sessions with no vehicle.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: Session of 2 October, 41 kWh
+  entities:
+  - ent.charging-session
+  tags:
+  - V0.3 Baseline
+- local_id: pv_invoice
+  primary_asset: pa.client-invoice
+  name: Client Invoice
+  kind: Resolved document
+  summary: fiscal document
+  identity: Fiscal document ID.
+  history: States dated.
+  resolution: Client and vehicle where the invoice carries them.
+  coverage: Invoices with no vehicle.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: Fiscal invoice 33019
+  entities:
+  - ent.client-invoice
+  tags:
+  - V0.3 Baseline
+- local_id: rv_co2
+  value_sets:
+  - vs.co2-factors
+  - vs.energy-and-fuel-product
+  name: CO₂ factors and fuel types
+  kind: Shared reference list
+  summary: per country, fuel and hour
+  identity: Factor per fuel, and per kWh by country and hour, by version.
+  history: Every version kept.
+  resolution: —
+  coverage: Fuel types with no factor.
+  owners:
+    steward: role.register-steward
+    meaning_owner: null
+  example: 'Diesel: 2.68 kg CO₂ per litre'
+  systems_of_record:
+  - reference_data_register
+  entities: []
+  tags:
+  - V0.3 Baseline
+- local_id: rv_energy
+  value_sets:
+  - vs.energy-and-fuel-product
+  name: Energy and fuel products
+  kind: Shared reference list
+  summary: group level (diesel · petrol · gas · hydrogen · electricity) and EN 16942 labels beneath
+  identity: Codes of the reference framework, by version.
+  history: Every version kept.
+  resolution: Local fuel codes mapped by crosswalk.
+  coverage: Unmapped fuel codes.
+  owners:
+    steward: role.register-steward
+    meaning_owner: null
+  example: flex
+  systems_of_record:
+  - reference_data_register
+  entities: []
+  tags:
+  - V0.3 Baseline
+- local_id: bv1
+  bridge: brg.bv1
+- local_id: bv2
+  bridge: brg.bv2
+- local_id: bv3
+  bridge: brg.bv3
+- local_id: bv4
+  bridge: brg.bv4
+- local_id: bv5
+  bridge: brg.bv5
+- local_id: bv6
+  bridge: brg.bv6
+- local_id: bv7
+  bridge: brg.bv7
+- local_id: bv11
+  bridge: brg.bv11
+- local_id: bv12
+  bridge: brg.bv12
+- local_id: pv_maint
+  primary_asset: pa.maintenance-order
+  name: Maintenance Order
+  kind: Resolved document
+  summary: servicing, repairs, parts
+  identity: Maintenance order ID.
+  history: Open → done → invoiced, dated.
+  resolution: Vehicle and workshop, as of the job.
+  coverage: Jobs with no vehicle.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: Brake repair, 12 September, €1,400, 2 days off the road
+  entities:
+  - ent.maintenance-order
+  tags:
+  - V0.3 Baseline
+- local_id: pv_tyre
+  primary_asset: pa.tyre-set
+  name: Tyre Set
+  kind: Resolved master
+  summary: tyres per vehicle
+  identity: Tyre set ID.
+  history: Fitted and removed, dated.
+  resolution: —
+  coverage: Vehicles with no tyre set.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: All-season set fitted at 82,000 km
+  entities:
+  - ent.tyre-set
+  tags:
+  - V0.3 Baseline
+- local_id: pv_lease
+  primary_asset: pa.lease-contract
+  name: Lease Contract
+  kind: Resolved document
+  summary: a third party's lease
+  identity: Lease ID.
+  history: Active → ended, dated.
+  resolution: Vehicle and lessor.
+  coverage: Leased vehicles with no contract.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: 36 months, 120,000 km
+  entities:
+  - ent.lease-contract
+  tags:
+  - V0.3 Baseline
+- local_id: pv_insurance
+  primary_asset: pa.insurance-policy
+  name: Insurance Policy
+  kind: Resolved document
+  summary: premium and claims
+  identity: Policy ID.
+  history: Active → ended, dated.
+  resolution: Vehicle and insurer.
+  coverage: Vehicles with no policy.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: Premium €4,200 a year; one claim in 2026
+  entities:
+  - ent.insurance-policy
+  tags:
+  - V0.3 Baseline
+- local_id: pv_taxreg
+  primary_asset: pa.vehicle-tax-record
+  name: Vehicle Tax Record
+  kind: Resolved document
+  summary: taxes and registration fees
+  identity: Tax record ID.
+  history: Due → paid, dated.
+  resolution: Vehicle, as of the due date.
+  coverage: Vehicles with no tax record.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: Annual tax due 31 March
+  entities:
+  - ent.vehicle-tax-record
+  tags:
+  - V0.3 Baseline
+- local_id: pv_inspection
+  primary_asset: pa.vehicle-inspection
+  name: Vehicle Inspection
+  kind: Resolved document
+  summary: inspections and emissions tests
+  identity: Vehicle Inspection ID.
+  history: Due → done, dated.
+  resolution: Vehicle, as of the due date.
+  coverage: Vehicles with no inspection due.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: Emissions test due in November
+  entities:
+  - ent.vehicle-inspection
+  tags:
+  - V0.3 Baseline
+- local_id: pv_fine
+  primary_asset: pa.traffic-fine
+  name: Traffic Fine
+  kind: Resolved event
+  summary: traffic and parking fines
+  identity: Traffic Fine ID.
+  history: Append-only; payment dated.
+  resolution: Vehicle and, where the law allows, its driver.
+  coverage: Fines with no vehicle.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Mobility
+    steward: null
+  example: Speeding fine, 4 October, unpaid
+  entities:
+  - ent.traffic-fine
+  tags:
+  - V0.3 Baseline
+- local_id: pv_residual
+  primary_asset: pa.residual-value-reference
+  name: Residual Value Reference
+  kind: Shared reference list
+  summary: expected resale value
+  identity: Make, model, age and distance band, by version.
+  history: Every version kept.
+  resolution: —
+  coverage: Vehicles with no matching value.
+  owners:
+    steward: role.register-steward
+    meaning_owner: null
+  example: 'Pickup, 4 years, 120,000 km: €61,000'
+  systems_of_record:
+  - reference_data_register
+  entities:
+  - ent.residual-value-reference
+  tags:
+  - V0.3 Baseline
+- local_id: pv_index
+  primary_asset: pa.energy-price-index
+  name: Energy Price Index
+  kind: Shared reference list
+  summary: regional fuel and energy prices
+  identity: Product, area and day, by version.
+  history: Every version kept.
+  resolution: —
+  coverage: Fill-ups with no index for their area and day.
+  owners:
+    steward: role.register-steward
+    meaning_owner: null
+  example: 'Diesel, one region, 3 September: €5.66'
+  systems_of_record:
+  - reference_data_register
+  entities:
+  - ent.energy-price-index
+  tags:
+  - V0.3 Baseline
+tags:
+- V0.3 Baseline
+- V0.4 Baseline
+group: mobility
+anchor:
+  key: VIN, then the national registry number; until then, the plate with two stable facts
+  unique_id: the Edenred Vehicle ID, anchored on the VIN when we have it
+  entity: Vehicle
+identity:
+  subject: One physical vehicle of a client's fleet, whatever card, tag, plate or device it carries today.
+  matching_order:
+  - VIN (ISO 3779), with its check digit, which differs between North America and Europe
+  - 'National registry number: RENAVAM in Brazil, REPUVE in Mexico; Germany has no simple public number'
+  - Plate, with its date, country and state, plus two stable facts
+  - Card, tag or telematics device, with its date
+  supporting:
+  - Plate (dated)
+  - Fuel type
+  - Largest fill seen ≈ tank size
+  - Odometer continuity
+  - Telematics device
+  - Home base
+  - Cost centre
+  - Contract line
+  - Client
+  grades:
+    A:
+      rule: VIN and national registry number, confirmed
+      unlocks: 'Everything: recalls, warranty, residual value, exact emission class, model benchmarks'
+    B:
+      rule: VIN only, or registry number only
+      unlocks: Everything except what needs the other anchor to confirm it
+    C:
+      rule: 'Plate (dated, country and state) plus two of: client legal entity, cost centre, technical profile, telematics
+        device, contract line'
+      unlocks: Fuel, tolls, maintenance, cost per km, budget, fraud flags. No recall, warranty, residual value or outside
+        matching
+    D:
+      rule: Card or tag only, no plate
+      unlocks: Spend on the card. Not yet a vehicle
+  never_a_key:
+  - 'The plate: in Germany it can move to another vehicle; in Mexico it changes when the vehicle moves state; in Brazil the
+    Mercosur format rewrote it'
+  - 'The card or the tag: replaced and reassigned often'
+  - The driver
+  hard_part: Most of our data never sees the VIN. A fuel transaction carries a card and sometimes a typed plate; a toll a
+    tag or a camera-read plate; telematics a device ID. A missing VIN blocks the differentiators, not the basics.
+  identity_change: When the plate stays but a stable fact breaks — another fuel type, a much larger fill, the odometer drops
+    — the system raises a suspected identity change, and a person checks it.
+  enrichment:
+  - 'Free first: read the VIN from the telematics device; capture it at card issuance, maintenance, a claim; photograph the
+    registration document'
+  - Official registries second, where the law and terms allow
+  - Paid lookups third, only for vehicles active in the last 90 days at a client buying a VIN feature
+  - Ask the client last, or the leasing company, with something in return
+  example: 'A van fills up with card 7781 and plate ABC1C34. With the cost centre and the telematics device it is grade C:
+    cost per km works, recalls do not until the device reads its VIN.'

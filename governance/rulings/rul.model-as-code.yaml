@@ -1,0 +1,11 @@
+id: rul.model-as-code
+type: ruling
+name: The canonical model as code
+decided_by: GC
+decided_on: '2026-10-30'
+option: 1 B · 2 A · 3 A · 4 B
+proposals:
+- prop.model-as-code
+decision_record: claude/dr-2026-10-model-as-code.md
+register_number: null
+applied_in: rel.v0-1-baseline

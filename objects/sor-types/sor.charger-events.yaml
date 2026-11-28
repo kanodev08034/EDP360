@@ -1,0 +1,19 @@
+id: sor.charger-events
+type: sor-type
+name: Charger events (OCPP)
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+key: charger_events
+group: Instruments, programs and operations
+masters:
+- ent.evse-status-change
+- ent.charging-energy-interval
+domains:
+- dom.d13
+domains_text: D13 Fleet & Telematics
+tags:
+- V0.4 Baseline

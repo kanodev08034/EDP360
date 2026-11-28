@@ -1,0 +1,57 @@
+id: evt.digital-account
+type: event-type
+name: Digital Account changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  consulted:
+  - role.data-protection-officer
+  steward: null
+entity: ent.digital-account
+sor_type: sor.customer-identity-access
+direction: from the source
+topic: '{instance}.customer-identity-access.digital-account.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: digital-account.invited
+  name: Digital Account invited
+  field: digital_account_status
+  value_set: vs.entity-status
+  dimension: Digital Account
+  to: INVITED
+- event: digital-account.active
+  name: Digital Account active
+  field: digital_account_status
+  value_set: vs.entity-status
+  dimension: Digital Account
+  to: ACTIVE
+- event: digital-account.locked
+  name: Digital Account locked
+  field: digital_account_status
+  value_set: vs.entity-status
+  dimension: Digital Account
+  to: LOCKED
+- event: digital-account.closed
+  name: Digital Account closed
+  field: digital_account_status
+  value_set: vs.entity-status
+  dimension: Digital Account
+  to: CLOSED
+privacy:
+  level: personal
+  fields:
+  - field: account_holder_ref
+    handling: carried
+    basis: PII
+  - field: sign_in_identifier
+    handling: carried
+    basis: PII
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.digital-account

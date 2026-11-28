@@ -1,0 +1,25 @@
+id: brg.bm_acceptor
+type: bridge
+name: Acceptor key
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.merchant360
+key: acceptor_key
+decides: Each payment counted at the right outlet.
+example: Payment of 14 October → restaurant 12
+entities:
+- ent.transaction
+- ent.acceptance-point
+ends:
+  from: Each payment
+  to: the outlet each payment names in its acceptor key
+bridge_kind: source-key
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: null

@@ -1,0 +1,54 @@
+id: evt.application
+type: event-type
+name: Application changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  consulted:
+  - role.data-protection-officer
+  steward: null
+entity: ent.application
+sor_type: sor.work-it-service-management
+direction: from the source
+topic: group.work-it-service-management.application.v1
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: application.planned
+  name: Application planned
+  field: application_status
+  value_set: vs.entity-status
+  dimension: Application
+  to: PLANNED
+- event: application.live
+  name: Application live
+  field: application_status
+  value_set: vs.entity-status
+  dimension: Application
+  to: LIVE
+- event: application.retiring
+  name: Application retiring
+  field: application_status
+  value_set: vs.entity-status
+  dimension: Application
+  to: RETIRING
+- event: application.retired
+  name: Application retired
+  field: application_status
+  value_set: vs.entity-status
+  dimension: Application
+  to: RETIRED
+privacy:
+  level: personal
+  fields:
+  - field: application_owner_employee_ref
+    handling: carried
+    basis: PII (via Employee)
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.application

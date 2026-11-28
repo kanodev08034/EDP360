@@ -1,0 +1,33 @@
+id: ca.fv_energy
+type: complex-asset
+name: Energy cost per vehicle per month
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  note: per country
+  steward: null
+asset_360: a360.vehicle360
+local_id: fv_energy
+business_rules:
+- n: 1
+  text: Fuel and energy spend per vehicle and month, from fill-ups and charging payments tied to the vehicle through its card,
+    as of the transaction date.
+  kind: attribution
+  as_of: true
+counted_per: vehicle × month
+coverage: Share of fill-ups resolved to a vehicle
+example: €3,420 in September
+reads:
+- pa.vehicle
+- pa.transaction
+- pa.card
+- brg.bv1
+reads_text:
+- Vehicle
+- Transaction
+- Card
+- Fuel card
+tags:
+- V0.3 Baseline

@@ -1,0 +1,22 @@
+id: q.q_xs_product
+type: question
+name: Which clients are the most likely to buy in a cross-selling campaign?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+asked_by: Sales lead, marketing
+decision: Who the campaign targets, product by product
+example_answer: 'Gift cards: 640 eligible clients; Maison Lemaire ranks 12th'
+reads:
+- ca.f_eligible
+- ca.f_propensity
+- ca.f_lastcontact
+freshness:
+  cadence: once a month
+  class: batch
+  when: Once a month, before the campaign starts
+  basis: The Four 360s

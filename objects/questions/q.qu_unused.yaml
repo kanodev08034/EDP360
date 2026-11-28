@@ -1,0 +1,21 @@
+id: q.qu_unused
+type: question
+name: Which users leave part of their benefits unused?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.user360
+asked_by: Benefits product manager, CRM lead
+decision: Who to activate, and how
+example_answer: 8% of cards dormant for 60 days; eco-cheques never activated by 30% of users
+reads:
+- ca.fu_unused
+- ca.fu_held
+freshness:
+  cadence: once a week
+  class: batch
+  when: Once a week, to remind users before benefits expire
+  basis: The Four 360s

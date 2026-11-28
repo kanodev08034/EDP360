@@ -1,0 +1,53 @@
+id: ent.charging-site
+type: entity
+name: Charging Site
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+definition: A location with charge points — a Location in the open charging protocol's terms. A depot, a car park or a public
+  station.
+group: D
+class: master
+domain: dom.d13
+generic_sor: sor.ev-charging
+declared_sor: Spirii
+assets:
+  a360.vehicle360: reads
+  a360.infrastructure360: built_on
+  a360.finance360: built_on
+business_line: Mobility
+standard: OCPI Locations
+conformance: conforms
+key_fields:
+- field: charging_site_id
+  holds: Identifier
+  type: id, key
+- field: charging_site_address
+  holds: Address
+  type: address
+- field: charging_site_geolocation
+  holds: Latitude and longitude
+  type: geo
+- field: site_time_zone
+  holds: Local time zone (IANA name); sessions are kept in UTC
+  type: text
+- field: site_owner_client_ref
+  holds: The site owner, a Client
+  type: ref
+- field: charging_access
+  holds: Public · private · fleet only; OCPI publish = false maps to private or fleet only
+  type: picklist
+  value_sets:
+  - vs.charging-access
+relations:
+- field: site_owner_client_ref
+  to: ent.client
+  kind: reference
+- to: ent.place
+  kind: located
+  note: Points to a Place, decided at Primary.
+tags:
+- V0.3 Baseline

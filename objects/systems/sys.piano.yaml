@@ -1,0 +1,12 @@
+id: sys.piano
+type: system
+name: Piano
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: Piano
+plays:
+- sor_type: sor.product-analytics
+  note: a portal or app that does not run Mixpanel; one analytics source per portal

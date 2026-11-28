@@ -1,0 +1,4 @@
+run_status:
+  certified: No Block, no Quarantine, no Warn breach.
+  certified_with_known_gaps: No Block; quarantined rows and Warn breaches are counted and listed with their owners.
+  not_fit_for_use: A Block rule failed; consumers keep reading the last certified run and see its date.

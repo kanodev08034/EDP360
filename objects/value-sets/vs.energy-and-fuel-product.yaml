@@ -1,0 +1,164 @@
+id: vs.energy-and-fuel-product
+type: value-set
+name: Energy and fuel product
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: 'group level: diesel · petrol · gas · hydrogen · electricity; beneath, the EN 16942 labels: B7 · B10 · B100 and other
+  BX · XTL (diesel), E5 · E10 · E85 (petrol), LPG · CNG · LNG (gas), H2 (hydrogen); electricity beneath by OCPI connector
+  type'
+scope: global
+tier: 1
+used_by_text: Energy Price Index, Vehicle
+standard: EN 16942 fuel labels
+conformance: conforms
+review_date: null
+enumerated: true
+note: other BX labels as the standard defines them; electricity beneath by OCPI connector type
+dimensions:
+- name: group level, EN 16942 labels beneath
+  values:
+  - code: DIESEL
+    label:
+      en: diesel
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: B7
+    label:
+      en: B7
+      fr: null
+      es: null
+      pt: null
+    parent: DIESEL
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: B10
+    label:
+      en: B10
+      fr: null
+      es: null
+      pt: null
+    parent: DIESEL
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: B100
+    label:
+      en: B100
+      fr: null
+      es: null
+      pt: null
+    parent: DIESEL
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: XTL
+    label:
+      en: XTL
+      fr: null
+      es: null
+      pt: null
+    parent: DIESEL
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: PETROL
+    label:
+      en: petrol
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: E5
+    label:
+      en: E5
+      fr: null
+      es: null
+      pt: null
+    parent: PETROL
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: E10
+    label:
+      en: E10
+      fr: null
+      es: null
+      pt: null
+    parent: PETROL
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: E85
+    label:
+      en: E85
+      fr: null
+      es: null
+      pt: null
+    parent: PETROL
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: GAS
+    label:
+      en: gas
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: LPG
+    label:
+      en: LPG
+      fr: null
+      es: null
+      pt: null
+    parent: GAS
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CNG
+    label:
+      en: CNG
+      fr: null
+      es: null
+      pt: null
+    parent: GAS
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: LNG
+    label:
+      en: LNG
+      fr: null
+      es: null
+      pt: null
+    parent: GAS
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: HYDROGEN
+    label:
+      en: hydrogen
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: H2
+    label:
+      en: H2
+      fr: null
+      es: null
+      pt: null
+    parent: HYDROGEN
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: ELECTRICITY
+    label:
+      en: electricity
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

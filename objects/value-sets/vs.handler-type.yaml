@@ -1,0 +1,44 @@
+id: vs.handler-type
+type: value-set
+name: Handler type
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: agent · digital flow · person
+scope: global
+tier: 1
+used_by_text: Voice Call, Written Conversation, Business Verification
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: AGENT
+    label:
+      en: agent
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: DIGITAL_FLOW
+    label:
+      en: digital flow
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: PERSON
+    label:
+      en: person
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

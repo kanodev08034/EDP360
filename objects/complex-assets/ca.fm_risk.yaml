@@ -1,0 +1,30 @@
+id: ca.fm_risk
+type: complex-asset
+name: Unusual merchant patterns
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.merchant360
+local_id: fm_risk
+business_rules:
+- n: 1
+  text: Outlets whose payments break their usual pattern — repeated equal amounts, bursts, payments outside opening hours
+    — raised as signals for a person to review.
+  kind: calculation
+  as_of: false
+counted_per: outlet × day
+coverage: Outlets with at least 30 days of history
+example: 30 equal payments within an hour at one outlet
+reads:
+- pa.transaction
+- pa.business-signal
+- pa.acceptance-point
+- brg.bm_terminal
+reads_text:
+- Transaction
+- Business Signal
+- Acceptance Point
+- Terminal (dated)

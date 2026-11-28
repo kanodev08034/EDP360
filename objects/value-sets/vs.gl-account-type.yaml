@@ -1,0 +1,52 @@
+id: vs.gl-account-type
+type: value-set
+name: GL account type
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: role.register-steward
+kind: value set
+summary: asset · liability · income · expense
+scope: global
+tier: 1
+used_by_text: GL Account
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: ASSET
+    label:
+      en: asset
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: LIABILITY
+    label:
+      en: liability
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: INCOME
+    label:
+      en: income
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: EXPENSE
+    label:
+      en: expense
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

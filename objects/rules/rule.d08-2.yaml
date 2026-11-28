@@ -1,0 +1,29 @@
+id: rule.d08-2
+type: rule
+name: D08.2
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d08
+rule: An active Client Contract has an end date or is evergreen.
+severity: warn
+kind: entity
+effect: sets the coverage of renewal verdicts
+entities:
+- ent.price-list
+- ent.quote
+- ent.client-contract
+- ent.sales-order
+- ent.final-order
+- ent.roaming-agreement
+checks:
+- n: 1
+  text: An active Client Contract has an end date or is evergreen.
+  kind: completeness
+  targets:
+  - ent.client-contract
+  derived: true

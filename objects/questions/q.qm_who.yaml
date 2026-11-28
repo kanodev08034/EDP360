@@ -1,0 +1,20 @@
+id: q.qm_who
+type: question
+name: Who is this merchant, and how sure are we?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.merchant360
+asked_by: Merchant-acquisition lead, identity steward
+decision: Which record to trust before any figure is shown
+example_answer: 'Casa Ramos: one company, grade A, 40 restaurants; also known to another business line — contact the owner'
+reads:
+- ca.fm_identity
+freshness:
+  cadence: once a day
+  class: batch
+  when: Once a day, when a merchant signs or a chain adds an outlet
+  basis: proposed

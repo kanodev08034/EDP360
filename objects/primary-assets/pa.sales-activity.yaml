@@ -1,0 +1,20 @@
+id: pa.sales-activity
+type: primary-asset
+name: Sales Activity
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.sales-activity
+class: event
+kind: Resolved event
+re_keyed_to: Client Contact → Client, Prospect or Opportunity, as of the email or meeting
+assets:
+  a360.client360: reads
+  a360.user360: reads
+  a360.merchant360: reads
+tags:
+- V0.3 Baseline

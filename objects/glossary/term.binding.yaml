@@ -1,0 +1,12 @@
+id: term.binding
+type: term
+name: Binding
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Delivery
+plain: The translation from one product's own field names to the entity's fields. It is the only place where vendor field
+  names are written.
+example: The billing system's AcctNo becomes billing_account_number.

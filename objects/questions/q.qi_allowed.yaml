@@ -1,0 +1,20 @@
+id: q.qi_allowed
+type: question
+name: Is this use of charging data allowed?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.infrastructure360
+asked_by: Data protection officer, asset owner
+decision: Go or no-go before any analysis or offer
+example_answer: 'Not allowed: a site report that shows home charging at an employee''s address'
+reads:
+- ca.fi_allowed
+freshness:
+  cadence: once a day
+  class: batch
+  when: At the moment of use, on contracts and data rights current to the day
+  basis: proposed

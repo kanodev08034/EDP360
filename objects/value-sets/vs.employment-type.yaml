@@ -1,0 +1,53 @@
+id: vs.employment-type
+type: value-set
+name: Employment type
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  steward: role.register-steward
+kind: value set
+summary: permanent · fixed term · apprentice · intern; national contract types beneath
+scope: per country
+tier: 2
+used_by_text: Employee
+review_date: null
+enumerated: true
+proposal_basis: usual practice; to confirm with the owner
+dimensions:
+- name: values
+  values:
+  - code: PERMANENT
+    label:
+      en: Permanent
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: FIXED_TERM
+    label:
+      en: Fixed term
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: APPRENTICE
+    label:
+      en: Apprentice
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: INTERN
+    label:
+      en: Intern
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+tags:
+- V0.3 Baseline

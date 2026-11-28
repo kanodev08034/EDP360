@@ -1,0 +1,31 @@
+id: ca.fv_pricesite
+type: complex-asset
+name: Price paid by site
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.vehicle360
+local_id: fv_pricesite
+business_rules:
+- n: 1
+  text: Price per litre or kWh paid at each acceptance point, per month.
+  kind: calculation
+  as_of: false
+counted_per: acceptance point × month
+coverage: Fill-ups resolved to an acceptance point
+example: €5.89 per litre at station 0412
+reads:
+- pa.transaction
+- pa.acceptance-point
+- brg.bv7
+- pa.place
+reads_text:
+- Transaction
+- Acceptance Point
+- Point of interaction
+- Place
+tags:
+- V0.3 Baseline

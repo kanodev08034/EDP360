@@ -1,0 +1,48 @@
+id: evt.business-signal
+type: event-type
+name: Business Signal changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  consulted:
+  - role.data-protection-officer
+  steward: null
+entity: ent.business-signal
+sor_type: sor.signal-register
+direction: published by EDP 360
+topic: group.signal-register.business-signal.v1
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: business-signal.new
+  name: Business Signal new
+  field: signal_status
+  value_set: vs.entity-status
+  dimension: Business Signal
+  to: NEW
+- event: business-signal.acknowledged
+  name: Business Signal acknowledged
+  field: signal_status
+  value_set: vs.entity-status
+  dimension: Business Signal
+  to: ACKNOWLEDGED
+- event: business-signal.closed
+  name: Business Signal closed
+  field: signal_status
+  value_set: vs.entity-status
+  dimension: Business Signal
+  to: CLOSED
+privacy:
+  level: personal
+  fields:
+  - field: signal_subject_ref
+    handling: carried
+    basis: PII when the subject is a person
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.business-signal

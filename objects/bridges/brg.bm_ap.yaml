@@ -1,0 +1,25 @@
+id: brg.bm_ap
+type: bridge
+name: Outlet of the merchant (dated)
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.merchant360
+key: Acceptance Point.partner_merchant_ref
+decides: Every outlet of a chain under one merchant.
+example: Restaurant 12 → Casa Ramos, since 2021
+entities:
+- ent.acceptance-point
+- ent.partner-merchant
+ends:
+  from: The outlet
+  to: the merchant each outlet belongs to
+bridge_kind: relationship
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: null

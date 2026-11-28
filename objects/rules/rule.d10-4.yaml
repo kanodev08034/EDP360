@@ -1,0 +1,31 @@
+id: rule.d10-4
+type: rule
+name: D10.4
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d10
+rule: A credit note points to its invoice.
+severity: warn
+kind: entity
+entities:
+- ent.client-invoice
+- ent.client-payment
+- ent.gl-account
+- ent.edenred-company
+- ent.cost-allocation
+- ent.accounting-entry
+- ent.site-owner-payout
+- ent.energy-supply-invoice
+checks:
+- n: 1
+  text: A credit note points to its invoice.
+  kind: reference
+  targets:
+  - ent.client-payment#client_invoice_ref
+  - ent.client-payment#sales_order_ref
+  derived: true

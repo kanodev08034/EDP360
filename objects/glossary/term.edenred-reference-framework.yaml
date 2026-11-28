@@ -1,0 +1,13 @@
+id: term.edenred-reference-framework
+type: term
+name: Edenred Reference Framework
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Reference data
+plain: The pick lists we compare across countries and business lines, governed in three tiers — one group list, a group frame
+  with local detail, or a local list mapped to the group.
+example: One country's "Perdido — precio" and another country's "Churn — concorrência" both map to lost · price or lost ·
+  competitor.

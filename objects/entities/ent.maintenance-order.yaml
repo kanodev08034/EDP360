@@ -1,0 +1,57 @@
+id: ent.maintenance-order
+type: entity
+name: Maintenance Order
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+definition: 'One servicing, repair or parts job on a vehicle: what was done, where, when, for how much, and how long the vehicle
+  was off the road.'
+group: D
+class: document
+domain: dom.d13
+generic_sor: sor.fleet-management
+declared_sor: Mobility platform
+assets:
+  a360.vehicle360: built_on
+business_line: Mobility
+key_fields:
+- field: maintenance_order_id
+  holds: Identifier
+  type: id, key
+- field: vehicle_ref
+  holds: The Vehicle
+  type: ref
+- field: maintenance_type
+  holds: Service · repair · tyres · bodywork
+  type: picklist
+  value_sets:
+  - vs.maintenance-type
+- field: workshop_acceptance_point_ref
+  holds: The workshop, an Acceptance Point
+  type: ref
+- field: maintenance_done_date
+  holds: Date done
+  type: date
+- field: maintenance_amount
+  holds: Amount
+  type: number
+- field: maintenance_currency
+  holds: Currency of the amount
+  type: code
+  value_sets:
+  - vs.currency
+- field: downtime_days
+  holds: Days off the road
+  type: number
+relations:
+- field: vehicle_ref
+  to: ent.vehicle
+  kind: reference
+- field: workshop_acceptance_point_ref
+  to: ent.acceptance-point
+  kind: reference
+tags:
+- V0.3 Baseline

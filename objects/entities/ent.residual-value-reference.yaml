@@ -1,0 +1,47 @@
+id: ent.residual-value-reference
+type: entity
+name: Residual Value Reference
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+definition: The expected resale value of a vehicle by make, model, age and distance, from an outside valuation source, by
+  version.
+group: D
+class: reference
+domain: dom.d03
+generic_sor: sor.reference-data-register
+declared_sor: The register, from a licensed valuation provider
+assets:
+  a360.vehicle360: built_on
+business_line: Mobility
+key_fields:
+- field: residual_value_reference_id
+  holds: Make, model and year, age band and distance band, as one key
+  type: text, key
+- field: vehicle_make_model_year
+  holds: Make, model and year
+  type: text
+- field: vehicle_age_months
+  holds: Age
+  type: number
+- field: odometer_band
+  holds: Distance band
+  type: number
+- field: residual_value_amount
+  holds: Expected resale value
+  type: number
+- field: residual_value_currency
+  holds: Currency of the value
+  type: code
+  value_sets:
+  - vs.currency
+- field: valid_from
+  holds: Valid from
+  type: date
+- field: valid_to
+  holds: Valid to
+  type: date
+tags:
+- V0.3 Baseline

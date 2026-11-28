@@ -1,0 +1,11 @@
+id: role.account-manager
+type: role
+name: Account manager
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.productops-head
+  steward: null
+kind: ownership
+scoped_by_business_line: true
+definition: Owns one client relationship.

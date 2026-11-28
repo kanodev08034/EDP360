@@ -1,0 +1,58 @@
+id: vs.toll-network
+type: value-set
+name: Toll network
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: role.register-steward
+kind: value set
+summary: 'group frame: interoperable services; national operators beneath'
+scope: per country
+tier: 2
+used_by_text: Toll Tag
+standard: EETS (Directive (EU) 2019/520)
+conformance: not yet checked
+review_date: null
+enumerated: true
+local_beneath: national operators
+proposal_basis: the European Electronic Toll Service (Directive (EU) 2019/520), national electronic toll schemes, barrier-free
+  tolling, and tags accepted at car parks
+dimensions:
+- name: group frame
+  values:
+  - code: INTEROPERABLE_SERVICE_EETS
+    label:
+      en: Interoperable service (EETS)
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: NATIONAL_ELECTRONIC_TOLL
+    label:
+      en: National electronic toll
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: FREE_FLOW
+    label:
+      en: Free flow
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: PARKING_AND_SERVICES
+    label:
+      en: Parking and services
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+tags:
+- V0.3 Baseline

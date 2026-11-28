@@ -1,0 +1,29 @@
+id: rule.d08-1
+type: rule
+name: D08.1
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d08
+rule: A Client Contract's or Sales Order's client exists in the D11 Customer & Service run of the same instance.
+severity: quarantine
+kind: reference
+entities:
+- ent.price-list
+- ent.quote
+- ent.client-contract
+- ent.sales-order
+- ent.final-order
+- ent.roaming-agreement
+checks:
+- n: 1
+  text: A Client Contract's or Sales Order's client exists in the D11 Customer & Service run of the same instance.
+  kind: reference
+  targets:
+  - ent.client-contract#client_ref
+  - ent.sales-order
+  derived: true

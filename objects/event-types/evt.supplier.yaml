@@ -1,0 +1,57 @@
+id: evt.supplier
+type: event-type
+name: Supplier changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  consulted:
+  - role.data-protection-officer
+  steward: null
+entity: ent.supplier
+sor_type: sor.procurement
+direction: from the source
+topic: group.procurement.supplier.v1
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: supplier.onboarding
+  name: Supplier onboarding
+  field: supplier_status
+  value_set: vs.entity-status
+  dimension: Supplier
+  to: ONBOARDING
+- event: supplier.active
+  name: Supplier active
+  field: supplier_status
+  value_set: vs.entity-status
+  dimension: Supplier
+  to: ACTIVE
+- event: supplier.blocked
+  name: Supplier blocked
+  field: supplier_status
+  value_set: vs.entity-status
+  dimension: Supplier
+  to: BLOCKED
+- event: supplier.ended
+  name: Supplier ended
+  field: supplier_status
+  value_set: vs.entity-status
+  dimension: Supplier
+  to: ENDED
+privacy:
+  level: sensitive
+  fields:
+  - field: tax_identifier
+    handling: carried
+    basis: PII if sole trader
+  - field: supplier_bank_account_key
+    handling: withheld
+    basis: business-sensitive · kept only in the source
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.supplier

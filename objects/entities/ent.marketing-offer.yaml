@@ -1,0 +1,68 @@
+id: ent.marketing-offer
+type: entity
+name: Marketing Offer
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: 'A sponsored offer from a brand or a partner merchant, shown to a Marketing Audience in our own channels: its
+  brand, its merchants, its budget, its dates and its terms. Marketing Campaign is our own marketing; a Marketing Offer is
+  paid for by someone else.'
+group: B
+class: document
+domain: dom.d12
+generic_sor: sor.marketing
+declared_sor: Marketing Cloud Next in the Home Org; Selligent or Braze per country
+assets:
+  a360.client360: reads
+  a360.user360: built_on
+  a360.merchant360: reads
+business_line: Both
+standard: GS1 GTIN for the products on offer
+conformance: not yet checked
+key_fields:
+- field: marketing_offer_id
+  holds: Identifier
+  type: id, key
+- field: offer_sponsor_ref
+  holds: The brand or Partner Merchant that pays
+  type: ref, several entities
+- field: marketing_audience_ref
+  holds: The Marketing Audience it is shown to
+  type: ref
+- field: offer_start_date
+  holds: Start
+  type: date
+- field: offer_end_date
+  holds: End
+  type: date
+- field: offer_budget_amount
+  holds: Budget
+  type: number
+- field: offer_budget_currency
+  holds: Currency of the budget
+  type: code
+  value_sets:
+  - vs.currency
+- field: offer_terms
+  holds: What the user gets
+  type: text
+- field: marketing_offer_status
+  holds: Draft · live · ended
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+relations:
+- field: marketing_audience_ref
+  to: ent.marketing-audience
+  kind: reference
+- field: offer_sponsor_ref
+  to: ent.partner-merchant
+  kind: reference
+- field: offer_sponsor_ref
+  to: ent.legal-entity
+  kind: reference
+tags:
+- V0.3 Baseline

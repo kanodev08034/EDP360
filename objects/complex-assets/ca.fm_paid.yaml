@@ -1,0 +1,31 @@
+id: ca.fm_paid
+type: complex-asset
+name: Settlement reconciled
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: null
+asset_360: a360.merchant360
+local_id: fm_paid
+business_rules:
+- n: 1
+  text: Each settlement compared with the payments it pays, less the commission under the merchant contract in force on the
+    payment date.
+  kind: calculation
+  as_of: false
+counted_per: settlement
+coverage: Settlements with every payment line linked
+example: 3 settlements short in October
+reads:
+- pa.merchant-settlement
+- pa.transaction
+- brg.bm_settle
+- pa.partner-merchant
+- pa.client-contract
+reads_text:
+- Merchant Settlement
+- Transaction
+- Settlement line
+- Partner Merchant
+- Client Contract

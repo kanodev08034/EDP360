@@ -1,0 +1,21 @@
+id: pa.client-unit
+type: primary-asset
+name: Client Unit
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.client-unit
+class: master
+kind: Resolved master
+anchor: Unit ID from the Core Issuing & Payments Platform; establishment tax number where one exists
+assets:
+  a360.client360: built_on
+  a360.user360: reads
+  a360.vehicle360: reads
+  a360.infrastructure360: reads
+tags:
+- V0.3 Baseline

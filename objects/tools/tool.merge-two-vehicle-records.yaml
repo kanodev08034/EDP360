@@ -1,0 +1,15 @@
+id: tool.merge-two-vehicle-records
+type: tool
+name: Merge two vehicle records
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d13
+tier: W2
+action: Merge two vehicle records
+name_status: working
+zone: master
+source: domains.md tier table (action without a C22 tool name yet; named when its domain product is defined — R3 A)

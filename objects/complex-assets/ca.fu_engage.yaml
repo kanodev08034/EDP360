@@ -1,0 +1,34 @@
+id: ca.fu_engage
+type: complex-asset
+name: App engagement
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.product-manager
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.user360
+local_id: fu_engage
+business_rules:
+- n: 1
+  text: Monthly sign-ins, key events (balance check, wallet added, offer opened) and satisfaction, per user — counted on a
+    pseudonymous ID.
+  kind: privacy
+  as_of: false
+counted_per: user × month
+coverage: Users with a digital account
+example: 12 sign-ins in October; card in phone wallet
+reads:
+- pa.digital-account
+- pa.sign-in
+- pa.digital-usage-event
+- pa.survey-response
+- brg.bu_dacc
+reads_text:
+- Digital Account
+- Sign-in
+- Digital Usage Event
+- Survey Response
+- Digital account
+tags:
+- V0.3 Baseline

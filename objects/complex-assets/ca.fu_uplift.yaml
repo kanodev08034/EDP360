@@ -1,0 +1,34 @@
+id: ca.fu_uplift
+type: complex-asset
+name: Offer uplift
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.retail-media-lead
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.user360
+local_id: fu_uplift
+business_rules:
+- n: 1
+  text: The difference in spending between users who saw a sponsored offer and the control group held back from the same audience,
+    at the brand's merchants, during and after the offer.
+  kind: calculation
+  as_of: false
+counted_per: offer × week
+coverage: Exposures linked to a user and a control group
+example: +12% against the control group
+reads:
+- pa.marketing-offer
+- pa.marketing-activation-event
+- pa.marketing-audience
+- pa.transaction
+- pa.acceptance-point
+reads_text:
+- Marketing Offer
+- Marketing Activation Event
+- Marketing Audience
+- Transaction
+- Acceptance Point
+tags:
+- V0.3 Baseline

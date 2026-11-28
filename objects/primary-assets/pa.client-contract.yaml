@@ -1,0 +1,20 @@
+id: pa.client-contract
+type: primary-asset
+name: Client Contract
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.client-contract
+class: document
+kind: Resolved document
+re_keyed_to: Client, Legal Entity
+assets:
+  a360.client360: built_on
+  a360.vehicle360: reads
+  a360.merchant360: reads
+tags:
+- V0.3 Baseline

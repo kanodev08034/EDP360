@@ -1,0 +1,30 @@
+id: bind.mobility.telematics
+type: binding
+name: Mobility — Telematics
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+instance: inst.mobility
+sor_type: sor.telematics
+entities:
+- ent.telematics-device
+current:
+  system: sys.fleetlink
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: discovery
+  end_date: null
+  migration_trigger: null
+  note: null
+target:
+  system: sys.fleetlink
+  pattern: pat.event-stream
+  freshness: near-real-time
+  by: null
+  basis: 'Proposed under F1 (rul.freshness): q.qv_misuse needs this source within minutes; to confirm at SCOPE'
+  confirmed: false
+source: seeded from the notes

@@ -1,0 +1,50 @@
+id: ent.card-balance-snapshot
+type: entity
+name: Card Balance Snapshot
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: The balance left on a card or a wallet at a given time, as the issuing platform reports it. It replaces working
+  the balance out from loads and purchases.
+group: C
+class: event
+domain: dom.d07
+generic_sor: sor.program-card-management
+declared_sor: Paytech, the Core Issuing & Payments Platform
+assets:
+  a360.user360: built_on
+  a360.client360: reads
+business_line: Both
+key_fields:
+- field: card_balance_snapshot_id
+  holds: Identifier
+  type: id, key
+- field: card_ref
+  holds: The Card
+  type: ref
+- field: client_program_ref
+  holds: The Client Program
+  type: ref
+- field: balance_amount
+  holds: Balance left on the card
+  type: number
+- field: balance_currency
+  holds: Currency of the balance
+  type: code
+  value_sets:
+  - vs.currency
+- field: occurred_at
+  holds: Time of the snapshot
+  type: ts
+relations:
+- field: card_ref
+  to: ent.card
+  kind: reference
+- field: client_program_ref
+  to: ent.client-program
+  kind: reference
+tags:
+- V0.3 Baseline

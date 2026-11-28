@@ -1,0 +1,289 @@
+id: a360.merchant360
+type: asset-360
+name: Merchant360
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+business_line: Benefits & Engagement
+purpose: Who accepts our solutions, whether they are active, paid right and worth it — and where the network should grow.
+primary_assets:
+- local_id: pm_merchant
+  primary_asset: pa.partner-merchant
+  name: Partner Merchant
+  kind: Resolved master
+  summary: the merchant role of a company
+  identity: Merchant ID on the payments platform; its Legal Entity by tax identifier (role bridge).
+  history: Status and acceptance products dated.
+  resolution: —
+  coverage: Merchants with no Legal Entity.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Casa Ramos · meal and food cards
+  entities:
+  - ent.partner-merchant
+  tags: []
+- local_id: pm_le
+  primary_asset: pa.legal-entity
+  name: Legal Entity
+  kind: Resolved master
+  summary: 'anchor: tax identifier'
+  identity: 'Anchor: the company''s tax identifier, decided in Core360 at Primary. Grade A to D.'
+  history: Name, status and roles dated.
+  resolution: —
+  coverage: Merchants below grade B.
+  owners:
+    meaning_owner: role.group-data-owner
+    steward: null
+  example: Casa Ramos — grade A
+  entities:
+  - ent.legal-entity
+  tags: []
+- local_id: pm_ap
+  primary_asset: pa.acceptance-point
+  name: Acceptance Point
+  kind: Resolved master
+  summary: one outlet
+  identity: Acceptor key; terminal keys dated.
+  history: Status and category dated.
+  resolution: —
+  coverage: Payments with no outlet.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Restaurant 12, 3 terminals
+  entities:
+  - ent.acceptance-point
+  tags: []
+- local_id: pm_place
+  primary_asset: pa.place
+  name: Place
+  kind: Resolved master
+  summary: geocoded address
+  identity: Geocoded address — decided in Core360.
+  history: Dated.
+  resolution: —
+  coverage: Outlets with no Place.
+  owners:
+    meaning_owner: role.group-data-owner
+    steward: null
+  example: 12 Market Street
+  entities:
+  - ent.place
+  tags: []
+- local_id: pm_txn
+  primary_asset: pa.transaction
+  name: Transaction
+  kind: Resolved event
+  summary: payments accepted
+  identity: Source transaction ID.
+  history: Append-only; a reversal points to its original.
+  resolution: Acceptor → outlet → merchant, as of the payment.
+  coverage: Payments with no outlet.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Meal-card payment of 14 October, restaurant 12
+  entities:
+  - ent.transaction
+  tags: []
+- local_id: pm_settle
+  primary_asset: pa.merchant-settlement
+  name: Merchant Settlement
+  kind: Resolved event
+  summary: what we pay the merchant
+  identity: Settlement ID.
+  history: Append-only; a correction points to its original.
+  resolution: Merchant, as of the settlement date.
+  coverage: Settlements with unlinked payments.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Settlement of 15 October
+  entities:
+  - ent.merchant-settlement
+  tags: []
+- local_id: pm_basket
+  primary_asset: pa.basket-line
+  name: Basket Line
+  kind: Resolved event
+  summary: what was bought, under a data contract
+  identity: Receipt line ID.
+  history: Append-only.
+  resolution: Payment → receipt line, where a merchant data contract exists.
+  coverage: Payments with no receipt data.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Lunch menu, 1 line
+  entities:
+  - ent.basket-line
+  tags: []
+- local_id: pm_contract
+  primary_asset: pa.client-contract
+  name: Client Contract
+  kind: Resolved document
+  summary: the acceptance agreement
+  identity: Client Contract ID.
+  history: Draft → active → renewed or ended, dated; commission terms dated.
+  resolution: Merchant, as of signature.
+  coverage: Merchants with no agreement on file.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Acceptance agreement, commission 1.9%
+  entities:
+  - ent.client-contract
+  tags: []
+- local_id: pm_opp
+  primary_asset: pa.opportunity
+  name: Opportunity
+  kind: Resolved document
+  summary: a merchant-acquisition deal
+  identity: Deal ID.
+  history: Stage dated.
+  resolution: Prospect outlet or merchant, as of the deal.
+  coverage: Deals with no outlet.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Restaurant near the business park — first call
+  entities:
+  - ent.opportunity
+  tags: []
+- local_id: pm_signal
+  primary_asset: pa.business-signal
+  name: Business Signal
+  kind: Resolved event
+  summary: observed or derived changes
+  identity: Business Signal ID; rule and version.
+  history: Raised → reviewed → closed, dated.
+  resolution: Outlet or merchant, as of the signal.
+  coverage: Signals with no outlet.
+  owners:
+    meaning_owner: role.group-data-owner
+    steward: null
+  example: Equal-amount burst at restaurant 12
+  entities:
+  - ent.business-signal
+  tags: []
+- local_id: pm_offer
+  primary_asset: pa.marketing-offer
+  name: Marketing Offer
+  kind: Resolved document
+  summary: a sponsored offer
+  identity: Marketing Offer ID.
+  history: Draft → live → ended, dated.
+  resolution: Sponsor and merchants, as of the offer.
+  coverage: Offers with no merchant.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Lunch offer, October
+  entities:
+  - ent.marketing-offer
+  tags: []
+- local_id: pm_activation
+  primary_asset: pa.marketing-activation-event
+  name: Marketing Activation Event
+  kind: Resolved event
+  summary: an offer shown or used
+  identity: Activation ID.
+  history: Append-only.
+  resolution: User and offer, as of the event.
+  coverage: Activations with no offer.
+  owners:
+    meaning_owner: role.bl-data-owner
+    business_line: Benefits & Engagement
+    steward: null
+  example: Marketing Offer opened in the app
+  entities:
+  - ent.marketing-activation-event
+  tags: []
+- local_id: rm_ref
+  value_sets:
+  - vs.merchant-category
+  - vs.solution-family
+  - vs.entity-status
+  name: Reference lists
+  kind: Shared reference list
+  summary: merchant category · solution family · entity status
+  identity: Codes of the Edenred Reference Framework, by version.
+  history: Every version kept.
+  resolution: Each system's codes mapped by crosswalk.
+  coverage: Unmapped codes.
+  owners:
+    steward: role.register-steward
+    meaning_owner: null
+  example: Restaurants; meal cards; active
+  systems_of_record:
+  - reference_data_register
+  entities: []
+  tags: []
+- local_id: bm_le
+  bridge: brg.bm_le
+- local_id: bm_ap
+  bridge: brg.bm_ap
+- local_id: bm_terminal
+  bridge: brg.bm_terminal
+- local_id: bm_acceptor
+  bridge: brg.bm_acceptor
+- local_id: bm_place
+  bridge: brg.bm_place
+- local_id: bm_settle
+  bridge: brg.bm_settle
+- local_id: bm_crm
+  bridge: brg.bm_crm
+- local_id: bm_other
+  bridge: brg.bm_other
+group: benefits_engagement
+anchor:
+  key: Tax identifier for the company; acceptor key for each outlet
+  unique_id: the merchant role of a Legal Entity, and one ID for each outlet
+  entity: Partner Merchant
+identity:
+  subject: 'Two levels: the merchant company, and each outlet where our cards are accepted.'
+  matching_order:
+  - 'Company: tax identifier, through its Legal Entity; it takes the Legal Entity grade'
+  - 'Outlet: the acceptor key carried in payment messages'
+  - 'Outlet: terminal identifiers, each with its dates'
+  - 'Outlet: geocoded address, resolved to a Place'
+  supporting:
+  - Trade name
+  - Merchant category (ISO 18245)
+  - Address
+  - Acceptance products
+  grades:
+    A:
+      rule: 'Company: as the Legal Entity — tax identifier verified'
+      unlocks: Everything, including payouts and network decisions
+    B:
+      rule: 'Company: tax identifier present and valid'
+      unlocks: Network analysis inside the business line
+    C:
+      rule: 'Company: legal name plus two linked facts'
+      unlocks: Figures per outlet, flagged
+    D:
+      rule: One record only
+      unlocks: Reporting on that record
+  grades_note: 'Outlets are not graded yet: a ladder for the acceptor key, the terminals and the Place is still to design.'
+  never_a_key:
+  - The trade name
+  - 'A terminal identifier alone: terminals are replaced and moved'
+  hard_part: 'One company has many outlets and many terminals, and each acquirer or network gives its own codes. The same
+    supermarket can be a client of Mobility and a merchant of Benefits & Engagement: one Legal Entity, two roles, never joined
+    across business lines.'
+  example: 'Casa Ramos: one tax identifier, three restaurants, seven terminals over two years.'
+tags:
+- V0.4 Baseline

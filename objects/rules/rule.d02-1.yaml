@@ -1,0 +1,30 @@
+id: rule.d02-1
+type: rule
+name: D02.1
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: domain
+domain: dom.d02
+rule: A Digital Account names its holder type and holder reference; its portal maps to the register.
+severity: quarantine
+kind: entity
+entities:
+- ent.digital-account
+- ent.sign-in
+checks:
+- n: 1
+  text: A Digital Account names its holder type and holder reference
+  kind: completeness
+  targets:
+  - ent.digital-account#account_holder_type
+  - ent.digital-account#account_holder_ref
+  derived: true
+- n: 2
+  text: its portal maps to the register.
+  kind: validity
+  targets:
+  - ent.digital-account#portal_or_app
+  derived: true

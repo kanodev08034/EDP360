@@ -1,0 +1,143 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "crosswalk",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "type",
+  "name",
+  "status",
+  "release",
+  "owners",
+  "value_set",
+  "source",
+  "version",
+  "entries"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^xw\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "type": {
+   "const": "crosswalk"
+  },
+  "name": {
+   "type": "string"
+  },
+  "status": {
+   "enum": [
+    "draft",
+    "proposed",
+    "baseline",
+    "canonical",
+    "retired"
+   ]
+  },
+  "release": {
+   "type": "string"
+  },
+  "owners": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "meaning_owner",
+    "steward"
+   ],
+   "properties": {
+    "meaning_owner": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^role\\.[a-z0-9\\-]+$"
+    },
+    "business_line": {
+     "enum": [
+      "Mobility",
+      "Benefits & Engagement",
+      "each",
+      null
+     ]
+    },
+    "consulted": {
+     "type": "array",
+     "items": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "pattern": "^role\\.[a-z0-9\\-]+$"
+     }
+    },
+    "steward": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^role\\.[a-z0-9\\-]+$"
+    },
+    "note": {
+     "type": "string"
+    }
+   }
+  },
+  "tags": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "value_set": {
+   "type": "string",
+   "pattern": "^vs\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "dimension": {
+   "type": "string"
+  },
+  "source": {
+   "type": "string"
+  },
+  "version": {
+   "type": "string"
+  },
+  "entries": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "source_code",
+     "target"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "source_code": {
+      "type": "string"
+     },
+     "source_label": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "target": {
+      "type": "string"
+     },
+     "valid_from": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "valid_to": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

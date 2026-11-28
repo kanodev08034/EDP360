@@ -1,0 +1,42 @@
+id: ca.ff_spend
+type: complex-asset
+name: Spend by supplier and category
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  note: Procurement lead (D10 Finance & Invoicing)
+  steward: null
+asset_360: a360.finance360
+local_id: ff_spend
+business_rules:
+- n: 1
+  text: Supplier invoices, excluding tax, by supplier, spend category and cost centre, per month.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: One supplier is counted once across every Edenred Company it serves, through its tax identifier.
+  kind: calculation
+  as_of: false
+- n: 3
+  text: Spend is shown per business unit only where its cost centres are mapped to it.
+  kind: calculation
+  as_of: false
+counted_per: business unit × supplier × category × month
+coverage: Share of supplier invoices with a spend category
+example: 4.1 million in October · ten suppliers take 54%
+reads:
+- pa.supplier-invoice
+- pa.supplier
+- brg.bf_supplier_le
+- pa.purchase-order
+- pa.cost-centre
+reads_text:
+- Supplier Invoice
+- Supplier
+- Supplier ↔ Legal Entity, by tax identifier
+- Purchase Order
+- Cost Centre
+- Reference lists
+tags:
+- V0.4 Baseline

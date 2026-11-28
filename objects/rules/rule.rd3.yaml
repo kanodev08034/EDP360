@@ -1,0 +1,11 @@
+id: rule.rd3
+type: rule
+name: RD3
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: register
+rule: Every change creates a new version; the previous version stays readable.
+severity: block

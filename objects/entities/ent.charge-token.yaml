@@ -1,0 +1,62 @@
+id: ent.charge-token
+type: entity
+name: Charge Token
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+definition: An RFID card or app credential that starts and pays for EV charging (OCPI Token).
+group: C
+class: master
+domain: dom.d07
+generic_sor: sor.ev-charging
+declared_sor: Spirii, to confirm
+assets:
+  a360.user360: reads
+  a360.vehicle360: reads
+  a360.infrastructure360: built_on
+business_line: Mobility
+standard: OCPI Tokens
+conformance: conforms
+key_fields:
+- field: charge_token_id
+  holds: Token identifier (the OCPI uid)
+  type: id, key
+  pii: PII-adjacent
+- field: charge_token_type
+  holds: Ad hoc user · app user · eMA ID · other · RFID
+  type: picklist
+  value_sets:
+  - vs.charge-token-type
+- field: emobility_account_key
+  holds: The e-Mobility Account ID the charges are billed to
+  type: identifier
+  pii: PII-adjacent
+- field: token_issuer_name
+  holds: Issuing company, as shown to the driver
+  type: text
+- field: token_holder_ref
+  holds: The Driver, Vehicle or employee who holds it
+  type: ref, several entities
+  pii: (PII via holder)
+- field: charge_token_whitelist
+  holds: Always · allowed · allowed offline · never
+  type: picklist
+  value_sets:
+  - vs.charge-token-whitelist
+- field: charge_token_status
+  holds: Issued · active · blocked; active means valid
+  type: lifecycle
+  value_sets:
+  - vs.instrument-status
+relations:
+- field: token_holder_ref
+  to: ent.driver
+  kind: reference
+- field: token_holder_ref
+  to: ent.vehicle
+  kind: reference
+tags:
+- V0.3 Baseline

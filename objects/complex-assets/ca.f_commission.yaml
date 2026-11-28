@@ -1,0 +1,35 @@
+id: ca.f_commission
+type: complex-asset
+name: Commission owed per partner
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  consulted:
+  - role.bl-data-owner
+  steward: null
+asset_360: a360.client360
+local_id: f_commission
+business_rules:
+- n: 1
+  text: Commission per partner and month, from the invoices of the clients each partner brought, under the commission terms
+    in force on the invoice date.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: Computed in EDP 360.
+  kind: calculation
+  as_of: false
+counted_per: partner × month
+coverage: Invoices of partner-brought clients with commission terms in force
+example: 'October: commission due to 6 partners, one held for a missing agreement'
+reads:
+- pa.distribution-partner
+- brg.b11
+- pa.client-invoice
+- pa.client-contract
+reads_text:
+- Distribution Partner
+- Distribution partner (reseller, broker)
+- Client Invoice
+- Client Contract

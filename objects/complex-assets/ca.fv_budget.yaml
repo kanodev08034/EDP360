@@ -1,0 +1,36 @@
+id: ca.fv_budget
+type: complex-asset
+name: Cost by site and cost centre
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  note: the client's fleet manager defines the tree; Mobility certifies
+  steward: null
+asset_360: a360.vehicle360
+local_id: fv_budget
+business_rules:
+- n: 1
+  text: Costs rolled up the way the client is organised — by site and cost centre, as of the date of each cost.
+  kind: calculation
+  as_of: true
+counted_per: cost centre × month
+coverage: Vehicles assigned to a site, with dates
+example: North depot 12% over budget
+reads:
+- pa.client-unit
+- brg.bv5
+- pa.client
+- brg.bv6
+- pa.transaction
+- pa.client-invoice
+reads_text:
+- Client Unit
+- Site and cost centre
+- Client
+- Client legal entity
+- Transaction
+- Client Invoice
+tags:
+- V0.3 Baseline

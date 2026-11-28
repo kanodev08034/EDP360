@@ -1,0 +1,34 @@
+id: ca.f_cost
+type: complex-asset
+name: Cost to serve
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: null
+asset_360: a360.client360
+local_id: f_cost
+business_rules:
+- n: 1
+  text: Service contacts, fees and funding cost allocated to the client by the ledger's cost allocations, per month.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: The allocation rule is a Finance rule card.
+  kind: calculation
+  as_of: false
+counted_per: client × month
+coverage: Clients with an allocation for the month
+example: €1,150 in September
+reads:
+- pa.service-case
+- pa.interaction
+- pa.transaction
+- pa.cost-allocation
+reads_text:
+- Service Case
+- Interaction
+- Transaction
+- Cost Allocation
+tags:
+- V0.3 Baseline

@@ -1,0 +1,44 @@
+id: ca.fv_misuse
+type: complex-asset
+name: Card misuse flags
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.risk-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.vehicle360
+local_id: fv_misuse
+business_rules:
+- n: 1
+  text: Fill bigger than the tank, two fills in an hour, a fill far from base — each a flag that a person checks, recorded
+    as a derived Business Signal — never an automatic block.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: Observed signals, such as a vehicle fault or a card blocked for fraud, are read alongside.
+  kind: calculation
+  as_of: false
+counted_per: card × day
+coverage: Flags need telematics or a known tank size
+example: Two fills in 40 minutes on card **** 4471
+reads:
+- pa.transaction
+- pa.card
+- brg.bv1
+- brg.bv2
+- brg.bv3
+- pa.vehicle
+- pa.place
+- pa.business-signal
+reads_text:
+- Transaction
+- Card
+- Fuel card
+- Telematics device
+- Plate (dated)
+- Vehicle
+- Place
+- Business Signal
+tags:
+- V0.3 Baseline

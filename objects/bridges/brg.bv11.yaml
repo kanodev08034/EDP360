@@ -1,0 +1,26 @@
+id: brg.bv11
+type: bridge
+name: Driver (dated, personal data)
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.vehicle360
+key: Vehicle.assigned_driver_ref
+decides: 'Coaching: fuel per 100 km by driver on the same model.'
+example: Vehicle 004521 → driver D-118, since July
+entities:
+- ent.driver
+tags:
+- V0.3 Baseline
+ends:
+  from: Vehicle
+  to: the driver — personal data
+bridge_kind: relationship
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R1
+scope_rule: null

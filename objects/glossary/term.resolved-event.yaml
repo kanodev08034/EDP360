@@ -1,0 +1,11 @@
+id: term.resolved-event
+type: term
+name: Resolved event
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Assets
+plain: A fact re-keyed to Edenred IDs as of the day it happened.
+example: A load made on 1 October, tied to client 000184 through its program.

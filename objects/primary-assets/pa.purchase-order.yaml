@@ -1,0 +1,15 @@
+id: pa.purchase-order
+type: primary-asset
+name: Purchase Order
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: null
+scope: per-entity
+entity: ent.purchase-order
+class: document
+kind: Resolved document
+assets: {}
+tags:
+- V0.3 Baseline

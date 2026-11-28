@@ -1,0 +1,65 @@
+id: ent.billing-account
+type: entity
+name: Billing Account
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: The account a Subscription bills against.
+group: C
+class: master
+domain: dom.d09
+generic_sor: sor.billing-subscription
+declared_sor: Zuora; Salesforce in simpler cases
+assets:
+  a360.client360: built_on
+  a360.finance360: built_on
+business_line: Both
+key_fields:
+- field: billing_account_id
+  holds: Identifier
+  type: id, key
+- field: billing_account_number
+  holds: The number printed on invoices
+  type: text
+- field: client_ref
+  holds: The Client it bills
+  type: ref
+- field: billing_currency
+  holds: Billing currency
+  type: code
+  value_sets:
+  - vs.currency
+- field: payment_terms
+  holds: Days to pay
+  type: picklist
+  value_sets:
+  - vs.payment-terms
+- field: stored_payment_method_key
+  holds: Stored payment method, masked; held only in the billing system
+  type: masked
+  pii: PII/financial — masked
+- field: outstanding_balance_amount
+  holds: Amount outstanding, in the billing currency
+  type: currency
+- field: bill_cycle_day
+  holds: Day of the month invoices are produced
+  type: number
+- field: billing_account_status
+  holds: Active · on hold · closed
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+- field: collections_stage
+  holds: Collections stage
+  type: picklist
+  value_sets:
+  - vs.collections-stage
+relations:
+- field: client_ref
+  to: ent.client
+  kind: reference
+tags:
+- V0.3 Baseline

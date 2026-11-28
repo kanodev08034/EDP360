@@ -1,0 +1,20 @@
+id: q.qm_earn
+type: question
+name: What does each merchant earn us?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.merchant360
+asked_by: Business line management
+decision: Commission terms at renewal
+example_answer: 'Casa Ramos: commission 1.9% on 4.1 million in meal-card payments this year'
+reads:
+- ca.fm_earn
+freshness:
+  cadence: once a month
+  class: batch
+  when: Once a month, and before each renewal
+  basis: proposed

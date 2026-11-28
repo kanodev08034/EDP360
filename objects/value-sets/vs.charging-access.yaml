@@ -1,0 +1,44 @@
+id: vs.charging-access
+type: value-set
+name: Charging access
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: public · private · fleet only
+scope: global
+tier: 1
+used_by_text: Charging Site
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: PUBLIC
+    label:
+      en: public
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: PRIVATE
+    label:
+      en: private
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: FLEET_ONLY
+    label:
+      en: fleet only
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

@@ -1,0 +1,25 @@
+id: evt.solution
+type: event-type
+name: Solution changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+entity: ent.solution
+sor_type: sor.product-catalogue
+direction: from the source
+topic: '{instance}.product-catalogue.solution.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions: []
+privacy:
+  level: none
+  fields: []
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.solution

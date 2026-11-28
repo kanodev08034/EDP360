@@ -1,0 +1,89 @@
+id: vs.portal-and-app
+type: value-set
+name: Portal and app
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: Smarter · Summit · … — one value per portal or app, with its analytics source
+scope: global
+tier: 2
+used_by_text: Digital Account, Digital Usage Event, Sign-in
+review_date: null
+enumerated: true
+note: each portal or app is one value with its kind and its analytics source; the business lines list theirs
+proposal_basis: the kinds follow the holder types of Digital Account (client contact, user, merchant, partner) and Moonshot's
+  WhatsApp self-serve; Smarter and Summit are the two portals the model names
+dimensions:
+- name: kind
+  values:
+  - code: CLIENT_PORTAL
+    label:
+      en: Client portal
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: USER_APP
+    label:
+      en: User app
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: MERCHANT_PORTAL
+    label:
+      en: Merchant portal
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: PARTNER_PORTAL
+    label:
+      en: Partner portal
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: SELF_SERVE_SHOP
+    label:
+      en: Self-serve shop
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: MESSAGING_CHANNEL
+    label:
+      en: Messaging channel
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+- name: portal or app
+  values:
+  - code: SMARTER
+    label:
+      en: Smarter
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: SUMMIT
+    label:
+      en: Summit
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

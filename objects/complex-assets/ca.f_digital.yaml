@@ -1,0 +1,41 @@
+id: ca.f_digital
+type: complex-asset
+name: Digital engagement
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+local_id: f_digital
+business_rules:
+- n: 1
+  text: Monthly sign-ins, active digital accounts and key product events per client.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: Counts only — never one person's path.
+  kind: filter
+  as_of: false
+counted_per: client × month
+coverage: Sign-ins linked to a client through its contacts
+example: 41 sign-ins by 4 administrators in September
+reads:
+- pa.client
+- pa.client-contact
+- pa.digital-account
+- pa.sign-in
+- pa.digital-usage-event
+- brg.b17
+- brg.b9
+reads_text:
+- Client
+- Client Contact
+- Digital Account
+- Sign-in
+- Digital Usage Event
+- Digital account
+- Contact (dated, personal data)
+tags:
+- V0.3 Baseline

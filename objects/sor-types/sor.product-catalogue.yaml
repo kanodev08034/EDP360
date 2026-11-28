@@ -1,0 +1,17 @@
+id: sor.product-catalogue
+type: sor-type
+name: Product catalogue
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: product_catalogue
+group: Offer, pricing and orders
+masters:
+- ent.solution
+domains:
+- dom.d03
+domains_text: D03 Enterprise Data & Referential
+tags:
+- V0.3 Baseline

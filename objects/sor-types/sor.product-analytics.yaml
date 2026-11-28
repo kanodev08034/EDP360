@@ -1,0 +1,17 @@
+id: sor.product-analytics
+type: sor-type
+name: Product analytics
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: product_analytics
+group: Digital channels
+masters:
+- ent.digital-usage-event
+domains:
+- dom.d11
+domains_text: D11 Customer & Service
+tags:
+- V0.3 Baseline

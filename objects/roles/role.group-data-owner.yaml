@@ -1,0 +1,11 @@
+id: role.group-data-owner
+type: role
+name: Group data owner
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.productops-head
+  steward: null
+kind: ownership
+scoped_by_business_line: false
+definition: Owns the meaning of D01–D03 and of every group list (C44).

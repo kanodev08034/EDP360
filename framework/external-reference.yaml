@@ -1,0 +1,21 @@
+external_reference:
+  fields:
+    record:
+      type: envelope_id
+    key_type:
+      type: code
+      value_set: key_type
+    key_subtype:
+      type: code
+      value_set: tax_identifier_subtype
+      when: key_type = tax_identifier
+    key_value:
+      type: text
+      note: as the source gave it
+    valid_from:
+      type: date
+      optional: true
+    valid_to:
+      type: date
+      optional: true
+  rule: Bridges read External References by key_type, never by vendor field.

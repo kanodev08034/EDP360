@@ -1,0 +1,77 @@
+id: ent.supplier-invoice
+type: entity
+name: Supplier Invoice
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: null
+definition: 'An invoice Edenred receives from a Supplier, in payables: its totals, the purchase order it matches and the cost
+  centre it is charged to. An Energy Supply Invoice adds the energy detail of one of them.'
+group: F
+class: document
+domain: dom.d10
+generic_sor: sor.general-ledger
+declared_sor: Oracle Cloud ERP (SAXO), payables
+assets:
+  a360.finance360: built_on
+business_line: Group
+key_fields:
+- field: supplier_invoice_id
+  holds: Identifier in payables
+  type: id, key
+- field: supplier_invoice_number
+  holds: The supplier's invoice number
+  type: text
+- field: supplier_ref
+  holds: The Supplier
+  type: ref
+- field: receiving_edenred_company_ref
+  holds: The Edenred Company billed
+  type: ref
+- field: purchase_order_ref
+  holds: The Purchase Order it matches, when there is one
+  type: ref
+- field: cost_centre_ref
+  holds: The Cost Centre charged
+  type: ref
+- field: supplier_invoice_issue_date
+  holds: Issue date
+  type: date
+- field: supplier_invoice_due_date
+  holds: Payment due date
+  type: date
+- field: supplier_invoice_net_amount
+  holds: Total excluding VAT
+  type: currency
+- field: supplier_invoice_vat_amount
+  holds: Total VAT
+  type: currency
+- field: supplier_invoice_gross_amount
+  holds: Total including VAT
+  type: currency
+- field: supplier_invoice_currency
+  holds: Currency of the invoice
+  type: code
+  value_sets:
+  - vs.currency
+- field: supplier_invoice_status
+  holds: Received · matched · approved · paid · disputed
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+relations:
+- field: supplier_ref
+  to: ent.supplier
+  kind: reference
+- field: receiving_edenred_company_ref
+  to: ent.edenred-company
+  kind: reference
+- field: purchase_order_ref
+  to: ent.purchase-order
+  kind: reference
+- field: cost_centre_ref
+  to: ent.cost-centre
+  kind: reference
+tags:
+- V0.3 Baseline

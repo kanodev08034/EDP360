@@ -1,0 +1,46 @@
+id: evt.partner-merchant
+type: event-type
+name: Partner Merchant changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  consulted:
+  - role.data-protection-officer
+  steward: null
+entity: ent.partner-merchant
+sor_type: sor.merchant-acquiring-settlement
+direction: from the source
+topic: '{instance}.merchant-acquiring-settlement.partner-merchant.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: partner-merchant.active
+  name: Partner Merchant active
+  field: network_membership_status
+  value_set: vs.entity-status
+  dimension: Partner Merchant
+  to: ACTIVE
+- event: partner-merchant.suspended
+  name: Partner Merchant suspended
+  field: network_membership_status
+  value_set: vs.entity-status
+  dimension: Partner Merchant
+  to: SUSPENDED
+privacy:
+  level: sensitive
+  fields:
+  - field: tax_identifier
+    handling: carried
+    basis: PII if sole trader
+  - field: settlement_account_key
+    handling: withheld
+    basis: business-sensitive · kept only in the Core Issuing & Payments Platform
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.partner-merchant

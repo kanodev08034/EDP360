@@ -1,0 +1,14 @@
+id: term.generic-system-of-record-role
+type: term
+name: Generic System-of-Record role
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Sources
+plain: A System of Record named by what it masters, not by its brand — Sales, Billing & subscription, Invoicing & receivables.
+  There are 34 roles. In each country and business line, one product plays each role.
+example: Contract management is played by the CRM in one country and by a contract tool in another. The Client Contract entity
+  stays the same.
+not: A vendor name.

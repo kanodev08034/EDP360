@@ -1,0 +1,32 @@
+id: bind.benefits-engagement.product-catalogue
+type: binding
+name: Benefits & Engagement — Product catalogue
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+instance: inst.benefits-engagement
+sor_type: sor.product-catalogue
+entities:
+- ent.solution
+current:
+  system: null
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: discovery
+  end_date: null
+  migration_trigger: null
+  note: null
+target:
+  system: null
+  pattern: null
+  freshness: null
+  by: null
+  basis: null
+  confirmed: false
+candidates:
+- sys.product-master
+source: to fill at SCOPE

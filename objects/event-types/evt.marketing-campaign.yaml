@@ -1,0 +1,44 @@
+id: evt.marketing-campaign
+type: event-type
+name: Marketing Campaign changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+entity: ent.marketing-campaign
+sor_type: sor.marketing
+direction: from the source
+topic: '{instance}.marketing.marketing-campaign.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: marketing-campaign.planned
+  name: Marketing Campaign planned
+  field: campaign_status
+  value_set: vs.entity-status
+  dimension: Marketing Campaign
+  to: PLANNED
+- event: marketing-campaign.active
+  name: Marketing Campaign active
+  field: campaign_status
+  value_set: vs.entity-status
+  dimension: Marketing Campaign
+  to: ACTIVE
+- event: marketing-campaign.completed
+  name: Marketing Campaign completed
+  field: campaign_status
+  value_set: vs.entity-status
+  dimension: Marketing Campaign
+  to: COMPLETED
+privacy:
+  level: none
+  fields: []
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.marketing-campaign

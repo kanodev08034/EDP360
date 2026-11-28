@@ -1,0 +1,169 @@
+id: vs.energy-tariffs-time-of-use-prices-grid-fees
+type: value-set
+name: Energy tariffs, time-of-use prices, grid fees
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: role.register-steward
+kind: reference table
+summary: supplier and regulator tables
+scope: per country
+tier: 3
+used_by_text: Charging Session, EVinfra360
+standard: OCPI Tariffs
+conformance: not yet checked
+review_date: null
+enumerated: true
+note: 'a reference table: price per component, power class, time band and validity'
+proposal_basis: OCPI 2.3.0 Tariffs (TariffDimensionType, TariffType); price components and time bands from usual electricity
+  tariffs
+dimensions:
+- name: OCPI tariff dimension
+  values:
+  - code: ENERGY
+    label:
+      en: Energy
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: FLAT
+    label:
+      en: Flat
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PARKING_TIME
+    label:
+      en: Parking time
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: TIME
+    label:
+      en: Time
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+- name: OCPI tariff type
+  values:
+  - code: AD_HOC_PAYMENT
+    label:
+      en: Ad hoc payment
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PROFILE_CHEAP
+    label:
+      en: Profile cheap
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PROFILE_FAST
+    label:
+      en: Profile fast
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: PROFILE_GREEN
+    label:
+      en: Profile green
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: REGULAR
+    label:
+      en: Regular
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+- name: price component
+  values:
+  - code: ENERGY
+    label:
+      en: Energy
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: GRID_FEE
+    label:
+      en: Grid fee
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: TAXES_AND_LEVIES
+    label:
+      en: Taxes and levies
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: SERVICE_FEE
+    label:
+      en: Service fee
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+- name: time band
+  values:
+  - code: PEAK
+    label:
+      en: Peak
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: OFF_PEAK
+    label:
+      en: Off-peak
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: SHOULDER
+    label:
+      en: Shoulder
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+tags:
+- V0.3 Baseline

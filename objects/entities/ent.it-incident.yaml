@@ -1,0 +1,69 @@
+id: ent.it-incident
+type: entity
+name: IT Incident
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  note: which function holds it is to confirm
+  steward: null
+definition: An unplanned service disruption.
+group: F
+class: document
+domain: dom.d05
+generic_sor: sor.work-it-service-management
+declared_sor: Jira (service management)
+business_line: Group
+key_fields:
+- field: it_incident_id
+  holds: Identifier
+  type: id, key
+- field: it_incident_summary
+  holds: What happened
+  type: text
+- field: affected_service_key
+  holds: The service or configuration item affected
+  type: identifier
+- field: it_incident_priority
+  holds: Priority
+  type: picklist
+  value_sets:
+  - vs.work-priority
+- field: it_incident_impact
+  holds: Impact
+  type: picklist
+- field: it_incident_urgency
+  holds: Urgency
+  type: picklist
+- field: it_incident_status
+  holds: New → in progress → resolved → closed
+  type: lifecycle
+  value_sets:
+  - local list
+- field: assignment_group_key
+  holds: The team that owns it
+  type: identifier
+- field: it_incident_opened_at
+  holds: Opened
+  type: ts
+- field: it_incident_resolved_at
+  holds: Resolved
+  type: ts
+- field: is_service_level_breached
+  holds: Resolution target missed
+  type: boolean
+- field: it_problem_ref
+  holds: The IT Problem behind it
+  type: ref
+- field: it_change_ref
+  holds: The IT Change that caused or fixed it
+  type: ref
+relations:
+- field: it_problem_ref
+  to: ent.it-problem
+  kind: reference
+- field: it_change_ref
+  to: ent.it-change
+  kind: reference
+tags:
+- V0.3 Baseline

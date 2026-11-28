@@ -1,0 +1,31 @@
+id: ca.fm_quiet
+type: complex-asset
+name: Quiet outlets and terminals
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.network-manager
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.merchant360
+local_id: fm_quiet
+business_rules:
+- n: 1
+  text: Outlets with no payment for more than their usual gap, and terminals whose declines rise above their usual share.
+  kind: threshold
+  as_of: false
+counted_per: outlet × day
+coverage: Outlets with at least 30 days of history
+example: 2 outlets quiet for 5 days; 1 terminal declining meal cards
+reads:
+- pa.acceptance-point
+- pa.transaction
+- brg.bm_terminal
+- brg.bm_acceptor
+- pa.business-signal
+reads_text:
+- Acceptance Point
+- Transaction
+- Terminal (dated)
+- Acceptor key
+- Business Signal

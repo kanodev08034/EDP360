@@ -1,0 +1,84 @@
+id: vs.fleet-cost-type
+type: value-set
+name: Fleet cost type
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: energy · tolls · maintenance · tyres · lease · insurance · taxes and fees · fines
+scope: global
+tier: 1
+used_by_text: Vehicle360 metrics
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: ENERGY
+    label:
+      en: energy
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: TOLLS
+    label:
+      en: tolls
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: MAINTENANCE
+    label:
+      en: maintenance
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: TYRES
+    label:
+      en: tyres
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: LEASE
+    label:
+      en: lease
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: INSURANCE
+    label:
+      en: insurance
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: TAXES_AND_FEES
+    label:
+      en: taxes and fees
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: FINES
+    label:
+      en: fines
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

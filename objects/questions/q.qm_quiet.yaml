@@ -1,0 +1,20 @@
+id: q.qm_quiet
+type: question
+name: Which outlets went quiet, or have terminals that stopped accepting?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.merchant360
+asked_by: Network operations
+decision: Which outlets to call or visit first
+example_answer: Two restaurants with no payment for five days; one terminal declines every meal card
+reads:
+- ca.fm_quiet
+freshness:
+  cadence: once a day
+  class: batch
+  when: Once a day, so a dead terminal is fixed before the next lunch
+  basis: proposed

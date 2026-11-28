@@ -1,0 +1,19 @@
+id: pa.cost-allocation
+type: primary-asset
+name: Cost Allocation
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.cost-allocation
+class: document
+kind: Resolved document
+re_keyed_to: Client, Solution or Charging Site, per period
+assets:
+  a360.client360: built_on
+  a360.infrastructure360: reads
+tags:
+- V0.3 Baseline

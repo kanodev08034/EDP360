@@ -1,0 +1,18 @@
+id: pa.business-verification
+type: primary-asset
+name: Business Verification
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+scope: per-entity
+entity: ent.business-verification
+class: document
+kind: Resolved document
+re_keyed_to: Legal Entity, Client
+assets:
+  a360.client360: built_on
+  a360.merchant360: reads
+tags:
+- V0.3 Baseline

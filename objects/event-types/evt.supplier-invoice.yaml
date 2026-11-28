@@ -1,0 +1,55 @@
+id: evt.supplier-invoice
+type: event-type
+name: Supplier Invoice changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: null
+entity: ent.supplier-invoice
+sor_type: sor.general-ledger
+direction: from the source
+topic: '{instance}.general-ledger.supplier-invoice.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: supplier-invoice.received
+  name: Supplier Invoice received
+  field: supplier_invoice_status
+  value_set: vs.entity-status
+  dimension: Supplier Invoice
+  to: RECEIVED
+- event: supplier-invoice.matched
+  name: Supplier Invoice matched
+  field: supplier_invoice_status
+  value_set: vs.entity-status
+  dimension: Supplier Invoice
+  to: MATCHED
+- event: supplier-invoice.approved
+  name: Supplier Invoice approved
+  field: supplier_invoice_status
+  value_set: vs.entity-status
+  dimension: Supplier Invoice
+  to: APPROVED
+- event: supplier-invoice.paid
+  name: Supplier Invoice paid
+  field: supplier_invoice_status
+  value_set: vs.entity-status
+  dimension: Supplier Invoice
+  to: PAID
+- event: supplier-invoice.disputed
+  name: Supplier Invoice disputed
+  field: supplier_invoice_status
+  value_set: vs.entity-status
+  dimension: Supplier Invoice
+  to: DISPUTED
+privacy:
+  level: none
+  fields: []
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.supplier-invoice

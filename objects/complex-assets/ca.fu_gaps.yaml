@@ -1,0 +1,30 @@
+id: ca.fu_gaps
+type: complex-asset
+name: Acceptance network gaps
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.merchant-acquisition-lead
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.user360
+local_id: fu_gaps
+business_rules:
+- n: 1
+  text: Areas where users' cards are declined at non-partner merchants, or where users travel far to the nearest accepting
+    merchant.
+  kind: calculation
+  as_of: false
+counted_per: area × month
+coverage: Declined attempts resolved to a place
+example: Two business parks with 1,900 declined attempts in October
+reads:
+- pa.transaction
+- pa.acceptance-point
+- pa.place
+reads_text:
+- Transaction
+- Acceptance Point
+- Place
+tags:
+- V0.3 Baseline

@@ -1,0 +1,23 @@
+id: sor.general-ledger
+type: sor-type
+name: General ledger
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: general_ledger
+group: Money
+masters:
+- ent.gl-account
+- ent.edenred-company
+- ent.cost-allocation
+- ent.accounting-entry
+- ent.energy-supply-invoice
+- ent.cost-centre
+- ent.supplier-invoice
+domains:
+- dom.d10
+domains_text: D10 Finance & Invoicing
+tags:
+- V0.3 Baseline

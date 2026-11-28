@@ -1,0 +1,20 @@
+id: q.qm_risk
+type: question
+name: Which merchants show unusual payment patterns?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.merchant360
+asked_by: Risk, Finance
+decision: Which merchants to review before the next settlement
+example_answer: 'One outlet: 30 meal-card payments of the same amount within an hour'
+reads:
+- ca.fm_risk
+freshness:
+  cadence: once a day
+  class: batch
+  when: Once a day, before the next settlement run
+  basis: proposed

@@ -1,0 +1,11 @@
+id: chk.money-ties-to-the-close
+type: check
+name: Certified money ties to the close
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: null
+example: Certified revenue, margin and allocated cost per Business Unit and month against the closed management figures in
+  the performance-management system, within a tolerance Finance sets
+outcome: Breaks reported to the finance owner; the certified money answers wait until they match

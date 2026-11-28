@@ -1,0 +1,49 @@
+id: evt.consent
+type: event-type
+name: Consent changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  consulted:
+  - role.data-protection-officer
+  steward: null
+entity: ent.consent
+sor_type: sor.consent
+direction: from the source
+topic: '{instance}.consent.consent.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: consent.granted
+  name: Consent granted
+  field: consent_status
+  value_set: vs.entity-status
+  dimension: Consent
+  to: GRANTED
+- event: consent.withdrawn
+  name: Consent withdrawn
+  field: consent_status
+  value_set: vs.entity-status
+  dimension: Consent
+  to: WITHDRAWN
+privacy:
+  level: personal
+  fields:
+  - field: consenting_person_ref
+    handling: carried
+    basis: PII
+  - field: consent_purpose
+    handling: carried
+    basis: PII (preference)
+  - field: consent_status
+    handling: carried
+    basis: PII (preference)
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.consent

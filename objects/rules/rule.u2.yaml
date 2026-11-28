@@ -1,0 +1,11 @@
+id: rule.u2
+type: rule
+name: U2
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: common
+rule: One watermark per run.
+severity: block

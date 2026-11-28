@@ -1,0 +1,14 @@
+id: tool.report-a-data-error
+type: tool
+name: Report a data error
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+domain: dom.d03
+tier: W1
+action: Flag a data-quality issue on an asset
+name_status: canonical
+zone: master
+source: domains.md, C22 tool table

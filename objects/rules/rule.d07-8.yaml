@@ -1,0 +1,38 @@
+id: rule.d07-8
+type: rule
+name: D07.8
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d07
+rule: A Card Balance Snapshot's card exists; the balance agrees with loads less purchases since the last snapshot, within
+  the tolerance of its rule card.
+severity: warn
+kind: reference
+entities:
+- ent.client-program
+- ent.card
+- ent.beneficiary
+- ent.driver
+- ent.toll-tag
+- ent.charge-token
+- ent.card-balance-snapshot
+checks:
+- n: 1
+  text: A Card Balance Snapshot's card exists
+  kind: reference
+  targets:
+  - ent.card-balance-snapshot#card_ref
+  derived: true
+- n: 2
+  text: the balance agrees with loads less purchases since the last snapshot, within the tolerance of its rule card.
+  kind: policy
+  targets:
+  - ent.card-balance-snapshot#card_ref
+  - ent.card-balance-snapshot#balance_amount
+  - ent.card-balance-snapshot#balance_currency
+  derived: true

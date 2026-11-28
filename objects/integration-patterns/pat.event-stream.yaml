@@ -1,0 +1,17 @@
+id: pat.event-stream
+type: integration-pattern
+name: Event stream
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+tools: Kafka / Confluent
+freshness_classes:
+- near-real-time
+- real-time
+source_tier: Tier 3 — streaming, event and high-frequency sources
+when: The source can emit events or support change data capture at reasonable cost; consumers need near-real-time now or within
+  12 months; the use case moves toward AI or real-time decisions.
+target_allowed: true
+source: adoption-engagement — Kafka vs Airbyte; Source Taxonomy

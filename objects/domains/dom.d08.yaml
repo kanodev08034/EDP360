@@ -1,0 +1,396 @@
+id: dom.d08
+type: domain
+name: D08 B2B Commerce & Contracts
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: 'How we sell and agree: price lists, quotes, contracts, sales orders and final orders.'
+family: Customer Lifecycle
+family_definition: 'The revenue engine: from first touch to signed commerce, with a different privacy regime at each stage.'
+client360_bundle: true
+why: Contracts and orders
+rule_scope:
+  entities:
+  - ent.price-list
+  - ent.quote
+  - ent.client-contract
+  - ent.sales-order
+  - ent.final-order
+  - ent.roaming-agreement
+  delivered_by: pricing_rating (Price List) · sales (Quote) · contract_management · order_capture · order_management
+  bindings_to_check: Salesforce (Quote, Contract, Order — key-field standard); the back-office OMS per BL and country, through
+    the orders API product; the pricing engine and the self-serve price books (Price List).
+mcp_server:
+  market_anchor: Oracle, UCP.
+  implementation: []
+  groups:
+  - name: Core actions
+    actions:
+    - tool: recent-orders
+      name: Recent orders
+      tier: R0
+      action: Search products, pricing and order status
+      zone: certified
+      systems_of_record:
+      - order_management
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: The orders API, only if its API product is in production
+        products:
+        - Orders API
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production. Orders as facts only.
+      - option: Read the System of Record through its API product
+        products:
+        - Back-office OMS
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: renewal-dates
+      name: Renewal dates
+      tier: R0
+      action: Get contract terms and renewal dates
+      zone: certified
+      systems_of_record:
+      - contract_management
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      status: proposal
+    - tool: d08-get-fulfilment-status
+      name: Get fulfilment status
+      tier: R0
+      action: Get fulfilment status
+      zone: certified
+      systems_of_record:
+      - order_capture
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      status: proposal
+    - tool: d08-get-a-price-list-or-standard-pricing
+      name: Get a price list or standard pricing
+      tier: R0
+      action: Get a price list / standard pricing
+      zone: certified
+      systems_of_record:
+      - order_capture
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      status: proposal
+    - tool: d08-get-an-order-s-approval-or-credit-status
+      name: Get an order's approval or credit status
+      tier: R0
+      action: Get an order's approval / credit status
+      zone: certified
+      systems_of_record:
+      - order_capture
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      status: proposal
+    - tool: client-pricing
+      name: Client pricing
+      tier: R1
+      action: Access customer-specific pricing and margins
+      zone: certified
+      systems_of_record: []
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      status: proposal
+    - tool: d08-retrieve-signed-contract-documents
+      name: Retrieve signed contract documents
+      tier: R1
+      action: Retrieve signed contract documents
+      zone: certified
+      systems_of_record:
+      - order_capture
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      status: proposal
+    - tool: d08-access-negotiated-discount-history
+      name: Access negotiated discount history
+      tier: R1
+      action: Access negotiated discount history
+      zone: certified
+      systems_of_record:
+      - order_capture
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      status: proposal
+    - tool: d08-access-a-customer-s-credit-limit-or-exposure
+      name: Access a customer's credit limit or exposure
+      tier: R1
+      action: Access a customer's credit limit / exposure
+      zone: certified
+      systems_of_record:
+      - order_capture
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      status: proposal
+    - tool: d08-retrieve-confidential-contract-clauses
+      name: Retrieve confidential contract clauses
+      tier: R1
+      action: Retrieve confidential contract clauses
+      zone: certified
+      systems_of_record:
+      - order_capture
+      target:
+        products:
+        - Databricks (Core360)
+        how: Reads the certified answer in Core360, purpose logged.
+      transitional:
+      - option: 'Inside Salesforce only: an in-org assistant reads the record'
+        products:
+        - Salesforce
+        conditions: Only for assistants that run inside Salesforce; agents outside Salesforce never read it. The answer carries
+          a "not certified" label; an owner and an end date; closed before production.
+      status: proposal
+    - tool: d08-propose-an-order-draft
+      name: Propose an order draft
+      tier: W1
+      action: Propose an order draft (user confirms, budget check)
+      zone: master
+      systems_of_record:
+      - order_capture
+      target:
+        products:
+        - Salesforce
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Salesforce
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: draft-a-quote
+      name: Draft a quote
+      tier: W1
+      action: Draft a quote / price proposal
+      zone: master
+      systems_of_record:
+      - sales
+      target:
+        products:
+        - Salesforce
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Salesforce
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d08-draft-a-contract-amendment
+      name: Draft a contract amendment
+      tier: W1
+      action: Draft a contract amendment
+      zone: master
+      systems_of_record:
+      - order_capture
+      target:
+        products:
+        - Salesforce
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Salesforce
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d08-propose-a-renewal-or-upsell
+      name: Propose a renewal or upsell
+      tier: W1
+      action: Propose a renewal / upsell
+      zone: master
+      systems_of_record:
+      - order_capture
+      target:
+        products:
+        - Salesforce
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Salesforce
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d08-draft-a-discount-approval-request
+      name: Draft a discount approval request
+      tier: W1
+      action: Draft a discount approval request
+      zone: master
+      systems_of_record:
+      - order_capture
+      target:
+        products:
+        - Salesforce
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Salesforce
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: submit-an-order
+      name: Submit an order
+      tier: W2
+      action: Submit / confirm an order
+      zone: master
+      systems_of_record:
+      - order_capture
+      target:
+        products:
+        - Salesforce
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d08-activate-a-contract-or-renewal
+      name: Activate a contract or renewal
+      tier: W2
+      action: Activate a contract / renewal
+      zone: master
+      systems_of_record:
+      - order_capture
+      target:
+        products:
+        - Salesforce
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d08-apply-a-non-standard-discount-or-override
+      name: Apply a non-standard discount or override
+      tier: W2
+      action: Apply a non-standard discount or override
+      zone: master
+      systems_of_record:
+      - order_capture
+      target:
+        products:
+        - Salesforce
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d08-cancel-or-terminate-a-contract
+      name: Cancel or terminate a contract
+      tier: W2
+      action: Cancel / terminate a contract
+      zone: master
+      systems_of_record:
+      - order_capture
+      target:
+        products:
+        - Salesforce
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+    - tool: d08-approve-a-credit-limit-change
+      name: Approve a credit-limit change
+      tier: W2
+      action: Approve a credit-limit change
+      zone: master
+      systems_of_record:
+      - order_capture
+      target:
+        products:
+        - Salesforce
+        how: Writes to the System of Record through the domain tool — with approval and a full audit.
+      transitional: []
+      status: proposal
+  source: 'domains.md (27 Oct 2026): tier tables, extensions (C68), C22 tool names'

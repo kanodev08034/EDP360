@@ -1,0 +1,69 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "release",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "type",
+  "date",
+  "status",
+  "decided_by"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^rel\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "type": {
+   "const": "release"
+  },
+  "name": {
+   "type": "string"
+  },
+  "date": {
+   "type": "string"
+  },
+  "status": {
+   "enum": [
+    "draft",
+    "proposed",
+    "baseline",
+    "canonical",
+    "retired"
+   ]
+  },
+  "decided_by": {
+   "type": "string"
+  },
+  "rulings": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^rul\\.[A-Za-z0-9_.\\-]+$"
+   }
+  },
+  "counts": {
+   "type": "object"
+  },
+  "previous": {
+   "type": "string",
+   "pattern": "^rel\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "summary": {
+   "type": "string"
+  },
+  "changes": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "feedback_focus": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  }
+ }
+}

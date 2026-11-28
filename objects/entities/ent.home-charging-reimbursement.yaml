@@ -1,0 +1,55 @@
+id: ent.home-charging-reimbursement
+type: entity
+name: Home-Charging Reimbursement
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+definition: 'What an employer pays back to an employee for charging at home, for a period: the energy, the tariff and the
+  amount. It references the employer; the home address never crosses.'
+group: D
+class: document
+domain: dom.d13
+generic_sor: sor.fleet-management
+declared_sor: Mobility platform
+assets:
+  a360.infrastructure360: built_on
+  a360.user360: reads
+  a360.vehicle360: reads
+business_line: Mobility
+key_fields:
+- field: home_charging_reimbursement_id
+  holds: Identifier
+  type: id, key
+- field: employer_client_ref
+  holds: The employer, a Client
+  type: ref
+- field: charge_token_ref
+  holds: The Charge Token
+  type: ref
+  pii: PII-adjacent
+- field: reimbursement_period
+  holds: The month reimbursed (YYYY-MM)
+  type: period
+- field: energy_charged_kwh
+  holds: Energy charged at home
+  type: number
+- field: reimbursement_amount
+  holds: Amount
+  type: number
+- field: reimbursement_currency
+  holds: Currency of the amount
+  type: code
+  value_sets:
+  - vs.currency
+relations:
+- field: employer_client_ref
+  to: ent.client
+  kind: reference
+- field: charge_token_ref
+  to: ent.charge-token
+  kind: reference
+tags:
+- V0.3 Baseline

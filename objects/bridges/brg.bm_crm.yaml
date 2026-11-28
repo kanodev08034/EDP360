@@ -1,0 +1,24 @@
+id: brg.bm_crm
+type: bridge
+name: CRM merchant record
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.merchant360
+key: partner_merchant_id
+decides: The merchant account in the CRM, keyed on the merchant ID, and who owns the relationship.
+example: Casa Ramos ↔ CRM merchant record, since 2021
+entities:
+- ent.partner-merchant
+ends:
+  from: Merchant
+  to: the merchant record in the CRM
+bridge_kind: source-key
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: null

@@ -1,0 +1,96 @@
+id: vs.payment-method
+type: value-set
+name: Payment method
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: 'group frame: card · transfer · direct debit; national methods beneath'
+scope: per country
+tier: 2
+used_by_text: Client Payment
+standard: ISO 20022 payment method codes
+conformance: not yet checked
+review_date: null
+enumerated: true
+local_beneath: national methods
+proposal_basis: the group frame from the model; national methods from the central banks' schemes; ISO 20022 method codes TRF
+  and DD for transfer and direct debit
+dimensions:
+- name: group frame
+  values:
+  - code: CARD
+    label:
+      en: card
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: TRANSFER
+    label:
+      en: transfer
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: DIRECT_DEBIT
+    label:
+      en: direct debit
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: BR_PIX
+    label:
+      en: Pix (instant transfer)
+      fr: null
+      es: null
+      pt: null
+    parent: TRANSFER
+    country: BR
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: MX_SPEI
+    label:
+      en: SPEI (interbank transfer)
+      fr: null
+      es: null
+      pt: null
+    parent: TRANSFER
+    country: MX
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: EU_SEPA_CT
+    label:
+      en: SEPA credit transfer
+      fr: null
+      es: null
+      pt: null
+    parent: TRANSFER
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: EU_SEPA_INST
+    label:
+      en: SEPA instant credit transfer
+      fr: null
+      es: null
+      pt: null
+    parent: TRANSFER
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: EU_SEPA_DD
+    label:
+      en: SEPA direct debit
+      fr: null
+      es: null
+      pt: null
+    parent: DIRECT_DEBIT
+    valid_from: '2026-10-31'
+    valid_to: null
+tags:
+- V0.3 Baseline

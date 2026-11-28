@@ -1,0 +1,38 @@
+id: rule.d10-8
+type: rule
+name: D10.8
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d10
+rule: An Edenred Company resolves to one Legal Entity; its parent company, when set, exists.
+severity: quarantine
+kind: reference
+entities:
+- ent.client-invoice
+- ent.client-payment
+- ent.gl-account
+- ent.edenred-company
+- ent.cost-allocation
+- ent.accounting-entry
+- ent.site-owner-payout
+- ent.energy-supply-invoice
+checks:
+- n: 1
+  text: An Edenred Company resolves to one Legal Entity
+  kind: reference
+  targets:
+  - ent.edenred-company#legal_entity_ref
+  - ent.legal-entity
+  derived: true
+- n: 2
+  text: its parent company, when set, exists.
+  kind: reference
+  targets:
+  - ent.edenred-company#parent_edenred_company_ref
+  - ent.legal-entity
+  derived: true

@@ -1,0 +1,102 @@
+id: vs.collections-stage
+type: value-set
+name: Collections stage
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: role.register-steward
+kind: value set
+summary: 'group frame: a few group stages; each country''s steps beneath'
+scope: per country
+tier: 2
+used_by_text: Billing Account, Client Invoice
+review_date: null
+enumerated: true
+local_beneath: each country's steps
+proposal_basis: usual B2B dunning practice; 'service suspended' because an issuer can stop loads and cards
+dimensions:
+- name: group stage
+  values:
+  - code: NOT_DUE
+    label:
+      en: Not due
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: REMINDER
+    label:
+      en: Reminder
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: SECOND_REMINDER
+    label:
+      en: Second reminder
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: FORMAL_NOTICE
+    label:
+      en: Formal notice
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: SERVICE_SUSPENDED
+    label:
+      en: Service suspended
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: PAYMENT_PLAN
+    label:
+      en: Payment plan
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: EXTERNAL_COLLECTION
+    label:
+      en: External collection
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: LEGAL_ACTION
+    label:
+      en: Legal action
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: WRITTEN_OFF
+    label:
+      en: Written off
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: SETTLED
+    label:
+      en: Settled
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+tags:
+- V0.3 Baseline

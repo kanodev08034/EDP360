@@ -1,0 +1,9 @@
+sor_rules:
+- Each entity has exactly one generic SoR type per country-and-BL instance.
+- One product can play several types; a type can be realised by different products per instance (see products).
+- The generic type is the value of the envelope's source_system.
+sor_external_reference:
+  official_register:
+    name: Official register
+    masters: []
+    note: gives dated observations on a Client; never a System of Record

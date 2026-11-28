@@ -1,0 +1,38 @@
+id: rule.d03-9
+type: rule
+name: D03.9
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: domain
+domain: dom.d03
+rule: A Business Signal's subject resolves at Primary; a signal about a person is read only with a recorded reason.
+severity: quarantine
+kind: reference
+entities:
+- ent.solution
+- ent.business-verification
+- ent.metric-definition
+- ent.business-unit
+- ent.business-signal
+- ent.recommendation
+- ent.legal-entity
+- ent.place
+- ent.residual-value-reference
+- ent.energy-price-index
+checks:
+- n: 1
+  text: A Business Signal's subject resolves at Primary
+  kind: reference
+  targets:
+  - ent.business-signal#signal_subject_type
+  - ent.business-signal#signal_subject_ref
+  derived: true
+- n: 2
+  text: a signal about a person is read only with a recorded reason.
+  kind: privacy
+  targets:
+  - ent.business-signal#signal_type
+  derived: true

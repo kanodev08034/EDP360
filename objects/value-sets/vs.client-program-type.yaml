@@ -1,0 +1,168 @@
+id: vs.client-program-type
+type: value-set
+name: Client program type
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: role.register-steward
+kind: value set
+summary: meal · food · gift · fuel · fleet… — each mapped to a solution family
+scope: per BL
+tier: 2
+used_by_text: Client Program
+review_date: null
+enumerated: true
+note: 'Culture, childcare, mobility allowance, wellbeing, incentive and rewards, corporate payment and public social program
+  have no solution family: the Solution family list may be incomplete'
+proposal_basis: the program types of Edenred's three business lines; seven map to no solution family yet — see the note
+dimensions:
+- name: program type
+  values:
+  - code: MEAL
+    label:
+      en: Meal
+      fr: null
+      es: null
+      pt: null
+    maps_to:
+      value_set: Solution family
+      code: MEAL
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: FOOD
+    label:
+      en: Food
+      fr: null
+      es: null
+      pt: null
+    maps_to:
+      value_set: Solution family
+      code: FOOD
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: GIFT
+    label:
+      en: Gift
+      fr: null
+      es: null
+      pt: null
+    maps_to:
+      value_set: Solution family
+      code: GIFT
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CULTURE
+    label:
+      en: Culture
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: CHILDCARE
+    label:
+      en: Childcare
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: MOBILITY_ALLOWANCE
+    label:
+      en: Mobility allowance
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: WELLBEING
+    label:
+      en: Wellbeing
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: INCENTIVE_AND_REWARDS
+    label:
+      en: Incentive and rewards
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: FUEL
+    label:
+      en: Fuel
+      fr: null
+      es: null
+      pt: null
+    maps_to:
+      value_set: Solution family
+      code: FUEL
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: FLEET
+    label:
+      en: Fleet
+      fr: null
+      es: null
+      pt: null
+    maps_to:
+      value_set: Solution family
+      code: MULTI_ENERGY
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: TOLL
+    label:
+      en: Toll
+      fr: null
+      es: null
+      pt: null
+    maps_to:
+      value_set: Solution family
+      code: TOLL
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: MAINTENANCE
+    label:
+      en: Maintenance
+      fr: null
+      es: null
+      pt: null
+    maps_to:
+      value_set: Solution family
+      code: MAINTENANCE
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: EV_CHARGING
+    label:
+      en: EV charging
+      fr: null
+      es: null
+      pt: null
+    maps_to:
+      value_set: Solution family
+      code: EV_CHARGING
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: CORPORATE_PAYMENT
+    label:
+      en: Corporate payment
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: PUBLIC_SOCIAL_PROGRAM
+    label:
+      en: Public social program
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+tags:
+- V0.3 Baseline

@@ -1,0 +1,26 @@
+id: brg.bv2
+type: bridge
+name: Telematics device
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.vehicle360
+key: telematics_device_id
+decides: The trusted distance — without it, no cost per km.
+example: Vehicle 004521 ↔ device TD-5521, since 2025
+entities:
+- ent.telematics-device
+tags:
+- V0.3 Baseline
+ends:
+  from: Vehicle
+  to: the telematics device fitted in the vehicle
+bridge_kind: source-key
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: null

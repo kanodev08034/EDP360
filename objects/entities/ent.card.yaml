@@ -1,0 +1,74 @@
+id: ent.card
+type: entity
+name: Card
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: A physical or virtual card issued under a Client Program — meal, food, gift, fuel or multi-energy. Toll tags and
+  charge tokens are separate instruments.
+group: C
+class: master
+domain: dom.d07
+generic_sor: sor.program-card-management
+declared_sor: Paytech
+assets:
+  a360.client360: reads
+  a360.user360: built_on
+  a360.vehicle360: built_on
+business_line: Both
+key_fields:
+- field: card_id
+  holds: Token; the card number never enters the platform
+  type: token, key
+  pii: PII-adjacent
+- field: masked_card_number
+  holds: Last four digits, for display
+  type: masked
+  pii: PII (PCI) · kept only in the Core Issuing & Payments Platform
+- field: card_holder_ref
+  holds: The Beneficiary or Driver who holds it
+  type: ref, several entities
+  pii: (PII via holder)
+- field: client_program_ref
+  holds: The Client Program
+  type: ref
+- field: card_status
+  holds: Issued → active → blocked → cancelled
+  type: lifecycle
+  value_sets:
+  - vs.instrument-status
+- field: block_reason_code
+  holds: Why it was blocked, for example three PIN errors
+  type: code
+  value_sets:
+  - vs.reason-code
+- field: card_issue_date
+  holds: Issue date
+  type: date
+- field: card_expiry_date
+  holds: Expiry date
+  type: date
+  pii: PCI-adjacent
+- field: is_wallet_provisioned
+  holds: Added to a mobile wallet
+  type: boolean
+- field: card_shipping_status
+  holds: Physical delivery
+  type: status
+  value_sets:
+  - local list
+relations:
+- field: client_program_ref
+  to: ent.client-program
+  kind: reference
+- field: card_holder_ref
+  to: ent.beneficiary
+  kind: reference
+- field: card_holder_ref
+  to: ent.driver
+  kind: reference
+tags:
+- V0.3 Baseline

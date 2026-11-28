@@ -1,0 +1,33 @@
+id: bind.benefits-engagement.customer-identity-access
+type: binding
+name: Benefits & Engagement — Customer identity & access
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+instance: inst.benefits-engagement
+sor_type: sor.customer-identity-access
+entities:
+- ent.digital-account
+- ent.sign-in
+current:
+  system: null
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: discovery
+  end_date: null
+  migration_trigger: null
+  note: null
+target:
+  system: null
+  pattern: null
+  freshness: null
+  by: null
+  basis: null
+  confirmed: false
+candidates:
+- sys.core-products-authentication-service
+source: to fill at SCOPE

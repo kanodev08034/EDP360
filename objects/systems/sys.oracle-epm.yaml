@@ -1,0 +1,12 @@
+id: sys.oracle-epm
+type: system
+name: Oracle EPM
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: 'Oracle Enterprise Performance Management: the management structure, consolidation, planning and allocation
+  rules'
+plays:
+- sor_type: sor.performance-management

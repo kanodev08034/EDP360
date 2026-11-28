@@ -1,0 +1,10 @@
+id: chk.money-reconciles
+type: check
+name: Money reconciles
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+example: Invoiced amounts per billing account and month; settlements against transactions
+outcome: Breaks reported; certified money metrics wait

@@ -1,0 +1,55 @@
+id: ent.lease-contract
+type: entity
+name: Lease Contract
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+definition: 'The lease or rental contract of a vehicle with a third party: monthly rent, term and contract mileage. It is
+  not an Edenred Client Contract.'
+group: D
+class: document
+domain: dom.d13
+generic_sor: sor.fleet-management
+declared_sor: Mobility platform
+assets:
+  a360.vehicle360: built_on
+business_line: Mobility
+key_fields:
+- field: lease_contract_id
+  holds: Identifier
+  type: id, key
+- field: vehicle_ref
+  holds: The Vehicle
+  type: ref
+- field: lessor_ref
+  holds: The lessor, a Legal Entity
+  type: ref
+- field: monthly_rent_amount
+  holds: Rent per month
+  type: number
+- field: rent_currency
+  holds: Currency of the rent
+  type: code
+  value_sets:
+  - vs.currency
+- field: lease_start_date
+  holds: Start
+  type: date
+- field: lease_end_date
+  holds: End
+  type: date
+- field: mileage_limit_km
+  holds: Contract mileage
+  type: number
+relations:
+- field: vehicle_ref
+  to: ent.vehicle
+  kind: reference
+- field: lessor_ref
+  to: ent.legal-entity
+  kind: reference
+tags:
+- V0.3 Baseline

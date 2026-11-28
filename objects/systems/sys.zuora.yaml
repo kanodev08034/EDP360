@@ -1,0 +1,14 @@
+id: sys.zuora
+type: system
+name: Zuora
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: Zuora — the standard
+designation: standard
+plays:
+- sor_type: sor.billing-subscription
+- sor_type: sor.pricing-rating
+  note: rating

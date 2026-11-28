@@ -1,0 +1,12 @@
+id: term.entity
+type: term
+name: Entity
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Canonical model
+plain: One kind of business thing, with one Edenred name that every business line recognises. The model has 60.
+example: Client, Client Program, Transaction, Client Invoice, Vehicle.
+not: A system's object name, such as Account or Lead.

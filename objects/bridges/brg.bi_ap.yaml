@@ -1,0 +1,27 @@
+id: brg.bi_ap
+type: bridge
+name: Acceptance point at the same Place
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.infrastructure360
+key: place_id
+decides: One place, one company, seen once across EVinfra360 and Merchant360.
+example: Car park ↔ fuel-card acceptance point
+entities:
+- ent.acceptance-point
+- ent.place
+tags:
+- V0.3 Baseline
+ends:
+  from: Charging site
+  to: an acceptance point at the same Place
+bridge_kind: relationship
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: 'Only a flag crosses business lines: known to Edenred — contact the owner (C19).'

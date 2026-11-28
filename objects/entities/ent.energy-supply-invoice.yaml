@@ -1,0 +1,59 @@
+id: ent.energy-supply-invoice
+type: entity
+name: Energy Supply Invoice
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+definition: What the energy supplier billed us for one site and period, with the energy delivered. It gives the energy cost
+  of each charging site.
+group: C
+class: document
+domain: dom.d10
+generic_sor: sor.general-ledger
+declared_sor: Oracle Cloud ERP (SAXO), payables
+assets:
+  a360.infrastructure360: built_on
+  a360.finance360: built_on
+business_line: Mobility
+key_fields:
+- field: energy_supply_invoice_id
+  holds: Identifier
+  type: id, key
+- field: supplier_invoice_ref
+  holds: The Supplier Invoice it details, in payables
+  type: ref
+- field: energy_supplier_ref
+  holds: The energy supplier, a Supplier
+  type: ref
+- field: charging_site_ref
+  holds: The Charging Site
+  type: ref
+- field: supply_period
+  holds: The month supplied (YYYY-MM)
+  type: period
+- field: energy_billed_kwh
+  holds: Energy billed
+  type: number
+- field: supply_invoice_amount
+  holds: Amount invoiced
+  type: number
+- field: supply_invoice_currency
+  holds: Currency of the amount
+  type: code
+  value_sets:
+  - vs.currency
+relations:
+- field: charging_site_ref
+  to: ent.charging-site
+  kind: reference
+- field: energy_supplier_ref
+  to: ent.supplier
+  kind: reference
+- field: supplier_invoice_ref
+  to: ent.supplier-invoice
+  kind: reference
+tags:
+- V0.3 Baseline

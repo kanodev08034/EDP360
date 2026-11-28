@@ -1,0 +1,1784 @@
+event_types:
+- id: evt.acceptance-point
+  entity: Acceptance Point
+  role: Merchant acquiring & settlement
+  direction: from the source
+  topic: '{instance}.merchant-acquiring-settlement.acceptance-point.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: acceptance-point.opened
+    name: Acceptance Point opened
+    to: OPENED
+  - event: acceptance-point.active
+    name: Acceptance Point active
+    to: ACTIVE
+  - event: acceptance-point.suspended
+    name: Acceptance Point suspended
+    to: SUSPENDED
+  - event: acceptance-point.closed
+    name: Acceptance Point closed
+    to: CLOSED
+  privacy: none
+  status: baseline
+- id: evt.accounting-entry
+  entity: Accounting Entry
+  role: General ledger
+  direction: from the source
+  topic: '{instance}.general-ledger.accounting-entry.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+- id: evt.application
+  entity: Application
+  role: Work & IT service management
+  direction: from the source
+  topic: group.work-it-service-management.application.v1
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: application.planned
+    name: Application planned
+    to: PLANNED
+  - event: application.live
+    name: Application live
+    to: LIVE
+  - event: application.retiring
+    name: Application retiring
+    to: RETIRING
+  - event: application.retired
+    name: Application retired
+    to: RETIRED
+  privacy: personal
+  status: baseline
+- id: evt.basket-line
+  entity: Basket Line
+  role: Merchant acquiring & settlement
+  direction: from the source
+  topic: '{instance}.merchant-acquiring-settlement.basket-line.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+- id: evt.beneficiary
+  entity: Beneficiary
+  role: Beneficiary management
+  direction: from the source
+  topic: '{instance}.beneficiary-management.beneficiary.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: beneficiary.enrolled
+    name: Beneficiary enrolled
+    to: ENROLLED
+  - event: beneficiary.active
+    name: Beneficiary active
+    to: ACTIVE
+  - event: beneficiary.suspended
+    name: Beneficiary suspended
+    to: SUSPENDED
+  - event: beneficiary.off-boarded
+    name: Beneficiary off-boarded
+    to: OFF_BOARDED
+  privacy: sensitive
+  status: baseline
+- id: evt.billing-account
+  entity: Billing Account
+  role: Billing & subscription
+  direction: from the source
+  topic: '{instance}.billing-subscription.billing-account.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: billing-account.active
+    name: Billing Account active
+    to: ACTIVE
+  - event: billing-account.on-hold
+    name: Billing Account on hold
+    to: ON_HOLD
+  - event: billing-account.closed
+    name: Billing Account closed
+    to: CLOSED
+  privacy: personal
+  status: baseline
+- id: evt.business-signal
+  entity: Business Signal
+  role: Signal register
+  direction: published by EDP 360
+  topic: group.signal-register.business-signal.v1
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: business-signal.new
+    name: Business Signal new
+    to: NEW
+  - event: business-signal.acknowledged
+    name: Business Signal acknowledged
+    to: ACKNOWLEDGED
+  - event: business-signal.closed
+    name: Business Signal closed
+    to: CLOSED
+  privacy: personal
+  status: baseline
+- id: evt.business-unit
+  entity: Business Unit
+  role: Performance management
+  direction: from the source
+  topic: '{instance}.performance-management.business-unit.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+- id: evt.business-verification
+  entity: Business Verification
+  role: Business verification (KYB)
+  direction: from the source
+  topic: '{instance}.business-verification.business-verification.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: business-verification.unverified
+    name: Business Verification unverified
+    to: UNVERIFIED
+  - event: business-verification.pending
+    name: Business Verification pending
+    to: PENDING
+  - event: business-verification.verified
+    name: Business Verification verified
+    to: VERIFIED
+  - event: business-verification.rejected
+    name: Business Verification rejected
+    to: REJECTED
+  - event: business-verification.suspended
+    name: Business Verification suspended
+    to: SUSPENDED
+  privacy: none
+  status: baseline
+- id: evt.card
+  entity: Card
+  role: Program & card management (issuing)
+  direction: from the source
+  topic: '{instance}.program-card-management.card.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: card.issued
+    name: Card issued
+    to: ISSUED
+  - event: card.active
+    name: Card active
+    to: ACTIVE
+  - event: card.blocked
+    name: Card blocked
+    to: BLOCKED
+  - event: card.expired
+    name: Card expired
+    to: EXPIRED
+  - event: card.cancelled
+    name: Card cancelled
+    to: CANCELLED
+  privacy: sensitive
+  status: baseline
+- id: evt.card-balance-snapshot
+  entity: Card Balance Snapshot
+  role: Program & card management (issuing)
+  direction: from the source
+  topic: '{instance}.program-card-management.card-balance-snapshot.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+- id: evt.charge-point
+  entity: Charge Point
+  role: Charge point management and e-mobility service (CPMS / eMSP)
+  direction: from the source
+  topic: '{instance}.ev-charging.charge-point.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+- id: evt.charge-token
+  entity: Charge Token
+  role: Charge point management and e-mobility service (CPMS / eMSP)
+  direction: from the source
+  topic: '{instance}.ev-charging.charge-token.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: charge-token.issued
+    name: Charge Token issued
+    to: ISSUED
+  - event: charge-token.active
+    name: Charge Token active
+    to: ACTIVE
+  - event: charge-token.blocked
+    name: Charge Token blocked
+    to: BLOCKED
+  - event: charge-token.expired
+    name: Charge Token expired
+    to: EXPIRED
+  - event: charge-token.cancelled
+    name: Charge Token cancelled
+    to: CANCELLED
+  privacy: personal
+  status: baseline
+- id: evt.charger-intervention
+  entity: Charger Intervention
+  role: Charge point management and e-mobility service (CPMS / eMSP)
+  direction: from the source
+  topic: '{instance}.ev-charging.charger-intervention.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+- id: evt.charging-connector
+  entity: Charging Connector
+  role: Charge point management and e-mobility service (CPMS / eMSP)
+  direction: from the source
+  topic: '{instance}.ev-charging.charging-connector.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+- id: evt.charging-energy-interval
+  entity: Charging Energy Interval
+  role: Charger events (OCPP)
+  direction: from the source
+  topic: '{instance}.charger-events.charging-energy-interval.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+- id: evt.charging-session
+  entity: Charging Session
+  role: Charge point management and e-mobility service (CPMS / eMSP)
+  direction: from the source
+  topic: '{instance}.ev-charging.charging-session.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: charging-session.pending
+    name: Charging Session pending
+    to: PENDING
+  - event: charging-session.reservation
+    name: Charging Session reservation
+    to: RESERVATION
+  - event: charging-session.active
+    name: Charging Session active
+    to: ACTIVE
+  - event: charging-session.completed
+    name: Charging Session completed
+    to: COMPLETED
+  - event: charging-session.invalid
+    name: Charging Session invalid
+    to: INVALID
+  privacy: personal
+  status: baseline
+- id: evt.charging-site
+  entity: Charging Site
+  role: Charge point management and e-mobility service (CPMS / eMSP)
+  direction: from the source
+  topic: '{instance}.ev-charging.charging-site.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+- id: evt.client
+  entity: Client
+  role: Sales
+  direction: from the source
+  topic: '{instance}.sales.client.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: client.onboarding
+    name: Client onboarding
+    to: ONBOARDING
+  - event: client.live
+    name: Client live
+    to: LIVE
+  - event: client.suspended
+    name: Client suspended
+    to: SUSPENDED
+  - event: client.terminated
+    name: Client terminated
+    to: TERMINATED
+  privacy: personal
+  status: baseline
+- id: evt.client-contact
+  entity: Client Contact
+  role: Sales
+  direction: from the source
+  topic: '{instance}.sales.client-contact.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: personal
+  status: baseline
+- id: evt.client-contract
+  entity: Client Contract
+  role: Contract management
+  direction: from the source
+  topic: '{instance}.contract-management.client-contract.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: client-contract.draft
+    name: Client Contract draft
+    to: DRAFT
+  - event: client-contract.in-approval
+    name: Client Contract in approval
+    to: IN_APPROVAL
+  - event: client-contract.activated
+    name: Client Contract activated
+    to: ACTIVATED
+  - event: client-contract.terminated
+    name: Client Contract terminated
+    to: TERMINATED
+  privacy: personal
+  status: baseline
+- id: evt.client-group
+  entity: Client Group
+  role: Sales
+  direction: from the source
+  topic: '{instance}.sales.client-group.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+- id: evt.client-invoice
+  entity: Client Invoice
+  role: Invoicing & receivables
+  direction: from the source
+  topic: '{instance}.invoicing-receivables.client-invoice.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: client-invoice.issued
+    name: Client Invoice issued
+    to: ISSUED
+  - event: client-invoice.paid
+    name: Client Invoice paid
+    to: PAID
+  - event: client-invoice.overdue
+    name: Client Invoice overdue
+    to: OVERDUE
+  - event: client-invoice.disputed
+    name: Client Invoice disputed
+    to: DISPUTED
+  privacy: none
+  status: baseline
+- id: evt.client-payment
+  entity: Client Payment
+  role: Invoicing & receivables
+  direction: from the source
+  topic: '{instance}.invoicing-receivables.client-payment.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: client-payment.initiated
+    name: Client Payment initiated
+    to: INITIATED
+  - event: client-payment.confirmed
+    name: Client Payment confirmed
+    to: CONFIRMED
+  - event: client-payment.reconciled
+    name: Client Payment reconciled
+    to: RECONCILED
+  - event: client-payment.failed
+    name: Client Payment failed
+    to: FAILED
+  privacy: confidential
+  status: baseline
+- id: evt.client-program
+  entity: Client Program
+  role: Program & card management (issuing)
+  direction: from the source
+  topic: '{instance}.program-card-management.client-program.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: client-program.setup
+    name: Client Program setup
+    to: SETUP
+  - event: client-program.live
+    name: Client Program live
+    to: LIVE
+  - event: client-program.suspended
+    name: Client Program suspended
+    to: SUSPENDED
+  - event: client-program.closed
+    name: Client Program closed
+    to: CLOSED
+  privacy: none
+  status: baseline
+- id: evt.client-unit
+  entity: Client Unit
+  role: Program & card management (issuing)
+  direction: from the source
+  topic: '{instance}.program-card-management.client-unit.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+- id: evt.consent
+  entity: Consent
+  role: Consent & preferences
+  direction: from the source
+  topic: '{instance}.consent.consent.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: consent.granted
+    name: Consent granted
+    to: GRANTED
+  - event: consent.withdrawn
+    name: Consent withdrawn
+    to: WITHDRAWN
+  privacy: personal
+  status: baseline
+- id: evt.cost-allocation
+  entity: Cost Allocation
+  role: General ledger
+  direction: from the source
+  topic: '{instance}.general-ledger.cost-allocation.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+- id: evt.cost-centre
+  entity: Cost Centre
+  role: General ledger
+  direction: from the source
+  topic: '{instance}.general-ledger.cost-centre.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: personal
+  status: baseline
+- id: evt.device
+  entity: Device
+  role: Work & IT service management
+  direction: from the source
+  topic: group.work-it-service-management.device.v1
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: device.in-stock
+    name: Device in stock
+    to: IN_STOCK
+  - event: device.assigned
+    name: Device assigned
+    to: ASSIGNED
+  - event: device.in-repair
+    name: Device in repair
+    to: IN_REPAIR
+  - event: device.retired
+    name: Device retired
+    to: RETIRED
+  privacy: personal
+  status: baseline
+- id: evt.digital-account
+  entity: Digital Account
+  role: Customer identity & access
+  direction: from the source
+  topic: '{instance}.customer-identity-access.digital-account.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: digital-account.invited
+    name: Digital Account invited
+    to: INVITED
+  - event: digital-account.active
+    name: Digital Account active
+    to: ACTIVE
+  - event: digital-account.locked
+    name: Digital Account locked
+    to: LOCKED
+  - event: digital-account.closed
+    name: Digital Account closed
+    to: CLOSED
+  privacy: personal
+  status: baseline
+- id: evt.digital-usage-event
+  entity: Digital Usage Event
+  role: Product analytics
+  direction: from the source
+  topic: '{instance}.product-analytics.digital-usage-event.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: personal
+  status: baseline
+- id: evt.distribution-partner
+  entity: Distribution Partner
+  role: Sales
+  direction: from the source
+  topic: '{instance}.sales.distribution-partner.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: personal
+  status: baseline
+- id: evt.driver
+  entity: Driver
+  role: Fleet management
+  direction: from the source
+  topic: '{instance}.fleet-management.driver.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: driver.active
+    name: Driver active
+    to: ACTIVE
+  - event: driver.suspended
+    name: Driver suspended
+    to: SUSPENDED
+  - event: driver.off-boarded
+    name: Driver off-boarded
+    to: OFF_BOARDED
+  privacy: sensitive
+  status: baseline
+- id: evt.edenred-company
+  entity: Edenred Company
+  role: General ledger
+  direction: from the source
+  topic: '{instance}.general-ledger.edenred-company.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+- id: evt.employee
+  entity: Employee
+  role: Human resources
+  direction: from the source
+  topic: group.human-resources.employee.v1
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: employee.active
+    name: Employee active
+    to: ACTIVE
+  - event: employee.on-leave
+    name: Employee on leave
+    to: ON_LEAVE
+  - event: employee.left
+    name: Employee left
+    to: LEFT
+  privacy: personal
+  status: baseline
+- id: evt.energy-price-index
+  entity: Energy Price Index
+  role: Reference-data register
+  direction: published by EDP 360
+  topic: group.reference-data-register.energy-price-index.v1
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+- id: evt.energy-supply-invoice
+  entity: Energy Supply Invoice
+  role: General ledger
+  direction: from the source
+  topic: '{instance}.general-ledger.energy-supply-invoice.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+- id: evt.evse
+  entity: EVSE
+  role: Charge point management and e-mobility service (CPMS / eMSP)
+  direction: from the source
+  topic: '{instance}.ev-charging.evse.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: evse.available
+    name: EVSE available
+    to: AVAILABLE
+  - event: evse.blocked
+    name: EVSE blocked
+    to: BLOCKED
+  - event: evse.charging
+    name: EVSE charging
+    to: CHARGING
+  - event: evse.inoperative
+    name: EVSE inoperative
+    to: INOPERATIVE
+  - event: evse.outoforder
+    name: EVSE outoforder
+    to: OUTOFORDER
+  - event: evse.planned
+    name: EVSE planned
+    to: PLANNED
+  - event: evse.removed
+    name: EVSE removed
+    to: REMOVED
+  - event: evse.reserved
+    name: EVSE reserved
+    to: RESERVED
+  - event: evse.unknown
+    name: EVSE unknown
+    to: UNKNOWN
+  privacy: none
+  status: baseline
+- id: evt.evse-status-change
+  entity: EVSE Status Change
+  role: Charger events (OCPP)
+  direction: from the source
+  topic: '{instance}.charger-events.evse-status-change.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: evse-status-change.available
+    name: EVSE Status Change available
+    to: Available
+  - event: evse-status-change.occupied
+    name: EVSE Status Change occupied
+    to: Occupied
+  - event: evse-status-change.reserved
+    name: EVSE Status Change reserved
+    to: Reserved
+  - event: evse-status-change.unavailable
+    name: EVSE Status Change unavailable
+    to: Unavailable
+  - event: evse-status-change.faulted
+    name: EVSE Status Change faulted
+    to: Faulted
+  privacy: none
+  status: baseline
+- id: evt.expense-report
+  entity: Expense Report
+  role: Expense management
+  direction: from the source
+  topic: group.expense-management.expense-report.v1
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: expense-report.draft
+    name: Expense Report draft
+    to: DRAFT
+  - event: expense-report.submitted
+    name: Expense Report submitted
+    to: SUBMITTED
+  - event: expense-report.approved
+    name: Expense Report approved
+    to: APPROVED
+  - event: expense-report.rejected
+    name: Expense Report rejected
+    to: REJECTED
+  - event: expense-report.paid
+    name: Expense Report paid
+    to: PAID
+  privacy: personal
+  status: baseline
+- id: evt.final-order
+  entity: Final Order
+  role: Order management
+  direction: from the source
+  topic: '{instance}.order-management.final-order.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: final-order.received
+    name: Final Order received
+    to: RECEIVED
+  - event: final-order.in-fulfilment
+    name: Final Order in fulfilment
+    to: IN_FULFILMENT
+  - event: final-order.fulfilled
+    name: Final Order fulfilled
+    to: FULFILLED
+  - event: final-order.cancelled
+    name: Final Order cancelled
+    to: CANCELLED
+  privacy: none
+  status: baseline
+- id: evt.gl-account
+  entity: GL Account
+  role: General ledger
+  direction: from the source
+  topic: '{instance}.general-ledger.gl-account.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+- id: evt.home-charging-reimbursement
+  entity: Home-Charging Reimbursement
+  role: Fleet management
+  direction: from the source
+  topic: '{instance}.fleet-management.home-charging-reimbursement.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: personal
+  status: baseline
+- id: evt.insurance-policy
+  entity: Insurance Policy
+  role: Fleet management
+  direction: from the source
+  topic: '{instance}.fleet-management.insurance-policy.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+- id: evt.it-change
+  entity: IT Change
+  role: Work & IT service management
+  direction: from the source
+  topic: group.work-it-service-management.it-change.v1
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+  gaps:
+  - it_change_status has no group list yet, so its transitions cannot be named
+- id: evt.it-incident
+  entity: IT Incident
+  role: Work & IT service management
+  direction: from the source
+  topic: group.work-it-service-management.it-incident.v1
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+  gaps:
+  - it_incident_status has no group list yet, so its transitions cannot be named
+- id: evt.it-problem
+  entity: IT Problem
+  role: Work & IT service management
+  direction: from the source
+  topic: group.work-it-service-management.it-problem.v1
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+  gaps:
+  - it_problem_status has no group list yet, so its transitions cannot be named
+- id: evt.knowledge-article
+  entity: Knowledge Article
+  role: Knowledge & documents
+  direction: from the source
+  topic: group.knowledge-documents.knowledge-article.v1
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: knowledge-article.draft
+    name: Knowledge Article draft
+    to: DRAFT
+  - event: knowledge-article.published
+    name: Knowledge Article published
+    to: PUBLISHED
+  - event: knowledge-article.archived
+    name: Knowledge Article archived
+    to: ARCHIVED
+  privacy: none
+  status: baseline
+- id: evt.lease-contract
+  entity: Lease Contract
+  role: Fleet management
+  direction: from the source
+  topic: '{instance}.fleet-management.lease-contract.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+- id: evt.legal-entity
+  entity: Legal Entity
+  role: Identity registry
+  direction: published by EDP 360
+  topic: group.identity-registry.legal-entity.v1
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: personal
+  status: baseline
+- id: evt.maintenance-order
+  entity: Maintenance Order
+  role: Fleet management
+  direction: from the source
+  topic: '{instance}.fleet-management.maintenance-order.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+- id: evt.marketing-activation-event
+  entity: Marketing Activation Event
+  role: Marketing and activation
+  direction: from the source
+  topic: '{instance}.marketing.marketing-activation-event.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: personal
+  status: baseline
+- id: evt.marketing-audience
+  entity: Marketing Audience
+  role: Marketing and activation
+  direction: from the source
+  topic: '{instance}.marketing.marketing-audience.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: marketing-audience.draft
+    name: Marketing Audience draft
+    to: DRAFT
+  - event: marketing-audience.approved
+    name: Marketing Audience approved
+    to: APPROVED
+  - event: marketing-audience.active
+    name: Marketing Audience active
+    to: ACTIVE
+  - event: marketing-audience.retired
+    name: Marketing Audience retired
+    to: RETIRED
+  privacy: none
+  status: baseline
+- id: evt.marketing-campaign
+  entity: Marketing Campaign
+  role: Marketing and activation
+  direction: from the source
+  topic: '{instance}.marketing.marketing-campaign.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: marketing-campaign.planned
+    name: Marketing Campaign planned
+    to: PLANNED
+  - event: marketing-campaign.active
+    name: Marketing Campaign active
+    to: ACTIVE
+  - event: marketing-campaign.completed
+    name: Marketing Campaign completed
+    to: COMPLETED
+  privacy: none
+  status: baseline
+- id: evt.marketing-offer
+  entity: Marketing Offer
+  role: Marketing and activation
+  direction: from the source
+  topic: '{instance}.marketing.marketing-offer.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: marketing-offer.draft
+    name: Marketing Offer draft
+    to: DRAFT
+  - event: marketing-offer.live
+    name: Marketing Offer live
+    to: LIVE
+  - event: marketing-offer.ended
+    name: Marketing Offer ended
+    to: ENDED
+  privacy: none
+  status: baseline
+- id: evt.merchant-settlement
+  entity: Merchant Settlement
+  role: Merchant acquiring & settlement
+  direction: from the source
+  topic: '{instance}.merchant-acquiring-settlement.merchant-settlement.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: merchant-settlement.calculated
+    name: Merchant Settlement calculated
+    to: CALCULATED
+  - event: merchant-settlement.paid
+    name: Merchant Settlement paid
+    to: PAID
+  - event: merchant-settlement.reconciled
+    name: Merchant Settlement reconciled
+    to: RECONCILED
+  privacy: confidential
+  status: baseline
+- id: evt.metric-definition
+  entity: Metric Definition
+  role: Metric & semantic catalogue
+  direction: published by EDP 360
+  topic: group.metric-semantic-catalogue.metric-definition.v1
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: metric-definition.certified
+    name: Metric Definition certified
+    to: CERTIFIED
+  - event: metric-definition.draft
+    name: Metric Definition draft
+    to: DRAFT
+  - event: metric-definition.deprecated
+    name: Metric Definition deprecated
+    to: DEPRECATED
+  privacy: none
+  status: baseline
+- id: evt.office
+  entity: Office
+  role: Workplace & facilities
+  direction: from the source
+  topic: group.workplace-facilities.office.v1
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: office.open
+    name: Office open
+    to: OPEN
+  - event: office.closed
+    name: Office closed
+    to: CLOSED
+  privacy: none
+  status: baseline
+- id: evt.opportunity
+  entity: Opportunity
+  role: Sales
+  direction: from the source
+  topic: '{instance}.sales.opportunity.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+- id: evt.organisation-unit
+  entity: Organisation Unit
+  role: Human resources
+  direction: from the source
+  topic: group.human-resources.organisation-unit.v1
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: organisation-unit.active
+    name: Organisation Unit active
+    to: ACTIVE
+  - event: organisation-unit.closed
+    name: Organisation Unit closed
+    to: CLOSED
+  privacy: personal
+  status: baseline
+- id: evt.partner-merchant
+  entity: Partner Merchant
+  role: Merchant acquiring & settlement
+  direction: from the source
+  topic: '{instance}.merchant-acquiring-settlement.partner-merchant.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: partner-merchant.active
+    name: Partner Merchant active
+    to: ACTIVE
+  - event: partner-merchant.suspended
+    name: Partner Merchant suspended
+    to: SUSPENDED
+  privacy: sensitive
+  status: baseline
+- id: evt.place
+  entity: Place
+  role: Identity registry
+  direction: published by EDP 360
+  topic: group.identity-registry.place.v1
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+- id: evt.plan-figure
+  entity: Plan Figure
+  role: Performance management
+  direction: from the source
+  topic: '{instance}.performance-management.plan-figure.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+- id: evt.price-list
+  entity: Price List
+  role: Pricing & rating
+  direction: from the source
+  topic: '{instance}.pricing-rating.price-list.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: price-list.draft
+    name: Price List draft
+    to: DRAFT
+  - event: price-list.submitted
+    name: Price List submitted
+    to: SUBMITTED
+  - event: price-list.approved
+    name: Price List approved
+    to: APPROVED
+  - event: price-list.rejected
+    name: Price List rejected
+    to: REJECTED
+  privacy: none
+  status: baseline
+- id: evt.prospect
+  entity: Prospect
+  role: Sales
+  direction: from the source
+  topic: '{instance}.sales.prospect.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: prospect.open
+    name: Prospect open
+    to: OPEN
+  - event: prospect.working
+    name: Prospect working
+    to: WORKING
+  - event: prospect.qualified
+    name: Prospect qualified
+    to: QUALIFIED
+  - event: prospect.converted
+    name: Prospect converted
+    to: CONVERTED
+  privacy: personal
+  status: baseline
+- id: evt.purchase-order
+  entity: Purchase Order
+  role: Procurement
+  direction: from the source
+  topic: group.procurement.purchase-order.v1
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: purchase-order.draft
+    name: Purchase Order draft
+    to: DRAFT
+  - event: purchase-order.approved
+    name: Purchase Order approved
+    to: APPROVED
+  - event: purchase-order.ordered
+    name: Purchase Order ordered
+    to: ORDERED
+  - event: purchase-order.received
+    name: Purchase Order received
+    to: RECEIVED
+  - event: purchase-order.closed
+    name: Purchase Order closed
+    to: CLOSED
+  - event: purchase-order.cancelled
+    name: Purchase Order cancelled
+    to: CANCELLED
+  privacy: personal
+  status: baseline
+- id: evt.quote
+  entity: Quote
+  role: Sales
+  direction: from the source
+  topic: '{instance}.sales.quote.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: quote.draft
+    name: Quote draft
+    to: DRAFT
+  - event: quote.presented
+    name: Quote presented
+    to: PRESENTED
+  - event: quote.accepted
+    name: Quote accepted
+    to: ACCEPTED
+  - event: quote.expired
+    name: Quote expired
+    to: EXPIRED
+  privacy: none
+  status: baseline
+- id: evt.recommendation
+  entity: Recommendation
+  role: Recommendation log
+  direction: published by EDP 360
+  topic: group.recommendation-log.recommendation.v1
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: personal
+  status: baseline
+- id: evt.residual-value-reference
+  entity: Residual Value Reference
+  role: Reference-data register
+  direction: published by EDP 360
+  topic: group.reference-data-register.residual-value-reference.v1
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+- id: evt.roaming-agreement
+  entity: Roaming Agreement
+  role: Contract management
+  direction: from the source
+  topic: '{instance}.contract-management.roaming-agreement.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: roaming-agreement.draft
+    name: Roaming Agreement draft
+    to: DRAFT
+  - event: roaming-agreement.active
+    name: Roaming Agreement active
+    to: ACTIVE
+  - event: roaming-agreement.ended
+    name: Roaming Agreement ended
+    to: ENDED
+  privacy: none
+  status: baseline
+- id: evt.roaming-settlement
+  entity: Roaming Settlement
+  role: Charge point management and e-mobility service (CPMS / eMSP)
+  direction: from the source
+  topic: '{instance}.ev-charging.roaming-settlement.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: roaming-settlement.calculated
+    name: Roaming Settlement calculated
+    to: CALCULATED
+  - event: roaming-settlement.agreed
+    name: Roaming Settlement agreed
+    to: AGREED
+  - event: roaming-settlement.paid
+    name: Roaming Settlement paid
+    to: PAID
+  privacy: none
+  status: baseline
+- id: evt.sales-activity
+  entity: Sales Activity
+  role: Sales
+  direction: from the source
+  topic: '{instance}.sales.sales-activity.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: personal
+  status: baseline
+- id: evt.sales-order
+  entity: Sales Order
+  role: Order capture
+  direction: from the source
+  topic: '{instance}.order-capture.sales-order.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: sales-order.draft
+    name: Sales Order draft
+    to: DRAFT
+  - event: sales-order.submitted
+    name: Sales Order submitted
+    to: SUBMITTED
+  - event: sales-order.activated
+    name: Sales Order activated
+    to: ACTIVATED
+  privacy: none
+  status: baseline
+- id: evt.service-case
+  entity: Service Case
+  role: Customer service
+  direction: from the source
+  topic: '{instance}.customer-service.service-case.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: personal
+  status: baseline
+- id: evt.sign-in
+  entity: Sign-in
+  role: Customer identity & access
+  direction: from the source
+  topic: '{instance}.customer-identity-access.sign-in.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: personal
+  status: baseline
+- id: evt.site-owner-payout
+  entity: Site Owner Payout
+  role: Charge point management and e-mobility service (CPMS / eMSP)
+  direction: from the source
+  topic: '{instance}.ev-charging.site-owner-payout.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: site-owner-payout.calculated
+    name: Site Owner Payout calculated
+    to: CALCULATED
+  - event: site-owner-payout.approved
+    name: Site Owner Payout approved
+    to: APPROVED
+  - event: site-owner-payout.paid
+    name: Site Owner Payout paid
+    to: PAID
+  privacy: none
+  status: baseline
+- id: evt.software-licence
+  entity: Software Licence
+  role: Work & IT service management
+  direction: from the source
+  topic: group.work-it-service-management.software-licence.v1
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: software-licence.active
+    name: Software Licence active
+    to: ACTIVE
+  - event: software-licence.expired
+    name: Software Licence expired
+    to: EXPIRED
+  privacy: none
+  status: baseline
+- id: evt.solution
+  entity: Solution
+  role: Product catalogue
+  direction: from the source
+  topic: '{instance}.product-catalogue.solution.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+- id: evt.subscription
+  entity: Subscription
+  role: Billing & subscription
+  direction: from the source
+  topic: '{instance}.billing-subscription.subscription.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: subscription.active
+    name: Subscription active
+    to: ACTIVE
+  - event: subscription.suspended
+    name: Subscription suspended
+    to: SUSPENDED
+  - event: subscription.cancelled
+    name: Subscription cancelled
+    to: CANCELLED
+  privacy: none
+  status: baseline
+- id: evt.supplier
+  entity: Supplier
+  role: Procurement
+  direction: from the source
+  topic: group.procurement.supplier.v1
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: supplier.onboarding
+    name: Supplier onboarding
+    to: ONBOARDING
+  - event: supplier.active
+    name: Supplier active
+    to: ACTIVE
+  - event: supplier.blocked
+    name: Supplier blocked
+    to: BLOCKED
+  - event: supplier.ended
+    name: Supplier ended
+    to: ENDED
+  privacy: sensitive
+  status: baseline
+- id: evt.supplier-invoice
+  entity: Supplier Invoice
+  role: General ledger
+  direction: from the source
+  topic: '{instance}.general-ledger.supplier-invoice.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: supplier-invoice.received
+    name: Supplier Invoice received
+    to: RECEIVED
+  - event: supplier-invoice.matched
+    name: Supplier Invoice matched
+    to: MATCHED
+  - event: supplier-invoice.approved
+    name: Supplier Invoice approved
+    to: APPROVED
+  - event: supplier-invoice.paid
+    name: Supplier Invoice paid
+    to: PAID
+  - event: supplier-invoice.disputed
+    name: Supplier Invoice disputed
+    to: DISPUTED
+  privacy: none
+  status: baseline
+- id: evt.survey-response
+  entity: Survey Response
+  role: Customer feedback (surveys)
+  direction: from the source
+  topic: '{instance}.customer-feedback.survey-response.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: personal
+  status: baseline
+- id: evt.telematics-device
+  entity: Telematics Device
+  role: Telematics
+  direction: from the source
+  topic: '{instance}.telematics.telematics-device.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: personal
+  status: baseline
+- id: evt.toll-tag
+  entity: Toll Tag
+  role: Toll services
+  direction: from the source
+  topic: '{instance}.toll-services.toll-tag.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: toll-tag.issued
+    name: Toll Tag issued
+    to: ISSUED
+  - event: toll-tag.active
+    name: Toll Tag active
+    to: ACTIVE
+  - event: toll-tag.blocked
+    name: Toll Tag blocked
+    to: BLOCKED
+  - event: toll-tag.expired
+    name: Toll Tag expired
+    to: EXPIRED
+  - event: toll-tag.cancelled
+    name: Toll Tag cancelled
+    to: CANCELLED
+  privacy: none
+  status: baseline
+- id: evt.traffic-fine
+  entity: Traffic Fine
+  role: Fleet management
+  direction: from the source
+  topic: '{instance}.fleet-management.traffic-fine.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: personal
+  status: baseline
+- id: evt.transaction
+  entity: Transaction
+  role: Transaction processing
+  direction: from the source
+  topic: '{instance}.transaction-processing.transaction.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: transaction.authorised
+    name: Transaction authorised
+    to: AUTHORISED
+  - event: transaction.cleared
+    name: Transaction cleared
+    to: CLEARED
+  - event: transaction.settled
+    name: Transaction settled
+    to: SETTLED
+  - event: transaction.reversed
+    name: Transaction reversed
+    to: REVERSED
+  privacy: personal
+  status: baseline
+- id: evt.tyre-set
+  entity: Tyre Set
+  role: Fleet management
+  direction: from the source
+  topic: '{instance}.fleet-management.tyre-set.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+- id: evt.vehicle
+  entity: Vehicle
+  role: Fleet management
+  direction: from the source
+  topic: '{instance}.fleet-management.vehicle.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: vehicle.active
+    name: Vehicle active
+    to: ACTIVE
+  - event: vehicle.maintenance
+    name: Vehicle maintenance
+    to: MAINTENANCE
+  - event: vehicle.retired
+    name: Vehicle retired
+    to: RETIRED
+  privacy: personal
+  status: baseline
+- id: evt.vehicle-inspection
+  entity: Vehicle Inspection
+  role: Fleet management
+  direction: from the source
+  topic: '{instance}.fleet-management.vehicle-inspection.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: none
+  status: baseline
+- id: evt.vehicle-tax-record
+  entity: Vehicle Tax Record
+  role: Fleet management
+  direction: from the source
+  topic: '{instance}.fleet-management.vehicle-tax-record.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions:
+  - event: vehicle-tax-record.due
+    name: Vehicle Tax Record due
+    to: DUE
+  - event: vehicle-tax-record.paid
+    name: Vehicle Tax Record paid
+    to: PAID
+  privacy: none
+  status: baseline
+- id: evt.voice-call
+  entity: Voice Call
+  role: Contact centre (calls)
+  direction: from the source
+  topic: '{instance}.contact-centre.voice-call.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: personal
+  status: baseline
+- id: evt.work-item
+  entity: Work Item
+  role: Work & IT service management
+  direction: from the source
+  topic: group.work-it-service-management.work-item.v1
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: personal
+  status: baseline
+  gaps:
+  - work_item_status has no group list yet, so its transitions cannot be named
+- id: evt.workplace-document
+  entity: Workplace Document
+  role: Knowledge & documents
+  direction: from the source
+  topic: group.knowledge-documents.workplace-document.v1
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: personal
+  status: baseline
+- id: evt.written-conversation
+  entity: Written Conversation
+  role: Conversations (messaging and agent conversations)
+  direction: from the source
+  topic: '{instance}.conversations.written-conversation.v1'
+  key: 'envelope record_id: source_system · source_instance · source_record_id'
+  change_kinds:
+  - created
+  - updated
+  - closed
+  transitions: []
+  privacy: personal
+  status: baseline

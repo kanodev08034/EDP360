@@ -1,0 +1,54 @@
+id: ca.f_propensity
+type: complex-asset
+name: Cross-sell score
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+local_id: f_propensity
+business_rules:
+- n: 1
+  text: Ranks the eligible clients for each product.
+  kind: threshold
+  as_of: false
+- n: 2
+  text: Built from criteria such as business volume, active products, funded population, industry, solvency and seniority,
+    each with a weight — or from a model.
+  kind: calculation
+  as_of: false
+- n: 3
+  text: Weights are parameters of the rule card, set per country.
+  kind: calculation
+  as_of: false
+- n: 4
+  text: Only data of the same business line is used.
+  kind: filter
+  as_of: false
+counted_per: client × product × month
+coverage: Eligible clients with every criterion present
+example: 'Gift cards: Maison Lemaire ranks 12th of 640'
+reads:
+- pa.transaction
+- pa.client-program
+- pa.client-invoice
+- pa.legal-entity
+- pa.solution
+- pa.client-group
+- pa.opportunity
+- vs.client-segment
+- vs.solution-family
+- vs.reason-code
+reads_text:
+- Transaction
+- Client Program
+- Client Invoice
+- Legal Entity
+- Solution
+- Client Group
+- Opportunity
+- Reference lists
+tags:
+- V0.3 Baseline

@@ -1,0 +1,19 @@
+id: pa.charging-connector
+type: primary-asset
+name: Charging Connector
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+scope: per-entity
+entity: ent.charging-connector
+class: master
+kind: Resolved master
+anchor: EVSE + connector id
+assets:
+  a360.vehicle360: reads
+  a360.infrastructure360: built_on
+tags:
+- V0.3 Baseline

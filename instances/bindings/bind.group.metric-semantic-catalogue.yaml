@@ -1,0 +1,29 @@
+id: bind.group.metric-semantic-catalogue
+type: binding
+name: Group — Metric & semantic catalogue
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+instance: inst.group
+sor_type: sor.metric-semantic-catalogue
+entities:
+- ent.metric-definition
+current:
+  system: sys.unity-catalog-atlan
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: transitional
+  end_date: null
+  migration_trigger: The Design Authority rules on the amendment of B5a.
+  note: null
+target:
+  system: sys.model-repository
+  pattern: pat.internal
+  freshness: null
+  by: null
+  basis: null
+  confirmed: false
+source: seeded from the notes

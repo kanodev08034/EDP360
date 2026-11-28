@@ -1,0 +1,37 @@
+id: ca.fv_driver
+type: complex-asset
+name: Fuel per 100 km by driver, same model
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.vehicle360
+local_id: fv_driver
+business_rules:
+- n: 1
+  text: Consumption per driver on the same vehicle model — for coaching.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: 'Driver figures are personal data: they are read only with a recorded reason.'
+  kind: privacy
+  as_of: false
+counted_per: driver × model × month
+coverage: Drivers assigned with dates
+example: Two drivers 18% above the model average
+reads:
+- pa.driver
+- brg.bv11
+- pa.telematics-device
+- pa.transaction
+- pa.vehicle
+reads_text:
+- Driver
+- Driver (dated, personal data)
+- Telematics Device
+- Transaction
+- Vehicle
+tags:
+- V0.3 Baseline

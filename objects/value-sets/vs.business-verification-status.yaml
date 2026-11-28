@@ -1,0 +1,60 @@
+id: vs.business-verification-status
+type: value-set
+name: Business verification status
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: Unverified · Pending · Verified · Rejected · Suspended
+scope: global
+tier: 1
+used_by_text: Legal Entity, Business Verification
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: UNVERIFIED
+    label:
+      en: Unverified
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: PENDING
+    label:
+      en: Pending
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: VERIFIED
+    label:
+      en: Verified
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: REJECTED
+    label:
+      en: Rejected
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: SUSPENDED
+    label:
+      en: Suspended
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

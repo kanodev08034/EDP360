@@ -1,0 +1,83 @@
+id: ent.legal-entity
+type: entity
+name: Legal Entity
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+definition: 'A legal person — a company, a non-profit, a public institution or a sole trader — recognised once per country
+  and anchored on its tax identifier. What it is to Edenred is a role: Client, Prospect, Partner Merchant, Distribution Partner,
+  Supplier or Edenred Company. One Legal Entity may play several roles, in several business lines. Example: a supermarket
+  chain is a Client of Mobility (fuel cards for its trucks) and a Partner Merchant of Benefits & Engagement (it accepts meal
+  vouchers).'
+group: A
+class: master
+domain: dom.d03
+generic_sor: sor.identity-registry
+declared_sor: The Core360 registry, at Primary, from the role records and the register; no source system masters it
+assets:
+  a360.client360: built_on
+  a360.vehicle360: reads
+  a360.merchant360: built_on
+  a360.infrastructure360: reads
+  a360.finance360: built_on
+business_line: Both
+standard: ISO 17442 Legal Entity Identifier (LEI), beside the national tax identifier
+conformance: not yet checked
+key_fields:
+- field: legal_entity_id
+  holds: Edenred identifier, per country
+  type: id, key
+- field: tax_identifier
+  holds: 'The anchor: the company''s national tax identifier'
+  type: text, validated
+  pii: PII if sole trader
+- field: tax_identifier_type
+  holds: Kind of tax identifier
+  type: picklist
+  value_sets:
+  - vs.tax-identifier-type
+- field: legal_name
+  holds: Registered name, dated
+  type: text
+- field: country
+  holds: Country scope
+  type: code
+  value_sets:
+  - vs.country
+- field: legal_status
+  holds: From the register
+  type: picklist
+  value_sets:
+  - vs.legal-status
+- field: party_roles
+  holds: Client · Prospect · Partner Merchant · Distribution Partner · Supplier · Edenred Company
+  type: multi-value
+  value_sets:
+  - vs.party-role
+- field: identity_grade
+  holds: A · B · C · D
+  type: picklist
+  value_sets:
+  - vs.identity-grade
+- field: industry_code
+  holds: Industry class, from the register
+  type: code
+  value_sets:
+  - vs.industry
+- field: registered_address_place_ref
+  holds: Registered office, resolved to a Place
+  type: ref
+- field: business_verification_status
+  holds: Unverified · pending · verified · rejected · suspended, from the latest Business Verification
+  type: picklist
+  value_sets:
+  - vs.business-verification-status
+relations:
+- field: registered_address_place_ref
+  to: ent.place
+  kind: located
+  note: Points to a Place, decided at Primary.
+tags:
+- V0.3 Baseline

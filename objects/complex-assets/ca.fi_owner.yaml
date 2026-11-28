@@ -1,0 +1,41 @@
+id: ca.fi_owner
+type: complex-asset
+name: Site owner and host
+status: baseline
+release: V0.3 Baseline
+owners:
+  consulted:
+  - role.account-manager
+  steward: role.identity-steward
+  meaning_owner: null
+asset_360: a360.infrastructure360
+local_id: fi_owner
+business_rules:
+- n: 1
+  text: 'Per site: its owner (a Client, through its Legal Entity and its grade), its Place, and the client''s depot when the
+    site is one.'
+  kind: calculation
+  as_of: false
+counted_per: site
+coverage: Sites with an owner resolved to a Legal Entity
+example: Rheinpark Hotels — grade A; site at 4 Riverside Road
+reads:
+- pa.charging-site
+- brg.bi_owner
+- pa.client
+- pa.legal-entity
+- brg.bi_place
+- pa.place
+- brg.bi_unit
+- pa.client-unit
+reads_text:
+- Charging Site
+- Site owner (dated)
+- Client
+- Legal Entity
+- Place (dated)
+- Place
+- Client depot
+- Client Unit
+tags:
+- V0.3 Baseline

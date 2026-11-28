@@ -1,0 +1,187 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "rule",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "type",
+  "name",
+  "status",
+  "release",
+  "owners",
+  "rule_family",
+  "rule",
+  "severity"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^rule\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "type": {
+   "const": "rule"
+  },
+  "name": {
+   "type": "string"
+  },
+  "status": {
+   "enum": [
+    "draft",
+    "proposed",
+    "baseline",
+    "canonical",
+    "retired"
+   ]
+  },
+  "release": {
+   "type": "string"
+  },
+  "owners": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "meaning_owner",
+    "steward"
+   ],
+   "properties": {
+    "meaning_owner": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^role\\.[a-z0-9\\-]+$"
+    },
+    "business_line": {
+     "enum": [
+      "Mobility",
+      "Benefits & Engagement",
+      "each",
+      null
+     ]
+    },
+    "consulted": {
+     "type": "array",
+     "items": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "pattern": "^role\\.[a-z0-9\\-]+$"
+     }
+    },
+    "steward": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^role\\.[a-z0-9\\-]+$"
+    },
+    "note": {
+     "type": "string"
+    }
+   }
+  },
+  "tags": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "rule_family": {
+   "enum": [
+    "domain",
+    "common",
+    "register"
+   ]
+  },
+  "domain": {
+   "type": "string",
+   "pattern": "^dom\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "rule": {
+   "type": "string"
+  },
+  "severity": {
+   "enum": [
+    "block",
+    "quarantine",
+    "warn"
+   ]
+  },
+  "checked_at": {
+   "enum": [
+    "ci"
+   ]
+  },
+  "escalates_to": {
+   "enum": [
+    "block",
+    "quarantine",
+    "warn"
+   ]
+  },
+  "kind": {
+   "type": "string"
+  },
+  "bundle": {
+   "type": "string"
+  },
+  "effect": {
+   "type": "string"
+  },
+  "entities": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^ent\\.[A-Za-z0-9_.\\-]+$"
+   }
+  },
+  "checks": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "n",
+     "text",
+     "kind",
+     "targets"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "n": {
+      "type": "integer"
+     },
+     "text": {
+      "type": "string"
+     },
+     "kind": {
+      "enum": [
+       "completeness",
+       "validity",
+       "reference",
+       "uniqueness",
+       "consistency",
+       "timeliness",
+       "reconciliation",
+       "privacy",
+       "policy"
+      ]
+     },
+     "targets": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "derived": {
+      "type": "boolean"
+     }
+    }
+   }
+  },
+  "decision": {
+   "type": "string"
+  }
+ }
+}

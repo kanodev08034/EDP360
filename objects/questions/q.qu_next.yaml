@@ -1,0 +1,21 @@
+id: q.qu_next
+type: question
+name: Which next solution would this user value, among what their employer can fund?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.user360
+asked_by: Account manager, Benefits product manager
+decision: What to propose to the employer, and which nudge to show in the app
+example_answer: 'Gift cards: the employer funds them for others; this user group spends heavily at Christmas'
+reads:
+- ca.fu_next
+- ca.fu_held
+freshness:
+  cadence: once a day
+  class: batch
+  when: Once a day, for the nudge shown in the app
+  basis: proposed

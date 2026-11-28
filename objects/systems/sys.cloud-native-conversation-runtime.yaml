@@ -1,0 +1,12 @@
+id: sys.cloud-native-conversation-runtime
+type: system
+name: Cloud-Native conversation runtime
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: Cloud-Native conversation runtime
+plays:
+- sor_type: sor.conversations
+  note: agent conversations, e.g. Moonshot

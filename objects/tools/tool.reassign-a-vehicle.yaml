@@ -1,0 +1,15 @@
+id: tool.reassign-a-vehicle
+type: tool
+name: Reassign a vehicle
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d13
+tier: W2
+action: Reassign a vehicle to a driver or cost centre
+name_status: working
+zone: master
+source: domains.md tier table (action without a C22 tool name yet; named when its domain product is defined — R3 A)

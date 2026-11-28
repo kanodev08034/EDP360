@@ -1,0 +1,36 @@
+id: ca.f_whitespace
+type: complex-asset
+name: Solutions held and not held
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+local_id: f_whitespace
+business_rules:
+- n: 1
+  text: Which solution families the client holds and does not hold, in this business line only — from its programs mapped
+    to solution families.
+  kind: filter
+  as_of: false
+counted_per: client × solution family
+coverage: Programs mapped to a solution
+example: Holds meal; no gift program
+reads:
+- pa.client-program
+- pa.solution
+- pa.client
+- pa.client-contract
+- vs.client-segment
+- vs.solution-family
+- vs.reason-code
+reads_text:
+- Client Program
+- Solution
+- Client
+- Client Contract
+- Reference lists
+tags:
+- V0.3 Baseline

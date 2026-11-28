@@ -1,0 +1,30 @@
+id: tool.active-client-status
+type: tool
+name: Active client status
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d11
+tier: R0
+action: the certified verdict from Core360
+name_status: canonical
+new_in_c22: true
+zone: certified
+definition: The certified verdict, matched with real orders, not read from the account record.
+touches:
+- object: ca.f_active
+  mode: read
+sor_types:
+- sor.sales
+- sor.order-capture
+- sor.transaction-processing
+no_shortcut: A shortcut may only return facts ("three orders in 90 days"), never the verdict (§6 rule 4).
+rules:
+- B6.1
+- §6 rule 4
+ask: Is it really active?
+example: 'Active: orders in each of the last three months.'
+source: domains.md, C22 tool table

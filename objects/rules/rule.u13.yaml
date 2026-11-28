@@ -1,0 +1,11 @@
+id: rule.u13
+type: rule
+name: U13
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: common
+rule: A bundle is promoted all or nothing; closing a parent closes its children in the same run.
+severity: block

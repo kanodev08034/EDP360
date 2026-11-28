@@ -1,0 +1,195 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "question",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "type",
+  "name",
+  "status",
+  "release",
+  "owners",
+  "asset_360",
+  "reads"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^q\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "type": {
+   "const": "question"
+  },
+  "name": {
+   "type": "string"
+  },
+  "status": {
+   "enum": [
+    "draft",
+    "proposed",
+    "baseline",
+    "canonical",
+    "retired"
+   ]
+  },
+  "release": {
+   "type": "string"
+  },
+  "owners": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "meaning_owner",
+    "steward"
+   ],
+   "properties": {
+    "meaning_owner": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^role\\.[a-z0-9\\-]+$"
+    },
+    "business_line": {
+     "enum": [
+      "Mobility",
+      "Benefits & Engagement",
+      "each",
+      null
+     ]
+    },
+    "consulted": {
+     "type": "array",
+     "items": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "pattern": "^role\\.[a-z0-9\\-]+$"
+     }
+    },
+    "steward": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^role\\.[a-z0-9\\-]+$"
+    },
+    "note": {
+     "type": "string"
+    }
+   }
+  },
+  "tags": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "asset_360": {
+   "type": "string",
+   "pattern": "^a360\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "asked_by": {
+   "type": "string"
+  },
+  "decision": {
+   "type": "string"
+  },
+  "example_answer": {
+   "type": "string"
+  },
+  "freshness": {
+   "type": "object",
+   "required": [
+    "cadence",
+    "class",
+    "when",
+    "basis"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "cadence": {
+     "enum": [
+      "as it happens",
+      "within minutes",
+      "once a day",
+      "once a week",
+      "once a month"
+     ]
+    },
+    "class": {
+     "enum": [
+      "batch",
+      "near-real-time",
+      "real-time"
+     ]
+    },
+    "when": {
+     "type": "string"
+    },
+    "basis": {
+     "enum": [
+      "The Four 360s",
+      "proposed"
+     ]
+    },
+    "pace": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "pattern": "^sor\\.[A-Za-z0-9_.\\-]+$"
+     }
+    },
+    "outside": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "entity",
+       "why",
+       "cadence"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "entity": {
+        "type": "string",
+        "pattern": "^ent\\.[A-Za-z0-9_.\\-]+$"
+       },
+       "why": {
+        "type": "string"
+       },
+       "cadence": {
+        "enum": [
+         "as it happens",
+         "within minutes",
+         "once a day",
+         "once a week",
+         "once a month"
+        ]
+       }
+      }
+     }
+    },
+    "gap": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "decision": {
+     "type": "string"
+    }
+   }
+  },
+  "reads": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "string",
+    "pattern": "^ca\\.[A-Za-z0-9_.\\-]+$"
+   }
+  }
+ }
+}

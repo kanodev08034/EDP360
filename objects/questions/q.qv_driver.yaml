@@ -1,0 +1,20 @@
+id: q.qv_driver
+type: question
+name: Which drivers use more fuel on the same model?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.vehicle360
+asked_by: Fleet manager
+decision: Coaching, not policing
+example_answer: Two drivers explain half of the depot's overrun
+reads:
+- ca.fv_driver
+freshness:
+  cadence: once a month
+  class: batch
+  when: Once a month, for coaching
+  basis: proposed

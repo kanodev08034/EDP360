@@ -1,0 +1,20 @@
+id: pa.charging-session
+type: primary-asset
+name: Charging Session
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+scope: per-entity
+entity: ent.charging-session
+class: event
+kind: Resolved event
+re_keyed_to: EVSE, Charging Connector, Charge Token → Vehicle, Client
+assets:
+  a360.user360: reads
+  a360.vehicle360: built_on
+  a360.infrastructure360: built_on
+tags:
+- V0.3 Baseline

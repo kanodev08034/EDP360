@@ -1,0 +1,11 @@
+id: rule.rd7
+type: rule
+name: RD7
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: register
+rule: A system copy that differs from the register is reported to the system's owner.
+severity: warn

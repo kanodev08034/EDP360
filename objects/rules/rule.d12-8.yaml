@@ -1,0 +1,32 @@
+id: rule.d12-8
+type: rule
+name: D12.8
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d12
+rule: A sponsored Marketing Offer names its sponsor, its dates, its budget and its Marketing Audience.
+severity: quarantine
+kind: entity
+entities:
+- ent.prospect
+- ent.marketing-campaign
+- ent.consent
+- ent.marketing-audience
+- ent.marketing-activation-event
+- ent.marketing-offer
+checks:
+- n: 1
+  text: A sponsored Marketing Offer names its sponsor, its dates, its budget and its Marketing Audience.
+  kind: completeness
+  targets:
+  - ent.marketing-offer#offer_sponsor_ref
+  - ent.marketing-offer#marketing_audience_ref
+  - ent.marketing-offer#offer_budget_amount
+  - ent.marketing-offer#offer_budget_currency
+  - ent.marketing-audience
+  derived: true

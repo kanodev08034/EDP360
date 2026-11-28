@@ -1,0 +1,51 @@
+id: ent.basket-line
+type: entity
+name: Basket Line
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+definition: One product line of a purchase — what was bought, in which category, for how much — received from a partner merchant
+  under a data contract. Counted in groups only, never shown for one person.
+group: C
+class: event
+domain: dom.d06
+generic_sor: sor.merchant-acquiring-settlement
+declared_sor: The partner merchant's receipt data, under a merchant data contract
+assets:
+  a360.user360: built_on
+  a360.merchant360: reads
+business_line: B&E
+standard: GS1 GTIN and GPC product codes
+conformance: not yet checked
+key_fields:
+- field: basket_line_id
+  holds: Identifier
+  type: id, key
+- field: transaction_ref
+  holds: The Transaction
+  type: ref
+- field: merchant_product_category
+  holds: Product category, mapped from the merchant's own
+  type: picklist
+  value_sets:
+  - vs.merchant-product-category
+- field: line_quantity
+  holds: Quantity bought
+  type: number
+- field: line_amount
+  holds: Amount of the line
+  type: number
+- field: line_currency
+  holds: Currency of the line
+  type: code
+  value_sets:
+  - vs.currency
+relations:
+- field: transaction_ref
+  to: ent.transaction
+  kind: reference
+tags:
+- V0.3 Baseline

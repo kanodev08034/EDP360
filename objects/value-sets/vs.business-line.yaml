@@ -1,0 +1,44 @@
+id: vs.business-line
+type: value-set
+name: Business line
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: Benefits & Engagement · Mobility · Complementary Solutions
+scope: global
+tier: 1
+used_by_text: Marketing Audience, Beneficiary, Business Unit, Client, Opportunity, Price List, Solution
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: BENEFITS_ENGAGEMENT
+    label:
+      en: Benefits & Engagement
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: MOBILITY
+    label:
+      en: Mobility
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: COMPLEMENTARY_SOLUTIONS
+    label:
+      en: Complementary Solutions
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

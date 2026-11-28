@@ -1,0 +1,622 @@
+id: dom.d05
+type: domain
+name: D05 Work & Service Management
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  note: which function holds it is to confirm
+  steward: null
+definition: 'Internal work: tickets, incidents, problems and changes, and the observability of Edenred''s own services.'
+family: Internal & Knowledge
+family_definition: 'What the organisation knows and how it works: content, shared data, collaboration and work management.'
+client360_bundle: false
+why: Internal tickets and incidents, not client service
+rule_scope:
+  entities:
+  - ent.work-item
+  - ent.it-incident
+  - ent.it-problem
+  - ent.it-change
+  - ent.application
+  - ent.device
+  - ent.software-licence
+  delivered_by: work_it_service_management
+  bindings_to_check: Jira. The service-management assets for applications, devices and licences, to confirm.
+mcp_server:
+  market_anchor: Jira, ServiceNow.
+  implementation:
+  - group: Core actions
+    basis: B7.6, Wave 1
+    text: 'Atlassian Rovo MCP (Jira, Confluence, Compass) behind the Gateway, under the user''s own Atlassian permissions,
+      with a domain allowlist — an accepted shortcut with an end date, reviewed at each quarterly harvest. Enabled: R0 search
+      issues and read pages; W1 create a ticket from a template, draft an update, propose a change request. Disabled for Crafters:
+      close major incidents, trigger changes, modify SLAs.'
+  - group: Service observability
+    basis: GC, 17 Oct 2026
+    text: Datadog MCP behind the Gateway, under the user's own Datadog role — an accepted shortcut with an end date.
+  groups:
+  - name: Core actions
+    actions:
+    - tool: d05-search-issues-or-incidents-by-project-and-status
+      name: Search issues or incidents by project and status
+      tier: R0
+      action: Search issues / incidents by project and status
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Atlassian Rovo MCP behind the Gateway
+        products:
+        - Jira
+        conditions: Under the user's own Atlassian permissions, with a domain allowlist; an owner and an end date.
+      status: proposal
+    - tool: d05-find-a-wiki-or-runbook-page
+      name: Find a wiki or runbook page
+      tier: R0
+      action: Find a wiki or runbook page
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Atlassian Rovo MCP behind the Gateway
+        products:
+        - Jira
+        conditions: Under the user's own Atlassian permissions, with a domain allowlist; an owner and an end date.
+      status: proposal
+    - tool: d05-get-sla-and-queue-status
+      name: Get SLA and queue status
+      tier: R0
+      action: Get SLA and queue status
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Atlassian Rovo MCP behind the Gateway
+        products:
+        - Jira
+        conditions: Under the user's own Atlassian permissions, with a domain allowlist; an owner and an end date.
+      status: proposal
+    - tool: d05-get-an-incident-s-timeline-and-status
+      name: Get an incident's timeline and status
+      tier: R0
+      action: Get an incident's timeline and status
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Atlassian Rovo MCP behind the Gateway
+        products:
+        - Jira
+        conditions: Under the user's own Atlassian permissions, with a domain allowlist; an owner and an end date.
+      status: proposal
+    - tool: d05-list-open-problems-and-change-requests
+      name: List open problems and change requests
+      tier: R0
+      action: List open problems and change requests
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Atlassian Rovo MCP behind the Gateway
+        products:
+        - Jira
+        conditions: Under the user's own Atlassian permissions, with a domain allowlist; an owner and an end date.
+      status: proposal
+    - tool: d05-retrieve-restricted-incident-or-security-details
+      name: Retrieve restricted incident or security details
+      tier: R1
+      action: Retrieve restricted incident / security details
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Atlassian Rovo MCP behind the Gateway
+        products:
+        - Jira
+        conditions: Under the user's own Atlassian permissions, with a domain allowlist; an owner and an end date.
+      status: proposal
+    - tool: d05-access-a-customer-s-support-case-internals
+      name: Access a customer's support-case internals
+      tier: R1
+      action: Access a customer's support-case internals
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Atlassian Rovo MCP behind the Gateway
+        products:
+        - Jira
+        conditions: Under the user's own Atlassian permissions, with a domain allowlist; an owner and an end date.
+      status: proposal
+    - tool: d05-view-a-problem-rca-containing-sensitive-data
+      name: View a problem RCA containing sensitive data
+      tier: R1
+      action: View a problem RCA containing sensitive data
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Atlassian Rovo MCP behind the Gateway
+        products:
+        - Jira
+        conditions: Under the user's own Atlassian permissions, with a domain allowlist; an owner and an end date.
+      status: proposal
+    - tool: d05-access-security-incident-details
+      name: Access security-incident details
+      tier: R1
+      action: Access security-incident details (restricted)
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Atlassian Rovo MCP behind the Gateway
+        products:
+        - Jira
+        conditions: Under the user's own Atlassian permissions, with a domain allowlist; an owner and an end date.
+      status: proposal
+    - tool: d05-retrieve-change-records-with-production-context
+      name: Retrieve change records with production context
+      tier: R1
+      action: Retrieve change records with production context
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Atlassian Rovo MCP behind the Gateway
+        products:
+        - Jira
+        conditions: Under the user's own Atlassian permissions, with a domain allowlist; an owner and an end date.
+      status: proposal
+    - tool: d05-create-a-ticket-or-incident-from-template
+      name: Create a ticket or incident from template
+      tier: W1
+      action: Create a ticket / incident from template (user confirms)
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Atlassian Rovo MCP behind the Gateway
+        products:
+        - Jira
+        conditions: Under the user's own Atlassian permissions, with a domain allowlist; an owner and an end date.
+      status: proposal
+    - tool: d05-propose-a-problem-record-or-rca-draft
+      name: Propose a problem record or RCA draft
+      tier: W1
+      action: Propose a problem record / RCA draft
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Atlassian Rovo MCP behind the Gateway
+        products:
+        - Jira
+        conditions: Under the user's own Atlassian permissions, with a domain allowlist; an owner and an end date.
+      status: proposal
+    - tool: d05-assign-or-triage-an-issue
+      name: Assign or triage an issue
+      tier: W1
+      action: Assign or triage an issue
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Atlassian Rovo MCP behind the Gateway
+        products:
+        - Jira
+        conditions: Under the user's own Atlassian permissions, with a domain allowlist; an owner and an end date.
+      status: proposal
+    - tool: d05-draft-an-incident-update-or-communication
+      name: Draft an incident update or communication
+      tier: W1
+      action: Draft an incident update / communication
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Atlassian Rovo MCP behind the Gateway
+        products:
+        - Jira
+        conditions: Under the user's own Atlassian permissions, with a domain allowlist; an owner and an end date.
+      status: proposal
+    - tool: d05-propose-a-change-request
+      name: Propose a change request
+      tier: W1
+      action: Propose a change request
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Atlassian Rovo MCP behind the Gateway
+        products:
+        - Jira
+        conditions: Under the user's own Atlassian permissions, with a domain allowlist; an owner and an end date.
+      status: proposal
+    - tool: d05-close-or-resolve-a-major-incident
+      name: Close or resolve a major incident
+      tier: W2
+      action: Close / resolve a major incident
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional: []
+      status: proposal
+    - tool: d05-trigger-a-change-or-deployment-via-workflow
+      name: Trigger a change or deployment via workflow
+      tier: W2
+      action: Trigger a change or deployment via workflow
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional: []
+      status: proposal
+    - tool: d05-modify-sla-or-escalation-rules
+      name: Modify SLA or escalation rules
+      tier: W2
+      action: Modify SLA or escalation rules
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional: []
+      status: proposal
+    - tool: d05-approve-and-execute-a-change-request
+      name: Approve and execute a change request
+      tier: W2
+      action: Approve and execute a change request
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional: []
+      status: proposal
+    - tool: d05-escalate-to-major-incident-and-page-on-call
+      name: Escalate to major-incident and page on-call
+      tier: W2
+      action: Escalate to major-incident and page on-call
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional: []
+      status: proposal
+  - name: Service observability
+    actions:
+    - tool: d05-query-metrics-traces-monitors-dashboards-and-incident-timeli
+      name: Query metrics, traces, monitors, dashboards and incident timelines
+      tier: R0
+      action: Query metrics, traces, monitors, dashboards and incident timelines
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Datadog
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Datadog MCP behind the Gateway
+        products:
+        - Datadog
+        conditions: Under the user's own Datadog role; personal data and secrets redacted at the Gateway; an owner and an
+          end date.
+      status: proposal
+    - tool: d05-query-logs
+      name: Query logs
+      tier: R1
+      action: Query logs (may carry personal data; secrets and personal data redacted at the Gateway)
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Datadog
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Datadog MCP behind the Gateway
+        products:
+        - Datadog
+        conditions: Under the user's own Datadog role; personal data and secrets redacted at the Gateway; an owner and an
+          end date.
+      status: proposal
+    - tool: d05-propose-a-monitor
+      name: Propose a monitor
+      tier: W1
+      action: Propose a monitor
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Datadog
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Datadog MCP behind the Gateway
+        products:
+        - Datadog
+        conditions: Under the user's own Datadog role; personal data and secrets redacted at the Gateway; an owner and an
+          end date.
+      status: proposal
+    - tool: d05-draft-a-notebook
+      name: Draft a notebook
+      tier: W1
+      action: Draft a notebook
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Datadog
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Datadog MCP behind the Gateway
+        products:
+        - Datadog
+        conditions: Under the user's own Datadog role; personal data and secrets redacted at the Gateway; an owner and an
+          end date.
+      status: proposal
+    - tool: d05-propose-an-alert-change
+      name: Propose an alert change
+      tier: W1
+      action: Propose an alert change
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Datadog
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Datadog MCP behind the Gateway
+        products:
+        - Datadog
+        conditions: Under the user's own Datadog role; personal data and secrets redacted at the Gateway; an owner and an
+          end date.
+      status: proposal
+    - tool: d05-mute-monitors
+      name: Mute monitors
+      tier: W2
+      action: Mute monitors
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Datadog
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional: []
+      status: proposal
+    - tool: d05-change-alerting-rules
+      name: Change alerting rules
+      tier: W2
+      action: Change alerting rules
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Datadog
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional: []
+      status: proposal
+    - tool: d05-trigger-a-rollback
+      name: Trigger a rollback
+      tier: W2
+      action: Trigger a rollback
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Datadog
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional: []
+      status: proposal
+  - name: IT assets and applications
+    actions:
+    - tool: d05-get-an-application-s-owner-roles-played-and-status
+      name: Get an application's owner, roles played and status
+      tier: R0
+      action: Get an application's owner, roles played and status
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Atlassian Rovo MCP behind the Gateway
+        products:
+        - Jira
+        conditions: Under the user's own Atlassian permissions, with a domain allowlist; an owner and an end date.
+      status: proposal
+    - tool: d05-get-the-devices-assigned-to-me
+      name: Get the devices assigned to me
+      tier: R0
+      action: Get the devices assigned to me
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Atlassian Rovo MCP behind the Gateway
+        products:
+        - Jira
+        conditions: Under the user's own Atlassian permissions, with a domain allowlist; an owner and an end date.
+      status: proposal
+    - tool: d05-get-licence-seats-used-against-seats-bought
+      name: Get licence seats used against seats bought
+      tier: R0
+      action: Get licence seats used against seats bought
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Atlassian Rovo MCP behind the Gateway
+        products:
+        - Jira
+        conditions: Under the user's own Atlassian permissions, with a domain allowlist; an owner and an end date.
+      status: proposal
+    - tool: d05-get-the-devices-assigned-to-another-person
+      name: Get the devices assigned to another person
+      tier: R1
+      action: Get the devices assigned to another person
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Atlassian Rovo MCP behind the Gateway
+        products:
+        - Jira
+        conditions: Under the user's own Atlassian permissions, with a domain allowlist; an owner and an end date.
+      status: proposal
+    - tool: d05-propose-a-device-request-or-swap
+      name: Propose a device request or swap
+      tier: W1
+      action: Propose a device request or swap
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Atlassian Rovo MCP behind the Gateway
+        products:
+        - Jira
+        conditions: Under the user's own Atlassian permissions, with a domain allowlist; an owner and an end date.
+      status: proposal
+    - tool: d05-propose-a-licence-reallocation
+      name: Propose a licence reallocation
+      tier: W1
+      action: Propose a licence reallocation
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Atlassian Rovo MCP behind the Gateway
+        products:
+        - Jira
+        conditions: Under the user's own Atlassian permissions, with a domain allowlist; an owner and an end date.
+      status: proposal
+    - tool: d05-retire-an-application
+      name: Retire an application
+      tier: W2
+      action: Retire an application
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional: []
+      status: proposal
+    - tool: d05-lock-or-wipe-a-device
+      name: Lock or wipe a device
+      tier: W2
+      action: Lock or wipe a device
+      zone: worktools
+      systems_of_record:
+      - work_it_service_management
+      target:
+        products:
+        - Jira
+        how: Through the D05 domain product, behind the Gateway, under the user's own permissions.
+      transitional: []
+      status: proposal
+  source: 'domains.md (27 Oct 2026): tier tables, extensions (C68), C22 tool names'

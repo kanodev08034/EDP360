@@ -1,0 +1,65 @@
+id: ent.accounting-entry
+type: entity
+name: Accounting Entry
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: 'One posting in the ledger of an Edenred Company: account, amount, period, and the client and solution it concerns
+  where the ledger carries them. It splits business volume and revenue by client, solution and period.'
+group: C
+class: event
+domain: dom.d10
+generic_sor: sor.general-ledger
+declared_sor: Oracle Cloud ERP (SAXO)
+assets:
+  a360.client360: reads
+  a360.finance360: built_on
+business_line: Both
+key_fields:
+- field: accounting_entry_id
+  holds: Identifier
+  type: id, key
+- field: edenred_company_ref
+  holds: The Edenred Company whose books it is in
+  type: ref
+- field: gl_account_ref
+  holds: The GL Account it is posted to
+  type: ref
+- field: accounting_period
+  holds: The accounting month (YYYY-MM)
+  type: period
+- field: posted_date
+  holds: Posting date
+  type: date
+- field: entry_amount
+  holds: Amount, signed
+  type: number
+- field: entry_currency
+  holds: Currency of the amount
+  type: code
+  value_sets:
+  - vs.currency
+- field: client_ref
+  holds: The Client, where the ledger carries it
+  type: ref
+- field: solution_ref
+  holds: The Solution, where the ledger carries it
+  type: ref
+relations:
+- field: edenred_company_ref
+  to: ent.edenred-company
+  kind: reference
+- field: gl_account_ref
+  to: ent.gl-account
+  kind: reference
+- field: client_ref
+  to: ent.client
+  kind: reference
+- field: solution_ref
+  to: ent.solution
+  kind: reference
+tags:
+- V0.3 Baseline

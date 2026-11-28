@@ -1,0 +1,43 @@
+id: evt.knowledge-article
+type: event-type
+name: Knowledge Article changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+entity: ent.knowledge-article
+sor_type: sor.knowledge-documents
+direction: from the source
+topic: group.knowledge-documents.knowledge-article.v1
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: knowledge-article.draft
+  name: Knowledge Article draft
+  field: article_status
+  value_set: vs.entity-status
+  dimension: Knowledge Article
+  to: DRAFT
+- event: knowledge-article.published
+  name: Knowledge Article published
+  field: article_status
+  value_set: vs.entity-status
+  dimension: Knowledge Article
+  to: PUBLISHED
+- event: knowledge-article.archived
+  name: Knowledge Article archived
+  field: article_status
+  value_set: vs.entity-status
+  dimension: Knowledge Article
+  to: ARCHIVED
+privacy:
+  level: none
+  fields: []
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.knowledge-article

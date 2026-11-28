@@ -1,0 +1,81 @@
+id: ent.opportunity
+type: entity
+name: Opportunity
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: An active sales pursuit against a Client.
+group: B
+class: document
+domain: dom.d11
+generic_sor: sor.sales
+declared_sor: Salesforce
+assets:
+  a360.client360: built_on
+  a360.merchant360: reads
+business_line: Both
+key_fields:
+- field: opportunity_id
+  holds: Identifier
+  type: id, key
+- field: client_ref
+  holds: The Client
+  type: ref, required
+- field: opportunity_name
+  holds: Deal name
+  type: text
+- field: opportunity_stage
+  holds: Pipeline stage
+  type: picklist, required
+  value_sets:
+  - vs.opportunity-stage
+- field: opportunity_amount
+  holds: Expected value
+  type: currency
+- field: opportunity_currency
+  holds: Currency of the expected value
+  type: code
+  value_sets:
+  - vs.currency
+- field: expected_close_date
+  holds: Expected close
+  type: date, required
+- field: business_line
+  holds: Benefits & Engagement or Mobility deal
+  type: picklist
+  value_sets:
+  - vs.business-line
+- field: win_probability_percent
+  holds: Win likelihood
+  type: '%, stage-driven'
+- field: marketing_campaign_ref
+  holds: The Marketing Campaign it came from
+  type: ref
+- field: solution_family
+  holds: Product scope
+  type: picklist
+  value_sets:
+  - vs.solution-family
+- field: loss_reason_code
+  holds: Why it was lost
+  type: picklist
+  value_sets:
+  - vs.reason-code
+- field: opportunity_owner_employee_ref
+  holds: The sales representative, an Employee
+  type: ref
+relations:
+- field: client_ref
+  to: ent.client
+  kind: reference
+- field: marketing_campaign_ref
+  to: ent.marketing-campaign
+  kind: reference
+- field: opportunity_owner_employee_ref
+  to: ent.employee
+  kind: reference
+tags:
+- V0.3 Baseline

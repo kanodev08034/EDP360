@@ -1,0 +1,14 @@
+id: prop.review-opportunity-stage
+type: proposal
+name: Review the proposed values of Opportunity stage (9)
+raised_by: Head of Assets Engineering & Acceleration
+raised_on: '2026-10-30'
+status: ruled
+review_by: role.bl-data-owner
+business_line: each
+source: 'the proposal basis of the list: the standard Salesforce opportunity stages, which the Salesforce target architecture
+  names for relationship sales (§11.4)'
+targets:
+- vs.opportunity-stage
+comments: []
+ruling: rul.reference-values-baseline

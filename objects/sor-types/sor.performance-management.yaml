@@ -1,0 +1,18 @@
+id: sor.performance-management
+type: sor-type
+name: Performance management
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: performance_management
+group: Money
+masters:
+- ent.business-unit
+- ent.plan-figure
+domains:
+- dom.d03
+domains_text: D03 Enterprise Data & Referential
+tags:
+- V0.3 Baseline

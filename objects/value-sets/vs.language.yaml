@@ -1,0 +1,1682 @@
+id: vs.language
+type: value-set
+name: Language
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: ISO 639-1 codes (fr, nl, en, es, pt…)
+scope: global
+tier: 1
+used_by_text: Client Contact, Knowledge Article
+standard: ISO 639-1
+conformance: conforms
+review_date: null
+enumerated: true
+external:
+  standard: ISO 639-1
+  version: iso-codes, as installed
+proposal_basis: ISO 639-1 (the two-letter codes of ISO 639-2), from the iso-codes package; labels from Unicode CLDR
+dimensions:
+- name: ISO 639-1
+  values:
+  - code: aa
+    label:
+      en: Afar
+      fr: afar
+      es: afar
+      pt: afar
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ab
+    label:
+      en: Abkhazian
+      fr: abkhaze
+      es: abjasio
+      pt: abcázio
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: af
+    label:
+      en: Afrikaans
+      fr: afrikaans
+      es: afrikáans
+      pt: africâner
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ak
+    label:
+      en: Akan
+      fr: akan
+      es: akan
+      pt: akan
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: am
+    label:
+      en: Amharic
+      fr: amharique
+      es: amárico
+      pt: amárico
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ar
+    label:
+      en: Arabic
+      fr: arabe
+      es: árabe
+      pt: árabe
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: an
+    label:
+      en: Aragonese
+      fr: aragonais
+      es: aragonés
+      pt: aragonês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: as
+    label:
+      en: Assamese
+      fr: assamais
+      es: asamés
+      pt: assamês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: av
+    label:
+      en: Avaric
+      fr: avar
+      es: avar
+      pt: avárico
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ae
+    label:
+      en: Avestan
+      fr: avestique
+      es: avéstico
+      pt: avéstico
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ay
+    label:
+      en: Aymara
+      fr: aymara
+      es: aimara
+      pt: aimará
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: az
+    label:
+      en: Azerbaijani
+      fr: azerbaïdjanais
+      es: azerbaiyano
+      pt: azerbaijano
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ba
+    label:
+      en: Bashkir
+      fr: bachkir
+      es: baskir
+      pt: bashkir
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: bm
+    label:
+      en: Bambara
+      fr: bambara
+      es: bambara
+      pt: bambara
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: be
+    label:
+      en: Belarusian
+      fr: biélorusse
+      es: bielorruso
+      pt: bielorrusso
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: bn
+    label:
+      en: Bangla
+      fr: bengali
+      es: bengalí
+      pt: bengali
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: bh
+    label:
+      en: Bihari languages
+      fr: null
+      es: null
+      pt: null
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: bi
+    label:
+      en: Bislama
+      fr: bichelamar
+      es: bislama
+      pt: bislamá
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: bo
+    label:
+      en: Tibetan
+      fr: tibétain
+      es: tibetano
+      pt: tibetano
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: bs
+    label:
+      en: Bosnian
+      fr: bosniaque
+      es: bosnio
+      pt: bósnio
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: br
+    label:
+      en: Breton
+      fr: breton
+      es: bretón
+      pt: bretão
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: bg
+    label:
+      en: Bulgarian
+      fr: bulgare
+      es: búlgaro
+      pt: búlgaro
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ca
+    label:
+      en: Catalan
+      fr: catalan
+      es: catalán
+      pt: catalão
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: cs
+    label:
+      en: Czech
+      fr: tchèque
+      es: checo
+      pt: tcheco
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ch
+    label:
+      en: Chamorro
+      fr: chamorro
+      es: chamorro
+      pt: chamorro
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ce
+    label:
+      en: Chechen
+      fr: tchétchène
+      es: checheno
+      pt: checheno
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: cu
+    label:
+      en: Church Slavic
+      fr: slavon d’église
+      es: eslavo eclesiástico
+      pt: eslavo eclesiástico
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: cv
+    label:
+      en: Chuvash
+      fr: tchouvache
+      es: chuvasio
+      pt: tchuvache
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: kw
+    label:
+      en: Cornish
+      fr: cornique
+      es: córnico
+      pt: córnico
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: co
+    label:
+      en: Corsican
+      fr: corse
+      es: corso
+      pt: corso
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: cr
+    label:
+      en: Cree
+      fr: cree
+      es: cree
+      pt: cree
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: cy
+    label:
+      en: Welsh
+      fr: gallois
+      es: galés
+      pt: galês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: da
+    label:
+      en: Danish
+      fr: danois
+      es: danés
+      pt: dinamarquês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: de
+    label:
+      en: German
+      fr: allemand
+      es: alemán
+      pt: alemão
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: dv
+    label:
+      en: Divehi
+      fr: maldivien
+      es: divehi
+      pt: divehi
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: dz
+    label:
+      en: Dzongkha
+      fr: dzongkha
+      es: dzongkha
+      pt: dzonga
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: el
+    label:
+      en: Greek
+      fr: grec
+      es: griego
+      pt: grego
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: en
+    label:
+      en: English
+      fr: anglais
+      es: inglés
+      pt: inglês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: eo
+    label:
+      en: Esperanto
+      fr: espéranto
+      es: esperanto
+      pt: esperanto
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: et
+    label:
+      en: Estonian
+      fr: estonien
+      es: estonio
+      pt: estoniano
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: eu
+    label:
+      en: Basque
+      fr: basque
+      es: euskera
+      pt: basco
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ee
+    label:
+      en: Ewe
+      fr: éwé
+      es: ewé
+      pt: ewe
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: fo
+    label:
+      en: Faroese
+      fr: féroïen
+      es: feroés
+      pt: feroês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: fa
+    label:
+      en: Persian
+      fr: persan
+      es: persa
+      pt: persa
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: fj
+    label:
+      en: Fijian
+      fr: fidjien
+      es: fiyiano
+      pt: fijiano
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: fi
+    label:
+      en: Finnish
+      fr: finnois
+      es: finés
+      pt: finlandês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: fr
+    label:
+      en: French
+      fr: français
+      es: francés
+      pt: francês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: fy
+    label:
+      en: Western Frisian
+      fr: frison occidental
+      es: frisón occidental
+      pt: frísio ocidental
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ff
+    label:
+      en: Fula
+      fr: peul
+      es: fula
+      pt: fula
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: gd
+    label:
+      en: Scottish Gaelic
+      fr: gaélique écossais
+      es: gaélico escocés
+      pt: gaélico escocês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ga
+    label:
+      en: Irish
+      fr: irlandais
+      es: irlandés
+      pt: irlandês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: gl
+    label:
+      en: Galician
+      fr: galicien
+      es: gallego
+      pt: galego
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: gv
+    label:
+      en: Manx
+      fr: mannois
+      es: manés
+      pt: manx
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: gn
+    label:
+      en: Guarani
+      fr: guarani
+      es: guaraní
+      pt: guarani
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: gu
+    label:
+      en: Gujarati
+      fr: goudjarati
+      es: guyaratí
+      pt: guzerate
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ht
+    label:
+      en: Haitian Creole
+      fr: créole haïtien
+      es: criollo haitiano
+      pt: haitiano
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ha
+    label:
+      en: Hausa
+      fr: haoussa
+      es: hausa
+      pt: hauçá
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: he
+    label:
+      en: Hebrew
+      fr: hébreu
+      es: hebreo
+      pt: hebraico
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: hz
+    label:
+      en: Herero
+      fr: héréro
+      es: herero
+      pt: herero
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: hi
+    label:
+      en: Hindi
+      fr: hindi
+      es: hindi
+      pt: híndi
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ho
+    label:
+      en: Hiri Motu
+      fr: hiri motu
+      es: hiri motu
+      pt: hiri motu
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: hr
+    label:
+      en: Croatian
+      fr: croate
+      es: croata
+      pt: croata
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: hu
+    label:
+      en: Hungarian
+      fr: hongrois
+      es: húngaro
+      pt: húngaro
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: hy
+    label:
+      en: Armenian
+      fr: arménien
+      es: armenio
+      pt: armênio
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ig
+    label:
+      en: Igbo
+      fr: igbo
+      es: igbo
+      pt: igbo
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: io
+    label:
+      en: Ido
+      fr: ido
+      es: ido
+      pt: ido
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ii
+    label:
+      en: Sichuan Yi
+      fr: yi du Sichuan
+      es: yi de Sichuán
+      pt: sichuan yi
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: iu
+    label:
+      en: Inuktitut
+      fr: inuktitut
+      es: inuktitut
+      pt: inuktitut
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ie
+    label:
+      en: Interlingue
+      fr: interlingue
+      es: interlingue
+      pt: interlingue
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ia
+    label:
+      en: Interlingua
+      fr: interlingua
+      es: interlingua
+      pt: interlíngua
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: id
+    label:
+      en: Indonesian
+      fr: indonésien
+      es: indonesio
+      pt: indonésio
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ik
+    label:
+      en: Inupiaq
+      fr: inupiaq
+      es: inupiaq
+      pt: inupiaque
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: is
+    label:
+      en: Icelandic
+      fr: islandais
+      es: islandés
+      pt: islandês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: it
+    label:
+      en: Italian
+      fr: italien
+      es: italiano
+      pt: italiano
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: jv
+    label:
+      en: Javanese
+      fr: javanais
+      es: javanés
+      pt: javanês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ja
+    label:
+      en: Japanese
+      fr: japonais
+      es: japonés
+      pt: japonês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: kl
+    label:
+      en: Kalaallisut
+      fr: groenlandais
+      es: groenlandés
+      pt: groenlandês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: kn
+    label:
+      en: Kannada
+      fr: kannada
+      es: canarés
+      pt: canarim
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ks
+    label:
+      en: Kashmiri
+      fr: cachemiri
+      es: cachemir
+      pt: caxemira
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ka
+    label:
+      en: Georgian
+      fr: géorgien
+      es: georgiano
+      pt: georgiano
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: kr
+    label:
+      en: Kanuri
+      fr: kanouri
+      es: kanuri
+      pt: canúri
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: kk
+    label:
+      en: Kazakh
+      fr: kazakh
+      es: kazajo
+      pt: cazaque
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: km
+    label:
+      en: Khmer
+      fr: khmer
+      es: jemer
+      pt: khmer
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ki
+    label:
+      en: Kikuyu
+      fr: kikuyu
+      es: kikuyu
+      pt: quicuio
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: rw
+    label:
+      en: Kinyarwanda
+      fr: kinyarwanda
+      es: kinyarwanda
+      pt: quiniaruanda
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ky
+    label:
+      en: Kyrgyz
+      fr: kirghize
+      es: kirguís
+      pt: quirguiz
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: kv
+    label:
+      en: Komi
+      fr: komi
+      es: komi
+      pt: komi
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: kg
+    label:
+      en: Kongo
+      fr: kikongo
+      es: kongo
+      pt: congolês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ko
+    label:
+      en: Korean
+      fr: coréen
+      es: coreano
+      pt: coreano
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: kj
+    label:
+      en: Kuanyama
+      fr: kuanyama
+      es: kuanyama
+      pt: cuanhama
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ku
+    label:
+      en: Kurdish
+      fr: kurde
+      es: kurdo
+      pt: curdo
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: lo
+    label:
+      en: Lao
+      fr: lao
+      es: lao
+      pt: laosiano
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: la
+    label:
+      en: Latin
+      fr: latin
+      es: latín
+      pt: latim
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: lv
+    label:
+      en: Latvian
+      fr: letton
+      es: letón
+      pt: letão
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: li
+    label:
+      en: Limburgish
+      fr: limbourgeois
+      es: limburgués
+      pt: limburguês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ln
+    label:
+      en: Lingala
+      fr: lingala
+      es: lingala
+      pt: lingala
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: lt
+    label:
+      en: Lithuanian
+      fr: lituanien
+      es: lituano
+      pt: lituano
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: lb
+    label:
+      en: Luxembourgish
+      fr: luxembourgeois
+      es: luxemburgués
+      pt: luxemburguês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: lu
+    label:
+      en: Luba-Katanga
+      fr: luba-katanga (kiluba)
+      es: luba-katanga
+      pt: luba-catanga
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: lg
+    label:
+      en: Ganda
+      fr: ganda
+      es: ganda
+      pt: luganda
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: mh
+    label:
+      en: Marshallese
+      fr: marshallais
+      es: marshalés
+      pt: marshalês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ml
+    label:
+      en: Malayalam
+      fr: malayalam
+      es: malayálam
+      pt: malaiala
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: mr
+    label:
+      en: Marathi
+      fr: marathi
+      es: maratí
+      pt: marati
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: mk
+    label:
+      en: Macedonian
+      fr: macédonien
+      es: macedonio
+      pt: macedônio
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: mg
+    label:
+      en: Malagasy
+      fr: malgache
+      es: malgache
+      pt: malgaxe
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: mt
+    label:
+      en: Maltese
+      fr: maltais
+      es: maltés
+      pt: maltês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: mn
+    label:
+      en: Mongolian
+      fr: mongol
+      es: mongol
+      pt: mongol
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: mi
+    label:
+      en: Māori
+      fr: maori
+      es: maorí
+      pt: maori
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ms
+    label:
+      en: Malay
+      fr: malais
+      es: malayo
+      pt: malaio
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: my
+    label:
+      en: Burmese
+      fr: birman
+      es: birmano
+      pt: birmanês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: na
+    label:
+      en: Nauru
+      fr: nauruan
+      es: nauruano
+      pt: nauruano
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: nv
+    label:
+      en: Navajo
+      fr: navajo
+      es: navajo
+      pt: navajo
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: nr
+    label:
+      en: South Ndebele
+      fr: ndébélé du Sud
+      es: ndebele meridional
+      pt: ndebele do sul
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: nd
+    label:
+      en: North Ndebele
+      fr: ndébélé du Nord
+      es: ndebele septentrional
+      pt: ndebele do norte
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ng
+    label:
+      en: Ndonga
+      fr: ndonga
+      es: ndonga
+      pt: dongo
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ne
+    label:
+      en: Nepali
+      fr: népalais
+      es: nepalí
+      pt: nepalês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: nl
+    label:
+      en: Dutch
+      fr: néerlandais
+      es: neerlandés
+      pt: holandês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: nn
+    label:
+      en: Norwegian Nynorsk
+      fr: norvégien nynorsk
+      es: noruego nynorsk
+      pt: nynorsk norueguês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: nb
+    label:
+      en: Norwegian Bokmål
+      fr: norvégien bokmål
+      es: noruego bokmal
+      pt: bokmål norueguês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: 'no'
+    label:
+      en: Norwegian
+      fr: norvégien
+      es: noruego
+      pt: norueguês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ny
+    label:
+      en: Nyanja
+      fr: chewa
+      es: nyanja
+      pt: nianja
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: oc
+    label:
+      en: Occitan
+      fr: occitan
+      es: occitano
+      pt: occitânico
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: oj
+    label:
+      en: Ojibwa
+      fr: ojibwa
+      es: ojibwa
+      pt: ojibwa
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: or
+    label:
+      en: Odia
+      fr: odia
+      es: oriya
+      pt: oriá
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: om
+    label:
+      en: Oromo
+      fr: oromo
+      es: oromo
+      pt: oromo
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: os
+    label:
+      en: Ossetic
+      fr: ossète
+      es: osético
+      pt: osseto
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: pa
+    label:
+      en: Punjabi
+      fr: pendjabi
+      es: punyabí
+      pt: panjabi
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: pi
+    label:
+      en: Pali
+      fr: pali
+      es: pali
+      pt: páli
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: pl
+    label:
+      en: Polish
+      fr: polonais
+      es: polaco
+      pt: polonês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: pt
+    label:
+      en: Portuguese
+      fr: portugais
+      es: portugués
+      pt: português
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ps
+    label:
+      en: Pashto
+      fr: pachto
+      es: pastún
+      pt: pashto
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: qu
+    label:
+      en: Quechua
+      fr: quechua
+      es: quechua
+      pt: quíchua
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: rm
+    label:
+      en: Romansh
+      fr: romanche
+      es: romanche
+      pt: romanche
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ro
+    label:
+      en: Romanian
+      fr: roumain
+      es: rumano
+      pt: romeno
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: rn
+    label:
+      en: Rundi
+      fr: roundi
+      es: kirundi
+      pt: rundi
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ru
+    label:
+      en: Russian
+      fr: russe
+      es: ruso
+      pt: russo
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: sg
+    label:
+      en: Sango
+      fr: sango
+      es: sango
+      pt: sango
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: sa
+    label:
+      en: Sanskrit
+      fr: sanskrit
+      es: sánscrito
+      pt: sânscrito
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: si
+    label:
+      en: Sinhala
+      fr: cingalais
+      es: cingalés
+      pt: cingalês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: sk
+    label:
+      en: Slovak
+      fr: slovaque
+      es: eslovaco
+      pt: eslovaco
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: sl
+    label:
+      en: Slovenian
+      fr: slovène
+      es: esloveno
+      pt: esloveno
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: se
+    label:
+      en: Northern Sami
+      fr: same du Nord
+      es: sami septentrional
+      pt: sami setentrional
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: sm
+    label:
+      en: Samoan
+      fr: samoan
+      es: samoano
+      pt: samoano
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: sn
+    label:
+      en: Shona
+      fr: shona
+      es: shona
+      pt: xona
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: sd
+    label:
+      en: Sindhi
+      fr: sindhi
+      es: sindi
+      pt: sindi
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: so
+    label:
+      en: Somali
+      fr: somali
+      es: somalí
+      pt: somali
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: st
+    label:
+      en: Southern Sotho
+      fr: sotho du Sud
+      es: sotho meridional
+      pt: soto do sul
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: es
+    label:
+      en: Spanish
+      fr: espagnol
+      es: español
+      pt: espanhol
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: sq
+    label:
+      en: Albanian
+      fr: albanais
+      es: albanés
+      pt: albanês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: sc
+    label:
+      en: Sardinian
+      fr: sarde
+      es: sardo
+      pt: sardo
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: sr
+    label:
+      en: Serbian
+      fr: serbe
+      es: serbio
+      pt: sérvio
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ss
+    label:
+      en: Swati
+      fr: swati
+      es: suazi
+      pt: suázi
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: su
+    label:
+      en: Sundanese
+      fr: soundanais
+      es: sundanés
+      pt: sundanês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: sw
+    label:
+      en: Swahili
+      fr: swahili
+      es: suajili
+      pt: suaíli
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: sv
+    label:
+      en: Swedish
+      fr: suédois
+      es: sueco
+      pt: sueco
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ty
+    label:
+      en: Tahitian
+      fr: tahitien
+      es: tahitiano
+      pt: taitiano
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ta
+    label:
+      en: Tamil
+      fr: tamoul
+      es: tamil
+      pt: tâmil
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: tt
+    label:
+      en: Tatar
+      fr: tatar
+      es: tártaro
+      pt: tártaro
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: te
+    label:
+      en: Telugu
+      fr: télougou
+      es: telugu
+      pt: télugo
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: tg
+    label:
+      en: Tajik
+      fr: tadjik
+      es: tayiko
+      pt: tadjique
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: tl
+    label:
+      en: Tagalog
+      fr: tagalog
+      es: tagalo
+      pt: tagalo
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: th
+    label:
+      en: Thai
+      fr: thaï
+      es: tailandés
+      pt: tailandês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ti
+    label:
+      en: Tigrinya
+      fr: tigrigna
+      es: tigriña
+      pt: tigrínia
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: to
+    label:
+      en: Tongan
+      fr: tongien
+      es: tongano
+      pt: tonganês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: tn
+    label:
+      en: Tswana
+      fr: tswana
+      es: setsuana
+      pt: tswana
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ts
+    label:
+      en: Tsonga
+      fr: tsonga
+      es: tsonga
+      pt: tsonga
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: tk
+    label:
+      en: Turkmen
+      fr: turkmène
+      es: turcomano
+      pt: turcomeno
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: tr
+    label:
+      en: Turkish
+      fr: turc
+      es: turco
+      pt: turco
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: tw
+    label:
+      en: Twi
+      fr: twi
+      es: twi
+      pt: twi
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ug
+    label:
+      en: Uyghur
+      fr: ouïghour
+      es: uigur
+      pt: uigur
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: uk
+    label:
+      en: Ukrainian
+      fr: ukrainien
+      es: ucraniano
+      pt: ucraniano
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ur
+    label:
+      en: Urdu
+      fr: ourdou
+      es: urdu
+      pt: urdu
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: uz
+    label:
+      en: Uzbek
+      fr: ouzbek
+      es: uzbeko
+      pt: uzbeque
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: ve
+    label:
+      en: Venda
+      fr: venda
+      es: venda
+      pt: venda
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: vi
+    label:
+      en: Vietnamese
+      fr: vietnamien
+      es: vietnamita
+      pt: vietnamita
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: vo
+    label:
+      en: Volapük
+      fr: volapük
+      es: volapük
+      pt: volapuque
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: wa
+    label:
+      en: Walloon
+      fr: wallon
+      es: valón
+      pt: valão
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: wo
+    label:
+      en: Wolof
+      fr: wolof
+      es: wólof
+      pt: uolofe
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: xh
+    label:
+      en: Xhosa
+      fr: xhosa
+      es: xhosa
+      pt: xhosa
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: yi
+    label:
+      en: Yiddish
+      fr: yiddish
+      es: yidis
+      pt: iídiche
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: yo
+    label:
+      en: Yoruba
+      fr: yoruba
+      es: yoruba
+      pt: iorubá
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: za
+    label:
+      en: Zhuang
+      fr: zhuang
+      es: zhuang
+      pt: zhuang
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: zh
+    label:
+      en: Chinese
+      fr: chinois
+      es: chino
+      pt: chinês
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+  - code: zu
+    label:
+      en: Zulu
+      fr: zoulou
+      es: zulú
+      pt: zulu
+    ruling: rul.standard-values
+    valid_from: '2026-10-30'
+    valid_to: null
+tags:
+- V0.3 Baseline

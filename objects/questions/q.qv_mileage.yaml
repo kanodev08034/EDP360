@@ -1,0 +1,20 @@
+id: q.qv_mileage
+type: question
+name: Will I exceed the contract mileage?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.vehicle360
+asked_by: Fleet manager
+decision: Swap vehicles between drivers before penalties
+example_answer: Pickup 004521 will exceed its contract mileage by 8,000 km in June
+reads:
+- ca.fv_mileage
+freshness:
+  cadence: once a week
+  class: batch
+  when: Once a week, to swap vehicles before penalties
+  basis: proposed

@@ -1,0 +1,32 @@
+id: pa.interaction
+type: primary-asset
+name: Interaction
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  note: each source's domain owner
+  steward: null
+scope: across-entities
+built_from:
+- ent.voice-call
+- ent.written-conversation
+- ent.sales-activity
+- ent.service-case
+- ent.marketing-activation-event
+- ent.survey-response
+kind: Resolved event, across entities
+identity: The source record ID of each exchange; one row per exchange, never merged across sources
+history: Append-only; the outcome is dated
+resolution: Party → Client Contact, user, driver or merchant contact → Client, user, vehicle or merchant, as of the exchange
+common_fields: 'party · subject · channel (Interaction channel) · direction (Interaction direction) · purpose (Interaction
+  purpose: commercial or care) · team · handled by (person or agent) · outcome · time · source'
+coverage: Exchanges resolved to no subject; channels with no source in the instance
+assets:
+  Client360: built_on
+  User360: reads
+  Vehicle360: reads
+  Merchant360: reads
+tags:
+- V0.3 Baseline

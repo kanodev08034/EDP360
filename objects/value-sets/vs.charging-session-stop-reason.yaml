@@ -1,0 +1,106 @@
+id: vs.charging-session-stop-reason
+type: value-set
+name: Charging session stop reason
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: role.register-steward
+kind: value set
+summary: 'why a charge stopped: the driver, a remote command, the vehicle unplugged or full, a limit reached, de-authorised,
+  an emergency stop, a power loss, a reboot or reset, an unlock (OCPP)'
+scope: global
+tier: 1
+used_by_text: Charging Session, Charging Visit
+standard: OCPP 1.6 Reason; OCPP 2.0.1 ReasonEnumType — OCPI sessions do not carry it
+conformance: conforms
+review_date: null
+enumerated: true
+proposal_basis: 'derived from the V0.4 Baseline summary: one value per item, codes and labels to confirm by a steward'
+dimensions:
+- name: values
+  values:
+  - code: DRIVER
+    label:
+      en: driver
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: REMOTE_COMMAND
+    label:
+      en: remote command
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: VEHICLE_UNPLUGGED_OR_FULL
+    label:
+      en: vehicle unplugged or full
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: LIMIT_REACHED
+    label:
+      en: limit reached
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: DE_AUTHORISED
+    label:
+      en: de-authorised
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: EMERGENCY_STOP
+    label:
+      en: emergency stop
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: POWER_LOSS
+    label:
+      en: power loss
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: REBOOT_OR_RESET
+    label:
+      en: reboot or reset
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: UNLOCK
+    label:
+      en: unlock
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+tags:
+- V0.4 Baseline

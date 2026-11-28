@@ -1,0 +1,492 @@
+id: dom.d04
+type: domain
+name: D04 People & Collaboration
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  note: which function holds it is to confirm
+  steward: null
+definition: Mail, calendars, chats, meetings and shared documents; and Edenred's own people and offices (C68).
+family: Internal & Knowledge
+family_definition: 'What the organisation knows and how it works: content, shared data, collaboration and work management.'
+client360_bundle: false
+why: Mail and documents are not read into Client360
+rule_scope:
+  entities:
+  - ent.workplace-document
+  - ent.employee
+  - ent.organisation-unit
+  - ent.office
+  delivered_by: knowledge_documents · human_resources · workplace_facilities
+  bindings_to_check: Microsoft 365, with Purview labels. Workday for people, organisation units and work locations, to confirm
+    per country; a data-protection impact assessment before any binding of Employee.
+mcp_server:
+  market_anchor: Microsoft 365; the HR and facilities systems for Edenred's own people and offices (C68).
+  implementation:
+  - group: Core actions
+    basis: B7.6, Wave 1
+    text: 'Microsoft 365, native in the Workplace runtime (EdenSpark on Cowork): R0 search and summarise, W1 drafts. All W2
+      is disabled for Crafters: external send, external share, delete, broadcast. Native M365 access does not pass through
+      the Gateway; it is the recorded exception B7.5, governed by labels and Purview.'
+  groups:
+  - name: Core actions
+    actions:
+    - tool: d04-search-mailbox-or-get-calendar-availability
+      name: Search mailbox or get calendar availability
+      tier: R0
+      action: Search mailbox / get calendar availability
+      zone: worktools
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Microsoft 365
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Microsoft 365, native in the Workplace runtime
+        products:
+        - Microsoft 365
+        conditions: Outside the Gateway; governed by sensitivity labels and Purview; drafts only, never sent or shared.
+      status: proposal
+    - tool: d04-find-a-shared-document
+      name: Find a shared document
+      tier: R0
+      action: Find a shared document
+      zone: worktools
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Microsoft 365
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Microsoft 365, native in the Workplace runtime
+        products:
+        - Microsoft 365
+        conditions: Outside the Gateway; governed by sensitivity labels and Purview; drafts only, never sent or shared.
+      status: proposal
+    - tool: d04-summarise-a-meeting-or-thread
+      name: Summarise a meeting or thread
+      tier: R0
+      action: Summarise a meeting or thread
+      zone: worktools
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Microsoft 365
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Microsoft 365, native in the Workplace runtime
+        products:
+        - Microsoft 365
+        conditions: Outside the Gateway; governed by sensitivity labels and Purview; drafts only, never sent or shared.
+      status: proposal
+    - tool: d04-get-a-contact-s-availability-and-working-hours
+      name: Get a contact's availability and working hours
+      tier: R0
+      action: Get a contact's availability and working hours
+      zone: worktools
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Microsoft 365
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Microsoft 365, native in the Workplace runtime
+        products:
+        - Microsoft 365
+        conditions: Outside the Gateway; governed by sensitivity labels and Purview; drafts only, never sent or shared.
+      status: proposal
+    - tool: d04-search-team-channels-and-posts
+      name: Search team channels and posts
+      tier: R0
+      action: Search team channels and posts
+      zone: worktools
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Microsoft 365
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Microsoft 365, native in the Workplace runtime
+        products:
+        - Microsoft 365
+        conditions: Outside the Gateway; governed by sensitivity labels and Purview; drafts only, never sent or shared.
+      status: proposal
+    - tool: d04-access-a-delegated-restricted-mailbox-or-calendar
+      name: Access a delegated restricted mailbox or calendar
+      tier: R1
+      action: Access a delegated restricted mailbox / calendar
+      zone: worktools
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Microsoft 365
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Microsoft 365, native in the Workplace runtime
+        products:
+        - Microsoft 365
+        conditions: Outside the Gateway; governed by sensitivity labels and Purview; drafts only, never sent or shared.
+      status: proposal
+    - tool: d04-retrieve-a-confidentially-shared-document
+      name: Retrieve a confidentially-shared document
+      tier: R1
+      action: Retrieve a confidentially-shared document
+      zone: worktools
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Microsoft 365
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Microsoft 365, native in the Workplace runtime
+        products:
+        - Microsoft 365
+        conditions: Outside the Gateway; governed by sensitivity labels and Purview; drafts only, never sent or shared.
+      status: proposal
+    - tool: d04-access-private-chat-history
+      name: Access private chat history
+      tier: R1
+      action: Access private chat history
+      zone: worktools
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Microsoft 365
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Microsoft 365, native in the Workplace runtime
+        products:
+        - Microsoft 365
+        conditions: Outside the Gateway; governed by sensitivity labels and Purview; drafts only, never sent or shared.
+      status: proposal
+    - tool: d04-access-a-confidential-meeting-recording-or-transcript
+      name: Access a confidential meeting recording or transcript
+      tier: R1
+      action: Access a confidential meeting recording / transcript
+      zone: worktools
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Microsoft 365
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Microsoft 365, native in the Workplace runtime
+        products:
+        - Microsoft 365
+        conditions: Outside the Gateway; governed by sensitivity labels and Purview; drafts only, never sent or shared.
+      status: proposal
+    - tool: d04-retrieve-a-document-restricted-to-a-security-group
+      name: Retrieve a document restricted to a security group
+      tier: R1
+      action: Retrieve a document restricted to a security group
+      zone: worktools
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Microsoft 365
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Microsoft 365, native in the Workplace runtime
+        products:
+        - Microsoft 365
+        conditions: Outside the Gateway; governed by sensitivity labels and Purview; drafts only, never sent or shared.
+      status: proposal
+    - tool: d04-create-a-draft-email
+      name: Create a draft email
+      tier: W1
+      action: Create a draft email (never auto-send)
+      zone: worktools
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Microsoft 365
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Microsoft 365, native in the Workplace runtime
+        products:
+        - Microsoft 365
+        conditions: Outside the Gateway; governed by sensitivity labels and Purview; drafts only, never sent or shared.
+      status: proposal
+    - tool: schedule-a-meeting
+      name: Schedule a meeting
+      tier: W1
+      action: Schedule or propose a meeting
+      zone: master
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Confluence & SharePoint
+        - Microsoft 365
+        how: Writes to the System of Record through the domain tool — a person confirms.
+      transitional:
+      - option: Staging area with an approval backlog
+        products:
+        - Staging area
+        - Approval backlog
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      - option: 'Draft only: the agent prepares, a person enters it'
+        products:
+        - Confluence & SharePoint
+        conditions: Nothing is written by the agent; the person keys it in the System of Record.
+      status: proposal
+    - tool: d04-draft-and-share-an-internal-document
+      name: Draft and share an internal document
+      tier: W1
+      action: Draft and share an internal document
+      zone: worktools
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Microsoft 365
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Microsoft 365, native in the Workplace runtime
+        products:
+        - Microsoft 365
+        conditions: Outside the Gateway; governed by sensitivity labels and Purview; drafts only, never sent or shared.
+      status: proposal
+    - tool: d04-draft-a-chat-message-or-announcement
+      name: Draft a chat message or announcement
+      tier: W1
+      action: Draft a chat message or announcement
+      zone: worktools
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Microsoft 365
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Microsoft 365, native in the Workplace runtime
+        products:
+        - Microsoft 365
+        conditions: Outside the Gateway; governed by sensitivity labels and Purview; drafts only, never sent or shared.
+      status: proposal
+    - tool: d04-propose-a-calendar-reschedule
+      name: Propose a calendar reschedule
+      tier: W1
+      action: Propose a calendar reschedule
+      zone: worktools
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Microsoft 365
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: Microsoft 365, native in the Workplace runtime
+        products:
+        - Microsoft 365
+        conditions: Outside the Gateway; governed by sensitivity labels and Purview; drafts only, never sent or shared.
+      status: proposal
+    - tool: d04-send-email-to-external-recipients
+      name: Send email to external recipients
+      tier: W2
+      action: Send email to external recipients
+      zone: worktools
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Microsoft 365
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional: []
+      status: proposal
+    - tool: d04-share-a-document-or-link-externally
+      name: Share a document or link externally
+      tier: W2
+      action: Share a document or link externally
+      zone: worktools
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Microsoft 365
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional: []
+      status: proposal
+    - tool: d04-grant-external-access-to-a-workspace
+      name: Grant external access to a workspace
+      tier: W2
+      action: Grant external access to a workspace
+      zone: worktools
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Microsoft 365
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional: []
+      status: proposal
+    - tool: d04-send-a-broadcast-or-all-hands-communication
+      name: Send a broadcast or all-hands communication
+      tier: W2
+      action: Send a broadcast / all-hands communication
+      zone: worktools
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Microsoft 365
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional: []
+      status: proposal
+    - tool: d04-delete-or-permanently-remove-shared-content
+      name: Delete or permanently remove shared content
+      tier: W2
+      action: Delete or permanently remove shared content
+      zone: worktools
+      systems_of_record:
+      - knowledge_documents
+      target:
+        products:
+        - Microsoft 365
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional: []
+      status: proposal
+  - name: People and workplace
+    actions:
+    - tool: d04-get-the-organisation-chart
+      name: Get the organisation chart
+      tier: R0
+      action: Get the organisation chart (unit, job, manager — directory data only)
+      zone: worktools
+      systems_of_record:
+      - human_resources
+      target:
+        products: &id001
+        - Workday
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: The system's own API behind the Gateway
+        products: *id001
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d04-get-office-capacity-and-occupancy
+      name: Get office capacity and occupancy
+      tier: R0
+      action: Get office capacity and occupancy (counts)
+      zone: worktools
+      systems_of_record:
+      - workplace_facilities
+      target:
+        products: &id002
+        - Workday
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: The system's own API behind the Gateway
+        products: *id002
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d04-access-one-employee-s-record
+      name: Access one employee's record
+      tier: R1
+      action: Access one employee's record (purpose logged)
+      zone: worktools
+      systems_of_record:
+      - human_resources
+      target:
+        products: &id003
+        - Workday
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: The system's own API behind the Gateway
+        products: *id003
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d04-access-headcount-below-the-reporting-threshold
+      name: Access headcount below the reporting threshold
+      tier: R1
+      action: Access headcount below the reporting threshold
+      zone: worktools
+      systems_of_record:
+      - human_resources
+      target:
+        products: &id004
+        - Workday
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: The system's own API behind the Gateway
+        products: *id004
+        conditions: Read only, through the Gateway, under the user's own login; the answer carries a "not certified" label;
+          an owner and an end date; closed before production.
+      status: proposal
+    - tool: d04-draft-a-job-description
+      name: Draft a job description
+      tier: W1
+      action: Draft a job description
+      zone: worktools
+      systems_of_record:
+      - human_resources
+      target:
+        products: &id005
+        - Workday
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: The system's own API behind the Gateway
+        products: *id005
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      status: proposal
+    - tool: d04-propose-an-organisation-change
+      name: Propose an organisation change
+      tier: W1
+      action: Propose an organisation change
+      zone: worktools
+      systems_of_record:
+      - human_resources
+      target:
+        products: &id006
+        - Workday
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional:
+      - option: The system's own API behind the Gateway
+        products: *id006
+        conditions: 'The agent never writes to the System of Record: a person approves each item in the backlog, which then
+          enters the System of Record; ends when the target is ready.'
+      status: proposal
+    - tool: d04-change-an-employee-record-in-the-hr-system
+      name: Change an employee record in the HR system
+      tier: W2
+      action: Change an employee record (hire, move, leave) in the HR system
+      zone: worktools
+      systems_of_record:
+      - human_resources
+      target:
+        products:
+        - Workday
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional: []
+      status: proposal
+    - tool: d04-publish-an-organisation-change
+      name: Publish an organisation change
+      tier: W2
+      action: Publish an organisation change
+      zone: worktools
+      systems_of_record:
+      - human_resources
+      target:
+        products:
+        - Workday
+        how: Through the D04 domain product, behind the Gateway, under the user's own permissions.
+      transitional: []
+      status: proposal
+  source: 'domains.md (27 Oct 2026): tier tables, extensions (C68), C22 tool names'

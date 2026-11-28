@@ -1,0 +1,19 @@
+id: pa.solution
+type: primary-asset
+name: Solution
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+scope: per-entity
+entity: ent.solution
+class: master
+kind: Resolved master
+anchor: Product-master code
+assets:
+  a360.client360: reads
+  a360.user360: reads
+  a360.merchant360: reads
+tags:
+- V0.3 Baseline

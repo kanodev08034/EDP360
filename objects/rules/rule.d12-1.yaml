@@ -1,0 +1,28 @@
+id: rule.d12-1
+type: rule
+name: D12.1
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d12
+rule: A Prospect's lead contact has a consent record before any outreach field is delivered.
+severity: quarantine
+kind: reference
+entities:
+- ent.prospect
+- ent.marketing-campaign
+- ent.consent
+- ent.marketing-audience
+- ent.marketing-activation-event
+- ent.marketing-offer
+checks:
+- n: 1
+  text: A Prospect's lead contact has a consent record before any outreach field is delivered.
+  kind: privacy
+  targets:
+  - ent.prospect#main_client_contact_ref
+  derived: true

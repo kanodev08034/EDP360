@@ -1,0 +1,17 @@
+id: sor.workplace-facilities
+type: sor-type
+name: Workplace & facilities
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: workplace_facilities
+group: Internal and data
+masters:
+- ent.office
+domains:
+- dom.d04
+domains_text: D04 People & Collaboration
+tags:
+- V0.3 Baseline

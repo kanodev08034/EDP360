@@ -1,0 +1,95 @@
+id: vs.contact-role-and-authority-level
+type: value-set
+name: Contact role and authority level
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: Owner · Fleet manager · Finance · HR · Other; Explorer · Authorised · Legal representative
+scope: global
+tier: 1
+used_by_text: Client Contact
+review_date: null
+enumerated: true
+proposal_basis: Driver added from the Salesforce target architecture (§10); HR kept from the model — a reconciliation item
+dimensions:
+- name: contact role
+  values:
+  - code: OWNER
+    label:
+      en: Owner
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: FLEET_MANAGER
+    label:
+      en: Fleet manager
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: FINANCE
+    label:
+      en: Finance
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: DRIVER
+    label:
+      en: Driver
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: HR
+    label:
+      en: HR
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: OTHER
+    label:
+      en: Other
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: authority level
+  values:
+  - code: EXPLORER
+    label:
+      en: Explorer
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: AUTHORISED
+    label:
+      en: Authorised
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: LEGAL_REPRESENTATIVE
+    label:
+      en: Legal representative
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

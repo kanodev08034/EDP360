@@ -1,0 +1,171 @@
+id: uc.sparky-sales
+type: use-case
+name: Sparky Sales
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.sales-lead
+  business_line: Mobility
+  steward: null
+experience_product: Sparky Sales, the sales assistant
+persona: A Mobility sales advisor preparing a meeting with a fleet manager
+intent: 'Prepare an advisor for a meeting with a fleet manager: who the company is, where it stands with us, what to propose
+  next.'
+first_instance: inst.mobility
+lane: L0
+outcome:
+  metric: Time to prepare a meeting brief, at equal or better quality
+  baseline: null
+  target: null
+  accountable: role.sales-lead
+stop_criteria: []
+loop_three: null
+runtimes:
+  L0: Workplace runtime (EdenSpark)
+  A:
+  - Workplace runtime (EdenSpark)
+  - CRM-native (in-org assistant inside Salesforce)
+  B: null
+core_scope_source: mcp-servers-as-products §10 (prospect path and client path)
+core_tools:
+- tool.identify-client-or-prospect
+- tool.check-official-register
+- tool.company-news
+- tool.get-a-skill
+- tool.search-knowledge
+- tool.create-a-lead
+- tool.client-overview
+- tool.active-client-status
+- tool.open-deals
+- tool.open-cases
+- tool.contact-details
+- tool.renewal-dates
+journeys:
+- id: prospect
+  name: Prospect path
+  question: Who is this company?
+  steps:
+  - tool.identify-client-or-prospect
+  - tool.check-official-register
+  - tool.company-news
+  - tool.get-a-skill
+  - tool.create-a-lead
+  also_uses:
+  - tool.company-reference
+  - tool.search-knowledge
+  - tool.check-consent
+- id: client
+  name: Client path
+  question: Where do we stand?
+  steps:
+  - tool.client-overview
+  - tool.active-client-status
+  - tool.open-deals
+  - tool.open-cases
+  - tool.contact-details
+  - tool.renewal-dates
+  also_uses:
+  - tool.identify-client-or-prospect
+  - tool.company-reference
+  - tool.company-news
+  - tool.search-knowledge
+  - tool.recent-orders
+  - tool.fleet-cost-per-km
+- id: follow
+  name: Follow-up actions
+  question: What happens next?
+  steps:
+  - tool.save-a-research-brief
+  - tool.follow-up-task
+  - tool.schedule-a-meeting
+  - tool.propose-a-deal-update
+  - tool.draft-a-quote
+  - tool.check-consent
+  - tool.draft-outreach
+  - tool.close-a-deal-as-won
+  - tool.submit-an-order
+assessment:
+  frame: working
+  frame_note: The exact wording of the 12 Questions is in the Use-Case Assessment toolkit, not in the project. Scores are
+    examples; the business owner scores.
+  gates:
+    owner:
+      verdict: conditional
+      note: The business line owns the value. The role is clear; the person accountable for the outcome is still to name.
+      practices:
+      - P2
+    data:
+      verdict: conditional
+      note: 'Yes for Lane 0 (sample data, context pack). Partly for Lane A: the prospect path is ready on shortcuts; the client
+        path waits for certified Salesforce data.'
+  questions:
+  - q: Q1
+    theme: Intent
+    answer: 'Prepare an advisor for a meeting with a fleet manager: who the company is, where it stands with us, what to propose
+      next.'
+    score: 4
+    practices:
+    - P4
+  - q: Q2
+    theme: Persona and frequency
+    answer: A Mobility sales advisor, before every client or prospect meeting.
+    score: 4
+  - q: Q3
+    theme: Outcome and stop criterion
+    answer: Less time to prepare a brief, at equal or better quality — a named metric, a measured baseline, an accountable
+      person. Stop if advisors do not use it after the agreed pilot period. Figures set by the owner.
+    score: 3
+    practices:
+    - P2
+    - P17
+  - q: Q4
+    theme: Decision moment
+    answer: Before the meeting (prepare) and right after it (follow up).
+    score: 4
+  - q: Q5
+    theme: Reuse
+    answer: Every domain tool is shared with other agents; the same menu is reused in another instance, on that instance's
+      data (§10 phase 4).
+    score: 5
+  - q: Q6
+    theme: Durability
+    answer: The tools stay when the front end moves runtime; only the experience is re-hosted.
+    score: 4
+    practices:
+    - P13
+  - q: Q7
+    theme: Highest action tier
+    answer: null
+    score: 4
+  - q: Q8
+    theme: Data sensitivity
+    answer: 'R1 personal data: client contacts, directors returned by the register. Companies only; no searches on people
+      (B6.7).'
+    score: 3
+  - q: Q9
+    theme: Blast radius
+    answer: One advisor, one record at a time, own business line and country (B6.6).
+    score: 2
+  - q: Q10
+    theme: Reversibility
+    answer: W1 drafts change nothing until a person confirms. A deal closed as won or an order submitted is hard to undo.
+    score: 3
+  - q: Q11
+    theme: Runtime and controls
+    answer: EdenSpark (Workplace) for Lane 0→A; an in-org assistant in Salesforce; a production runtime for Lane B. Every
+      domain call through the Gateway.
+    score: 2
+    practices:
+    - P6
+  - q: Q12
+    theme: Starting lane and readiness
+    answer: 'Lane 0 on sample data. Lane A: prospect path on shortcuts; client path after certification.'
+    score: 2
+    practices:
+    - P1
+evidence:
+  eval_set: null
+  error_analysis: null
+  unit_cost: null
+  fallback_provider: null
+source: mcp-servers-as-products §10; the 12 Questions as a working frame; the eighteen practices (C51)

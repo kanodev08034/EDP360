@@ -1,0 +1,40 @@
+id: ca.fi_mix
+type: complex-asset
+name: Who charges here
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.network-manager
+  business_line: Mobility
+  steward: null
+asset_360: a360.infrastructure360
+local_id: fi_mix
+business_rules:
+- n: 1
+  text: 'Share of charges and energy by Edenred''s role and by who charged: our client fleets (their charge tokens), roaming
+    drivers, or card payments on the spot.'
+  kind: calculation
+  as_of: false
+- n: 2
+  text: Counted only — never one driver's path.
+  kind: filter
+  as_of: false
+counted_per: site × month
+coverage: Charges with a known token or payment
+example: 41% client fleets · 33% roaming drivers · 26% on the spot
+reads:
+- pa.charging-session
+- pa.charge-token
+- brg.bi_token
+- pa.driver
+- pa.client
+- pa.transaction
+reads_text:
+- Charging Session
+- Charge Token
+- Charge token holder (dated)
+- Driver
+- Client
+- Transaction
+tags:
+- V0.3 Baseline

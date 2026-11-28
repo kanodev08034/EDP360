@@ -1,0 +1,40 @@
+id: bind.mobility.ev-charging
+type: binding
+name: Mobility — EV charging
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+instance: inst.mobility
+sor_type: sor.ev-charging
+entities:
+- ent.charging-site
+- ent.charge-point
+- ent.evse
+- ent.charging-connector
+- ent.charging-session
+- ent.charge-token
+- ent.site-owner-payout
+- ent.roaming-settlement
+- ent.charger-intervention
+current:
+  system: null
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: discovery
+  end_date: null
+  migration_trigger: null
+  note: null
+target:
+  system: null
+  pattern: null
+  freshness: null
+  by: null
+  basis: EV charging is certified per country (domains.md B4); GC ruling R1 A, 31 Oct 2026
+  confirmed: false
+candidates:
+- sys.spirii
+source: to fill at SCOPE

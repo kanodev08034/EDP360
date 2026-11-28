@@ -1,0 +1,21 @@
+id: q.qi_golive
+type: question
+name: Is this new charger ready to go live?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.infrastructure360
+asked_by: Charging operations, the site owner's account manager
+decision: Go or no-go for each charge point
+example_answer: 'Charge point CP-0417: not ready — no tariff in force for 150 kW'
+reads:
+- ca.fi_golive
+freshness:
+  cadence: once a day
+  class: batch
+  when: Once a day, for the go-live list; on site, the technician reads the charger's live status from the charging platform
+    through the Gateway
+  basis: proposed

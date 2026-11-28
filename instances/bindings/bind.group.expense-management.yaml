@@ -1,0 +1,29 @@
+id: bind.group.expense-management
+type: binding
+name: Group — Expense management
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: null
+instance: inst.group
+sor_type: sor.expense-management
+entities:
+- ent.expense-report
+current:
+  system: null
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: discovery
+  end_date: null
+  migration_trigger: null
+  note: null
+target:
+  system: null
+  pattern: null
+  freshness: null
+  by: null
+  basis: null
+  confirmed: false
+source: seeded from the notes

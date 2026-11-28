@@ -1,0 +1,33 @@
+id: bind.mobility.performance-management
+type: binding
+name: Mobility — Performance management
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+instance: inst.mobility
+sor_type: sor.performance-management
+entities:
+- ent.business-unit
+- ent.plan-figure
+current:
+  system: null
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: discovery
+  end_date: null
+  migration_trigger: null
+  note: null
+target:
+  system: null
+  pattern: null
+  freshness: null
+  by: null
+  basis: null
+  confirmed: false
+candidates:
+- sys.oracle-epm
+source: to fill at SCOPE

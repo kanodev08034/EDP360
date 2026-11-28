@@ -1,0 +1,37 @@
+id: q.qv_cpk
+type: question
+name: What does each vehicle cost me per km?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.vehicle360
+asked_by: Fleet manager
+decision: Which vehicles to review
+example_answer: 'Pickup 004521: the highest cost per km in the fleet'
+reads:
+- ca.fv_cpk_full
+- ca.fv_cpk
+- ca.fv_energy
+- ca.fv_distance
+- ca.fv_toll
+freshness:
+  cadence: once a month
+  class: batch
+  when: Once a month, for the fleet review
+  basis: The Four 360s
+  outside:
+  - entity: ent.lease-contract
+    why: leasing companies send monthly files
+    cadence: once a month
+  - entity: ent.insurance-policy
+    why: insurers send monthly files
+    cadence: once a month
+  - entity: ent.vehicle-tax-record
+    why: tax notices are yearly, entered within a week of receipt
+    cadence: once a week
+  - entity: ent.maintenance-order
+    why: workshops send daily invoices
+    cadence: once a day

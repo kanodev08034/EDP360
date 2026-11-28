@@ -1,0 +1,25 @@
+id: brg.bm_le
+type: bridge
+name: Legal Entity, by tax identifier (dated)
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.merchant360
+key: tax_identifier
+decides: One company behind every merchant role; a chain seen whole.
+example: Casa Ramos ↔ tax identifier, since 2019
+entities:
+- ent.legal-entity
+- ent.partner-merchant
+ends:
+  from: Merchant
+  to: the Legal Entity, by its tax identifier — the anchor of identity
+bridge_kind: source-key
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: null

@@ -1,0 +1,55 @@
+id: evt.client-contract
+type: event-type
+name: Client Contract changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  consulted:
+  - role.data-protection-officer
+  steward: null
+entity: ent.client-contract
+sor_type: sor.contract-management
+direction: from the source
+topic: '{instance}.contract-management.client-contract.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: client-contract.draft
+  name: Client Contract draft
+  field: client_contract_status
+  value_set: vs.entity-status
+  dimension: Client Contract
+  to: DRAFT
+- event: client-contract.in-approval
+  name: Client Contract in approval
+  field: client_contract_status
+  value_set: vs.entity-status
+  dimension: Client Contract
+  to: IN_APPROVAL
+- event: client-contract.activated
+  name: Client Contract activated
+  field: client_contract_status
+  value_set: vs.entity-status
+  dimension: Client Contract
+  to: ACTIVATED
+- event: client-contract.terminated
+  name: Client Contract terminated
+  field: client_contract_status
+  value_set: vs.entity-status
+  dimension: Client Contract
+  to: TERMINATED
+privacy:
+  level: personal
+  fields:
+  - field: signer_client_contact_ref
+    handling: carried
+    basis: PII (signer)
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.client-contract

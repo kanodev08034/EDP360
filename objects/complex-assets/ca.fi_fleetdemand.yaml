@@ -1,0 +1,37 @@
+id: ca.fi_fleetdemand
+type: complex-asset
+name: Our fleets' charging elsewhere
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.network-manager
+  business_line: Mobility
+  steward: null
+asset_360: a360.infrastructure360
+local_id: fi_fleetdemand
+business_rules:
+- n: 1
+  text: Energy our client fleets charge on partner networks, by area — where a site of our own would capture it.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: Reads roaming data only where the roaming contract allows it.
+  kind: filter
+  as_of: false
+counted_per: area × month
+coverage: Charges on partner networks with a known place
+example: 40% of our fleets' energy on partner networks around one large city
+reads:
+- pa.charging-session
+- pa.charge-token
+- brg.bi_token
+- pa.vehicle
+- pa.place
+reads_text:
+- Charging Session
+- Charge Token
+- Charge token holder (dated)
+- Vehicle
+- Place
+tags:
+- V0.3 Baseline

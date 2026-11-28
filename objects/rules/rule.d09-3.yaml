@@ -1,0 +1,23 @@
+id: rule.d09-3
+type: rule
+name: D09.3
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d09
+rule: Exactly one current version per subscription.
+severity: block
+kind: entity
+entities:
+- ent.billing-account
+- ent.subscription
+checks:
+- n: 1
+  text: Exactly one current version per subscription.
+  kind: policy
+  targets: []
+  derived: true

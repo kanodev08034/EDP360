@@ -1,0 +1,161 @@
+id: vs.charger-error-code
+type: value-set
+name: Charger error code
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: role.register-steward
+kind: value set
+summary: 'the error a charger reports with a status change: connector lock · EV communication · ground failure · high temperature
+  · internal · over current · over voltage · power meter · power switch · reader · reset · under voltage · weak signal · other
+  · no error (OCPP)'
+scope: global
+tier: 1
+used_by_text: EVSE Status Change, Charger Outage
+standard: OCPP 1.6 ChargePointErrorCode; in OCPP 2.x the error arrives as an event notification
+conformance: conforms
+review_date: null
+enumerated: true
+proposal_basis: 'derived from the V0.4 Baseline summary: one value per item, codes and labels to confirm by a steward'
+dimensions:
+- name: values
+  values:
+  - code: CONNECTOR_LOCK
+    label:
+      en: connector lock
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: EV_COMMUNICATION
+    label:
+      en: EV communication
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: GROUND_FAILURE
+    label:
+      en: ground failure
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: HIGH_TEMPERATURE
+    label:
+      en: high temperature
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: INTERNAL
+    label:
+      en: internal
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: OVER_CURRENT
+    label:
+      en: over current
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: OVER_VOLTAGE
+    label:
+      en: over voltage
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: POWER_METER
+    label:
+      en: power meter
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: POWER_SWITCH
+    label:
+      en: power switch
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: READER
+    label:
+      en: reader
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: RESET
+    label:
+      en: reset
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: UNDER_VOLTAGE
+    label:
+      en: under voltage
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: WEAK_SIGNAL
+    label:
+      en: weak signal
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: OTHER
+    label:
+      en: other
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+  - code: NO_ERROR
+    label:
+      en: no error
+      fr: null
+      es: null
+      pt: null
+    proposed: true
+    valid_from: null
+    valid_to: null
+tags:
+- V0.4 Baseline

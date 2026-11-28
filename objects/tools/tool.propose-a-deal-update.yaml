@@ -1,0 +1,27 @@
+id: tool.propose-a-deal-update
+type: tool
+name: Propose a deal update
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d11
+tier: W1
+action: Propose an opportunity update
+name_status: canonical
+zone: master
+definition: Proposes a change on a deal. A write proposed on a slightly stale read is checked against the master record before
+  it is applied.
+touches:
+- object: ent.opportunity
+  mode: write
+sor_types:
+- sor.sales
+rules:
+- B6.2
+- freshness
+ask: Update the deal after the meeting.
+example: Stage moved to proposal, amount updated. The user confirms.
+source: domains.md, C22 tool table

@@ -1,0 +1,18 @@
+id: pa.lease-contract
+type: primary-asset
+name: Lease Contract
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+scope: per-entity
+entity: ent.lease-contract
+class: document
+kind: Resolved document
+re_keyed_to: Vehicle and the lessor's Legal Entity
+assets:
+  a360.vehicle360: built_on
+tags:
+- V0.3 Baseline

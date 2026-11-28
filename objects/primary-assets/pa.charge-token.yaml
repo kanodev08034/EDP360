@@ -1,0 +1,20 @@
+id: pa.charge-token
+type: primary-asset
+name: Charge Token
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+scope: per-entity
+entity: ent.charge-token
+class: master
+kind: Resolved master
+anchor: Token UID
+assets:
+  a360.user360: reads
+  a360.vehicle360: reads
+  a360.infrastructure360: built_on
+tags:
+- V0.3 Baseline

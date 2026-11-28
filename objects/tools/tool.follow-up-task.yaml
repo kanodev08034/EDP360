@@ -1,0 +1,25 @@
+id: tool.follow-up-task
+type: tool
+name: Follow-up task
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d11
+tier: W1
+action: Create a follow-up task linked to a case
+name_status: canonical
+zone: master
+definition: Creates a follow-up task; a person confirms.
+touches:
+- object: ent.sales-activity
+  mode: write
+sor_types:
+- sor.sales
+rules:
+- B6.2
+ask: Remind me to follow up.
+example: Task prepared for next Tuesday.
+source: domains.md, C22 tool table

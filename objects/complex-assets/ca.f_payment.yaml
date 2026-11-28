@@ -1,0 +1,28 @@
+id: ca.f_payment
+type: complex-asset
+name: Payment behaviour
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: null
+asset_360: a360.client360
+local_id: f_payment
+business_rules:
+- n: 1
+  text: Days to pay and collections status, per client and month.
+  kind: calculation
+  as_of: false
+counted_per: client × month
+coverage: Payments linked to an invoice
+example: Pays in 47 days
+reads:
+- pa.client-payment
+- pa.client-invoice
+- pa.billing-account
+reads_text:
+- Client Payment
+- Client Invoice
+- Billing Account
+tags:
+- V0.3 Baseline

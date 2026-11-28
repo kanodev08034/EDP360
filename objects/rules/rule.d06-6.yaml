@@ -1,0 +1,35 @@
+id: rule.d06-6
+type: rule
+name: D06.6
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d06
+rule: An Acceptance Point's merchant exists in the same run; its terminal keys are dated and do not overlap.
+severity: quarantine
+kind: bundle
+bundle: Merchant
+entities:
+- ent.transaction
+- ent.partner-merchant
+- ent.acceptance-point
+- ent.merchant-settlement
+- ent.basket-line
+- ent.roaming-settlement
+checks:
+- n: 1
+  text: An Acceptance Point's merchant exists in the same run
+  kind: reference
+  targets:
+  - ent.acceptance-point
+  derived: true
+- n: 2
+  text: its terminal keys are dated and do not overlap.
+  kind: policy
+  targets:
+  - ent.acceptance-point#terminal_keys
+  derived: true

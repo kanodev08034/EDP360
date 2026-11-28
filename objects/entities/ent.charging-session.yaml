@@ -1,0 +1,105 @@
+id: ent.charging-session
+type: entity
+name: Charging Session
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+definition: 'One charge, with its charge detail record — the money. Every session records Edenred''s role — operator or service
+  provider — and where it happens: public, depot or home.'
+group: D
+class: event
+domain: dom.d13
+generic_sor: sor.ev-charging
+declared_sor: Spirii
+assets:
+  a360.user360: reads
+  a360.vehicle360: built_on
+  a360.infrastructure360: built_on
+  a360.finance360: built_on
+business_line: Mobility
+standard: OCPI Sessions and charge detail records (CDR); ISO 15118 vehicle-to-charger
+conformance: conforms
+key_fields:
+- field: charging_session_id
+  holds: Identifier
+  type: id, key
+- field: charge_detail_record_key
+  holds: The charge detail record, once it arrives
+  type: identifier
+- field: charging_session_status
+  holds: Pending · reservation · active · completed · invalid
+  type: lifecycle
+  value_sets:
+  - vs.charging-session-status
+- field: evse_ref
+  holds: The EVSE
+  type: ref
+- field: charging_connector_ref
+  holds: The Charging Connector
+  type: ref
+- field: charge_token_ref
+  holds: The Charge Token
+  type: ref
+  pii: PII-adjacent
+- field: authorisation_method
+  holds: Authorisation request · command · whitelist
+  type: picklist
+  value_sets:
+  - vs.authorisation-method
+- field: started_at
+  holds: Start
+  type: ts
+- field: ended_at
+  holds: End
+  type: ts
+- field: charging_session_stop_reason
+  holds: Why the charge stopped — from the charger's transaction messages; roaming sessions do not carry it
+  type: picklist
+  value_sets:
+  - vs.charging-session-stop-reason
+- field: energy_delivered_kwh
+  holds: Energy delivered
+  type: number
+- field: charging_duration_hours
+  holds: Time charging
+  type: number
+- field: parking_duration_hours
+  holds: Time parked
+  type: number
+- field: session_cost_excluding_tax_amount
+  holds: Cost, excluding tax
+  type: number
+- field: session_cost_including_tax_amount
+  holds: Cost, including tax
+  type: number
+- field: session_cost_currency
+  holds: Currency of the cost
+  type: code
+  value_sets:
+  - vs.currency
+- field: edenred_charging_role
+  holds: 'Edenred''s role: operator · service provider'
+  type: picklist
+  value_sets:
+  - vs.charging-role
+- field: charging_context
+  holds: Public · depot · home
+  type: picklist
+  pii: home sessions are personal data, read with a recorded reason
+  value_sets:
+  - vs.charging-context
+relations:
+- field: evse_ref
+  to: ent.evse
+  kind: reference
+- field: charging_connector_ref
+  to: ent.charging-connector
+  kind: reference
+- field: charge_token_ref
+  to: ent.charge-token
+  kind: reference
+tags:
+- V0.4 Baseline

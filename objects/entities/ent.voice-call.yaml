@@ -1,0 +1,66 @@
+id: ent.voice-call
+type: entity
+name: Voice Call
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: One voice call with a Client Contact, a user or a Prospect — inbound or outbound, handled by a person or a voice
+  agent.
+group: E
+class: event
+domain: dom.d11
+generic_sor: sor.contact-centre
+declared_sor: Genesys, the standard; Zendesk in a few places
+assets:
+  a360.client360: reads
+  a360.user360: reads
+  a360.merchant360: reads
+business_line: Both
+key_fields:
+- field: voice_call_id
+  holds: Identifier
+  type: id, key
+- field: call_direction
+  holds: Inbound · outbound
+  type: picklist
+  value_sets:
+  - vs.interaction-direction
+- field: call_purpose
+  holds: Commercial or care, with its detail
+  type: picklist
+  value_sets:
+  - vs.interaction-purpose
+- field: counterpart_ref
+  holds: 'The person on the other side: a Client Contact (of a Client or a Prospect) or a user'
+  type: ref, several entities
+  pii: PII
+- field: started_at
+  holds: Start
+  type: ts
+- field: ended_at
+  holds: End
+  type: ts
+- field: handler_type
+  holds: Agent · digital flow · person
+  type: picklist
+  value_sets:
+  - vs.handler-type
+- field: handling_team
+  holds: Service · sales
+  type: picklist
+  value_sets:
+  - vs.handling-team
+- field: call_outcome
+  holds: Resolved · escalated · converted
+  type: picklist
+  value_sets:
+  - vs.interaction-outcome
+relations:
+- field: counterpart_ref
+  to: ent.client-contact
+  kind: reference
+tags:
+- V0.3 Baseline

@@ -1,0 +1,35 @@
+id: q.qv_tcodrivers
+type: question
+name: What drives my fleet's total cost, and how did it change over the last 3 months?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.vehicle360
+asked_by: Fleet manager, finance
+decision: Which cost to act on first
+example_answer: Energy is 46% of the total and stable; maintenance rose 18% in 3 months, mostly on 12 older pickups
+reads:
+- ca.fv_tcomix
+- ca.fv_tco
+- ca.fv_energy
+freshness:
+  cadence: once a month
+  class: batch
+  when: Once a month, for the fleet review
+  basis: The Four 360s
+  outside:
+  - entity: ent.lease-contract
+    why: leasing companies send monthly files
+    cadence: once a month
+  - entity: ent.insurance-policy
+    why: insurers send monthly files
+    cadence: once a month
+  - entity: ent.vehicle-tax-record
+    why: tax notices are yearly, entered within a week of receipt
+    cadence: once a week
+  - entity: ent.maintenance-order
+    why: workshops send daily invoices
+    cadence: once a day

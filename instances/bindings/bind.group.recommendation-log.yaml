@@ -1,0 +1,29 @@
+id: bind.group.recommendation-log
+type: binding
+name: Group — Recommendation log
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+instance: inst.group
+sor_type: sor.recommendation-log
+entities:
+- ent.recommendation
+current:
+  system: sys.core360
+  platform_instance: null
+  pattern: pat.internal
+  freshness: null
+  label: permanent
+  end_date: null
+  migration_trigger: null
+  note: null
+target:
+  system: sys.core360
+  pattern: pat.internal
+  freshness: null
+  by: null
+  basis: null
+  confirmed: false
+source: seeded from the notes

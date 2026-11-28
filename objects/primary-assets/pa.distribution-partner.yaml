@@ -1,0 +1,18 @@
+id: pa.distribution-partner
+type: primary-asset
+name: Distribution Partner
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.distribution-partner
+class: master
+kind: Resolved master
+anchor: Its Legal Entity (role bridge)
+assets:
+  a360.client360: reads
+tags:
+- V0.3 Baseline

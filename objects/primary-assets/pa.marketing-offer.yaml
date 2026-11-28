@@ -1,0 +1,20 @@
+id: pa.marketing-offer
+type: primary-asset
+name: Marketing Offer
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.marketing-offer
+class: document
+kind: Resolved document
+re_keyed_to: its sponsor (Partner Merchant or Legal Entity) and its Marketing Audience
+assets:
+  a360.client360: reads
+  a360.user360: built_on
+  a360.merchant360: reads
+tags:
+- V0.3 Baseline

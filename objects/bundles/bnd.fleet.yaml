@@ -1,0 +1,15 @@
+id: bnd.fleet
+type: bundle
+name: Fleet
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+sor_role: sor.fleet-management
+entities:
+- ent.vehicle
+- ent.driver
+rules:
+- rule.d07-6
+why: Assignments change on both sides at once

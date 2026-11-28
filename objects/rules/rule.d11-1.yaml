@@ -1,0 +1,35 @@
+id: rule.d11-1
+type: rule
+name: D11.1
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d11
+rule: A Client Contact's client exists in the same run.
+severity: quarantine
+kind: bundle
+bundle: Client account
+entities:
+- ent.client
+- ent.client-group
+- ent.client-unit
+- ent.client-contact
+- ent.distribution-partner
+- ent.opportunity
+- ent.voice-call
+- ent.written-conversation
+- ent.sales-activity
+- ent.service-case
+- ent.survey-response
+- ent.digital-usage-event
+checks:
+- n: 1
+  text: A Client Contact's client exists in the same run.
+  kind: reference
+  targets:
+  - ent.client-contact#represented_organisation_ref
+  derived: true

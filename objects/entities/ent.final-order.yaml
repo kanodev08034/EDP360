@@ -1,0 +1,53 @@
+id: ent.final-order
+type: entity
+name: Final Order
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: The order as executed by the back office — fulfilment, card issuance or loads, credentials — created from one
+  confirmed Sales Order.
+group: B
+class: document
+domain: dom.d08
+generic_sor: sor.order-management
+declared_sor: Back-office OMS
+assets:
+  a360.client360: built_on
+  a360.finance360: built_on
+business_line: Both
+key_fields:
+- field: final_order_id
+  holds: Identifier in the back-office order system
+  type: id, key
+- field: sales_order_ref
+  holds: The Sales Order it executes
+  type: ref
+- field: client_ref
+  holds: The Client
+  type: ref
+- field: final_order_lines
+  holds: Products, quantities, loads or credentials
+  type: lines
+- field: final_order_status
+  holds: Received · in fulfilment · fulfilled · cancelled
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+- field: client_invoice_ref
+  holds: The Client Invoice raised for it
+  type: ref
+relations:
+- field: sales_order_ref
+  to: ent.sales-order
+  kind: reference
+- field: client_ref
+  to: ent.client
+  kind: reference
+- field: client_invoice_ref
+  to: ent.client-invoice
+  kind: reference
+tags:
+- V0.3 Baseline

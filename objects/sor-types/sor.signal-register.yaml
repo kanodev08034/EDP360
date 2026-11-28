@@ -1,0 +1,17 @@
+id: sor.signal-register
+type: sor-type
+name: Signal register
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: signal_register
+group: Internal and data
+masters:
+- ent.business-signal
+domains:
+- dom.d03
+domains_text: D03 Enterprise Data & Referential
+tags:
+- V0.3 Baseline

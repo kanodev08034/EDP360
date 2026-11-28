@@ -1,0 +1,20 @@
+id: q.qi_who
+type: question
+name: 'Who charges here: our client fleets, roaming drivers or the public?'
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.infrastructure360
+asked_by: Network manager, sales
+decision: Fleet offers on the sites fleets use most
+example_answer: 41% client fleets · 33% roaming drivers · 26% card payments on the spot
+reads:
+- ca.fi_mix
+freshness:
+  cadence: once a month
+  class: batch
+  when: Once a month, for pricing
+  basis: The Four 360s

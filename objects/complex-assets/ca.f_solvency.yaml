@@ -1,0 +1,37 @@
+id: ca.f_solvency
+type: complex-asset
+name: Solvency and credit risk
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  note: credit
+  steward: null
+asset_360: a360.client360
+local_id: f_solvency
+business_rules:
+- n: 1
+  text: Legal status (active, bankrupt, in judicial reorganisation) and the credit score, from the company-data provider,
+    dated.
+  kind: calculation
+  as_of: true
+- n: 2
+  text: An insolvency notice arrives as a Business Signal and raises an alert.
+  kind: calculation
+  as_of: false
+counted_per: client × month
+coverage: Clients with a company-data record
+example: No insolvency; credit score 71 out of 100
+why: 'Not the same as “active”: a client can load every month and still be in judicial reorganisation.'
+reads:
+- pa.legal-entity
+- brg.b12
+- pa.business-verification
+- pa.business-signal
+reads_text:
+- Legal Entity
+- Official register entry
+- Business Verification
+- Business Signal
+tags:
+- V0.3 Baseline

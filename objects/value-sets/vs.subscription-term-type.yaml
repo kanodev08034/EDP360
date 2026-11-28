@@ -1,0 +1,36 @@
+id: vs.subscription-term-type
+type: value-set
+name: Subscription term type
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: evergreen · fixed term
+scope: global
+tier: 1
+used_by_text: Subscription
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: EVERGREEN
+    label:
+      en: evergreen
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: FIXED_TERM
+    label:
+      en: fixed term
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

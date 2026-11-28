@@ -1,0 +1,32 @@
+id: ca.fm_next
+type: complex-asset
+name: Merchants to sign next
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.merchant-acquisition-lead
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.merchant360
+local_id: fm_next
+business_rules:
+- n: 1
+  text: Outlets in the gap areas that do not accept us, with no open acquisition deal; a company already known to another
+    business line is only flagged.
+  kind: filter
+  as_of: false
+counted_per: outlet
+coverage: Candidate outlets with a known Place
+example: 12 restaurants, none with an open deal
+reads:
+- pa.opportunity
+- ca.fm_gaps
+- pa.place
+- pa.legal-entity
+- brg.bm_other
+reads_text:
+- Opportunity
+- Acceptance network gaps
+- Place
+- Legal Entity
+- Same company in another business line

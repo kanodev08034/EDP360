@@ -1,0 +1,193 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "entity",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "type",
+  "name",
+  "status",
+  "release",
+  "owners",
+  "class",
+  "domain",
+  "generic_sor",
+  "key_fields"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^ent\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "type": {
+   "const": "entity"
+  },
+  "name": {
+   "type": "string"
+  },
+  "status": {
+   "enum": [
+    "draft",
+    "proposed",
+    "baseline",
+    "canonical",
+    "retired"
+   ]
+  },
+  "release": {
+   "type": "string"
+  },
+  "owners": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "meaning_owner",
+    "steward"
+   ],
+   "properties": {
+    "meaning_owner": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^role\\.[a-z0-9\\-]+$"
+    },
+    "business_line": {
+     "enum": [
+      "Mobility",
+      "Benefits & Engagement",
+      "each",
+      null
+     ]
+    },
+    "consulted": {
+     "type": "array",
+     "items": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "pattern": "^role\\.[a-z0-9\\-]+$"
+     }
+    },
+    "steward": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^role\\.[a-z0-9\\-]+$"
+    },
+    "note": {
+     "type": "string"
+    }
+   }
+  },
+  "tags": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "definition": {
+   "type": "string"
+  },
+  "group": {
+   "type": "string"
+  },
+  "class": {
+   "enum": [
+    "master",
+    "reference",
+    "document",
+    "event"
+   ]
+  },
+  "domain": {
+   "type": "string",
+   "pattern": "^dom\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "generic_sor": {
+   "type": "string",
+   "pattern": "^sor\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "declared_sor": {
+   "type": "string"
+  },
+  "assets": {
+   "type": "object",
+   "additionalProperties": {
+    "enum": [
+     "built_on",
+     "reads"
+    ]
+   }
+  },
+  "business_line": {
+   "type": "string"
+  },
+  "standard": {
+   "type": "string"
+  },
+  "conformance": {
+   "enum": [
+    "conforms",
+    "partial",
+    "not yet checked"
+   ]
+  },
+  "conformance_gap": {
+   "type": "string"
+  },
+  "key_fields": {
+   "type": "array",
+   "minItems": 1,
+   "maxItems": 25,
+   "items": {
+    "type": "object",
+    "required": [
+     "field",
+     "holds",
+     "type"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "field": {
+      "type": "string"
+     },
+     "holds": {
+      "type": "string"
+     },
+     "type": {
+      "type": "string"
+     },
+     "pii": {
+      "type": "string"
+     },
+     "value_sets": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "recommendation": {
+      "type": "string"
+     },
+     "recommendation_why": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "relations": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "to",
+     "kind"
+    ]
+   }
+  }
+ }
+}

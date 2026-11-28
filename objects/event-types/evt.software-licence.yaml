@@ -1,0 +1,37 @@
+id: evt.software-licence
+type: event-type
+name: Software Licence changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  steward: null
+entity: ent.software-licence
+sor_type: sor.work-it-service-management
+direction: from the source
+topic: group.work-it-service-management.software-licence.v1
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: software-licence.active
+  name: Software Licence active
+  field: software_licence_status
+  value_set: vs.entity-status
+  dimension: Software Licence
+  to: ACTIVE
+- event: software-licence.expired
+  name: Software Licence expired
+  field: software_licence_status
+  value_set: vs.entity-status
+  dimension: Software Licence
+  to: EXPIRED
+privacy:
+  level: none
+  fields: []
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.software-licence

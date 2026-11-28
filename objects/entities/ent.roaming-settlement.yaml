@@ -1,0 +1,64 @@
+id: ent.roaming-settlement
+type: entity
+name: Roaming Settlement
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+definition: What we owe a roaming partner, or what it owes us, for the charges made on each other's networks in a period.
+group: C
+class: document
+domain: dom.d06
+generic_sor: sor.ev-charging
+declared_sor: Spirii
+assets:
+  a360.infrastructure360: built_on
+  a360.finance360: built_on
+business_line: Mobility
+standard: OCPI charge detail records (CDR)
+conformance: conforms
+key_fields:
+- field: roaming_settlement_id
+  holds: Identifier
+  type: id, key
+- field: roaming_agreement_ref
+  holds: The Roaming Agreement
+  type: ref
+- field: settlement_period
+  holds: The month settled (YYYY-MM)
+  type: period
+- field: roaming_direction
+  holds: We pay · we are paid
+  type: picklist
+  value_sets:
+  - vs.roaming-direction
+- field: charge_detail_record_keys
+  holds: The charge detail records it covers
+  type: identifiers
+- field: partner_invoice_key
+  holds: The partner's invoice reference
+  type: identifier
+- field: settlement_amount
+  holds: Amount
+  type: number
+- field: settlement_currency
+  holds: Currency of the amount
+  type: code
+  value_sets:
+  - vs.currency
+- field: roaming_settlement_status
+  holds: Calculated · agreed · paid
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+relations:
+- field: roaming_agreement_ref
+  to: ent.roaming-agreement
+  kind: reference
+- field: charge_detail_record_keys
+  to: ent.charging-session
+  kind: reference
+tags:
+- V0.3 Baseline

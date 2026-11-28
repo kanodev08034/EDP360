@@ -1,0 +1,36 @@
+id: ca.fv_co2
+type: complex-asset
+name: CO₂ per km
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.vehicle360
+local_id: fv_co2
+business_rules:
+- n: 1
+  text: Emissions from energy used, with the CO₂ factor of each fuel or of electricity by country and hour.
+  kind: calculation
+  as_of: false
+- n: 2
+  text: Exact emission class needs a VIN (grades A and B).
+  kind: calculation
+  as_of: false
+counted_per: vehicle × month
+coverage: Vehicles with energy and distance
+example: 142 g CO₂ per km
+reads:
+- pa.transaction
+- vs.co2-factors
+- vs.energy-and-fuel-product
+- pa.vehicle
+- brg.bv2
+reads_text:
+- Transaction
+- CO₂ factors and fuel types
+- Vehicle
+- Telematics device
+tags:
+- V0.3 Baseline

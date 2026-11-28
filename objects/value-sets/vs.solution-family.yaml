@@ -1,0 +1,92 @@
+id: vs.solution-family
+type: value-set
+name: Solution family
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: meal · food · gift · fuel · multi-energy · toll · maintenance · EV charging · SaaS
+scope: global
+tier: 1
+used_by_text: Opportunity, Partner Merchant, Prospect, Solution
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: MEAL
+    label:
+      en: meal
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: FOOD
+    label:
+      en: food
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: GIFT
+    label:
+      en: gift
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: FUEL
+    label:
+      en: fuel
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: MULTI_ENERGY
+    label:
+      en: multi-energy
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: TOLL
+    label:
+      en: toll
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: MAINTENANCE
+    label:
+      en: maintenance
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: EV_CHARGING
+    label:
+      en: EV charging
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: SAAS
+    label:
+      en: SaaS
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

@@ -1,0 +1,30 @@
+id: rule.d07-5
+type: rule
+name: D07.5
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d07
+rule: A Toll Tag's and a Charge Token's status maps to the instrument statuses.
+severity: quarantine
+kind: entity
+entities:
+- ent.client-program
+- ent.card
+- ent.beneficiary
+- ent.driver
+- ent.toll-tag
+- ent.charge-token
+- ent.card-balance-snapshot
+checks:
+- n: 1
+  text: A Toll Tag's and a Charge Token's status maps to the instrument statuses.
+  kind: validity
+  targets:
+  - ent.toll-tag#toll_tag_status
+  - ent.charge-token
+  derived: true

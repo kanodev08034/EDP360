@@ -1,0 +1,29 @@
+id: tool.client-overview
+type: tool
+name: Client overview
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+domain: dom.d11
+tier: R0
+action: Search accounts, get case context and pipeline
+name_status: canonical
+zone: certified
+definition: One view of the client, from Client360.
+touches:
+- object: a360.client360
+  mode: read
+sor_types:
+- sor.sales
+- sor.order-management
+- sor.transaction-processing
+- sor.identity-registry
+rules:
+- B6.1
+- C7
+ask: Who is this client for us?
+example: 'Client since 2019: fuel cards and toll tags, one billing account.'
+source: domains.md, C22 tool table

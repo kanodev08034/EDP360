@@ -1,0 +1,127 @@
+id: vs.tracking-plan
+type: value-set
+name: Tracking plan
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: role.register-steward
+kind: value set
+summary: the event names of each portal or app, versioned
+scope: per portal
+tier: 2
+used_by_text: Digital Usage Event
+review_date: null
+enumerated: true
+local_beneath: each portal's or app's own events
+proposal_basis: object–action event naming, as usual in product analytics tracking plans
+dimensions:
+- name: core event
+  values:
+  - code: SIGNED_UP
+    label:
+      en: Signed up
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: LOGGED_IN
+    label:
+      en: Logged in
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: PAGE_VIEWED
+    label:
+      en: Page viewed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: CARD_ORDERED
+    label:
+      en: Card ordered
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: CARD_ACTIVATED
+    label:
+      en: Card activated
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: BALANCE_VIEWED
+    label:
+      en: Balance viewed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: TRANSACTION_VIEWED
+    label:
+      en: Transaction viewed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: TOP_UP_REQUESTED
+    label:
+      en: Top-up requested
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: ORDER_PLACED
+    label:
+      en: Order placed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: INVOICE_DOWNLOADED
+    label:
+      en: Invoice downloaded
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: SUPPORT_CONTACTED
+    label:
+      en: Support contacted
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: FEATURE_USED
+    label:
+      en: Feature used
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: CONSENT_CHANGED
+    label:
+      en: Consent changed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+tags:
+- V0.3 Baseline

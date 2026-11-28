@@ -1,0 +1,23 @@
+id: q.qi_next
+type: question
+name: Where should the next chargers go?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.infrastructure360
+asked_by: Network manager
+decision: The installation plan
+example_answer: 'Around one large city: our client fleets charge 40% of their energy on partner networks there, and app searches
+  for a charger peak there too'
+reads:
+- ca.fi_fleetdemand
+- ca.fi_util
+- ca.fi_demand
+freshness:
+  cadence: once a month
+  class: batch
+  when: Once a month, for the investment plan
+  basis: The Four 360s

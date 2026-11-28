@@ -1,0 +1,18 @@
+id: pa.subscription
+type: primary-asset
+name: Subscription
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.subscription
+class: document
+kind: Resolved document
+re_keyed_to: Billing Account → Client
+assets:
+  a360.client360: built_on
+tags:
+- V0.3 Baseline

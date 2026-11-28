@@ -1,0 +1,32 @@
+id: bind.benefits-engagement.business-verification
+type: binding
+name: Benefits & Engagement — Business verification (KYB)
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+instance: inst.benefits-engagement
+sor_type: sor.business-verification
+entities:
+- ent.business-verification
+current:
+  system: null
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: discovery
+  end_date: null
+  migration_trigger: null
+  note: null
+target:
+  system: null
+  pattern: null
+  freshness: null
+  by: null
+  basis: null
+  confirmed: false
+candidates:
+- sys.kyb-and-company-data-providers
+source: to fill at SCOPE

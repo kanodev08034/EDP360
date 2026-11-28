@@ -1,0 +1,22 @@
+id: q.qu_allowed
+type: question
+name: Is this use of the data allowed?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.user360
+asked_by: Data protection officer, asset owner
+decision: Go or no-go before any activation
+example_answer: 'Allowed: consent for personalised offers, audience above the minimum size, one business line'
+reads:
+- ca.fu_allowed
+freshness:
+  cadence: within minutes
+  class: near-real-time
+  when: Within minutes, at the moment of use
+  basis: The Four 360s
+  pace:
+  - sor.consent

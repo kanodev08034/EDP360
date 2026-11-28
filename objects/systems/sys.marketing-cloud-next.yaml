@@ -1,0 +1,12 @@
+id: sys.marketing-cloud-next
+type: system
+name: Marketing Cloud Next
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: Marketing Cloud Next (Home Org)
+plays:
+- sor_type: sor.marketing
+  note: campaigns and journeys

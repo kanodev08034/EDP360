@@ -1,0 +1,17 @@
+id: rdy.mobility.company-reference
+type: readiness
+name: Mobility — Company reference
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+instance: inst.mobility
+tool: tool.company-reference
+ready_from: B
+shortcut_open:
+  owner: null
+  end_date: null
+  decided_at: Lane A gate
+basis: Phases of mcp-servers-as-products §10, not a measured state

@@ -1,0 +1,12 @@
+id: term.pipeline
+type: term
+name: Pipeline
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Delivery
+plain: The channel that brings one entity's data in, in the standard shape. Built once, reused by every business unit that
+  runs the same system.
+example: The Billing Account pipeline written for one country is reused for the next by configuration only.

@@ -1,0 +1,21 @@
+id: sor.program-card-management
+type: sor-type
+name: Program & card management (issuing)
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: program_card_management
+group: Instruments, programs and operations
+masters:
+- ent.client-program
+- ent.card
+- ent.client-unit
+- ent.card-balance-snapshot
+domains:
+- dom.d07
+- dom.d11
+domains_text: D07 Cards, Programs & Users · D11 Customer & Service
+tags:
+- V0.3 Baseline

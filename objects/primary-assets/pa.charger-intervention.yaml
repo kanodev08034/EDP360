@@ -1,0 +1,18 @@
+id: pa.charger-intervention
+type: primary-asset
+name: Charger Intervention
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+scope: per-entity
+entity: ent.charger-intervention
+class: document
+kind: Resolved document
+re_keyed_to: Charge Point, EVSE and the Charger Outage it answers, as of the request
+assets:
+  a360.infrastructure360: built_on
+tags:
+- V0.4 Baseline

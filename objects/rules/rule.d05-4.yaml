@@ -1,0 +1,34 @@
+id: rule.d05-4
+type: rule
+name: D05.4
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  steward: null
+rule_family: domain
+domain: dom.d05
+rule: A Device is assigned to at most one Employee at a time; the assignment is dated.
+severity: quarantine
+kind: reference
+entities:
+- ent.work-item
+- ent.it-incident
+- ent.it-problem
+- ent.it-change
+- ent.application
+- ent.device
+- ent.software-licence
+checks:
+- n: 1
+  text: A Device is assigned to at most one Employee at a time
+  kind: consistency
+  targets:
+  - ent.device#assigned_employee_ref
+  derived: true
+- n: 2
+  text: the assignment is dated.
+  kind: policy
+  targets:
+  - ent.device#assignment_start_date
+  derived: true

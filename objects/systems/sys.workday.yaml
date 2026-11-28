@@ -1,0 +1,12 @@
+id: sys.workday
+type: system
+name: Workday
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  steward: null
+described_as: 'Workday: people, positions, organisation and work locations'
+plays:
+- sor_type: sor.human-resources
+- sor_type: sor.workplace-facilities

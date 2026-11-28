@@ -1,0 +1,38 @@
+id: ca.f_churn
+type: complex-asset
+name: Churn risk score
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.client360
+local_id: f_churn
+business_rules:
+- n: 1
+  text: A model score built on Client360 itself, from activity, sign-ins, cases, payment and contract dates, and from observed
+    signals such as a sponsor who left or an insolvency notice.
+  kind: calculation
+  as_of: false
+counted_per: client × month
+coverage: Clients with all inputs present
+example: High risk
+reads:
+- pa.transaction
+- pa.sign-in
+- pa.service-case
+- pa.client-payment
+- pa.client-contract
+- pa.survey-response
+- pa.business-signal
+reads_text:
+- Transaction
+- Sign-in
+- Service Case
+- Client Payment
+- Client Contract
+- Survey Response
+- Business Signal
+tags:
+- V0.3 Baseline

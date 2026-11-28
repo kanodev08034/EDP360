@@ -1,0 +1,53 @@
+id: vs.traffic-offence-type
+type: value-set
+name: Traffic offence type
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: 'group frame: speeding · parking · toll · other; national offences beneath'
+scope: per country
+tier: 2
+used_by_text: Traffic Fine
+review_date: null
+enumerated: true
+local_beneath: national offences
+dimensions:
+- name: group frame
+  values:
+  - code: SPEEDING
+    label:
+      en: speeding
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: PARKING
+    label:
+      en: parking
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: TOLL
+    label:
+      en: toll
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: OTHER
+    label:
+      en: other
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

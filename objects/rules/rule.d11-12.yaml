@@ -1,0 +1,34 @@
+id: rule.d11-12
+type: rule
+name: D11.12
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d11
+rule: A Digital Usage Event is delivered only for a person whose analytics consent is recorded at the source.
+severity: block
+kind: entity
+entities:
+- ent.client
+- ent.client-group
+- ent.client-unit
+- ent.client-contact
+- ent.distribution-partner
+- ent.opportunity
+- ent.voice-call
+- ent.written-conversation
+- ent.sales-activity
+- ent.service-case
+- ent.survey-response
+- ent.digital-usage-event
+checks:
+- n: 1
+  text: A Digital Usage Event is delivered only for a person whose analytics consent is recorded at the source.
+  kind: privacy
+  targets:
+  - ent.digital-usage-event
+  derived: true

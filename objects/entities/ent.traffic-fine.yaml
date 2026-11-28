@@ -1,0 +1,55 @@
+id: ent.traffic-fine
+type: entity
+name: Traffic Fine
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+definition: 'A traffic or parking fine for a vehicle: the offence, the date, the amount, and the driver it was assigned to
+  where the law allows.'
+group: D
+class: event
+domain: dom.d13
+generic_sor: sor.fleet-management
+declared_sor: Mobility platform
+assets:
+  a360.vehicle360: built_on
+business_line: Mobility
+key_fields:
+- field: traffic_fine_id
+  holds: Identifier
+  type: id, key
+- field: vehicle_ref
+  holds: The Vehicle
+  type: ref
+- field: traffic_offence_type
+  holds: Kind of offence
+  type: picklist
+  value_sets:
+  - vs.traffic-offence-type
+- field: occurred_at
+  holds: When the offence happened
+  type: ts
+- field: fine_amount
+  holds: Amount
+  type: number
+- field: fine_currency
+  holds: Currency of the amount
+  type: code
+  value_sets:
+  - vs.currency
+- field: driver_ref
+  holds: The Driver it was assigned to
+  type: ref
+  pii: PII
+relations:
+- field: vehicle_ref
+  to: ent.vehicle
+  kind: reference
+- field: driver_ref
+  to: ent.driver
+  kind: reference
+tags:
+- V0.3 Baseline

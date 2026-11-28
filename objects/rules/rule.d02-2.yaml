@@ -1,0 +1,23 @@
+id: rule.d02-2
+type: rule
+name: D02.2
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: domain
+domain: dom.d02
+rule: A Sign-in's digital account exists in the same instance.
+severity: quarantine
+kind: reference
+entities:
+- ent.digital-account
+- ent.sign-in
+checks:
+- n: 1
+  text: A Sign-in's digital account exists in the same instance.
+  kind: reference
+  targets:
+  - ent.sign-in#digital_account_ref
+  derived: true

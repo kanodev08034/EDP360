@@ -1,0 +1,33 @@
+id: rule.d10-10
+type: rule
+name: D10.10
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d10
+rule: An Accounting Entry points to an active GL Account and to an Edenred Company.
+severity: quarantine
+kind: reference
+entities:
+- ent.client-invoice
+- ent.client-payment
+- ent.gl-account
+- ent.edenred-company
+- ent.cost-allocation
+- ent.accounting-entry
+- ent.site-owner-payout
+- ent.energy-supply-invoice
+checks:
+- n: 1
+  text: An Accounting Entry points to an active GL Account and to an Edenred Company.
+  kind: reference
+  targets:
+  - ent.accounting-entry#edenred_company_ref
+  - ent.accounting-entry#gl_account_ref
+  - ent.gl-account
+  - ent.edenred-company
+  derived: true

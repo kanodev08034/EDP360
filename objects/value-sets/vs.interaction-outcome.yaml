@@ -1,0 +1,44 @@
+id: vs.interaction-outcome
+type: value-set
+name: Interaction outcome
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: resolved · escalated · converted
+scope: global
+tier: 1
+used_by_text: Voice Call, Written Conversation
+review_date: null
+enumerated: true
+dimensions:
+- name: values
+  values:
+  - code: RESOLVED
+    label:
+      en: resolved
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: ESCALATED
+    label:
+      en: escalated
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CONVERTED
+    label:
+      en: converted
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

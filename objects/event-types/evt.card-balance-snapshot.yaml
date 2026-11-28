@@ -1,0 +1,26 @@
+id: evt.card-balance-snapshot
+type: event-type
+name: Card Balance Snapshot changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+entity: ent.card-balance-snapshot
+sor_type: sor.program-card-management
+direction: from the source
+topic: '{instance}.program-card-management.card-balance-snapshot.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions: []
+privacy:
+  level: none
+  fields: []
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.card-balance-snapshot

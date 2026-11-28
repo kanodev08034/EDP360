@@ -1,0 +1,11 @@
+id: term.external-reference
+type: term
+name: External Reference
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Delivery
+plain: A key that a record carries from another system. Bridges are built from them.
+example: A billing account carries the CRM's client number; an invoice carries the client's tax identifier.

@@ -1,0 +1,47 @@
+id: ent.charging-energy-interval
+type: entity
+name: Charging Energy Interval
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+definition: The energy delivered in one 15-minute slice of a Charging Session, from the meter values the charger sends. The
+  CO₂ rule needs the grid at each hour, and energy cost can follow hourly prices; a session total cannot give either. Roaming
+  sessions may not carry it.
+group: D
+class: event
+domain: dom.d13
+generic_sor: sor.charger-events
+declared_sor: OCPP integration platform — to identify
+assets:
+  a360.infrastructure360: built_on
+business_line: Mobility
+standard: OCPP meter values; OCPI charging periods split by tariff, not by time — to check at binding
+conformance: conforms
+key_fields:
+- field: charging_energy_interval_id
+  holds: 'Identifier: the session and the start of the slice'
+  type: id, key
+- field: charging_session_ref
+  holds: The Charging Session
+  type: ref
+- field: interval_started_at
+  holds: Start of the slice
+  type: ts
+- field: interval_ended_at
+  holds: End of the slice
+  type: ts
+- field: interval_energy_kwh
+  holds: Energy delivered in the slice
+  type: number
+- field: interval_maximum_power_kw
+  holds: Highest power in the slice
+  type: number
+relations:
+- field: charging_session_ref
+  to: ent.charging-session
+  kind: reference
+tags:
+- V0.4 Baseline

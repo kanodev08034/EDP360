@@ -1,0 +1,20 @@
+id: pa.survey-response
+type: primary-asset
+name: Survey Response
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+scope: per-entity
+entity: ent.survey-response
+class: event
+kind: Resolved event
+re_keyed_to: respondent → Client, Partner Merchant (counts only for users)
+assets:
+  a360.client360: reads
+  a360.user360: reads
+  a360.merchant360: reads
+tags:
+- V0.3 Baseline

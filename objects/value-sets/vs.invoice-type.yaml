@@ -1,0 +1,54 @@
+id: vs.invoice-type
+type: value-set
+name: Invoice type
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: 380 commercial invoice · 381 credit note · 384 corrected invoice · 386 prepayment invoice (UNTDID 1001)
+scope: global
+tier: 1
+used_by_text: Client Invoice
+standard: UNTDID 1001 (EN 16931 BT-3)
+conformance: conforms
+review_date: null
+enumerated: true
+dimensions:
+- name: UNTDID 1001
+  values:
+  - code: '380'
+    label:
+      en: commercial invoice
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: '381'
+    label:
+      en: credit note
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: '384'
+    label:
+      en: corrected invoice
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: '386'
+    label:
+      en: prepayment invoice
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

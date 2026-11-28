@@ -1,0 +1,105 @@
+id: vs.survey-and-touchpoint
+type: value-set
+name: Survey and touchpoint
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: role.register-steward
+kind: value set
+summary: the surveys and the moments they follow (onboarding, case closed, relationship survey, transaction…), versioned
+scope: per BL
+tier: 2
+used_by_text: Survey Response
+review_date: null
+enumerated: true
+proposal_basis: relationship and touchpoint surveys as usual in NPS programs; the moments named in the model (onboarding,
+  case closed, relationship survey, transaction) plus usual ones
+dimensions:
+- name: survey
+  values:
+  - code: RELATIONSHIP_SURVEY
+    label:
+      en: Relationship survey
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: TOUCHPOINT_SURVEY
+    label:
+      en: Touchpoint survey
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: PRODUCT_SURVEY
+    label:
+      en: Product survey
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+- name: moment
+  values:
+  - code: ONBOARDING_COMPLETED
+    label:
+      en: Onboarding completed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: FIRST_USE
+    label:
+      en: First use
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: CASE_CLOSED
+    label:
+      en: Case closed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: TRANSACTION
+    label:
+      en: Transaction
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: RENEWAL
+    label:
+      en: Renewal
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: CANCELLATION
+    label:
+      en: Cancellation
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: DIGITAL_JOURNEY
+    label:
+      en: Digital journey
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+tags:
+- V0.3 Baseline

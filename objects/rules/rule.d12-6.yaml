@@ -1,0 +1,36 @@
+id: rule.d12-6
+type: rule
+name: D12.6
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d12
+rule: A Marketing Activation Event's campaign and audience exist; a recipient who is a user is pseudonymous.
+severity: quarantine
+kind: reference
+entities:
+- ent.prospect
+- ent.marketing-campaign
+- ent.consent
+- ent.marketing-audience
+- ent.marketing-activation-event
+- ent.marketing-offer
+checks:
+- n: 1
+  text: A Marketing Activation Event's campaign and audience exist
+  kind: reference
+  targets:
+  - ent.marketing-activation-event#marketing_campaign_ref
+  - ent.marketing-activation-event#marketing_audience_ref
+  derived: true
+- n: 2
+  text: a recipient who is a user is pseudonymous.
+  kind: privacy
+  targets:
+  - ent.marketing-activation-event#recipient_type
+  - ent.marketing-activation-event#recipient_ref
+  derived: true

@@ -1,0 +1,78 @@
+id: ent.sales-activity
+type: entity
+name: Sales Activity
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: One email or meeting with a client contact, a prospect's contact or a merchant contact, recorded in the CRM's
+  activity log by the sales or account team. It completes the Interaction timeline with the exchanges that are neither calls
+  nor conversations. Only the facts cross — type, direction, purpose, party, time, team — never the body of an email or the
+  notes of a meeting.
+group: E
+class: event
+domain: dom.d11
+generic_sor: sor.sales
+declared_sor: 'Salesforce (the activity log: emails and meetings)'
+assets:
+  a360.client360: reads
+  a360.user360: reads
+  a360.merchant360: reads
+business_line: Both
+key_fields:
+- field: sales_activity_id
+  holds: Identifier
+  type: id, key
+- field: sales_activity_type
+  holds: Email · meeting
+  type: picklist
+  value_sets:
+  - vs.interaction-channel
+- field: sales_activity_direction
+  holds: Inbound · outbound
+  type: picklist
+  value_sets:
+  - vs.interaction-direction
+- field: sales_activity_purpose
+  holds: Commercial or care, with its detail
+  type: picklist
+  value_sets:
+  - vs.interaction-purpose
+- field: counterpart_ref
+  holds: The Client Contact on the other side
+  type: ref
+  pii: PII
+- field: related_record_ref
+  holds: The Client, Prospect or Opportunity it is about
+  type: ref, several entities
+- field: occurred_at
+  holds: When it happened
+  type: ts
+- field: handling_team
+  holds: Service · sales
+  type: picklist
+  value_sets:
+  - vs.handling-team
+- field: recorded_by_employee_ref
+  holds: The person who recorded it, an Employee
+  type: ref
+relations:
+- field: counterpart_ref
+  to: ent.client-contact
+  kind: reference
+- field: related_record_ref
+  to: ent.client
+  kind: reference
+- field: related_record_ref
+  to: ent.prospect
+  kind: reference
+- field: related_record_ref
+  to: ent.opportunity
+  kind: reference
+- field: recorded_by_employee_ref
+  to: ent.employee
+  kind: reference
+tags:
+- V0.3 Baseline

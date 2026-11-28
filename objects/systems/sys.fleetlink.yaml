@@ -1,0 +1,11 @@
+id: sys.fleetlink
+type: system
+name: Fleetlink
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: Fleetlink — Edenred's telematics programme
+plays:
+- sor_type: sor.telematics

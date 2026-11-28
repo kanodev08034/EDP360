@@ -1,0 +1,45 @@
+id: ent.tyre-set
+type: entity
+name: Tyre Set
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+definition: 'A set of tyres fitted to a vehicle: when it was fitted, at what distance, and when it was replaced.'
+group: D
+class: master
+domain: dom.d13
+generic_sor: sor.fleet-management
+declared_sor: Mobility platform
+assets:
+  a360.vehicle360: built_on
+business_line: Mobility
+key_fields:
+- field: tyre_set_id
+  holds: Identifier
+  type: id, key
+- field: vehicle_ref
+  holds: The Vehicle (dated)
+  type: ref
+- field: tyre_type
+  holds: Summer · winter · all-season
+  type: picklist
+  value_sets:
+  - vs.tyre-type
+- field: fitted_date
+  holds: Fitted
+  type: date
+- field: removed_date
+  holds: Removed
+  type: date
+- field: fitted_odometer_km
+  holds: Distance when fitted
+  type: number
+relations:
+- field: vehicle_ref
+  to: ent.vehicle
+  kind: reference
+tags:
+- V0.3 Baseline

@@ -1,0 +1,18 @@
+id: sor.identity-registry
+type: sor-type
+name: Identity registry
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: identity_registry
+group: Internal and data
+masters:
+- ent.legal-entity
+- ent.place
+domains:
+- dom.d03
+domains_text: D03 Enterprise Data & Referential
+tags:
+- V0.3 Baseline

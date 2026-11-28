@@ -1,0 +1,27 @@
+id: brg.bi_invoice
+type: bridge
+name: Client Invoice line
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.infrastructure360
+key: charging_session_id
+decides: Which charges were billed, and on which invoice.
+example: Charge of 14 October → invoice line 37
+entities:
+- ent.charging-session
+- ent.client-invoice
+tags:
+- V0.3 Baseline
+ends:
+  from: Each charging session at the site
+  to: the invoice line on which each charge was billed
+bridge_kind: source-key
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R0
+scope_rule: null

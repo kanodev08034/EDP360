@@ -1,0 +1,11 @@
+id: term.domain
+type: term
+name: Domain
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+group: Organisation
+plain: One of 13 areas of the business that owns the meaning of its entities. Always written with its code and name.
+example: D11 Customer & Service.

@@ -1,0 +1,21 @@
+id: q.qu_employer
+type: question
+name: What anonymised insight can we share back with an employer?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.user360
+asked_by: Account manager
+decision: A paid insight product that also helps the renewal
+example_answer: 'Maison Lemaire: 95% of employees use their card; they rate the app 4.3 of 5'
+reads:
+- ca.fu_employer
+- ca.fu_allowed
+freshness:
+  cadence: once a month
+  class: batch
+  when: Once a month, for the employer report
+  basis: proposed

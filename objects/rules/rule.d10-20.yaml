@@ -1,0 +1,30 @@
+id: rule.d10-20
+type: rule
+name: D10.20
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: null
+rule_family: domain
+domain: dom.d10
+rule: A Plan Figure's Business Unit and GL Account resolve to existing records, valid in its period.
+severity: quarantine
+kind: reference
+tags:
+- V0.4 Baseline
+entities:
+- ent.client-invoice
+- ent.client-payment
+- ent.gl-account
+- ent.edenred-company
+- ent.cost-allocation
+- ent.accounting-entry
+- ent.site-owner-payout
+- ent.energy-supply-invoice
+- ent.cost-centre
+- ent.supplier
+- ent.purchase-order
+- ent.supplier-invoice
+- ent.expense-report
+- ent.plan-figure

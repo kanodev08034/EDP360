@@ -1,0 +1,1334 @@
+id: vs.entity-status
+type: value-set
+name: Entity status
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: one list per master and document — client (onboarding · live · suspended · terminated, the relationship status),
+  program, contract, merchant, acceptance point, subscription, sales order, final order; card statuses are the instrument
+  statuses
+scope: global
+tier: 1
+used_by_text: Acceptance Point, Application, Beneficiary, Billing Account, Business Signal, Business Unit, Client, Client
+  Contract, Client Invoice, Client Payment, Client Program, Consent, Device, Digital Account, Driver, Edenred Company, Employee,
+  Expense Report, Final Order, Knowledge Article, Marketing Audience, Marketing Campaign, Marketing Offer, Merchant Settlement,
+  Metric Definition, Office, Organisation Unit, Partner Merchant, Place, Prospect, Purchase Order, Quote, Roaming Agreement,
+  Roaming Settlement, Sales Order, Service Case, Site Owner Payout, Software Licence, Subscription, Supplier, Supplier Invoice,
+  Transaction, Vehicle, Vehicle Inspection, Vehicle Tax Record, Work Item
+review_date: null
+enumerated: true
+note: one list per master and document; card statuses are the instrument statuses
+dimensions:
+- name: Acceptance Point
+  field: acceptance_point_status
+  values:
+  - code: OPENED
+    label:
+      en: Opened
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: ACTIVE
+    label:
+      en: active
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: SUSPENDED
+    label:
+      en: suspended
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CLOSED
+    label:
+      en: closed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Marketing Audience
+  field: audience_status
+  values:
+  - code: DRAFT
+    label:
+      en: Draft
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: APPROVED
+    label:
+      en: approved
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: ACTIVE
+    label:
+      en: active
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: RETIRED
+    label:
+      en: retired
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Beneficiary
+  field: beneficiary_status
+  values:
+  - code: ENROLLED
+    label:
+      en: enrolled
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: ACTIVE
+    label:
+      en: active
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: SUSPENDED
+    label:
+      en: suspended
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: OFF_BOARDED
+    label:
+      en: off-boarded
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Billing Account
+  field: billing_account_status
+  values:
+  - code: ACTIVE
+    label:
+      en: active
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: ON_HOLD
+    label:
+      en: on hold
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CLOSED
+    label:
+      en: closed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Business Unit
+  field: business_unit_status
+  values:
+  - code: ACTIVE
+    label:
+      en: Active
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: MERGED
+    label:
+      en: merged
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CLOSED
+    label:
+      en: closed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Marketing Campaign
+  field: campaign_status
+  values:
+  - code: PLANNED
+    label:
+      en: planned
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: ACTIVE
+    label:
+      en: active
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: COMPLETED
+    label:
+      en: completed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Client
+  field: client_status
+  values:
+  - code: ONBOARDING
+    label:
+      en: onboarding
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: LIVE
+    label:
+      en: live
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: SUSPENDED
+    label:
+      en: suspended
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: TERMINATED
+    label:
+      en: terminated
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Client Payment
+  field: payment_status
+  values:
+  - code: INITIATED
+    label:
+      en: initiated
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CONFIRMED
+    label:
+      en: confirmed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: RECONCILED
+    label:
+      en: reconciled
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: FAILED
+    label:
+      en: failed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Client Program
+  field: client_program_status
+  values:
+  - code: SETUP
+    label:
+      en: setup
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: LIVE
+    label:
+      en: live
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: SUSPENDED
+    label:
+      en: suspended
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CLOSED
+    label:
+      en: closed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Consent
+  field: consent_status
+  values:
+  - code: GRANTED
+    label:
+      en: granted
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: WITHDRAWN
+    label:
+      en: withdrawn
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Client Contract
+  field: client_contract_status
+  values:
+  - code: DRAFT
+    label:
+      en: draft
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: IN_APPROVAL
+    label:
+      en: in approval
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: ACTIVATED
+    label:
+      en: activated
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: TERMINATED
+    label:
+      en: terminated
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Digital Account
+  field: digital_account_status
+  values:
+  - code: INVITED
+    label:
+      en: Invited
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: ACTIVE
+    label:
+      en: active
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: LOCKED
+    label:
+      en: locked
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CLOSED
+    label:
+      en: closed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Driver
+  field: driver_status
+  values:
+  - code: ACTIVE
+    label:
+      en: active
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: SUSPENDED
+    label:
+      en: suspended
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: OFF_BOARDED
+    label:
+      en: off-boarded
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Edenred Company
+  field: edenred_company_status
+  values:
+  - code: ACTIVE
+    label:
+      en: Active
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: MERGED
+    label:
+      en: merged
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CLOSED
+    label:
+      en: closed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Final Order
+  field: final_order_status
+  values:
+  - code: RECEIVED
+    label:
+      en: received
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: IN_FULFILMENT
+    label:
+      en: in fulfilment
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: FULFILLED
+    label:
+      en: fulfilled
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CANCELLED
+    label:
+      en: cancelled
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Vehicle Inspection
+  field: inspection_result
+  values:
+  - code: PASSED
+    label:
+      en: Passed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: FAILED
+    label:
+      en: failed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Client Invoice
+  field: client_invoice_status
+  values:
+  - code: ISSUED
+    label:
+      en: issued
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: PAID
+    label:
+      en: paid
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: OVERDUE
+    label:
+      en: overdue
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: DISPUTED
+    label:
+      en: disputed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Knowledge Article
+  field: article_status
+  values:
+  - code: DRAFT
+    label:
+      en: draft
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: PUBLISHED
+    label:
+      en: published
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: ARCHIVED
+    label:
+      en: archived
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Merchant Settlement
+  field: merchant_settlement_status
+  values:
+  - code: CALCULATED
+    label:
+      en: calculated
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: PAID
+    label:
+      en: paid
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: RECONCILED
+    label:
+      en: reconciled
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Metric Definition
+  field: metric_certification_status
+  values:
+  - code: CERTIFIED
+    label:
+      en: certified
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: DRAFT
+    label:
+      en: draft
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: DEPRECATED
+    label:
+      en: deprecated
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Marketing Offer
+  field: marketing_offer_status
+  values:
+  - code: DRAFT
+    label:
+      en: Draft
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: LIVE
+    label:
+      en: live
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: ENDED
+    label:
+      en: ended
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Partner Merchant
+  field: network_membership_status
+  values:
+  - code: ACTIVE
+    label:
+      en: active
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: SUSPENDED
+    label:
+      en: suspended
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Place
+  field: place_status
+  values:
+  - code: ACTIVE
+    label:
+      en: Active
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CLOSED
+    label:
+      en: closed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Prospect
+  field: prospect_status
+  values:
+  - code: OPEN
+    label:
+      en: open
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: WORKING
+    label:
+      en: working
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: QUALIFIED
+    label:
+      en: qualified
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CONVERTED
+    label:
+      en: converted
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Quote
+  field: quote_status
+  values:
+  - code: DRAFT
+    label:
+      en: draft
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: PRESENTED
+    label:
+      en: presented
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: ACCEPTED
+    label:
+      en: accepted
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: EXPIRED
+    label:
+      en: expired
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Roaming Agreement
+  field: roaming_agreement_status
+  values:
+  - code: DRAFT
+    label:
+      en: Draft
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: ACTIVE
+    label:
+      en: active
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: ENDED
+    label:
+      en: ended
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Roaming Settlement
+  field: roaming_settlement_status
+  values:
+  - code: CALCULATED
+    label:
+      en: Calculated
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: AGREED
+    label:
+      en: agreed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: PAID
+    label:
+      en: paid
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Sales Order
+  field: sales_order_status
+  values:
+  - code: DRAFT
+    label:
+      en: draft
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: SUBMITTED
+    label:
+      en: submitted
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: ACTIVATED
+    label:
+      en: activated
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Business Signal
+  field: signal_status
+  values:
+  - code: NEW
+    label:
+      en: New
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: ACKNOWLEDGED
+    label:
+      en: acknowledged
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CLOSED
+    label:
+      en: closed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Site Owner Payout
+  field: payout_status
+  values:
+  - code: CALCULATED
+    label:
+      en: Calculated
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: APPROVED
+    label:
+      en: approved
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: PAID
+    label:
+      en: paid
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Subscription
+  field: subscription_status
+  values:
+  - code: ACTIVE
+    label:
+      en: active
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: SUSPENDED
+    label:
+      en: suspended
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CANCELLED
+    label:
+      en: cancelled
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Transaction
+  field: transaction_status
+  values:
+  - code: AUTHORISED
+    label:
+      en: authorised
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CLEARED
+    label:
+      en: cleared
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: SETTLED
+    label:
+      en: settled
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: REVERSED
+    label:
+      en: reversed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Vehicle
+  field: vehicle_status
+  values:
+  - code: ACTIVE
+    label:
+      en: active
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: MAINTENANCE
+    label:
+      en: maintenance
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: RETIRED
+    label:
+      en: retired
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Vehicle Tax Record
+  field: tax_record_status
+  values:
+  - code: DUE
+    label:
+      en: Due
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: PAID
+    label:
+      en: paid
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+- name: Employee
+  field: employee_status
+  values:
+  - code: ACTIVE
+    label:
+      en: Active
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: ON_LEAVE
+    label:
+      en: On leave
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: LEFT
+    label:
+      en: Left
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+- name: Organisation Unit
+  field: organisation_unit_status
+  values:
+  - code: ACTIVE
+    label:
+      en: Active
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: CLOSED
+    label:
+      en: Closed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+- name: Office
+  field: office_status
+  values:
+  - code: OPEN
+    label:
+      en: Open
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: CLOSED
+    label:
+      en: Closed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+- name: Supplier
+  field: supplier_status
+  values:
+  - code: ONBOARDING
+    label:
+      en: Onboarding
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: ACTIVE
+    label:
+      en: Active
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: BLOCKED
+    label:
+      en: Blocked
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: ENDED
+    label:
+      en: Ended
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+- name: Purchase Order
+  field: purchase_order_status
+  values:
+  - code: DRAFT
+    label:
+      en: Draft
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: APPROVED
+    label:
+      en: Approved
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: ORDERED
+    label:
+      en: Ordered
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: RECEIVED
+    label:
+      en: Received
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: CLOSED
+    label:
+      en: Closed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: CANCELLED
+    label:
+      en: Cancelled
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+- name: Supplier Invoice
+  field: supplier_invoice_status
+  values:
+  - code: RECEIVED
+    label:
+      en: Received
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: MATCHED
+    label:
+      en: Matched
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: APPROVED
+    label:
+      en: Approved
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: PAID
+    label:
+      en: Paid
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: DISPUTED
+    label:
+      en: Disputed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+- name: Expense Report
+  field: expense_report_status
+  values:
+  - code: DRAFT
+    label:
+      en: Draft
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: SUBMITTED
+    label:
+      en: Submitted
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: APPROVED
+    label:
+      en: Approved
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: REJECTED
+    label:
+      en: Rejected
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: PAID
+    label:
+      en: Paid
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+- name: Application
+  field: application_status
+  values:
+  - code: PLANNED
+    label:
+      en: Planned
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: LIVE
+    label:
+      en: Live
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: RETIRING
+    label:
+      en: Retiring
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: RETIRED
+    label:
+      en: Retired
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+- name: Device
+  field: device_status
+  values:
+  - code: IN_STOCK
+    label:
+      en: In stock
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: ASSIGNED
+    label:
+      en: Assigned
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: IN_REPAIR
+    label:
+      en: In repair
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: RETIRED
+    label:
+      en: Retired
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+- name: Software Licence
+  field: software_licence_status
+  values:
+  - code: ACTIVE
+    label:
+      en: Active
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+  - code: EXPIRED
+    label:
+      en: Expired
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-11-03'
+    valid_to: null
+tags:
+- V0.3 Baseline

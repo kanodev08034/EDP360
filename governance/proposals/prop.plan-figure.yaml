@@ -1,0 +1,25 @@
+id: prop.plan-figure
+type: proposal
+name: A Plan Figure for budget and forecast, compared with actuals and never used to build them
+raised_by: Head of Assets Engineering & Acceleration
+raised_on: '2026-11-22'
+status: applied
+review_by: role.finance-owner
+source: the V0.4 Draft model file (canonical-model-v0-4-draft.yaml, 2026-11-22), split into object files; every new object
+  is derived and proposed
+targets:
+- bind.benefits-engagement.performance-management
+- bind.mobility.performance-management
+- ent.plan-figure
+- evt.plan-figure
+- pa.plan-figure
+- rule.d10-18
+- rule.d10-19
+- rule.d10-20
+- sor.performance-management
+- vs.currency
+- vs.plan-scenario
+- vs.plan-version-status
+- dom.d10
+comments: []
+ruling: rul.v0-4-baseline

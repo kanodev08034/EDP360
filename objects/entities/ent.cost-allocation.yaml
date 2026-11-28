@@ -1,0 +1,68 @@
+id: ent.cost-allocation
+type: entity
+name: Cost Allocation
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: 'The share of a cost the ledger allocates to one client, solution or site for a period: service effort, fees,
+  funding cost, energy. It gives the cost to serve, and with revenue, the margin.'
+group: C
+class: document
+domain: dom.d10
+generic_sor: sor.general-ledger
+declared_sor: Oracle Cloud ERP (SAXO)
+assets:
+  a360.client360: built_on
+  a360.infrastructure360: reads
+  a360.finance360: built_on
+business_line: Both
+key_fields:
+- field: cost_allocation_id
+  holds: Identifier
+  type: id, key
+- field: allocation_period
+  holds: The month allocated (YYYY-MM)
+  type: period
+- field: allocated_cost_type
+  holds: Service · fees · funding · energy
+  type: picklist
+  value_sets:
+  - vs.allocated-cost-type
+- field: allocated_amount
+  holds: Amount allocated
+  type: number
+- field: allocated_currency
+  holds: Currency of the amount
+  type: code
+  value_sets:
+  - vs.currency
+- field: client_ref
+  holds: The Client it is allocated to
+  type: ref
+- field: solution_ref
+  holds: The Solution
+  type: ref
+- field: charging_site_ref
+  holds: The Charging Site, for energy
+  type: ref
+- field: allocation_rule_key
+  holds: The rule card used
+  type: text
+- field: allocation_rule_version
+  holds: The version of that rule card
+  type: text
+relations:
+- field: client_ref
+  to: ent.client
+  kind: reference
+- field: solution_ref
+  to: ent.solution
+  kind: reference
+- field: charging_site_ref
+  to: ent.charging-site
+  kind: reference
+tags:
+- V0.3 Baseline

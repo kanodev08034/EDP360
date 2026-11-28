@@ -1,0 +1,12 @@
+id: rul.events-and-business-line-bindings
+type: ruling
+name: Event types per entity, default integrations for Salesforce, Jira and Confluence & SharePoint, and each business line's
+  entities bound only in its own instance
+decided_by: GC
+decided_on: '2026-11-28'
+option: as proposed
+proposals:
+- prop.events-and-integration-profiles
+- prop.business-line-bindings
+register_number: null
+applied_in: rel.v0-4-1-baseline

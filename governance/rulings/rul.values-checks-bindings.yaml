@@ -1,0 +1,11 @@
+id: rul.values-checks-bindings
+type: ruling
+name: Reference values, quality checks and system bindings
+decided_by: GC
+decided_on: '2026-10-30'
+option: 1 A · 2 A · 3 A · 4 A · 5 A
+proposals:
+- prop.values-checks-bindings
+decision_record: claude/dr-2026-10-values-checks-bindings.md
+register_number: null
+applied_in: rel.v0-1-baseline

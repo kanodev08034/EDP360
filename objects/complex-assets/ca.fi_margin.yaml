@@ -1,0 +1,32 @@
+id: ca.fi_margin
+type: complex-asset
+name: Margin per site
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  consulted:
+  - role.bl-data-owner
+  steward: null
+asset_360: a360.infrastructure360
+local_id: fi_margin
+business_rules:
+- n: 1
+  text: Revenue minus energy cost, roaming fees and the site owner's share, per site and month.
+  kind: calculation
+  as_of: false
+counted_per: site × month
+coverage: Sites with revenue, energy cost and payouts for the month
+example: 18% in October
+reads:
+- pa.client-invoice
+- pa.energy-supply-invoice
+- pa.site-owner-payout
+- pa.roaming-settlement
+reads_text:
+- Client Invoice
+- Energy Supply Invoice
+- Site Owner Payout
+- Roaming Settlement
+tags:
+- V0.3 Baseline

@@ -1,0 +1,40 @@
+id: evt.service-case
+type: event-type
+name: Service Case changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  consulted:
+  - role.data-protection-officer
+  steward: null
+entity: ent.service-case
+sor_type: sor.customer-service
+direction: from the source
+topic: '{instance}.customer-service.service-case.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions: []
+privacy:
+  level: personal
+  fields:
+  - field: client_contact_ref
+    handling: carried
+    basis: (PII via Client Contact)
+  - field: service_case_subject
+    handling: carried
+    basis: PII possible in free text
+  - field: service_case_description
+    handling: carried
+    basis: PII possible in free text
+  - field: card_ref
+    handling: carried
+    basis: PII-adjacent (tokenised)
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.service-case

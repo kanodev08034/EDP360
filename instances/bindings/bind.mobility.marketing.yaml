@@ -1,0 +1,37 @@
+id: bind.mobility.marketing
+type: binding
+name: Mobility — Marketing and activation
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+instance: inst.mobility
+sor_type: sor.marketing
+entities:
+- ent.marketing-campaign
+- ent.marketing-audience
+- ent.marketing-activation-event
+- ent.marketing-offer
+current:
+  system: null
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: discovery
+  end_date: null
+  migration_trigger: null
+  note: null
+target:
+  system: null
+  pattern: null
+  freshness: null
+  by: null
+  basis: null
+  confirmed: false
+candidates:
+- sys.marketing-cloud-next
+- sys.selligent
+- sys.braze
+source: to fill at SCOPE

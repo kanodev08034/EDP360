@@ -1,0 +1,37 @@
+id: vs.vehicle-inspection-type
+type: value-set
+name: Vehicle inspection type
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: 'group frame: safety · emissions; national inspections beneath'
+scope: per country
+tier: 2
+used_by_text: Vehicle Inspection
+review_date: null
+enumerated: true
+local_beneath: national inspections
+dimensions:
+- name: group frame
+  values:
+  - code: SAFETY
+    label:
+      en: safety
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: EMISSIONS
+    label:
+      en: emissions
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

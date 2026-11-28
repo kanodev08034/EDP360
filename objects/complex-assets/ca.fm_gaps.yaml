@@ -1,0 +1,34 @@
+id: ca.fm_gaps
+type: complex-asset
+name: Acceptance network gaps
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.merchant-acquisition-lead
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.merchant360
+local_id: fm_gaps
+business_rules:
+- n: 1
+  text: Areas where users spend far from home or work at outlets of the same category, in aggregate, compared with the outlets
+    that accept us there.
+  kind: calculation
+  as_of: false
+counted_per: area × category × month
+coverage: Payments resolved to an outlet and a Place
+example: Two business parks with no accepting restaurant within 1 km
+reads:
+- pa.transaction
+- pa.acceptance-point
+- pa.place
+- brg.bm_place
+- vs.merchant-category
+- vs.solution-family
+- vs.entity-status
+reads_text:
+- Transaction
+- Acceptance Point
+- Place
+- Place (dated)
+- Reference lists

@@ -1,0 +1,45 @@
+id: vs.legal-status
+type: value-set
+name: Legal status
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: 'group frame: active · in liquidation · closed; each register''s statuses beneath'
+scope: per country
+tier: 2
+used_by_text: Legal Entity
+review_date: null
+enumerated: true
+local_beneath: each register's statuses
+dimensions:
+- name: group frame
+  values:
+  - code: ACTIVE
+    label:
+      en: active
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: IN_LIQUIDATION
+    label:
+      en: in liquidation
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+  - code: CLOSED
+    label:
+      en: closed
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-29'
+    valid_to: null
+tags:
+- V0.3 Baseline

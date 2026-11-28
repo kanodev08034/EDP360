@@ -1,0 +1,31 @@
+id: rule.d03-1
+type: rule
+name: D03.1
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: domain
+domain: dom.d03
+rule: A Business Verification's subject exists in the D11 Customer & Service run of the same instance.
+severity: quarantine
+kind: reference
+entities:
+- ent.solution
+- ent.business-verification
+- ent.metric-definition
+- ent.business-unit
+- ent.business-signal
+- ent.recommendation
+- ent.legal-entity
+- ent.place
+- ent.residual-value-reference
+- ent.energy-price-index
+checks:
+- n: 1
+  text: A Business Verification's subject exists in the D11 Customer & Service run of the same instance.
+  kind: reference
+  targets:
+  - ent.business-verification#verified_party_ref
+  derived: true

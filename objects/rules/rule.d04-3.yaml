@@ -1,0 +1,33 @@
+id: rule.d04-3
+type: rule
+name: D04.3
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-function-owner
+  steward: null
+rule_family: domain
+domain: dom.d04
+rule: An Employee belongs, at any date, to one Edenred Company and one Organisation Unit; the links are dated.
+severity: quarantine
+kind: reference
+entities:
+- ent.workplace-document
+- ent.employee
+- ent.organisation-unit
+- ent.office
+checks:
+- n: 1
+  text: An Employee belongs, at any date, to one Edenred Company
+  kind: reference
+  targets:
+  - ent.employee#employer_edenred_company_ref
+  - ent.edenred-company
+  derived: true
+- n: 2
+  text: and one Organisation Unit; the links are dated.
+  kind: reference
+  targets:
+  - ent.employee#organisation_unit_ref
+  - ent.organisation-unit
+  derived: true

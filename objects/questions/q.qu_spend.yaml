@@ -1,0 +1,20 @@
+id: q.qu_spend
+type: question
+name: Where, when and on what do users spend?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.user360
+asked_by: Retail media lead
+decision: The shopper insight we sell — always in aggregate
+example_answer: Lunch spending peaks Tuesday to Thursday in the city centre
+reads:
+- ca.fu_spend
+freshness:
+  cadence: once a month
+  class: batch
+  when: Once a month, for the insight report
+  basis: proposed

@@ -1,0 +1,20 @@
+id: q.qm_offer
+type: question
+name: Which merchants take part in sponsored offers, and did it work?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.merchant360
+asked_by: Retail media lead
+decision: Which merchants to invite to the next offer
+example_answer: 'Casa Ramos lunch offer: +11% visits from the targeted users over four weeks'
+reads:
+- ca.fm_offer
+freshness:
+  cadence: once a week
+  class: batch
+  when: Once a week during an offer, final at its end
+  basis: proposed

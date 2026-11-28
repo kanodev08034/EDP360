@@ -1,0 +1,30 @@
+id: bind.group.knowledge-documents
+type: binding
+name: Group — Knowledge & documents
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+instance: inst.group
+sor_type: sor.knowledge-documents
+entities:
+- ent.knowledge-article
+- ent.workplace-document
+current:
+  system: sys.confluence-sharepoint-microsoft-365
+  platform_instance: null
+  pattern: null
+  freshness: null
+  label: discovery
+  end_date: null
+  migration_trigger: null
+  note: null
+target:
+  system: null
+  pattern: null
+  freshness: null
+  by: null
+  basis: null
+  confirmed: false
+source: seeded from the notes

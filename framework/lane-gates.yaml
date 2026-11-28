@@ -1,0 +1,30 @@
+# The two promotion gates as checklists. Items marked canonical come from rulings; items marked proposed
+# come from the eighteen practices (C51) and wait for the Design Authority (GC, 30 Oct 2026, R5 A).
+# The agentic-lineage page reads this file; nothing on the page is typed in.
+id: framework.lane-gates
+type: framework
+name: Lane promotion gates
+status: proposed
+gates:
+  - id: g0A
+    name: Gate Lane 0 → Lane A
+    items:
+      - {text: A measurable value hypothesis, detail: "Enough at this gate; a conditional go is allowed once; the gate owner decides.", refs: [C41], status: canonical}
+      - {text: "The outcome names a metric, a measured baseline and an accountable person", detail: "Not output: the movement someone answers for.", refs: [P2], status: proposed}
+      - {text: Stop criteria written, detail: "Circulated on day one, next to the value hypothesis — not reconstructed at the review.", refs: [P17], status: proposed}
+      - {text: Loop three named, detail: "Who outside the build team looks at the pilot, and how often.", refs: [P5], status: proposed}
+      - {text: The front door is open, detail: "Registered at the Gateway; user login and agent chain; every call recorded; cost meter; one off-switch.", refs: ["mcp-servers-as-products §7", B5c], status: canonical}
+      - {text: "Shortcuts named, with owners and end dates", detail: "The Lane A gate decides which shortcuts, until when.", refs: ["mcp-servers-as-products §8"], status: canonical}
+      - {text: The context pack stays behind, detail: "Lane A reads the governed knowledge base.", refs: ["mcp-servers-as-products §8"], status: canonical}
+  - id: gAB
+    name: Gate Lane A → Lane B
+    items:
+      - {text: Every shortcut closed, detail: "Each tool has switched to its target source.", refs: ["mcp-servers-as-products §8 rule 7"], status: canonical}
+      - {text: "An eval set a second person can run, and the last error analysis", detail: "No agent reaches Lane B without them.", refs: [P3], status: proposed}
+      - {text: "The path is judged, not only the answer", detail: "The evaluation scores at least one intermediate step from the Gateway traces; the use case's journeys give the expected path.", refs: [P16], status: proposed}
+      - {text: Unit cost on the outcome dashboard, detail: "Cost per unit of work, reported from Lane A on, next to the outcome metric.", refs: [P12], status: proposed}
+      - {text: "A fallback model provider, switch exercised", detail: "The date of the last real switch, not only the design.", refs: [P13], status: proposed}
+      - {text: Memory check, detail: "Long-term agent memory in Lakebase under Unity Catalog.", refs: [gate rules], status: canonical}
+      - {text: Trace export, detail: "Traces exported from any vendor harness.", refs: [C39], status: canonical}
+      - {text: Off EdenSpark, detail: "EdenSpark is Lane 0→A only; the front end moves to a production runtime. Tests, service levels, support, runbook; W2 approval flows in place.", refs: ["mcp-servers-as-products §10", "§7"], status: canonical}
+      - {text: Customer-facing or not, detail: "If the agent ever speaks to customers itself, the five conditions apply: W2 for external messages, a person in every pilot conversation, stop rules written beforehand, certified targeting data, one business line.", refs: [C43], status: canonical}

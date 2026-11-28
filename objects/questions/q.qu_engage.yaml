@@ -1,0 +1,20 @@
+id: q.qu_engage
+type: question
+name: How engaged is the user in the app, and what keeps them active?
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+asset_360: a360.user360
+asked_by: Benefits product manager
+decision: The roadmap and the in-app journeys
+example_answer: Users who add the card to their phone wallet stay active 2× longer
+reads:
+- ca.fu_engage
+freshness:
+  cadence: once a week
+  class: batch
+  when: Once a week, for the journey and roadmap review
+  basis: proposed

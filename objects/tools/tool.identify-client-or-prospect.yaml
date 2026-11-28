@@ -1,0 +1,33 @@
+id: tool.identify-client-or-prospect
+type: tool
+name: 'Identify: client or prospect'
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+domain: dom.d03
+tier: R0
+action: from Core360 identity resolution
+name_status: canonical
+new_in_c22: true
+zone: certified
+definition: Tells the user whether a company is a client, a prospect or unknown, with an identity grade. Other business lines
+  get only "known to Edenred — contact the owner".
+touches:
+- object: ca.f_identity
+  mode: read
+sor_types:
+- sor.identity-registry
+- sor.sales
+- sor.business-verification
+no_shortcut: 'No shortcut exists outside Salesforce: it waits for certified identity (mcp-servers-as-products §7).'
+rules:
+- B6.1
+- C16
+- C38
+- B6.6
+- C19
+ask: Do we know this company?
+example: Prospect. Not a client of this business line. Identity grade B.
+source: domains.md, C22 tool table

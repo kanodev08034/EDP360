@@ -1,0 +1,21 @@
+id: prop.business-line-bindings
+type: proposal
+name: Bind each business line's entities only in its own instance
+raised_by: Head of Assets Engineering & Acceleration
+raised_on: '2026-11-04'
+status: applied
+review_by: role.group-data-owner
+source: 'commandment 7: another business line learns at most "known to Edenred". V0.3 binds Benefits & Engagement entities
+  in Mobility and Mobility entities in Benefits & Engagement; the empty bindings that hold only the other line''s entities
+  are removed, and stray entities are taken out of the others. Mobility EV charging (inst.mobility-ev) is untouched.'
+targets:
+- bind.benefits-engagement.ev-charging
+- bind.benefits-engagement.fleet-management
+- bind.benefits-engagement.telematics
+- bind.benefits-engagement.toll-services
+- bind.mobility.beneficiary-management
+- bind.benefits-engagement.contract-management
+- bind.benefits-engagement.general-ledger
+- bind.mobility.merchant-acquiring-settlement
+comments: []
+ruling: rul.events-and-business-line-bindings

@@ -1,0 +1,34 @@
+id: rule.d13-10
+type: rule
+name: D13.10
+status: baseline
+release: V0.4 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d13
+rule: A Charger Intervention points to an existing Charge Point, and to an EVSE of that Charge Point when it names one; it
+  is completed after it is requested.
+severity: quarantine
+kind: reference
+entities:
+- ent.vehicle
+- ent.telematics-device
+- ent.charging-site
+- ent.charge-point
+- ent.evse
+- ent.charging-connector
+- ent.charging-session
+- ent.maintenance-order
+- ent.tyre-set
+- ent.lease-contract
+- ent.insurance-policy
+- ent.vehicle-tax-record
+- ent.vehicle-inspection
+- ent.traffic-fine
+- ent.evse-status-change
+- ent.home-charging-reimbursement
+- ent.charger-intervention
+- ent.charging-energy-interval

@@ -1,0 +1,145 @@
+id: vs.merchant-product-category
+type: value-set
+name: Merchant product category
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: role.register-steward
+kind: value set
+summary: group frame of product categories; each merchant's categories mapped
+scope: global
+tier: 2
+used_by_text: Basket Line
+standard: GS1 GPC
+conformance: not yet checked
+review_date: null
+enumerated: true
+local_beneath: each merchant's categories, mapped to GS1 GPC segments
+proposal_basis: categories that decide eligibility in benefits and fleet programs (meal and food cards exclude alcohol and
+  tobacco; fuel cards limit to fuel and vehicle care)
+dimensions:
+- name: group category
+  values:
+  - code: FOOD_AND_GROCERIES
+    label:
+      en: Food and groceries
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: READY_MEALS
+    label:
+      en: Ready meals
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: ALCOHOLIC_BEVERAGES
+    label:
+      en: Alcoholic beverages
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: TOBACCO
+    label:
+      en: Tobacco
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: FUEL
+    label:
+      en: Fuel
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: EV_CHARGING
+    label:
+      en: EV charging
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: LUBRICANTS_AND_VEHICLE_CARE
+    label:
+      en: Lubricants and vehicle care
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: VEHICLE_MAINTENANCE_AND_PARTS
+    label:
+      en: Vehicle maintenance and parts
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: TOLLS_AND_PARKING
+    label:
+      en: Tolls and parking
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: PERSONAL_CARE
+    label:
+      en: Personal care
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: HOUSEHOLD
+    label:
+      en: Household
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: ELECTRONICS
+    label:
+      en: Electronics
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: CLOTHING
+    label:
+      en: Clothing
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: CULTURE_AND_LEISURE
+    label:
+      en: Culture and leisure
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: OTHER
+    label:
+      en: Other
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+tags:
+- V0.3 Baseline

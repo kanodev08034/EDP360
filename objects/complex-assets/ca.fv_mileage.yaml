@@ -1,0 +1,29 @@
+id: ca.fv_mileage
+type: complex-asset
+name: Mileage forecast against contract
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+asset_360: a360.vehicle360
+local_id: fv_mileage
+business_rules:
+- n: 1
+  text: Projected mileage against the lease contract's limit, months ahead, from the trusted distance.
+  kind: calculation
+  as_of: false
+counted_per: vehicle × month
+coverage: Leased vehicles with a trusted distance
+example: 8,000 km over by June
+reads:
+- pa.vehicle
+- brg.bv2
+- pa.lease-contract
+reads_text:
+- Vehicle
+- Telematics device
+- Lease Contract
+tags:
+- V0.3 Baseline

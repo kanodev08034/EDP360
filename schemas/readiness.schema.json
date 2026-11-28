@@ -1,0 +1,149 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "readiness",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "type",
+  "name",
+  "status",
+  "release",
+  "owners",
+  "instance",
+  "tool",
+  "ready_from",
+  "basis"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^rdy\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "type": {
+   "const": "readiness"
+  },
+  "name": {
+   "type": "string"
+  },
+  "status": {
+   "enum": [
+    "draft",
+    "proposed",
+    "baseline",
+    "canonical",
+    "retired"
+   ]
+  },
+  "release": {
+   "type": "string"
+  },
+  "owners": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "meaning_owner",
+    "steward"
+   ],
+   "properties": {
+    "meaning_owner": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^role\\.[a-z0-9\\-]+$"
+    },
+    "business_line": {
+     "enum": [
+      "Mobility",
+      "Benefits & Engagement",
+      "each",
+      null
+     ]
+    },
+    "consulted": {
+     "type": "array",
+     "items": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "pattern": "^role\\.[a-z0-9\\-]+$"
+     }
+    },
+    "steward": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^role\\.[a-z0-9\\-]+$"
+    },
+    "note": {
+     "type": "string"
+    }
+   }
+  },
+  "tags": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "instance": {
+   "type": "string",
+   "pattern": "^inst\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "tool": {
+   "type": "string",
+   "pattern": "^tool\\.[A-Za-z0-9_.\\-]+$"
+  },
+  "ready_from": {
+   "enum": [
+    "L0",
+    "A1",
+    "A2",
+    "B",
+    null
+   ]
+  },
+  "shortcut_open": {
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "owner": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^role\\.[a-z0-9\\-]+$"
+    },
+    "end_date": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "decided_at": {
+     "type": "string"
+    }
+   }
+  },
+  "notes": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "string"
+   },
+   "propertyNames": {
+    "enum": [
+     "L0",
+     "A1",
+     "A2",
+     "B"
+    ]
+   }
+  },
+  "basis": {
+   "type": "string"
+  }
+ }
+}

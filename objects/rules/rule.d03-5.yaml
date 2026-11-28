@@ -1,0 +1,32 @@
+id: rule.d03-5
+type: rule
+name: D03.5
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+rule_family: domain
+domain: dom.d03
+rule: A Solution's family and business line map to the register.
+severity: quarantine
+kind: entity
+entities:
+- ent.solution
+- ent.business-verification
+- ent.metric-definition
+- ent.business-unit
+- ent.business-signal
+- ent.recommendation
+- ent.legal-entity
+- ent.place
+- ent.residual-value-reference
+- ent.energy-price-index
+checks:
+- n: 1
+  text: A Solution's family and business line map to the register.
+  kind: validity
+  targets:
+  - ent.solution#solution_family
+  - ent.solution#business_line
+  derived: true

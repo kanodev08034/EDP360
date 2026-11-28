@@ -1,0 +1,25 @@
+id: rule.d09-4
+type: rule
+name: D09.4
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d09
+rule: Start date on or before end date.
+severity: quarantine
+kind: entity
+entities:
+- ent.billing-account
+- ent.subscription
+checks:
+- n: 1
+  text: Start date on or before end date.
+  kind: consistency
+  targets:
+  - ent.subscription#subscription_start_date
+  - ent.subscription#subscription_end_date
+  derived: true

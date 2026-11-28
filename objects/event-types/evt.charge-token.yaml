@@ -1,0 +1,62 @@
+id: evt.charge-token
+type: event-type
+name: Charge Token changes
+status: baseline
+release: V0.4.1 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  consulted:
+  - role.data-protection-officer
+  steward: null
+entity: ent.charge-token
+sor_type: sor.ev-charging
+direction: from the source
+topic: '{instance}.ev-charging.charge-token.v1'
+key: 'envelope record_id: source_system · source_instance · source_record_id'
+payload: the full record, its key fields, with the envelope
+change_kinds:
+- created
+- updated
+- closed
+transitions:
+- event: charge-token.issued
+  name: Charge Token issued
+  field: charge_token_status
+  value_set: vs.instrument-status
+  to: ISSUED
+- event: charge-token.active
+  name: Charge Token active
+  field: charge_token_status
+  value_set: vs.instrument-status
+  to: ACTIVE
+- event: charge-token.blocked
+  name: Charge Token blocked
+  field: charge_token_status
+  value_set: vs.instrument-status
+  to: BLOCKED
+- event: charge-token.expired
+  name: Charge Token expired
+  field: charge_token_status
+  value_set: vs.instrument-status
+  to: EXPIRED
+- event: charge-token.cancelled
+  name: Charge Token cancelled
+  field: charge_token_status
+  value_set: vs.instrument-status
+  to: CANCELLED
+privacy:
+  level: personal
+  fields:
+  - field: charge_token_id
+    handling: carried
+    basis: PII-adjacent
+  - field: emobility_account_key
+    handling: carried
+    basis: PII-adjacent
+  - field: token_holder_ref
+    handling: carried
+    basis: (PII via holder)
+derived: true
+proposal: prop.events-and-integration-profiles
+source: drafted by tools/draft_events.py from ent.charge-token

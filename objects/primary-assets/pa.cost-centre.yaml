@@ -1,0 +1,16 @@
+id: pa.cost-centre
+type: primary-asset
+name: Cost Centre
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: null
+scope: per-entity
+entity: ent.cost-centre
+class: reference
+kind: Conformed reference
+assets: {}
+tags:
+- V0.3 Baseline
+versioning: Versioned; from its System of Record

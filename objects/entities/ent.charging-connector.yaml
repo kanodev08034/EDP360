@@ -1,0 +1,58 @@
+id: ent.charging-connector
+type: entity
+name: Charging Connector
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+definition: One plug on an EVSE.
+group: D
+class: master
+domain: dom.d13
+generic_sor: sor.ev-charging
+declared_sor: Spirii
+assets:
+  a360.vehicle360: reads
+  a360.infrastructure360: built_on
+business_line: Mobility
+standard: OCPI Connector; IEC 62196 plug types
+conformance: conforms
+key_fields:
+- field: charging_connector_id
+  holds: Identifier on the EVSE (text, as in OCPI)
+  type: id, key
+- field: charging_connector_standard
+  holds: OCPI connector type (IEC 62196 and others)
+  type: picklist
+  value_sets:
+  - vs.charging-connector-standard
+- field: charging_connector_format
+  holds: Socket · cable
+  type: picklist
+  value_sets:
+  - vs.charging-connector-format
+- field: charging_power_type
+  holds: AC 1 phase · AC 2 phase · AC 2 phase split · AC 3 phase · DC
+  type: picklist
+  value_sets:
+  - vs.charging-power-type
+- field: max_voltage_volts
+  holds: Maximum voltage
+  type: number
+- field: max_amperage_amperes
+  holds: Maximum current
+  type: number
+- field: max_electric_power_watts
+  holds: Maximum power; kW is a display unit
+  type: number
+- field: tariff_keys
+  holds: Tariffs in force
+  type: identifiers
+relations:
+- to: ent.evse
+  kind: reference
+  note: Each connector belongs to one EVSE (the charging hierarchy).
+tags:
+- V0.3 Baseline

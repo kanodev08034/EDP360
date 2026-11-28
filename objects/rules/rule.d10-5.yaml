@@ -1,0 +1,32 @@
+id: rule.d10-5
+type: rule
+name: D10.5
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+rule_family: domain
+domain: dom.d10
+rule: A Client Payment's invoice exists in the same instance.
+severity: quarantine
+kind: bundle
+bundle: Invoicing
+entities:
+- ent.client-invoice
+- ent.client-payment
+- ent.gl-account
+- ent.edenred-company
+- ent.cost-allocation
+- ent.accounting-entry
+- ent.site-owner-payout
+- ent.energy-supply-invoice
+checks:
+- n: 1
+  text: A Client Payment's invoice exists in the same instance.
+  kind: reference
+  targets:
+  - ent.client-payment#client_invoice_ref
+  - ent.client-payment#sales_order_ref
+  derived: true

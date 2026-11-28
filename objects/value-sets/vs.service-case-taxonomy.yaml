@@ -1,0 +1,418 @@
+id: vs.service-case-taxonomy
+type: value-set
+name: Service case taxonomy
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: role.register-steward
+kind: value set
+summary: record type × type × subtype
+scope: per BL
+tier: 2
+used_by_text: Service Case
+review_date: null
+enumerated: true
+local_beneath: business-line subtypes
+proposal_basis: record types from the Salesforce target architecture (Activation · Service · Partner & merchant support ·
+  Complaint); types and subtypes from usual service taxonomies of card issuers and prepaid programs
+dimensions:
+- name: record type
+  values:
+  - code: ACTIVATION
+    label:
+      en: Activation
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: SERVICE
+    label:
+      en: Service
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: PARTNER_AND_MERCHANT_SUPPORT
+    label:
+      en: Partner and merchant support
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: COMPLAINT
+    label:
+      en: Complaint
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+- name: type
+  values:
+  - code: CARD_AND_INSTRUMENT
+    label:
+      en: Card and instrument
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: CARD_NOT_RECEIVED
+    label:
+      en: Card not received
+      fr: null
+      es: null
+      pt: null
+    parent: CARD_AND_INSTRUMENT
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: CARD_LOST_OR_STOLEN
+    label:
+      en: Card lost or stolen
+      fr: null
+      es: null
+      pt: null
+    parent: CARD_AND_INSTRUMENT
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: CARD_BLOCKED
+    label:
+      en: Card blocked
+      fr: null
+      es: null
+      pt: null
+    parent: CARD_AND_INSTRUMENT
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: PIN
+    label:
+      en: PIN
+      fr: null
+      es: null
+      pt: null
+    parent: CARD_AND_INSTRUMENT
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: ACTIVATION
+    label:
+      en: Activation
+      fr: null
+      es: null
+      pt: null
+    parent: CARD_AND_INSTRUMENT
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: LOAD_AND_BALANCE
+    label:
+      en: Load and balance
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: LOAD_MISSING
+    label:
+      en: Load missing
+      fr: null
+      es: null
+      pt: null
+    parent: LOAD_AND_BALANCE
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: WRONG_AMOUNT
+    label:
+      en: Wrong amount
+      fr: null
+      es: null
+      pt: null
+    parent: LOAD_AND_BALANCE
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: BALANCE_QUERY
+    label:
+      en: Balance query
+      fr: null
+      es: null
+      pt: null
+    parent: LOAD_AND_BALANCE
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: EXPIRY
+    label:
+      en: Expiry
+      fr: null
+      es: null
+      pt: null
+    parent: LOAD_AND_BALANCE
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: TRANSACTION
+    label:
+      en: Transaction
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: DECLINED
+    label:
+      en: Declined
+      fr: null
+      es: null
+      pt: null
+    parent: TRANSACTION
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: DISPUTE
+    label:
+      en: Dispute
+      fr: null
+      es: null
+      pt: null
+    parent: TRANSACTION
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: REFUND
+    label:
+      en: Refund
+      fr: null
+      es: null
+      pt: null
+    parent: TRANSACTION
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: DOUBLE_CHARGE
+    label:
+      en: Double charge
+      fr: null
+      es: null
+      pt: null
+    parent: TRANSACTION
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: ORDER_AND_DELIVERY
+    label:
+      en: Order and delivery
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: ORDER_STATUS
+    label:
+      en: Order status
+      fr: null
+      es: null
+      pt: null
+    parent: ORDER_AND_DELIVERY
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: DELIVERY
+    label:
+      en: Delivery
+      fr: null
+      es: null
+      pt: null
+    parent: ORDER_AND_DELIVERY
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: CHANGE_OF_ORDER
+    label:
+      en: Change of order
+      fr: null
+      es: null
+      pt: null
+    parent: ORDER_AND_DELIVERY
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: BILLING_AND_INVOICE
+    label:
+      en: Billing and invoice
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: INVOICE_QUERY
+    label:
+      en: Invoice query
+      fr: null
+      es: null
+      pt: null
+    parent: BILLING_AND_INVOICE
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: INVOICE_CORRECTION
+    label:
+      en: Invoice correction
+      fr: null
+      es: null
+      pt: null
+    parent: BILLING_AND_INVOICE
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: PAYMENT
+    label:
+      en: Payment
+      fr: null
+      es: null
+      pt: null
+    parent: BILLING_AND_INVOICE
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: ACCESS_AND_ACCOUNT
+    label:
+      en: Access and account
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: LOGIN
+    label:
+      en: Login
+      fr: null
+      es: null
+      pt: null
+    parent: ACCESS_AND_ACCOUNT
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: PASSWORD
+    label:
+      en: Password
+      fr: null
+      es: null
+      pt: null
+    parent: ACCESS_AND_ACCOUNT
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: USER_MANAGEMENT
+    label:
+      en: User management
+      fr: null
+      es: null
+      pt: null
+    parent: ACCESS_AND_ACCOUNT
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: ACCEPTANCE_AND_NETWORK
+    label:
+      en: Acceptance and network
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: MERCHANT_NOT_ACCEPTING
+    label:
+      en: Merchant not accepting
+      fr: null
+      es: null
+      pt: null
+    parent: ACCEPTANCE_AND_NETWORK
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: FIND_A_MERCHANT
+    label:
+      en: Find a merchant
+      fr: null
+      es: null
+      pt: null
+    parent: ACCEPTANCE_AND_NETWORK
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: MERCHANT_REIMBURSEMENT
+    label:
+      en: Merchant reimbursement
+      fr: null
+      es: null
+      pt: null
+    parent: ACCEPTANCE_AND_NETWORK
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: COMMISSION
+    label:
+      en: Commission
+      fr: null
+      es: null
+      pt: null
+    parent: ACCEPTANCE_AND_NETWORK
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: CONTRACT_AND_PROGRAM
+    label:
+      en: Contract and program
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: CHANGE_OF_PROGRAM
+    label:
+      en: Change of program
+      fr: null
+      es: null
+      pt: null
+    parent: CONTRACT_AND_PROGRAM
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: CANCELLATION
+    label:
+      en: Cancellation
+      fr: null
+      es: null
+      pt: null
+    parent: CONTRACT_AND_PROGRAM
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: RENEWAL
+    label:
+      en: Renewal
+      fr: null
+      es: null
+      pt: null
+    parent: CONTRACT_AND_PROGRAM
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: DATA_AND_PRIVACY
+    label:
+      en: Data and privacy
+      fr: null
+      es: null
+      pt: null
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: DATA_ACCESS_REQUEST
+    label:
+      en: Data access request
+      fr: null
+      es: null
+      pt: null
+    parent: DATA_AND_PRIVACY
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: DATA_DELETION
+    label:
+      en: Data deletion
+      fr: null
+      es: null
+      pt: null
+    parent: DATA_AND_PRIVACY
+    valid_from: '2026-10-31'
+    valid_to: null
+  - code: CONSENT
+    label:
+      en: Consent
+      fr: null
+      es: null
+      pt: null
+    parent: DATA_AND_PRIVACY
+    valid_from: '2026-10-31'
+    valid_to: null
+tags:
+- V0.3 Baseline

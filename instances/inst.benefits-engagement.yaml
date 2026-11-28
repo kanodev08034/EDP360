@@ -1,0 +1,14 @@
+id: inst.benefits-engagement
+type: instance
+name: Benefits & Engagement
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Benefits & Engagement
+  steward: null
+country: null
+business_line: Benefits & Engagement
+hub: null
+source: The reference instance of Benefits & Engagement (semantic-entities example of contracts; distributed-operating-model).
+  Its country is set when a business unit takes it up (C19).

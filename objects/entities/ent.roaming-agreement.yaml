@@ -1,0 +1,53 @@
+id: ent.roaming-agreement
+type: entity
+name: Roaming Agreement
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+definition: 'The contract with a roaming partner that lets our drivers charge on its network, or its drivers charge on ours:
+  the tariffs, the settlement terms and the data rights of each party.'
+group: B
+class: document
+domain: dom.d08
+generic_sor: sor.contract-management
+declared_sor: Salesforce (contract management)
+assets:
+  a360.infrastructure360: reads
+business_line: Mobility
+standard: OCPI roles and credentials
+conformance: not yet checked
+key_fields:
+- field: roaming_agreement_id
+  holds: Identifier
+  type: id, key
+- field: roaming_partner_ref
+  holds: The partner's Legal Entity
+  type: ref
+- field: roaming_direction
+  holds: Our drivers on their network · their drivers on ours · both
+  type: picklist
+  value_sets:
+  - vs.roaming-direction
+- field: data_use_rights
+  holds: What each party may use from the other's charges
+  type: text
+- field: agreement_start_date
+  holds: Start
+  type: date
+- field: agreement_end_date
+  holds: End
+  type: date
+- field: roaming_agreement_status
+  holds: Draft · active · ended
+  type: lifecycle
+  value_sets:
+  - vs.entity-status
+relations:
+- field: roaming_partner_ref
+  to: ent.legal-entity
+  kind: reference
+tags:
+- V0.3 Baseline

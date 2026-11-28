@@ -1,0 +1,51 @@
+id: ent.distribution-partner
+type: entity
+name: Distribution Partner
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: each
+  steward: null
+definition: A reseller, broker or partner that sells or refers Edenred solutions to Clients.
+group: A
+class: master
+domain: dom.d11
+generic_sor: sor.sales
+declared_sor: Salesforce
+assets:
+  a360.client360: reads
+business_line: Both
+key_fields:
+- field: distribution_partner_id
+  holds: Identifier
+  type: id, key
+- field: legal_name
+  holds: Registered name
+  type: text
+- field: tax_identifier
+  holds: Tax identifier
+  type: text
+  pii: PII if sole trader
+- field: tax_identifier_type
+  holds: Kind of tax identifier
+  type: picklist
+  value_sets:
+  - vs.tax-identifier-type
+- field: distribution_partner_type
+  holds: Reseller · broker · referral partner
+  type: picklist
+  value_sets:
+  - vs.distribution-partner-type
+- field: promotion_codes
+  holds: Referral or promotion codes, each tied to a Marketing Campaign
+  type: text list
+relations:
+- field: promotion_codes
+  to: ent.marketing-campaign
+  kind: reference
+- to: ent.legal-entity
+  kind: role
+  note: A role of the Legal Entity, linked by a dated bridge at Primary.
+tags:
+- V0.3 Baseline

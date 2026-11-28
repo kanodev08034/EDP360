@@ -1,0 +1,11 @@
+id: chk.anchors-agree
+type: check
+name: Anchors agree
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+example: The tax identifier agrees across CRM, billing, finance, the Core Issuing & Payments Platform and the register; the
+  VIN agrees across the fleet and telematics platforms
+outcome: Agreement raises the grade; disagreement is a dated observation and a W1 to the SoR's owner

@@ -1,0 +1,42 @@
+id: ent.telematics-device
+type: entity
+name: Telematics Device
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+definition: A device in a vehicle that reports distance, trips and status — the source of the trusted odometer.
+group: D
+class: master
+domain: dom.d13
+generic_sor: sor.telematics
+declared_sor: Fleetlink, Edenred's telematics programme, through the Mobility Platform
+assets:
+  a360.vehicle360: built_on
+business_line: Mobility
+standard: rFMS for trucks; ISO 15143-3 for mixed fleets; ISO 20078 extended vehicle
+conformance: not yet checked
+key_fields:
+- field: telematics_device_id
+  holds: Device identifier
+  type: id, key
+- field: telematics_provider_name
+  holds: Telematics provider (the source product of the run)
+  type: text
+- field: vehicle_ref
+  holds: The Vehicle (dated)
+  type: ref
+- field: reported_data_types
+  holds: Odometer · trips · location · faults
+  type: multi-select
+  value_sets:
+  - vs.telematics-data-type
+  pii: location is quasi-PII
+relations:
+- field: vehicle_ref
+  to: ent.vehicle
+  kind: reference
+tags:
+- V0.3 Baseline

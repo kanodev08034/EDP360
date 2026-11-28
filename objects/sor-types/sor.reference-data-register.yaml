@@ -1,0 +1,19 @@
+id: sor.reference-data-register
+type: sor-type
+name: Reference-data register
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+key: reference_data_register
+group: Internal and data
+masters:
+- ent.residual-value-reference
+- ent.energy-price-index
+- Value sets of the register, the Edenred Reference Framework among them (not entities)
+domains:
+- dom.d03
+domains_text: D03 Enterprise Data & Referential
+tags:
+- V0.3 Baseline

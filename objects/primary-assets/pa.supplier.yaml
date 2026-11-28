@@ -1,0 +1,15 @@
+id: pa.supplier
+type: primary-asset
+name: Supplier
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.finance-owner
+  steward: null
+scope: per-entity
+entity: ent.supplier
+class: master
+kind: Resolved master
+assets: {}
+tags:
+- V0.3 Baseline

@@ -1,0 +1,11 @@
+id: sys.spirii
+type: system
+name: Spirii
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.group-data-owner
+  steward: null
+described_as: Spirii
+plays:
+- sor_type: sor.ev-charging

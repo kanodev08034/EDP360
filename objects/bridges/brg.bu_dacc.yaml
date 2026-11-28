@@ -1,0 +1,26 @@
+id: brg.bu_dacc
+type: bridge
+name: Digital account
+status: baseline
+release: V0.3 Baseline
+owners:
+  meaning_owner: null
+  steward: null
+asset_360: a360.user360
+key: digital_account_key
+decides: App use per user, on a pseudonymous ID.
+example: B-55102 ↔ app account A-9910
+entities:
+- ent.digital-account
+tags:
+- V0.3 Baseline
+ends:
+  from: User
+  to: the user's app account
+bridge_kind: source-key
+created_by: null
+match_rule: null
+overlap_rule: null
+freshness: null
+risk_tier: R1
+scope_rule: null

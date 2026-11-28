@@ -1,0 +1,16 @@
+id: rdy.mobility.search-knowledge
+type: readiness
+name: Mobility — Search knowledge
+status: draft
+release: V0.3 Baseline
+owners:
+  meaning_owner: role.bl-data-owner
+  business_line: Mobility
+  steward: null
+instance: inst.mobility
+tool: tool.search-knowledge
+ready_from: A1
+notes:
+  L0: The curated context pack (20–50 documents) is a Lane 0 feature.
+  A1: 'Reads the governed knowledge base: owners, dates, status.'
+basis: Phases of mcp-servers-as-products §10, not a measured state
