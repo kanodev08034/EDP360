@@ -31,9 +31,10 @@ current:
 target:
   system: null
   pattern: null
-  freshness: null
+  freshness: near-real-time
   by: null
-  basis: EV charging is certified per country (domains.md B4); GC ruling R1 A, 31 Oct 2026
+  basis: 'Proposed under F1 (rul.v1-baseline): q.qi_up needs charger status within minutes; to confirm at SCOPE. EV charging
+    is certified per country (domains.md B4; rul.v1-baseline, Vehicle360 and EVinfra360 review R1 A)'
   confirmed: false
 candidates:
 - sys.spirii

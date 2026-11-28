@@ -1,0 +1,14 @@
+id: prop.f1-ev-charging-freshness
+type: proposal
+name: The EV charging binding of Mobility targets near-real-time freshness (F1)
+raised_by: Claude (draft, on request)
+raised_on: '2026-11-28'
+status: open
+review_by: role.bl-data-owner
+business_line: Mobility
+source: 'tools/validate.py --warnings on the V1 Baseline: F1 · bind.mobility.ev-charging has no target freshness, while q.qi_up
+  needs near-real-time. The target is set to near-real-time, as in bind.mobility-ev.ev-charging; the target system and pattern
+  stay open, to fill at SCOPE.'
+targets:
+- bind.mobility.ev-charging
+comments: []
