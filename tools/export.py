@@ -1,6 +1,6 @@
 """Build the release files from the objects: the canonical-model YAML, the questions, the lineage graph,
 and the projections the catalogue receives (glossary, reference lists, metric definitions).
-Usage: python3 tools/export.py   → build/canonical-model.yaml · build/questions.yaml · build/lineage.json · build/catalogue/"""
+Usage: python3 tools/export.py   → build/canonical-model.yaml · build/questions.yaml · build/lineage.json · build/catalogue/ · build/explorer.html"""
 import os, json, yaml
 from validate import load_all, ROOT, refs, T
 O = load_all()
@@ -188,3 +188,6 @@ for inst in by.get("instance", {}).values():
 print(f"{len(evts)} event types · {n_topics} topics across {len(by.get('instance', {}))} instances")
 print(f"{len(qc)} quality checks · {len(rows)} reference values · {len(by.get('instance', {}))} mapping sheets")
 print(f"build/canonical-model.yaml · {len(qs)} questions · {len(edges)} lineage edges")
+# the Explorer reads the model file just written, so it is built last
+import subprocess, sys
+subprocess.run([sys.executable, os.path.join(ROOT, "tools/explorer.py")], check=True)

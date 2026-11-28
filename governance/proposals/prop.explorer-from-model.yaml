@@ -1,0 +1,14 @@
+id: prop.explorer-from-model
+type: proposal
+name: Build the EDP 360 Explorer from the model on every export
+raised_by: Claude (draft, on request)
+raised_on: '2026-11-28'
+status: open
+review_by: role.group-data-owner
+source: 'UX review of the Explorer, 2026-11-28, point 1: the page showed the V0.2 Baseline (81 entities, 101 lists, 34 Systems
+  of Record) while the model is V1 (95, 116, 39). tools/explorer.py now builds build/explorer.html from build/canonical-model.yaml
+  and the object files on every export; tools/templates/explorer-copy.json keeps only the presentation copy the model does not
+  hold, keyed by IDs. Finance360 has no question yet, so the page leaves it out until one is added.'
+targets:
+- rel.v1-baseline
+comments: []

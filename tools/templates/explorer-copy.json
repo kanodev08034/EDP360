@@ -1,0 +1,1306 @@
+{
+ "_about": "Presentation copy of the EDP 360 Explorer that the model does not hold: personas, the default question of each 360, plain-English descriptions of primary assets, the walk-through narration, the gallery of reference lists and the wording of bridge kinds. Keyed by stable IDs. Everything else on the page is generated from the model by tools/explorer.py. Edit wording here; never type a model fact here.",
+ "views": {
+  "client360": {
+   "persona": "Anna, account manager in Benefits & Engagement, prepares the renewal of Maison Lemaire, an invented client.",
+   "default": "q_crosssell",
+   "anchors": [
+    "p_le",
+    "p_client"
+   ],
+   "order": [
+    "q_who",
+    "q_active",
+    "q_usage",
+    "q_revenue",
+    "q_profit",
+    "q_pay",
+    "q_risk",
+    "q_satisfied",
+    "q_crosssell",
+    "q_xs_product",
+    "q_partners"
+   ]
+  },
+  "vehicle360": {
+   "persona": "A fleet manager at Transportes Aurora, an invented Mobility client, manages 180 vehicles.",
+   "default": "qv_cpk",
+   "anchors": [
+    "pv_vehicle"
+   ],
+   "order": [
+    "qv_cpk",
+    "qv_top10",
+    "qv_tcodrivers",
+    "qv_price",
+    "qv_misuse",
+    "qv_budget",
+    "qv_driver",
+    "qv_ev",
+    "qv_replace",
+    "qv_due",
+    "qv_mileage"
+   ]
+  },
+  "user360": {
+   "persona": "The product manager of the Benefits app and the retail media lead in Benefits & Engagement. Their users include the 1,240 employees of Maison Lemaire, an invented client.",
+   "default": "qu_next",
+   "anchors": [
+    "pu_ben"
+   ],
+   "order": [
+    "qu_held",
+    "qu_unused",
+    "qu_next",
+    "qu_engage",
+    "qu_spend",
+    "qu_audience",
+    "qu_uplift",
+    "qu_gaps",
+    "qu_employer",
+    "qu_allowed"
+   ]
+  },
+  "infrastructure360": {
+   "persona": "Lena, charging operations manager in Mobility, runs 140 public and depot charging sites on the EV charging platform. The site in the examples is the car park of Rheinpark Hotels, an invented client.",
+   "default": "qi_up",
+   "anchors": [
+    "pi_site",
+    "pi_evse"
+   ],
+   "order": [
+    "qi_up",
+    "qi_golive",
+    "qi_use",
+    "qi_money",
+    "qi_margin",
+    "qi_who",
+    "qi_co2",
+    "qi_next",
+    "qi_owner",
+    "qi_allowed"
+   ]
+  },
+  "merchant360": {
+   "persona": "The merchant-acquisition lead and the network manager in Benefits & Engagement. The merchant in the examples is Casa Ramos, an invented chain of 40 restaurants.",
+   "default": "qm_active",
+   "anchors": [
+    "pm_merchant"
+   ],
+   "order": [
+    "qm_who",
+    "qm_active",
+    "qm_quiet",
+    "qm_paid",
+    "qm_earn",
+    "qm_gaps",
+    "qm_next",
+    "qm_offer",
+    "qm_risk"
+   ]
+  }
+ },
+ "primary_desc": {
+  "client360": {
+   "p_le": [
+    "The company itself, as the official register knows it — whether it is our client, a merchant or a partner.",
+    "By its tax identifier first, then the company register. A grade A to D says how sure we are.",
+    "Legal name, status, industry and address, each with its date.",
+    "Maison Lemaire SA, retail, active — grade A."
+   ],
+   "p_client": [
+    "A company that has a relationship with us in this business line: a contract, an active program or accepted terms.",
+    "Through the company itself, by its tax identifier — never by its name alone.",
+    "Its segment, account owner, group and status, each with its date.",
+    "Maison Lemaire, a key account, a client since 2019."
+   ],
+   "p_group": [
+    "The group above a client, as our sales teams manage it.",
+    "From the account hierarchy in the CRM — not from who pays the bills.",
+    "Each change of group, with its date.",
+    "The Lemaire group, a key account."
+   ],
+   "p_unit": [
+    "A site, branch or cost centre of a client.",
+    "By its number in the system that runs the client's programs, linked to the client.",
+    "Its status, with its date.",
+    "Maison Lemaire's northern branch."
+   ],
+   "p_contact": [
+    "A person at the client we deal with: an HR manager, a signatory, a buyer.",
+    "By email or phone, but only within the same client — never matched across clients.",
+    "Role, authority and checks, each with its date.",
+    "The HR manager, who can sign."
+   ],
+   "p_program": [
+    "One client's set-up for one of our solutions: who receives it, how much, and how it is funded.",
+    "By its number in the issuing platform, linked to its client.",
+    "Status, funding and load cycle, each with its date.",
+    "Maison Lemaire's meal-voucher program, loaded every month."
+   ],
+   "p_billacc": [
+    "Who we bill for a client, and how.",
+    "By its number in the billing system, linked to the client.",
+    "Its status, with its date.",
+    "Maison Lemaire's billing account for meal vouchers."
+   ],
+   "p_dacc": [
+    "A person's login to one of our apps or portals.",
+    "By the login of each app. Analytics see only a pseudonym.",
+    "Its status, with its date.",
+    "A Benefits app account, since 2024."
+   ],
+   "p_solution": [
+    "One of our products, as the catalogue lists it.",
+    "By its catalogue code, the same in every system.",
+    "Each version, with its date.",
+    "Meal, Gift, Fuel."
+   ],
+   "p_txn": [
+    "One load of money onto a card, or one payment made with it.",
+    "Each transaction keeps its own number. It is linked to the client through the client's program, as of its date.",
+    "Nothing is ever changed: a reversal is a new transaction that points to the original.",
+    "The monthly load of 1 October on Maison Lemaire's meal cards."
+   ],
+   "p_invoice": [
+    "A bill we sent to the client.",
+    "By its invoice number, linked to the client through its billing account.",
+    "Issued, paid or cancelled, each with its date.",
+    "The invoice of 3 September, €4,200."
+   ],
+   "p_payment": [
+    "A payment received from the client.",
+    "By its payment number, linked to the invoice it pays.",
+    "Nothing is ever changed.",
+    "The payment of 20 September for the September invoice."
+   ],
+   "p_subscription": [
+    "A recurring plan a client pays for.",
+    "By its number in the billing system, linked to the client.",
+    "Active, renewed or ended, each with its date.",
+    "A yearly subscription to our fleet software."
+   ],
+   "p_contract": [
+    "The signed agreement with the client, with its renewal date.",
+    "By its contract number, linked to the client.",
+    "Draft, active, renewed or ended, each with its date.",
+    "Renews on 6 January."
+   ],
+   "p_opportunity": [
+    "A sales deal: what we offered, at which stage, and whether it was won or lost — and why.",
+    "By its number in the CRM, linked to the client.",
+    "Every change of stage, and the reason when it is lost.",
+    "Gift cards offered in 2025 — lost on price."
+   ],
+   "p_quote": [
+    "A price offer we sent to a client or a prospect.",
+    "By its number in the CRM, linked to the deal.",
+    "Draft, sent, accepted or refused, each with its date.",
+    "A quote for gift cards, sent on 2 October."
+   ],
+   "p_salesorder": [
+    "What the client ordered in the CRM, and what was finally delivered by the back office.",
+    "Each order by its own number, linked to the client and to each other.",
+    "Each state, with its date.",
+    "September order of 1,240 meal cards, delivered on 2 October."
+   ],
+   "p_case": [
+    "A service request from the client: a problem, a question or a complaint.",
+    "By its case number, linked to the client and to the person who asked.",
+    "Opened, escalated and resolved, each with its date.",
+    "3 escalated cases this quarter."
+   ],
+   "p_interaction": [
+    "Every exchange with the client on one timeline: calls, messages, emails, meetings, service requests, campaigns and survey answers.",
+    "Each exchange keeps its own record. They are never merged, only put side by side.",
+    "Each exchange and its outcome, with its date.",
+    "12 calls, 3 meetings and 2 emails in September."
+   ],
+   "p_signal": [
+    "A change we watch for, inside or outside Edenred, that can raise an alert.",
+    "Each signal says what it is about, where it came from, and whether it was seen in a source or worked out by a model.",
+    "New, acknowledged and closed, each with its date.",
+    "Our main contact at the client left, on 2 October."
+   ],
+   "p_reco": [
+    "What one of our models proposed, to whom, and how they responded.",
+    "One record per proposal, with the model and its version.",
+    "The response is added with its date; nothing else changes.",
+    "Gift cards proposed to the account manager — accepted."
+   ],
+   "p_activation": [
+    "One step of an offer or campaign for one person: held back, sent, shown, opened, clicked or converted.",
+    "Each step is a record of its own, linked to the person and the campaign or offer.",
+    "Nothing is ever changed.",
+    "Offer shown on 3 October, clicked, then a purchase the same day."
+   ],
+   "p_feedback": [
+    "An answer to one of our surveys.",
+    "Linked to the client. Employees' answers are only counted, never named.",
+    "Nothing is ever changed.",
+    "Satisfaction 2 out of 5 after a service request."
+   ],
+   "p_signin": [
+    "One log-in to our portals or apps by a person at the client.",
+    "Each log-in is a record of its own, linked to the person's account and to the client.",
+    "Nothing is ever changed.",
+    "41 log-ins in September."
+   ],
+   "p_pevent": [
+    "A click or a search in our app.",
+    "Each event is a record of its own, on a pseudonymous account. We count them by area, never by person.",
+    "Nothing is ever changed.",
+    "1,300 charger searches around one business park."
+   ],
+   "p_verif": [
+    "A check of a company: is it real, active, solvent, and who runs it.",
+    "By its number at the company-data provider, linked to the company.",
+    "Each check, with its date and result.",
+    "Checked on 12 September: active, no insolvency."
+   ],
+   "p_pricelist": [
+    "Our prices for each solution, by version.",
+    "By the list and its version.",
+    "Every version, with its validity dates.",
+    "The 2026 price list for gift cards."
+   ],
+   "r_ref": [
+    "The shared lists that give everyone the same values: segments, product families, the reasons a deal is lost.",
+    "Each value has one code. Each system's own codes are translated to it once.",
+    "Every version. A code is never reused.",
+    "Lost · price; Key Account; Gift."
+   ],
+   "b6": [
+    "The signed agreement with the client, with its renewal date.",
+    "By its contract number, linked to the client.",
+    "Draft, active, renewed or ended, each with its date.",
+    "Renews on 6 January."
+   ],
+   "p_costalloc": [
+    "What it costs us to serve a client, per month: service, fees and funding.",
+    "One allocation per client and month, from the ledger.",
+    "Closed each month, never changed after.",
+    "Service and funding cost in September: €1,150."
+   ]
+  },
+  "vehicle360": {
+   "pv_vehicle": [
+    "One vehicle of a client's fleet.",
+    "By its VIN first, then its registration, then its plate. A grade A to D says how sure we are.",
+    "Plate, client, cost centre and contract, each with its date — a new plate never makes a new vehicle.",
+    "Pickup 004521 — grade C."
+   ],
+   "pv_client": [
+    "A company that has a relationship with us in this business line: a contract, an active program or accepted terms.",
+    "Through the company itself, by its tax identifier — never by its name alone.",
+    "Its segment, account owner, group and status, each with its date.",
+    "Maison Lemaire, a key account, a client since 2019."
+   ],
+   "pv_unit": [
+    "A site, branch or cost centre of a client.",
+    "By its number in the system that runs the client's programs, linked to the client.",
+    "Its status, with its date.",
+    "Maison Lemaire's northern branch."
+   ],
+   "pv_driver": [
+    "A person who drives a client's vehicles.",
+    "By their number in the fleet platform, within the client.",
+    "Which vehicles and cards they use, with their dates.",
+    "A driver of Transportes Aurora, pickup 004521."
+   ],
+   "pv_card": [
+    "A benefits or fuel card, known by a token — never by its full number.",
+    "By its card token.",
+    "Active, blocked or expired, with its date.",
+    "A meal card ending 2207."
+   ],
+   "pv_tolltag": [
+    "A tag on the windscreen that pays tolls.",
+    "By its number on the toll platform, linked to a vehicle with dates.",
+    "Active, blocked or expired, with its date.",
+    "A toll tag on pickup 004521."
+   ],
+   "pv_chargetoken": [
+    "A charge card or app that starts a charge.",
+    "By its unique token ID.",
+    "Its status, with its date.",
+    "A driver's charge card."
+   ],
+   "pv_device": [
+    "The tracker fitted in a vehicle, which sends the distance it really drove.",
+    "By its serial number, linked to one vehicle at a time, with dates.",
+    "Which vehicle it was fitted in, and when.",
+    "Tracker TD-5521, fitted in pickup 004521."
+   ],
+   "pv_ap": [
+    "A place where our card is accepted: a station, a shop, a workshop.",
+    "By the merchant's own key. Each payment terminal is linked to it, with dates.",
+    "Its status, with its date.",
+    "A highway fuel station with 6 terminals."
+   ],
+   "pv_place": [
+    "An address, cleaned and put on the map.",
+    "Decided once in Core360, so the same address is one place for every system.",
+    "Each change, with its date.",
+    "A highway exit at km 32."
+   ],
+   "pv_site": [
+    "Where the vehicles charge: the site, its stations, their charging points and their plugs.",
+    "By the IDs of the site and of each station on the charging platform.",
+    "Each change, with its date.",
+    "A depot with 8 charging stations."
+   ],
+   "pv_signal": [
+    "A change we watch for, inside or outside Edenred, that can raise an alert.",
+    "Each signal says what it is about, where it came from, and whether it was seen in a source or worked out by a model.",
+    "New, acknowledged and closed, each with its date.",
+    "Our main contact at the client left, on 2 October."
+   ],
+   "pv_txn": [
+    "One load of money onto a card, or one payment made with it.",
+    "Each transaction keeps its own number. It is linked to the client through the client's program, as of its date.",
+    "Nothing is ever changed: a reversal is a new transaction that points to the original.",
+    "The monthly load of 1 October on Maison Lemaire's meal cards."
+   ],
+   "pv_session": [
+    "One charge of one vehicle: when, where, and how much energy.",
+    "By its session number, linked to the charging point and the charge card, then to the vehicle.",
+    "Nothing is ever changed. Edenred's role in the charge is recorded.",
+    "A charge of 41 kWh on 2 October."
+   ],
+   "pv_invoice": [
+    "A bill we sent to the client.",
+    "By its invoice number, linked to the client through its billing account.",
+    "Issued, paid or cancelled, each with its date.",
+    "The invoice of 3 September, €4,200."
+   ],
+   "rv_co2": [
+    "How much CO₂ each fuel, and each kWh of electricity, emits.",
+    "One factor per fuel, and for electricity per country and hour.",
+    "Every version.",
+    "Diesel: 2.68 kg of CO₂ per litre."
+   ],
+   "rv_energy": [
+    "The shared list of fuels and energies: diesel, petrol, ethanol, flex, gas, electricity.",
+    "Each fuel has one code. Each station's or card platform's own product names are translated to it once.",
+    "Every version. A code is never reused.",
+    "Flex: a vehicle that can run on petrol or ethanol."
+   ],
+   "pv_maint": [
+    "A service or a repair done on a vehicle: what was done, where, and what it cost.",
+    "By its order number, linked to the vehicle and the workshop.",
+    "Opened, done and invoiced, each with its date.",
+    "A brake repair on 12 September: 2 days off the road."
+   ],
+   "pv_tyre": [
+    "The set of tyres fitted on a vehicle.",
+    "By its number, linked to the vehicle.",
+    "Fitted and removed, each with its date and the distance.",
+    "All-season tyres fitted at 82,000 km."
+   ],
+   "pv_lease": [
+    "The lease of a vehicle from a leasing company: its duration, its mileage limit and its monthly price.",
+    "By its contract number, linked to the vehicle and the leasing company.",
+    "Active and ended, each with its date.",
+    "36 months, 120,000 km."
+   ],
+   "pv_insurance": [
+    "The insurance of a vehicle: its premium and its claims.",
+    "By its policy number, linked to the vehicle and the insurer.",
+    "Active and ended, each with its date.",
+    "A yearly premium, and one claim in 2026."
+   ],
+   "pv_taxreg": [
+    "A tax or a registration fee owed for a vehicle.",
+    "By its number, linked to the vehicle.",
+    "Due and paid, each with its date.",
+    "The annual tax, due on 31 March."
+   ],
+   "pv_inspection": [
+    "An inspection or emissions test owed for a vehicle.",
+    "By its number, linked to the vehicle.",
+    "Due and done, each with its date.",
+    "An emissions test due in November."
+   ],
+   "pv_fine": [
+    "A traffic or parking fine for a vehicle.",
+    "By its number, linked to the vehicle, and to the driver where the law allows.",
+    "Nothing is ever changed; the payment is added with its date.",
+    "A speeding fine on 4 October, not paid yet."
+   ],
+   "pv_residual": [
+    "The expected resale value of a vehicle, by make, model, age and distance.",
+    "One value per band, from a price provider.",
+    "Every version.",
+    "A 4-year-old pickup at 120,000 km."
+   ],
+   "pv_index": [
+    "The regional average price of each fuel and of electricity, day by day.",
+    "One value per fuel, area and day, from a price provider.",
+    "Every version.",
+    "Diesel in one region on 3 September: the average price of the day."
+   ]
+  },
+  "user360": {
+   "pu_ben": [
+    "An employee who receives benefits from their employer.",
+    "By their ID in our benefits platform, within the business line only. A national ID may help to match them; it is never shown.",
+    "Employer, program and status, with their dates: a person who changes jobs keeps one history.",
+    "An employee of Maison Lemaire — grade A."
+   ],
+   "pu_card": [
+    "A benefits or fuel card, known by a token — never by its full number.",
+    "By its card token.",
+    "Active, blocked or expired, with its date.",
+    "A meal card ending 2207."
+   ],
+   "pu_program": [
+    "One client's set-up for one of our solutions: who receives it, how much, and how it is funded.",
+    "By its number in the issuing platform, linked to its client.",
+    "Status, funding and load cycle, each with its date.",
+    "Maison Lemaire's meal-voucher program, loaded every month."
+   ],
+   "pu_client": [
+    "A company that has a relationship with us in this business line: a contract, an active program or accepted terms.",
+    "Through the company itself, by its tax identifier — never by its name alone.",
+    "Its segment, account owner, group and status, each with its date.",
+    "Maison Lemaire, a key account, a client since 2019."
+   ],
+   "pu_solution": [
+    "One of our products, as the catalogue lists it.",
+    "By its catalogue code, the same in every system.",
+    "Each version, with its date.",
+    "Meal, Gift, Fuel."
+   ],
+   "pu_dacc": [
+    "A person's login to one of our apps or portals.",
+    "By the login of each app. Analytics see only a pseudonym.",
+    "Its status, with its date.",
+    "A Benefits app account, since 2024."
+   ],
+   "pu_ap": [
+    "A place where our card is accepted: a station, a shop, a workshop.",
+    "By the merchant's own key. Each payment terminal is linked to it, with dates.",
+    "Its status, with its date.",
+    "A highway fuel station with 6 terminals."
+   ],
+   "pu_place": [
+    "An address, cleaned and put on the map.",
+    "Decided once in Core360, so the same address is one place for every system.",
+    "Each change, with its date.",
+    "A highway exit at km 32."
+   ],
+   "pu_reco": [
+    "What one of our models proposed, to whom, and how they responded.",
+    "One record per proposal, with the model and its version.",
+    "The response is added with its date; nothing else changes.",
+    "Gift cards proposed to the account manager — accepted."
+   ],
+   "pu_txn": [
+    "One load of money onto a card, or one payment made with it.",
+    "Each transaction keeps its own number. It is linked to the client through the client's program, as of its date.",
+    "Nothing is ever changed: a reversal is a new transaction that points to the original.",
+    "The monthly load of 1 October on Maison Lemaire's meal cards."
+   ],
+   "pu_signin": [
+    "One log-in to our portals or apps by a person at the client.",
+    "Each log-in is a record of its own, linked to the person's account and to the client.",
+    "Nothing is ever changed.",
+    "41 log-ins in September."
+   ],
+   "pu_pevent": [
+    "A click or a search in our app.",
+    "Each event is a record of its own, on a pseudonymous account. We count them by area, never by person.",
+    "Nothing is ever changed.",
+    "1,300 charger searches around one business park."
+   ],
+   "pu_feedback": [
+    "An answer to one of our surveys.",
+    "Linked to the client. Employees' answers are only counted, never named.",
+    "Nothing is ever changed.",
+    "Satisfaction 2 out of 5 after a service request."
+   ],
+   "pu_consent": [
+    "What a person agreed to: which use of their data, through which channel.",
+    "One record per person, purpose and channel.",
+    "Given and withdrawn, with their dates.",
+    "Personalised offers: agreed on 3 March."
+   ],
+   "ru_ref": [
+    "The shared lists that give everyone the same values: segments, product families, the reasons a deal is lost.",
+    "Each value has one code. Each system's own codes are translated to it once.",
+    "Every version. A code is never reused.",
+    "Lost · price; Key Account; Gift."
+   ],
+   "pu_balance": [
+    "How much money is left on a card on a given day.",
+    "One snapshot per card and date.",
+    "Nothing is ever changed.",
+    "€86 left on eco-cheques on 1 October."
+   ],
+   "pu_offer": [
+    "A sponsored offer paid for by a brand or a partner merchant, shown in our own channels.",
+    "By its number, with its brand, its audience and its dates.",
+    "Draft, live and ended, each with its date.",
+    "10% off at a bakery chain, weekday lunch."
+   ],
+   "pu_activation": [
+    "One step of an offer or campaign for one person: held back, sent, shown, opened, clicked or converted.",
+    "Each step is a record of its own, linked to the person and the campaign or offer.",
+    "Nothing is ever changed.",
+    "Offer shown on 3 October, clicked, then a purchase the same day."
+   ],
+   "pu_audience": [
+    "A group of users chosen for one offer: its rule, its size, and a share held back to measure the effect.",
+    "By its number, with the rule that selected it.",
+    "Draft, approved, active and retired, with their dates.",
+    "“Weekday lunch, city centre”: 18,400 users, 10% held back."
+   ],
+   "pu_basket": [
+    "What was bought in one purchase, line by line, where the merchant shares it under contract.",
+    "Linked to its card payment and to the place it was accepted. Only counted in groups, never shown per person.",
+    "Nothing is ever changed.",
+    "A sandwich and a drink, €11.40."
+   ]
+  },
+  "infrastructure360": {
+   "pi_site": [
+    "Where the chargers are: a car park, a depot, a hotel.",
+    "By its ID on the charging platform, and its address decided in Core360.",
+    "Owner, access and status, with their dates.",
+    "A hotel car park with 8 stations, open to the public."
+   ],
+   "pi_cp": [
+    "One charging station, with one or more charging points.",
+    "By its ID and serial number on the charging platform.",
+    "Site, model and software, with their dates: a replaced station keeps its history.",
+    "A 150 kW station with 2 charging points."
+   ],
+   "pi_evse": [
+    "One charging point: one vehicle can charge there at a time.",
+    "By its published ID, unique in the country.",
+    "Status and power, with their dates.",
+    "Charging point 7 — available."
+   ],
+   "pi_connector": [
+    "One plug on a charging point.",
+    "By the charging point and the plug number.",
+    "Plug type and maximum power, with their dates.",
+    "Plug 2 · CCS · 150 kW."
+   ],
+   "pi_session": [
+    "One charge of one vehicle: when, where, and how much energy.",
+    "By its session number, linked to the charging point and the charge card, then to the vehicle.",
+    "Nothing is ever changed. Edenred's role in the charge is recorded.",
+    "A charge of 41 kWh on 2 October."
+   ],
+   "pi_token": [
+    "A charge card or app that starts a charge.",
+    "By its unique token ID.",
+    "Its status, with its date.",
+    "A driver's charge card."
+   ],
+   "pi_driver": [
+    "A person who drives a client's vehicles.",
+    "By their number in the fleet platform, within the client.",
+    "Which vehicles and cards they use, with their dates.",
+    "A driver of Transportes Aurora, pickup 004521."
+   ],
+   "pi_vehicle": [
+    "One vehicle of a client's fleet.",
+    "By its VIN first, then its registration, then its plate. A grade A to D says how sure we are.",
+    "Plate, client, cost centre and contract, each with its date — a new plate never makes a new vehicle.",
+    "Pickup 004521 — grade C."
+   ],
+   "pi_owner": [
+    "A company that has a relationship with us in this business line: a contract, an active program or accepted terms.",
+    "Through the company itself, by its tax identifier — never by its name alone.",
+    "Its segment, account owner, group and status, each with its date.",
+    "Maison Lemaire, a key account, a client since 2019."
+   ],
+   "pi_le": [
+    "The company itself, as the official register knows it — whether it is our client, a merchant or a partner.",
+    "By its tax identifier first, then the company register. A grade A to D says how sure we are.",
+    "Legal name, status, industry and address, each with its date.",
+    "Maison Lemaire SA, retail, active — grade A."
+   ],
+   "pi_place": [
+    "An address, cleaned and put on the map.",
+    "Decided once in Core360, so the same address is one place for every system.",
+    "Each change, with its date.",
+    "A highway exit at km 32."
+   ],
+   "pi_unit": [
+    "A site, branch or cost centre of a client.",
+    "By its number in the system that runs the client's programs, linked to the client.",
+    "Its status, with its date.",
+    "Maison Lemaire's northern branch."
+   ],
+   "pi_ap": [
+    "A place where our card is accepted: a station, a shop, a workshop.",
+    "By the merchant's own key. Each payment terminal is linked to it, with dates.",
+    "Its status, with its date.",
+    "A highway fuel station with 6 terminals."
+   ],
+   "pi_signal": [
+    "A change we watch for, inside or outside Edenred, that can raise an alert.",
+    "Each signal says what it is about, where it came from, and whether it was seen in a source or worked out by a model.",
+    "New, acknowledged and closed, each with its date.",
+    "Our main contact at the client left, on 2 October."
+   ],
+   "pi_txn": [
+    "One load of money onto a card, or one payment made with it.",
+    "Each transaction keeps its own number. It is linked to the client through the client's program, as of its date.",
+    "Nothing is ever changed: a reversal is a new transaction that points to the original.",
+    "The monthly load of 1 October on Maison Lemaire's meal cards."
+   ],
+   "pi_invoice": [
+    "A bill we sent to the client.",
+    "By its invoice number, linked to the client through its billing account.",
+    "Issued, paid or cancelled, each with its date.",
+    "The invoice of 3 September, €4,200."
+   ],
+   "ri_tariff": [
+    "The prices charged for charging: per kWh, per minute, by time of day.",
+    "One tariff per site or network, by version.",
+    "Every version, with its validity dates.",
+    "€0.59 per kWh at peak time."
+   ],
+   "ri_co2": [
+    "How much CO₂ each kWh of electricity emits, by country and hour.",
+    "One factor per country and hour, from a public source.",
+    "Every version.",
+    "Electricity, one country, evening peak: grams of CO₂ per kWh."
+   ],
+   "ri_ref": [
+    "The shared lists that give everyone the same values: segments, product families, the reasons a deal is lost.",
+    "Each value has one code. Each system's own codes are translated to it once.",
+    "Every version. A code is never reused.",
+    "Lost · price; Key Account; Gift."
+   ],
+   "pi_status": [
+    "Each time a charging point changes status: available, charging, faulted or offline.",
+    "Each change is a record of its own, with its exact time.",
+    "Nothing is ever changed.",
+    "Charging point 7: faulted at 18:40, available again at 21:05."
+   ],
+   "pi_payout": [
+    "What we pay the owner of a site that hosts our chargers.",
+    "By its number, linked to the site and its owner, per period.",
+    "Calculated, approved and paid, each with its date.",
+    "October payout to a hotel group."
+   ],
+   "pi_reimb": [
+    "What we pay back to an employee who charges a company car at home.",
+    "Linked to the employer and the charge card — never to the home address.",
+    "Calculated, approved and paid, each with its date.",
+    "October: 210 kWh paid back."
+   ],
+   "pi_roamagr": [
+    "Our contract with a partner charging network: who pays whom, and what data we may use.",
+    "By its number, linked to the partner company.",
+    "Draft, active and ended, each with its date.",
+    "Partner network A: both directions."
+   ],
+   "pi_roamset": [
+    "What we settle with a partner network for charges made on each other's chargers.",
+    "By its number, linked to the agreement and the charges it covers.",
+    "Calculated, agreed and paid, each with its date.",
+    "October: we pay partner A for our drivers' charges."
+   ],
+   "pi_energy": [
+    "What the energy delivered at a charging site cost us.",
+    "By the supplier's invoice number, linked to the site.",
+    "Received, approved and paid, each with its date.",
+    "October: 31 MWh."
+   ],
+   "pi_pevent": [
+    "A click or a search in our app.",
+    "Each event is a record of its own, on a pseudonymous account. We count them by area, never by person.",
+    "Nothing is ever changed.",
+    "1,300 charger searches around one business park."
+   ]
+  },
+  "merchant360": {
+   "pm_le": [
+    "The company itself, as the official register knows it — whether it is our client, a merchant or a partner.",
+    "By its tax identifier first, then the company register. A grade A to D says how sure we are.",
+    "Legal name, status, industry and address, each with its date.",
+    "Maison Lemaire SA, retail, active — grade A."
+   ],
+   "pm_ap": [
+    "A place where our card is accepted: a station, a shop, a workshop.",
+    "By the merchant's own key. Each payment terminal is linked to it, with dates.",
+    "Its status, with its date.",
+    "A highway fuel station with 6 terminals."
+   ],
+   "pm_place": [
+    "An address, cleaned and put on the map.",
+    "Decided once in Core360, so the same address is one place for every system.",
+    "Each change, with its date.",
+    "A highway exit at km 32."
+   ],
+   "pm_txn": [
+    "One load of money onto a card, or one payment made with it.",
+    "Each transaction keeps its own number. It is linked to the client through the client's program, as of its date.",
+    "Nothing is ever changed: a reversal is a new transaction that points to the original.",
+    "The monthly load of 1 October on Maison Lemaire's meal cards."
+   ],
+   "pm_basket": [
+    "What was bought in one purchase, line by line, where the merchant shares it under contract.",
+    "Linked to its card payment and to the place it was accepted. Only counted in groups, never shown per person.",
+    "Nothing is ever changed.",
+    "A sandwich and a drink, €11.40."
+   ],
+   "pm_contract": [
+    "The signed agreement with the client, with its renewal date.",
+    "By its contract number, linked to the client.",
+    "Draft, active, renewed or ended, each with its date.",
+    "Renews on 6 January."
+   ],
+   "pm_opp": [
+    "A sales deal: what we offered, at which stage, and whether it was won or lost — and why.",
+    "By its number in the CRM, linked to the client.",
+    "Every change of stage, and the reason when it is lost.",
+    "Gift cards offered in 2025 — lost on price."
+   ],
+   "pm_signal": [
+    "A change we watch for, inside or outside Edenred, that can raise an alert.",
+    "Each signal says what it is about, where it came from, and whether it was seen in a source or worked out by a model.",
+    "New, acknowledged and closed, each with its date.",
+    "Our main contact at the client left, on 2 October."
+   ],
+   "pm_offer": [
+    "A sponsored offer paid for by a brand or a partner merchant, shown in our own channels.",
+    "By its number, with its brand, its audience and its dates.",
+    "Draft, live and ended, each with its date.",
+    "10% off at a bakery chain, weekday lunch."
+   ],
+   "pm_activation": [
+    "One step of an offer or campaign for one person: held back, sent, shown, opened, clicked or converted.",
+    "Each step is a record of its own, linked to the person and the campaign or offer.",
+    "Nothing is ever changed.",
+    "Offer shown on 3 October, clicked, then a purchase the same day."
+   ],
+   "rm_ref": [
+    "The shared lists that give everyone the same values: segments, product families, the reasons a deal is lost.",
+    "Each value has one code. Each system's own codes are translated to it once.",
+    "Every version. A code is never reused.",
+    "Lost · price; Key Account; Gift."
+   ]
+  }
+ },
+ "stories": {
+  "q_risk": {
+   "answer": "42 clients are at high risk this quarter. Maison Lemaire is one of them: its contract renews in 70 days, card use is down and 3 cases were escalated.",
+   "skip": "Without one client recognised across cards, invoices and service, falling use in one system and complaints in another are never put together. The client leaves before anyone sees it.",
+   "graded": null,
+   "graded_label": null,
+   "today": "Card usage and payments arrive in monthly files: a client is flagged weeks after it starts to leave.",
+   "today_state": "late",
+   "quality": "A case logged without its client cannot warn about that client.",
+   "how": {
+    "f_contract_risk": "Flags contracts that renew soon, at clients with escalated cases.",
+    "f_churn": "Scores how likely each client is to leave, from falling use, late payments, complaints, poor survey answers and warning signals."
+   },
+   "gloss": {
+    "p_contact": "a person at the client",
+    "p_txn": "a load or a payment",
+    "p_signin": "a log-in",
+    "p_payment": "a payment received",
+    "p_feedback": "a survey answer",
+    "p_signal": "an alert we watch for",
+    "b6": "the signed agreement",
+    "p_case": "a service request"
+   }
+  },
+  "q_xs_product": {
+   "answer": "For gift cards: 640 clients can be offered them. Maison Lemaire ranks 12th: it has no gift program, and clients like it bought one last year.",
+   "skip": "Without the checks, a client in insolvency, or one that refused the offer last month, lands in the campaign. After two such calls, sales stop trusting the list.",
+   "graded": "client",
+   "graded_label": "Client",
+   "today": "Card usage arrives in a monthly file, and lost deals are not coded: the list is built on old data, with clients that already said no.",
+   "today_state": "late",
+   "quality": "A lost deal without a reason code cannot exclude a recent refusal.",
+   "how": {
+    "f_eligible": "Keeps only the clients we may offer the product to: active, solvent, not holding it yet, no recent refusal, no open complaint.",
+    "f_propensity": "Ranks the eligible clients by how likely they are to buy, learned from similar clients who bought.",
+    "f_lastcontact": "Shows when sales last spoke to each client, so the campaign does not repeat a recent call."
+   },
+   "gloss": {
+    "p_client": "a client",
+    "p_le": "the company itself",
+    "p_program": "what the client funds",
+    "p_solution": "our product",
+    "p_group": "the group above a client",
+    "p_txn": "a load or a payment",
+    "p_interaction": "every exchange, on one timeline",
+    "p_invoice": "a bill",
+    "p_opportunity": "a sales deal",
+    "p_case": "a service request",
+    "r_ref": "a shared list"
+   }
+  },
+  "qv_top10": {
+   "answer": "Pickup 004521 tops the list, at twice the fleet average per km. 7 of the 10 are more than 5 years old, and maintenance explains most of the gap.",
+   "skip": "Without one vehicle recognised across its card, its tag, its lease and its workshop invoices, each cost lands on a different record. The most expensive vehicles look cheap because their costs are split.",
+   "graded": "vehicle",
+   "graded_label": "Vehicle",
+   "today": "Maintenance, lease and insurance costs come as spreadsheets from each provider, and are often missing: the ranking is built on fuel alone.",
+   "today_state": "incomplete",
+   "quality": "A workshop invoice without a plate cannot be put on a vehicle.",
+   "how": {
+    "fv_tco": "Adds up every cost of each vehicle, month by month: energy, tolls, maintenance, tyres, lease, insurance, taxes and fines.",
+    "fv_cpk_full": "Divides everything the vehicle cost — energy, tolls, maintenance, tyres, lease, insurance, taxes and fines — by the distance it really drove."
+   },
+   "gloss": {
+    "pv_vehicle": "a vehicle",
+    "pv_tyre": "the tyres of a vehicle",
+    "pv_device": "tracker in the vehicle",
+    "pv_txn": "a load or a payment",
+    "pv_fine": "a traffic fine",
+    "pv_maint": "a repair",
+    "pv_lease": "a lease",
+    "pv_insurance": "an insurance contract",
+    "pv_taxreg": "a tax due",
+    "rv_energy": "fuel types"
+   }
+  },
+  "qv_tcodrivers": {
+   "answer": "Energy is 46% of the total and stable. Maintenance is the cost that moved: up 18% in 3 months, mostly on 12 older pickups.",
+   "skip": "Without every cost on the same vehicles and in the month it was incurred, the split is wrong: a lease paid every quarter looks like a jump, and maintenance billed late hides the real trend.",
+   "graded": "vehicle",
+   "graded_label": "Vehicle",
+   "today": "Lease and maintenance invoices arrive weeks after the month ends: the last month's split is always incomplete, and the trend is read a month late.",
+   "today_state": "late",
+   "quality": "A cost without its type, such as a workshop invoice with no detail, can only be counted as 'other'.",
+   "how": {
+    "fv_tcomix": "Splits the fleet's total cost by type, month by month, and shows which types moved most over the last three months.",
+    "fv_tco": "Adds up every cost of each vehicle, month by month: energy, tolls, maintenance, tyres, lease, insurance, taxes and fines.",
+    "fv_energy": "Adds up the fuel and charging bought for each vehicle, month by month."
+   },
+   "gloss": {
+    "pv_vehicle": "a vehicle",
+    "pv_tyre": "the tyres of a vehicle",
+    "pv_card": "a card",
+    "pv_txn": "a load or a payment",
+    "pv_fine": "a traffic fine",
+    "pv_maint": "a repair",
+    "pv_lease": "a lease",
+    "pv_insurance": "an insurance contract",
+    "pv_taxreg": "a tax due",
+    "rv_energy": "fuel types"
+   }
+  },
+  "qu_unused": {
+   "answer": "8% of cards have not been used for 60 days. 30% of users never activated their eco-cheques.",
+   "skip": "Without one user recognised across cards and the app, a user who changed employer counts as two users, one of them dormant.",
+   "graded": "user",
+   "graded_label": "Beneficiary",
+   "today": "Balances arrive in a monthly file: the reminder goes out after the money has expired.",
+   "today_state": "late",
+   "quality": "A card replaced after a loss looks like a new card that was never used.",
+   "how": {
+    "fu_unused": "Finds cards not used for 60 days, balances left, and benefits funded but never activated.",
+    "fu_held": "Lists the benefits each employee holds, and how often each one is used."
+   },
+   "gloss": {
+    "pu_card": "a card",
+    "pu_program": "what the client funds",
+    "pu_ben": "an employee with benefits",
+    "pu_solution": "our product",
+    "pu_txn": "a load or a payment",
+    "pu_signin": "a log-in",
+    "pu_balance": "the balance left"
+   }
+  },
+  "qu_audience": {
+   "answer": "“Weekday lunch, city centre”: 18,400 users who agreed to receive offers.",
+   "skip": "Without consent checked on the way in, an audience can include people who said no. That is a legal risk, and it stops the whole offer.",
+   "graded": null,
+   "graded_label": null,
+   "today": "Consent changes arrive once a week. A user who said no on Monday can still receive an offer on Friday.",
+   "today_state": "late",
+   "quality": "Consents recorded without their channel cannot be used for any channel.",
+   "how": {
+    "fu_audience": "Builds a group of users from where and when they spend, keeping only those who agreed.",
+    "fu_allowed": "Checks consent, the size of the group and the business line before any data is used."
+   },
+   "gloss": {
+    "pu_consent": "what a person agreed to",
+    "pu_dacc": "a login to our portals",
+    "pu_txn": "a load or a payment",
+    "pu_audience": "a group we activate",
+    "ru_ref": "a shared list"
+   }
+  },
+  "qi_up": {
+   "answer": "At the hotel car park, 2 of 16 charging points were out of order 9% of October.",
+   "skip": "Without each status change kept with its date, availability is guessed from one snapshot a day. A charger that fails every evening looks fine.",
+   "graded": null,
+   "graded_label": null,
+   "today": "Charger status is sent once a day. A charger that fails every evening looks fine, and drivers find it broken before we do.",
+   "today_state": "late",
+   "quality": "A charger that stops sending its status looks available.",
+   "how": {
+    "fi_avail": "Measures the time each charging point works, from every change of its status.",
+    "fi_failed": "Counts the charges that stop early or deliver no energy."
+   },
+   "gloss": {
+    "pi_evse": "one charging point",
+    "pi_cp": "one charging station",
+    "pi_site": "where the chargers are",
+    "pi_connector": "one plug",
+    "pi_signal": "an alert we watch for",
+    "pi_status": "each change of status, timed",
+    "pi_session": "one charge"
+   }
+  },
+  "qi_next": {
+   "answer": "Around one large city: our client fleets buy 40% of their charging there from partner networks, and searches for a charger in our app peak there too.",
+   "skip": "Without our fleets' charging recognised by place, the plan follows intuition, not where our clients already charge.",
+   "graded": "vehicle",
+   "graded_label": "Vehicle",
+   "today": "Roaming charges arrive a month later, and app searches are not kept by area: demand is guessed.",
+   "today_state": "incomplete",
+   "quality": "Searches with no location cannot be placed on the map.",
+   "how": {
+    "fi_fleetdemand": "Adds up the energy our client fleets charge on partner networks, by area.",
+    "fi_util": "Counts the charges and the energy at each site, and the share of time the chargers are busy.",
+    "fi_demand": "Counts searches for a charger in our app, by area, where we have none."
+   },
+   "gloss": {
+    "pi_token": "charge card or app",
+    "pi_vehicle": "a vehicle",
+    "pi_place": "an address",
+    "pi_evse": "one charging point",
+    "pi_cp": "one charging station",
+    "pi_site": "where the chargers are",
+    "pi_session": "one charge",
+    "pi_pevent": "a click in the app"
+   }
+  }
+ },
+ "bviews": {
+  "client360": {
+   "subject": "client",
+   "integ": "Card payments arrive in a monthly file, so the active verdict is a month late. A billing export without the CRM reference cannot be linked to the client, so its revenue goes missing."
+  },
+  "vehicle360": {
+   "subject": "vehicle",
+   "integ": "Fill-ups arrive the next day in a file, without the vehicle. Misuse is found after the fuel is gone, and cost per km waits for someone to match cards and vehicles by hand."
+  },
+  "user360": {
+   "subject": "user",
+   "integ": "Consent changes arrive once a week. A user who said no on Monday can still receive an offer on Friday."
+  },
+  "infrastructure360": {
+   "subject": "charger",
+   "integ": "Charger status is sent once a day. A charger that fails every evening looks fine, and drivers find it broken before we do."
+  }
+ },
+ "gallery": [
+  {
+   "title": "About clients",
+   "lists": [
+    {
+     "name": "Segment",
+     "level": "group list",
+     "values": [
+      [
+       "SME",
+       "Middle Market",
+       "Key Account"
+      ]
+     ],
+     "use": "Prices, service levels and sales targets, per segment."
+    },
+    {
+     "name": "Size tier",
+     "level": "group list",
+     "values": [
+      [
+       "Micro",
+       "Small",
+       "Medium",
+       "Large"
+      ]
+     ],
+     "use": "The size of the company, apart from the segment we give it."
+    },
+    {
+     "name": "Sector",
+     "level": "group list",
+     "values": [
+      [
+       "Private",
+       "Public"
+      ]
+     ],
+     "use": "Public clients follow other rules, such as tenders."
+    },
+    {
+     "name": "Client status",
+     "level": "group list",
+     "values": [
+      [
+       "onboarding",
+       "live",
+       "suspended",
+       "terminated"
+      ]
+     ],
+     "use": "Where the relationship stands. Not the same as being active."
+    },
+    {
+     "name": "Party role",
+     "level": "group list",
+     "values": [
+      [
+       "Client",
+       "Prospect",
+       "Partner Merchant",
+       "Distribution Partner",
+       "Supplier",
+       "Edenred Company"
+      ]
+     ],
+     "use": "One company can be a client, a merchant and a partner at once."
+    },
+    {
+     "name": "Industry",
+     "level": "group frame",
+     "values": [
+      [
+       "a group level of industry classes, with regional and national classes beneath"
+      ]
+     ],
+     "use": "Benchmarks and offers by industry."
+    }
+   ]
+  },
+  {
+   "title": "About solutions and money",
+   "lists": [
+    {
+     "name": "Business line",
+     "level": "group list",
+     "values": [
+      [
+       "Benefits & Engagement",
+       "Mobility",
+       "Complementary Solutions"
+      ]
+     ],
+     "use": "Which line owns the relationship and its data."
+    },
+    {
+     "name": "Solution family",
+     "level": "group list",
+     "values": [
+      [
+       "meal",
+       "food",
+       "gift",
+       "fuel",
+       "multi-energy",
+       "toll",
+       "maintenance",
+       "EV charging",
+       "SaaS"
+      ]
+     ],
+     "use": "What a client holds, and what it does not hold yet."
+    },
+    {
+     "name": "Transaction type",
+     "level": "group list",
+     "values": [
+      [
+       "load",
+       "purchase",
+       "redemption",
+       "fill-up",
+       "toll passage",
+       "charging payment"
+      ],
+      [
+       "card types map to the ISO 8583 processing code, toll passage to ISO 12855, charging payment to the OCPI charge detail record"
+      ]
+     ],
+     "use": "Money loaded apart from money spent."
+    },
+    {
+     "name": "Funding model",
+     "level": "group list",
+     "values": [
+      [
+       "prepaid",
+       "postpaid"
+      ]
+     ],
+     "use": "Whether the client pays before or after its employees spend."
+    },
+    {
+     "name": "Payment method",
+     "level": "group frame",
+     "values": [
+      [
+       "card",
+       "transfer",
+       "direct debit"
+      ],
+      [
+       "national methods beneath"
+      ]
+     ],
+     "use": "How the client pays: one group frame, each country's methods beneath."
+    },
+    {
+     "name": "Currency",
+     "level": "group list",
+     "values": [
+      [
+       "the international standard, ISO 4217"
+      ]
+     ],
+     "use": "A standard we adopt as it is."
+    }
+   ]
+  },
+  {
+   "title": "About cards, service and trust",
+   "lists": [
+    {
+     "name": "Instrument status",
+     "level": "group list",
+     "values": [
+      [
+       "issued",
+       "active",
+       "blocked",
+       "expired",
+       "cancelled"
+      ]
+     ],
+     "use": "Cards, tags and charge tokens: active, blocked or expired, the same everywhere."
+    },
+    {
+     "name": "Interaction channel",
+     "level": "group list",
+     "values": [
+      [
+       "phone",
+       "email",
+       "SMS",
+       "WhatsApp",
+       "chat",
+       "web portal",
+       "app",
+       "push",
+       "in-app",
+       "partner portal",
+       "meeting"
+      ]
+     ],
+     "use": "Where clients and users talk to us."
+    },
+    {
+     "name": "Handled by",
+     "level": "group list",
+     "values": [
+      [
+       "agent",
+       "digital flow",
+       "person"
+      ]
+     ],
+     "use": "Whether an AI agent, a digital flow or a person handled the request."
+    },
+    {
+     "name": "Score type",
+     "level": "group list",
+     "values": [
+      [
+       "NPS 0–10",
+       "CSAT 1–5",
+       "effort score 1–7"
+      ]
+     ],
+     "use": "Satisfaction scores that can be compared."
+    },
+    {
+     "name": "Verification status",
+     "level": "group list",
+     "values": [
+      [
+       "Unverified",
+       "Pending",
+       "Verified",
+       "Rejected",
+       "Suspended"
+      ]
+     ],
+     "use": "Whether the company has been checked."
+    },
+    {
+     "name": "Reason codes",
+     "level": "group frame",
+     "values": [
+      [
+       "lost",
+       "cancelled",
+       "not renewed",
+       "blocked"
+      ],
+      [
+       "price",
+       "competitor",
+       "service",
+       "fraud"
+      ]
+     ],
+     "use": "Why deals are lost and contracts end: four outcomes, with group reasons beneath and business-line reasons below them."
+    }
+   ]
+  }
+ ],
+ "bridge_kinds": {
+  "key": [
+   "Source key",
+   "A key a source system carries, linked with dates to our entity. It is how a payment, a case or a trip is counted against the right one."
+  ],
+  "relation": [
+   "Relationship",
+   "A dated link between two of our own entities. It is how answers roll up — by cost centre, by employer, by group."
+  ],
+  "reference": [
+   "Reference lookup",
+   "A lookup into a reference list, by version. Proposed to move to the reference-data register."
+  ],
+  "attribute": [
+   "Not a bridge",
+   "A value or a state of the record itself. Proposed to move onto the Primary asset, with its dates."
+  ]
+ },
+ "bridge_left": {
+  "bm_acceptor": "Each payment",
+  "bm_settle": "Each payment",
+  "bm_terminal": "The outlet",
+  "bm_place": "The outlet",
+  "bm_ap": "The outlet",
+  "bv7": "Each fill-up of the vehicle",
+  "bu_ap": "Each purchase of the user",
+  "bi_invoice": "Each charging session at the site",
+  "b10": "The client",
+  "bi_token": "Each charging session"
+ },
+ "pkind": {
+  "master": "Resolved master",
+  "event": "Resolved event",
+  "document": "Resolved document",
+  "bridge": "Bridge",
+  "reference": "Shared reference list",
+  "missing": "Not yet in the model"
+ }
+}
