@@ -2,7 +2,7 @@ id: vs.tracked-subject-type
 type: value-set
 name: Tracked subject type
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: role.register-steward
@@ -23,7 +23,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: LEGAL_ENTITY
     label:
@@ -31,7 +31,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CLIENT_CONTACT
     label:
@@ -39,7 +39,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: BENEFICIARY
     label:
@@ -47,7 +47,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: DRIVER
     label:
@@ -55,7 +55,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: VEHICLE
     label:
@@ -63,7 +63,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CARD
     label:
@@ -71,7 +71,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PARTNER_MERCHANT
     label:
@@ -79,7 +79,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ACCEPTANCE_POINT
     label:
@@ -87,7 +87,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CHARGING_SITE
     label:
@@ -95,7 +95,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: EVSE
     label:
@@ -103,7 +103,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 tags:
-- V0.3 Baseline
+- V1 Baseline

@@ -2,7 +2,7 @@ id: pa.accounting-entry
 type: primary-asset
 name: Accounting Entry
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -15,4 +15,4 @@ re_keyed_to: GL Account, Edenred Company, and the Client and Solution where the 
 assets:
   a360.client360: reads
 tags:
-- V0.3 Baseline
+- V1 Baseline

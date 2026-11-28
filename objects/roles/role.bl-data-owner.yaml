@@ -2,7 +2,7 @@ id: role.bl-data-owner
 type: role
 name: Business-line data owner
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.productops-head
   steward: null

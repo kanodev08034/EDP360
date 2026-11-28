@@ -2,7 +2,7 @@ id: dom.d13
 type: domain
 name: D13 Fleet & Telematics
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -297,4 +297,4 @@ mcp_server:
         sets the tiers.
   source: 'domains.md (27 Oct 2026): tier tables, extensions (C68), C22 tool names'
 tags:
-- V0.4 Baseline
+- V1 Baseline

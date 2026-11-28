@@ -2,7 +2,7 @@ id: sys.benefits-engagement-platform
 type: system
 name: Benefits & Engagement platform
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null

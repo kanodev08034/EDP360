@@ -2,7 +2,7 @@ id: vs.legal-status
 type: value-set
 name: Legal status
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: role.register-steward
@@ -23,7 +23,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: IN_LIQUIDATION
     label:
@@ -31,7 +31,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CLOSED
     label:
@@ -39,7 +39,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 tags:
-- V0.3 Baseline
+- V1 Baseline

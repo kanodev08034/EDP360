@@ -2,7 +2,7 @@ id: vs.energy-and-fuel-product
 type: value-set
 name: Energy and fuel product
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: role.register-steward
@@ -27,7 +27,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: B7
     label:
@@ -36,7 +36,7 @@ dimensions:
       es: null
       pt: null
     parent: DIESEL
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: B10
     label:
@@ -45,7 +45,7 @@ dimensions:
       es: null
       pt: null
     parent: DIESEL
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: B100
     label:
@@ -54,7 +54,7 @@ dimensions:
       es: null
       pt: null
     parent: DIESEL
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: XTL
     label:
@@ -63,7 +63,7 @@ dimensions:
       es: null
       pt: null
     parent: DIESEL
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PETROL
     label:
@@ -71,7 +71,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: E5
     label:
@@ -80,7 +80,7 @@ dimensions:
       es: null
       pt: null
     parent: PETROL
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: E10
     label:
@@ -89,7 +89,7 @@ dimensions:
       es: null
       pt: null
     parent: PETROL
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: E85
     label:
@@ -98,7 +98,7 @@ dimensions:
       es: null
       pt: null
     parent: PETROL
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: GAS
     label:
@@ -106,7 +106,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: LPG
     label:
@@ -115,7 +115,7 @@ dimensions:
       es: null
       pt: null
     parent: GAS
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CNG
     label:
@@ -124,7 +124,7 @@ dimensions:
       es: null
       pt: null
     parent: GAS
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: LNG
     label:
@@ -133,7 +133,7 @@ dimensions:
       es: null
       pt: null
     parent: GAS
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: HYDROGEN
     label:
@@ -141,7 +141,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: H2
     label:
@@ -150,7 +150,7 @@ dimensions:
       es: null
       pt: null
     parent: HYDROGEN
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ELECTRICITY
     label:
@@ -158,7 +158,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 tags:
-- V0.3 Baseline
+- V1 Baseline

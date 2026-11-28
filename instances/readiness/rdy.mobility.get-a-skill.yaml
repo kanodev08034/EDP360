@@ -1,8 +1,8 @@
 id: rdy.mobility.get-a-skill
 type: readiness
 name: Mobility — Get a skill
-status: draft
-release: V0.3 Baseline
+status: baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility

@@ -2,7 +2,7 @@ id: brg.bv2
 type: bridge
 name: Telematics device
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -13,7 +13,7 @@ example: Vehicle 004521 ↔ device TD-5521, since 2025
 entities:
 - ent.telematics-device
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: Vehicle
   to: the telematics device fitted in the vehicle

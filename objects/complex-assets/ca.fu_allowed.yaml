@@ -2,7 +2,7 @@ id: ca.fu_allowed
 type: complex-asset
 name: Use check
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.data-protection-officer
   consulted:
@@ -33,4 +33,4 @@ reads_text:
 - Marketing Audience
 - Reference lists
 tags:
-- V0.3 Baseline
+- V1 Baseline

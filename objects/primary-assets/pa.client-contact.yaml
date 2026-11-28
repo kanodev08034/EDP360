@@ -2,7 +2,7 @@ id: pa.client-contact
 type: primary-asset
 name: Client Contact
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -15,4 +15,4 @@ anchor: Normalised email or phone within the same client or prospect (never acro
 assets:
   a360.client360: built_on
 tags:
-- V0.3 Baseline
+- V1 Baseline

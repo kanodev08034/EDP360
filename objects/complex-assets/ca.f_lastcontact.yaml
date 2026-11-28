@@ -2,7 +2,7 @@ id: ca.f_lastcontact
 type: complex-asset
 name: Last sales contact
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.sales-lead
   business_line: Benefits & Engagement
@@ -32,4 +32,4 @@ reads_text:
 - Opportunity
 - Client
 tags:
-- V0.3 Baseline
+- V1 Baseline

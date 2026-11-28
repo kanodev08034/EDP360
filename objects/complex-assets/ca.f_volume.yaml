@@ -2,7 +2,7 @@ id: ca.f_volume
 type: complex-asset
 name: Business volume per product
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Benefits & Engagement
@@ -35,4 +35,4 @@ reads_text:
 - Solution
 - Core Issuing & Payments client ID
 tags:
-- V0.3 Baseline
+- V1 Baseline

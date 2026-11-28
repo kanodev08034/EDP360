@@ -2,7 +2,7 @@ id: q.q_partners
 type: question
 name: Which partners bring us clients, and what do we owe them?
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Benefits & Engagement

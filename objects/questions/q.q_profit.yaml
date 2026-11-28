@@ -2,7 +2,7 @@ id: q.q_profit
 type: question
 name: Is the client profitable?
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Benefits & Engagement

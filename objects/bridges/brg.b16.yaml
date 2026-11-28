@@ -2,7 +2,7 @@ id: brg.b16
 type: bridge
 name: Finance customer
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -13,7 +13,7 @@ example: 000184 ↔ finance customer 77812
 entities:
 - ent.client-invoice
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: Client
   to: the customer number in the finance system

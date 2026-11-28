@@ -2,7 +2,7 @@ id: ca.fi_owner
 type: complex-asset
 name: Site owner and host
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   consulted:
   - role.account-manager
@@ -38,4 +38,4 @@ reads_text:
 - Client depot
 - Client Unit
 tags:
-- V0.3 Baseline
+- V1 Baseline

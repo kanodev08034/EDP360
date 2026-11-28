@@ -2,7 +2,7 @@ id: sys.oracle-cloud-erp
 type: system
 name: Oracle Cloud ERP (SAXO)
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null

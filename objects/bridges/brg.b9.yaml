@@ -2,7 +2,7 @@ id: brg.b9
 type: bridge
 name: Contact (dated, personal data)
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -13,7 +13,7 @@ example: HR manager since 2023
 entities:
 - ent.client-contact
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: Client
   to: the people at the client — personal data

@@ -2,7 +2,7 @@ id: evt.supplier-invoice
 type: event-type
 name: Supplier Invoice changes
 status: baseline
-release: V0.4.1 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   steward: null
@@ -51,5 +51,5 @@ privacy:
   level: none
   fields: []
 derived: true
-proposal: prop.events-and-integration-profiles
+proposal: prop.v1-baseline
 source: drafted by tools/draft_events.py from ent.supplier-invoice

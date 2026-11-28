@@ -2,7 +2,7 @@ id: tool.search-knowledge
 type: tool
 name: Search knowledge
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null

@@ -2,7 +2,7 @@ id: q.qu_employer
 type: question
 name: What anonymised insight can we share back with an employer?
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Benefits & Engagement

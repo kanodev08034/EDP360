@@ -2,7 +2,7 @@ id: ca.fi_cost
 type: complex-asset
 name: Energy cost per site
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   steward: null
@@ -23,4 +23,4 @@ reads_text:
 - Energy Supply Invoice
 - Charging Site
 tags:
-- V0.3 Baseline
+- V1 Baseline

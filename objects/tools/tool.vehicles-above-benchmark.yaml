@@ -1,8 +1,8 @@
 id: tool.vehicles-above-benchmark
 type: tool
 name: Vehicles above benchmark
-status: draft
-release: V0.3 Baseline
+status: baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each

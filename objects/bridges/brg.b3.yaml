@@ -2,7 +2,7 @@ id: brg.b3
 type: bridge
 name: Core Issuing & Payments client ID
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -14,7 +14,7 @@ entities:
 - ent.client-program
 - ent.client-unit
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: Client
   to: the client's ID on the core issuing and payments platform

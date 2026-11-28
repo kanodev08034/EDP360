@@ -2,7 +2,7 @@ id: sor.program-card-management
 type: sor-type
 name: Program & card management (issuing)
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -18,4 +18,4 @@ domains:
 - dom.d11
 domains_text: D07 Cards, Programs & Users · D11 Customer & Service
 tags:
-- V0.3 Baseline
+- V1 Baseline

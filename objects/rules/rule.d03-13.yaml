@@ -2,7 +2,7 @@ id: rule.d03-13
 type: rule
 name: D03.13
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null

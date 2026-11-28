@@ -2,7 +2,7 @@ id: role.account-manager
 type: role
 name: Account manager
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.productops-head
   steward: null

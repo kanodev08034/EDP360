@@ -2,7 +2,7 @@ id: q.qi_margin
 type: question
 name: Does each site make money, by Edenred's role, and is its price right?
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility

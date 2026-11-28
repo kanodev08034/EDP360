@@ -182,7 +182,7 @@ def question_sources(objs, q):
         if s: sors.add(s)
     return sors
 def freshness_checks(objs, by, err, warn, info):
-    """F1 A (rul.freshness): the strictest question a System of Record feeds sets its target freshness; every binding is checked."""
+    """F1 A (rul.v1-baseline): the strictest question a System of Record feeds sets its target freshness; every binding is checked."""
     need = {}
     nofresh = []
     for i, (q, p) in by.get("question", {}).items():

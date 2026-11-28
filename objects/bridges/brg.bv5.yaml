@@ -2,7 +2,7 @@ id: brg.bv5
 type: bridge
 name: Site and cost centre
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -13,7 +13,7 @@ example: Vehicle 004521 → North depot, since 2025
 entities:
 - ent.client-unit
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: Vehicle
   to: the client's site and cost centre

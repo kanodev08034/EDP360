@@ -2,7 +2,7 @@ id: ca.fu_next
 type: complex-asset
 name: Next solution for this user
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Benefits & Engagement
@@ -43,4 +43,4 @@ reads_text:
 - Marketing Activation Event
 - Reference lists
 tags:
-- V0.3 Baseline
+- V1 Baseline

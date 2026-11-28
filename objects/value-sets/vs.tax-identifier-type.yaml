@@ -2,7 +2,7 @@ id: vs.tax-identifier-type
 type: value-set
 name: Tax-identifier type
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: role.register-steward
@@ -27,7 +27,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: COMPANY_REGISTER_NUMBER
     label:
@@ -35,7 +35,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: TAX_NUMBER
     label:
@@ -43,7 +43,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: BR_CNPJ
     label:
@@ -53,7 +53,7 @@ dimensions:
       pt: null
     parent: TAX_NUMBER
     country: BR
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MX_RFC
     label:
@@ -63,7 +63,7 @@ dimensions:
       pt: null
     parent: TAX_NUMBER
     country: MX
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: AR_CUIT
     label:
@@ -73,7 +73,7 @@ dimensions:
       pt: null
     parent: TAX_NUMBER
     country: AR
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: FR_SIREN
     label:
@@ -83,7 +83,7 @@ dimensions:
       pt: null
     parent: COMPANY_REGISTER_NUMBER
     country: FR
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: FR_SIRET
     label:
@@ -93,7 +93,7 @@ dimensions:
       pt: null
     parent: COMPANY_REGISTER_NUMBER
     country: FR
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: BE_ENTERPRISE_NUMBER
     label:
@@ -103,7 +103,7 @@ dimensions:
       pt: null
     parent: COMPANY_REGISTER_NUMBER
     country: BE
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ES_NIF
     label:
@@ -113,7 +113,7 @@ dimensions:
       pt: null
     parent: TAX_NUMBER
     country: ES
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PT_NIF
     label:
@@ -123,7 +123,7 @@ dimensions:
       pt: null
     parent: TAX_NUMBER
     country: PT
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: EU_VAT
     label:
@@ -132,7 +132,7 @@ dimensions:
       es: null
       pt: null
     parent: VAT_NUMBER
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
 tags:
-- V0.3 Baseline
+- V1 Baseline

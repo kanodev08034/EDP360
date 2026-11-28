@@ -2,7 +2,7 @@ id: dom.d07
 type: domain
 name: D07 Cards, Programs & Users
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each

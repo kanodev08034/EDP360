@@ -2,7 +2,7 @@ id: sys.confluence-sharepoint-microsoft-365
 type: system
 name: Confluence & SharePoint · Microsoft 365
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null
@@ -22,4 +22,4 @@ default_integration:
   - Page and site permissions travel with every document; a reader never sees through EDP 360 what the source would not show them.
   - Knowledge is indexed for search and agents; it is not read into Client360 (D01, D04).
   - Read only (commandment 3).
-  proposal: prop.events-and-integration-profiles
+  proposal: prop.v1-baseline

@@ -2,7 +2,7 @@ id: ca.f_identity
 type: complex-asset
 name: Client profile & identity grade
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   note: Group for identity; the business line for segment
@@ -58,4 +58,4 @@ reads_text:
 - Business Verification
 - Reference lists
 tags:
-- V0.3 Baseline
+- V1 Baseline

@@ -2,7 +2,7 @@ id: brg.bf_bu_company
 type: bridge
 name: Business unit ↔ Edenred Company (dated)
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -27,4 +27,4 @@ entities:
 - ent.business-unit
 - ent.edenred-company
 tags:
-- V0.4 Baseline
+- V1 Baseline

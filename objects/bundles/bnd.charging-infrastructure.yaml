@@ -2,7 +2,7 @@ id: bnd.charging-infrastructure
 type: bundle
 name: Charging infrastructure
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null

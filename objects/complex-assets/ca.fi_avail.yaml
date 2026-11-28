@@ -2,7 +2,7 @@ id: ca.fi_avail
 type: complex-asset
 name: Charger availability
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.charging-operations
   business_line: Mobility
@@ -46,6 +46,6 @@ reads_text:
 - Business Signal
 - EVSE Status Change
 tags:
-- V0.4 Baseline
+- V1 Baseline
 why: Counting from commissioning, and showing the excluded time beside the raw figure, keeps uptime comparable between sites
   and honest.

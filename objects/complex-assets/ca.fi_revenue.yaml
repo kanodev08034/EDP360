@@ -2,7 +2,7 @@ id: ca.fi_revenue
 type: complex-asset
 name: Charging revenue per site, by role
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-management
   business_line: Mobility
@@ -32,4 +32,4 @@ reads_text:
 - Transaction
 - Charging Site
 tags:
-- V0.3 Baseline
+- V1 Baseline

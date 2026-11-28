@@ -2,7 +2,7 @@ id: pa.energy-supply-invoice
 type: primary-asset
 name: Energy Supply Invoice
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -15,4 +15,4 @@ re_keyed_to: Charging Site and the supplier's Legal Entity, per period
 assets:
   a360.infrastructure360: built_on
 tags:
-- V0.3 Baseline
+- V1 Baseline

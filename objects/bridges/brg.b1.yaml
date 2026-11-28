@@ -2,7 +2,7 @@ id: brg.b1
 type: bridge
 name: CRM record
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -13,7 +13,7 @@ example: 000184 ↔ CRM record 0015x, since 2021
 entities:
 - ent.client
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: Client
   to: the client record in the CRM

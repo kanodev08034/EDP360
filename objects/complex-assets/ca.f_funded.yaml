@@ -2,7 +2,7 @@ id: ca.f_funded
 type: complex-asset
 name: Funded population trend
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Benefits & Engagement
@@ -28,4 +28,4 @@ reads_text:
 - Client Program
 - Client
 tags:
-- V0.3 Baseline
+- V1 Baseline

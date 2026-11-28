@@ -2,7 +2,7 @@ id: tool.publish-a-skill
 type: tool
 name: Publish a skill
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null

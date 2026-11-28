@@ -2,7 +2,7 @@ id: ca.ff_charging
 type: complex-asset
 name: Charging margin per site
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   business_line: Mobility
@@ -34,4 +34,4 @@ reads_text:
 - Roaming Settlement
 - Supplier Invoice
 tags:
-- V0.4 Baseline
+- V1 Baseline

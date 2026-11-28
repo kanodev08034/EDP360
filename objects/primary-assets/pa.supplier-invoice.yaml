@@ -2,7 +2,7 @@ id: pa.supplier-invoice
 type: primary-asset
 name: Supplier Invoice
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   steward: null
@@ -12,4 +12,4 @@ class: document
 kind: Resolved document
 assets: {}
 tags:
-- V0.3 Baseline
+- V1 Baseline

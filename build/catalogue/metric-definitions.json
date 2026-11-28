@@ -6,7 +6,7 @@
   "definition": "Two signals, both required, in each month of the window. The client orders again and again: a load or an order every month. Its people use what it buys: purchases, redemptions or fill-ups, counted per client, never per person. The window (for example 3 months) and the minimum share of active users are set per business line.",
   "grain": "client × month",
   "owner": "Business-line data owner — Benefits & Engagement (with one named person who decides between product lines)",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.f_churn",
@@ -15,7 +15,7 @@
   "definition": "A model score built on Client360 itself, from activity, sign-ins, cases, payment and contract dates, and from observed signals such as a sponsor who left or an insolvency notice.",
   "grain": "client × month",
   "owner": "Business-line data owner — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.f_commission",
@@ -24,7 +24,7 @@
   "definition": "Commission per partner and month, from the invoices of the clients each partner brought, under the commission terms in force on the invoice date. Computed in EDP 360.",
   "grain": "partner × month",
   "owner": "Finance owner, with Business-line data owner",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.f_contract_risk",
@@ -33,7 +33,7 @@
   "definition": "A contract renewing within 90 days, combined with risk signals: escalated cases, a sponsor contact who left, falling activity.",
   "grain": "contract × month",
   "owner": "Business-line data owner — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.f_cost",
@@ -42,7 +42,7 @@
   "definition": "Service contacts, fees and funding cost allocated to the client by the ledger's cost allocations, per month. The allocation rule is a Finance rule card.",
   "grain": "client × month",
   "owner": "Finance owner",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.f_digital",
@@ -51,7 +51,7 @@
   "definition": "Monthly sign-ins, active digital accounts and key product events per client. Counts only — never one person's path.",
   "grain": "client × month",
   "owner": "Business-line data owner — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.f_eligible",
@@ -60,7 +60,7 @@
   "definition": "A client and a product are eligible when: the client is active (Active client status); it is solvent and its credit score is above the threshold; it has business volume in the recent window for its segment; it is old enough as a client of that product; it has not been contacted, and has no open opportunity, on the product recently; no offer on the product was lost recently; and it has no open escalated Service Case. Thresholds and windows are parameters of the rule card, set per country.",
   "grain": "client × product × month",
   "owner": "Business-line data owner — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.f_explain",
@@ -69,7 +69,7 @@
   "definition": "Shows the weight of each criterion next to the score, so a salesperson can explain the offer in one sentence.",
   "grain": "client × product × month",
   "owner": "Business-line data owner — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.f_funded",
@@ -78,7 +78,7 @@
   "definition": "Number of beneficiaries the client funds each month, and its trend. A count, never a list of people.",
   "grain": "client × month",
   "owner": "Business-line data owner — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.f_group",
@@ -87,7 +87,7 @@
   "definition": "Clients rolled up to their Client Group, as of the date, so a key account is seen whole before a renewal. The group is the account hierarchy of the CRM — not the billing tree, and not the chain of shareholders.",
   "grain": "group × month",
   "owner": "Business-line data owner — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.f_identity",
@@ -96,7 +96,7 @@
   "definition": "One row per client: legal name, tax identifier, industry, segment, size tier, sector, relationship status, distribution partner if any, and identity grade A–D. Name, tax identifier and industry come from its Legal Entity. The segment is computed here and sent to the CRM. At first, the tax identifier and the business verification set the grade; later, the official register confirms it. If the same company is a client of another business line, the page shows only a flag: known to Edenred — contact the owner.",
   "grain": "client × month",
   "owner": "Group data owner (Group for identity; the business line for segment)",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.f_lastcontact",
@@ -105,7 +105,7 @@
   "definition": "The latest date, per client and product, of an exchange with the sales team — a call, a conversation, an email or a meeting — or of a change of stage on an Opportunity. Whether an opportunity is open on the product.",
   "grain": "client × product",
   "owner": "Sales lead — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.f_ltv",
@@ -114,7 +114,7 @@
   "definition": "The value a client is expected to bring over the rest of its relationship: yearly margin times the expected years left, from the contract term and the churn risk.",
   "grain": "client × year",
   "owner": "Finance owner, with Business-line data owner",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.f_margin",
@@ -123,7 +123,7 @@
   "definition": "Invoiced revenue minus cost to serve, per client and month.",
   "grain": "client × month",
   "owner": "Finance owner",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.f_nbo",
@@ -132,7 +132,7 @@
   "definition": "The solution to propose next, from the cross-sell score, past offers and how they ended (opportunity stages and reason codes), and the recommendations already made and how the account manager and the client responded. Each proposal is recorded as a Recommendation, so the model is checked against what followed. Outside company data enters as observed Signals.",
   "grain": "client × month",
   "owner": "Business-line data owner — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.f_partner_clients",
@@ -141,7 +141,7 @@
   "definition": "New and existing clients per partner, from the partner link on each client, as of the date the client signed.",
   "grain": "partner × month",
   "owner": "Business-line data owner — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.f_payment",
@@ -150,7 +150,7 @@
   "definition": "Days to pay and collections status, per client and month.",
   "grain": "client × month",
   "owner": "Finance owner",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.f_price",
@@ -159,7 +159,7 @@
   "definition": "The price actually invoiced against the price list for the same solution, segment and currency.",
   "grain": "client × solution × month",
   "owner": "Pricing owner — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.f_propensity",
@@ -168,7 +168,7 @@
   "definition": "Ranks the eligible clients for each product. Built from criteria such as business volume, active products, funded population, industry, solvency and seniority, each with a weight — or from a model. Weights are parameters of the rule card, set per country. Only data of the same business line is used.",
   "grain": "client × product × month",
   "owner": "Business-line data owner — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.f_revenue",
@@ -177,7 +177,7 @@
   "definition": "Invoiced revenue: invoices net of credit notes, excluding tax, by issue date, in the invoice currency; trend over 12 months.",
   "grain": "client × month",
   "owner": "Finance owner, with Business-line data owner",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.f_satisfaction",
@@ -186,7 +186,7 @@
   "definition": "NPS or CSAT from survey answers, per client and quarter. Covers only the contacts who answer.",
   "grain": "client × quarter",
   "owner": "Service owner — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.f_seniority",
@@ -195,7 +195,7 @@
   "definition": "The date of the client's first invoice for each product, from the finance system. The CRM's first-invoice date is not used: it resets when a contract is renegotiated.",
   "grain": "client × product",
   "owner": "Business-line data owner — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.f_service",
@@ -204,7 +204,7 @@
   "definition": "Open and escalated cases, contacts per month and resolution time.",
   "grain": "client × month",
   "owner": "Service owner — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.f_sites",
@@ -213,7 +213,7 @@
   "definition": "The client's sites that have no program yet. Needs the client's sites, which no bundle feeds into Client360 yet (the site link).",
   "grain": "client × site",
   "owner": "Business-line data owner — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.f_solvency",
@@ -222,7 +222,7 @@
   "definition": "Legal status (active, bankrupt, in judicial reorganisation) and the credit score, from the company-data provider, dated. An insolvency notice arrives as a Business Signal and raises an alert.",
   "grain": "client × month",
   "owner": "Finance owner (credit)",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.f_volume",
@@ -231,7 +231,7 @@
   "definition": "The face value loaded or ordered, per client, product and month. It is not revenue: revenue is the fees we invoice.",
   "grain": "client × product × month",
   "owner": "Business-line data owner — Benefits & Engagement, with Finance owner",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.f_whitespace",
@@ -240,7 +240,7 @@
   "definition": "Which solution families the client holds and does not hold, in this business line only — from its programs mapped to solution families.",
   "grain": "client × solution family",
   "owner": "Business-line data owner — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.ff_ageing",
@@ -249,7 +249,7 @@
   "definition": "The open amount of each invoice — gross amount less payments and credit notes — by days past due: not due, 1–30, 31–60, 61–90, over 90. Money paid before an invoice, such as prefunding, is shown apart.",
   "grain": "business unit × client × day",
   "owner": "Finance owner (Business-unit finance (D10 Finance & Invoicing))",
-  "release": "V0.4 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.ff_breaks",
@@ -258,7 +258,7 @@
   "definition": "Splits each break into known causes: credit notes issued after the close, revenue between Edenred companies, invoices linked to no client, postings in another period. What remains is unexplained and goes to the finance owner in writing.",
   "grain": "business unit × month × cause",
   "owner": "Finance owner (Business-unit finance (D10 Finance & Invoicing))",
-  "release": "V0.4 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.ff_bu_compare",
@@ -267,7 +267,7 @@
   "definition": "Revenue, margin, business volume and days sales outstanding per business unit and month, in one reporting currency, side by side. A business unit is shown only when its money answers tie to the close and its data carries the mark \"Comparable across countries\". Figures are compared, never added into one client view: client-level detail never crosses business lines.",
   "grain": "business unit × month",
   "owner": "Finance owner (Group Finance)",
-  "release": "V0.4 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.ff_budget",
@@ -276,7 +276,7 @@
   "definition": "Certified actual revenue, margin and cost per business unit, account and month, against the approved budget and the latest approved forecast. The actual side is always the certified figure that ties to the close; the plan side is only compared, never added to it.",
   "grain": "business unit × account × month",
   "owner": "Finance owner (Business-unit finance; Group Finance owns the plan versions)",
-  "release": "V0.4 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.ff_bv",
@@ -285,7 +285,7 @@
   "definition": "Edenred's activity measure: the issue volume of the preloaded solutions, plus the transaction volume of the other solutions. A payment made on a preloaded card is never counted twice. It is not revenue.",
   "grain": "business unit × month",
   "owner": "Business-line data owner (The business line; Group Finance for the definition)",
-  "release": "V0.4 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.ff_charging",
@@ -294,7 +294,7 @@
   "definition": "What each charging site earned in the month — charging sessions billed, and roaming settlements in our favour — less what it cost: the energy billed by the supplier, the payout to the site owner, and roaming settlements we owe.",
   "grain": "charging site × month",
   "owner": "Finance owner — Mobility (Mobility finance; charging operations)",
-  "release": "V0.4 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.ff_costserve",
@@ -303,7 +303,7 @@
   "definition": "The costs the ledger allocates to each client and solution — service effort, fees, funding, energy — per month, by allocated cost type. The allocation rule and its version are recorded with each amount; Finance owns the rule.",
   "grain": "client × solution × month",
   "owner": "Finance owner (Business-unit finance (D10 Finance & Invoicing))",
-  "release": "V0.4 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.ff_dso",
@@ -312,7 +312,7 @@
   "definition": "Open receivables at month end divided by the revenue of the last three months, times the days in those months.",
   "grain": "business unit × month",
   "owner": "Finance owner (Business-unit finance (D10 Finance & Invoicing))",
-  "release": "V0.4 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.ff_float",
@@ -321,7 +321,7 @@
   "definition": "Money received from clients for their loads — prefunding and paid load invoices — less what has been paid to merchants, at each day's end. How expired and refunded value is treated is Finance's to define. It matters most for preloaded solutions.",
   "grain": "business unit × day",
   "owner": "Finance owner (Group treasury and business-unit finance (to confirm))",
-  "release": "V0.4 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.ff_issue",
@@ -330,7 +330,7 @@
   "definition": "Face value of the loads clients funded on their programs, by load date. A reversal cancels its load. Loads are linked to the client through its program, as of the load date. It applies to preloaded solutions, mostly in Benefits & Engagement.",
   "grain": "business unit × solution × month",
   "owner": "Business-line data owner (The business line)",
-  "release": "V0.4 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.ff_margin",
@@ -339,7 +339,7 @@
   "definition": "Revenue less the cost to serve, per solution and per client, each month. It uses the allocation as recorded and never allocates again — so it matches the books.",
   "grain": "business unit × solution × month; client × month",
   "owner": "Finance owner (Business-unit finance (D10 Finance & Invoicing))",
-  "release": "V0.4 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.ff_order_invoice",
@@ -348,7 +348,7 @@
   "definition": "Each executed order matched to its client invoice, both ways. Orders with no invoice after the billing cut-off, and invoices with no order, are listed for their owners.",
   "grain": "business unit × month",
   "owner": "Business-line data owner (Billing team (D09 Billing & Subscription))",
-  "release": "V0.4 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.ff_po",
@@ -357,7 +357,7 @@
   "definition": "The share of supplier invoice value that matches a purchase order, by cost centre.",
   "grain": "cost centre × month",
   "owner": "Group function owner (Procurement lead)",
-  "release": "V0.4 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.ff_revenue",
@@ -366,7 +366,7 @@
   "definition": "Invoiced revenue of the Edenred Companies that run the business unit: client invoices net of credit notes, excluding tax, by issue date, converted at the month's rate. In Mobility, add the commission kept on merchant settlements, where the business unit earns it. Revenue between Edenred Companies is removed once the ledger carries the counterparty (to confirm with Finance). The same rule in both business lines; each line's figure comes from its own instance.",
   "grain": "business unit × month",
   "owner": "Finance owner (Business-unit finance (D10 Finance & Invoicing))",
-  "release": "V0.4 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.ff_revenue_mix",
@@ -375,7 +375,7 @@
   "definition": "Splits revenue by solution and by client segment, from the postings that carry them. Revenue the ledger does not split shows as \"not split\", never spread by a ratio.",
   "grain": "business unit × solution × segment × month",
   "owner": "Finance owner (Business-unit finance (D10 Finance & Invoicing))",
-  "release": "V0.4 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.ff_settle",
@@ -384,7 +384,7 @@
   "definition": "The net amount paid to each merchant compared with the transactions it accepted in the period, less its commission. Breaks are reported to the settlement owner, and the certified money answers wait.",
   "grain": "merchant × settlement period",
   "owner": "Business-line data owner (Settlement owner (D06 Payments & Settlement))",
-  "release": "V0.4 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.ff_spend",
@@ -393,7 +393,7 @@
   "definition": "Supplier invoices, excluding tax, by supplier, spend category and cost centre, per month. One supplier is counted once across every Edenred Company it serves, through its tax identifier. Spend is shown per business unit only where its cost centres are mapped to it.",
   "grain": "business unit × supplier × category × month",
   "owner": "Group function owner (Procurement lead (D10 Finance & Invoicing))",
-  "release": "V0.4 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.ff_tie",
@@ -402,7 +402,7 @@
   "definition": "Certified revenue, margin and allocated cost, per business unit and month, compared with the closed management figures. Within the tolerance Finance sets, the figure is published. Outside it, the gap is a break: it is reported to the finance owner, and the certified money answers wait until it is explained.",
   "grain": "business unit × month",
   "owner": "Finance owner (Business-unit finance; Group Finance sets the tolerance)",
-  "release": "V0.4 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.ff_txnvol",
@@ -411,7 +411,7 @@
   "definition": "Value of the payments made with our instruments — fuel fill-ups, toll passages, charging sessions — by transaction date. A reversal cancels its payment. It applies to the solutions that are not preloaded, mostly in Mobility.",
   "grain": "business unit × solution × month",
   "owner": "Business-line data owner (The business line)",
-  "release": "V0.4 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.ff_unlinked",
@@ -420,7 +420,7 @@
   "definition": "Invoice value that cannot be linked to a client through the billing account or the finance customer, as of the issue date. It sets the coverage of every revenue figure.",
   "grain": "business unit × month",
   "owner": "Finance owner (Business-unit finance (D10 Finance & Invoicing))",
-  "release": "V0.4 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fi_allowed",
@@ -429,7 +429,7 @@
   "definition": "Before any analysis or offer: home charging is read only with a recorded reason and never shown at an address; roaming partner data is used only where the contract allows it; drivers are counted, never followed; nothing crosses to another business line.",
   "grain": "use × date",
   "owner": "Data protection officer, with Business-line data owner",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fi_avail",
@@ -438,7 +438,7 @@
   "definition": "Uptime: the share of commissioned time each charging point (EVSE) could charge, counted from the commissioned date of its charge point, per site and month. Outages come from the Charger Outage periods; offline counts as unavailable. Uptime is shown twice: raw, and excluding the outages that carry a recorded exclusion reason (planned maintenance, site closed by its owner, grid outage, damage by a third party), so an exclusion never hides a fault. Offline alerts arrive as Signals.",
   "grain": "EVSE × month",
   "owner": "Charging operations lead — Mobility",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fi_cdr",
@@ -447,7 +447,7 @@
   "definition": "Each charge record is closed, its energy is zero or more, a tariff was in force, Edenred's role is set and its charge token is known. Charge records are money: this gate is stricter than for analysis.",
   "grain": "charge",
   "owner": "Finance owner, with Charging operations lead",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fi_co2",
@@ -456,7 +456,7 @@
   "definition": "Energy charged by a client's fleet × (emissions of the diesel it replaces − emissions of the grid at that hour in that country), from the CO₂ factors by version. The hour comes from the Charging Energy Intervals where they exist; otherwise the day's average factor is used, and the coverage line shows the share computed by the hour. Counted per client and month.",
   "grain": "client × month",
   "owner": "Business-line data owner — Mobility (the fleet manager's report)",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fi_cost",
@@ -465,7 +465,7 @@
   "definition": "What the energy delivered cost us, per site and month, from the energy supplier's invoices.",
   "grain": "site × month",
   "owner": "Finance owner",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fi_demand",
@@ -474,7 +474,7 @@
   "definition": "Failed start attempts and charger searches in the app, by area, where we have no charger. Counted by area only, on pseudonymous accounts.",
   "grain": "area × month",
   "owner": "Network manager — Mobility",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fi_failed",
@@ -483,7 +483,7 @@
   "definition": "Per site and month, from the Charging Visits: the share of visits where the first attempt succeeded, the share that succeeded after two or more attempts (troubled success), and the share that failed. An attempt succeeds when a session exists, more than 0.1 kWh is delivered, the stop reason is on the normal list, and the connector is not faulted next. Short charges (under 2 minutes) stay as a diagnostic line per charging point and connector. The thresholds and the normal stop reasons are parameters of the rule card.",
   "grain": "site × month",
   "owner": "Charging operations lead — Mobility",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fi_fleetdemand",
@@ -492,7 +492,7 @@
   "definition": "Energy our client fleets charge on partner networks, by area — where a site of our own would capture it. Reads roaming data only where the roaming contract allows it.",
   "grain": "area × month",
   "owner": "Network manager — Mobility",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fi_golive",
@@ -501,7 +501,7 @@
   "definition": "A charge point goes live when: its site points to a Place; the site owner is a Client whose Legal Entity is at grade A or B; each EVSE has a published, unique ID; each connector has its standard and maximum power; a tariff is in force for its power; and the country's legal checks are done. The last condition sits outside the data and is recorded by its owner.",
   "grain": "charge point",
   "owner": "Charging operations lead — Mobility, with Account manager",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fi_margin",
@@ -510,7 +510,7 @@
   "definition": "Revenue minus energy cost, roaming fees and the site owner's share, per site and month.",
   "grain": "site × month",
   "owner": "Finance owner, with Business-line data owner",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fi_merchant",
@@ -519,7 +519,7 @@
   "definition": "Whether a charging site shares its Place with an acceptance point, or its owner's Legal Entity with a partner merchant. Shown as a link only.",
   "grain": "site",
   "owner": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fi_mix",
@@ -528,7 +528,7 @@
   "definition": "Share of charges and energy by Edenred's role and by who charged: our client fleets (their charge tokens), roaming drivers, or card payments on the spot. Counted only — never one driver's path.",
   "grain": "site × month",
   "owner": "Network manager — Mobility",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fi_owner",
@@ -537,7 +537,7 @@
   "definition": "Per site: its owner (a Client, through its Legal Entity and its grade), its Place, and the client's depot when the site is one.",
   "grain": "site",
   "owner": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fi_price",
@@ -546,7 +546,7 @@
   "definition": "Our price per kWh against our other sites in the same area and power class. Other operators' prices would need outside data, which the model does not hold.",
   "grain": "site × power class × month",
   "owner": "Pricing owner — Mobility",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fi_recon",
@@ -555,7 +555,7 @@
   "definition": "Every charge ends in exactly one place, by Edenred's role: an invoice to the client (service provider), a payout to the site owner (operator), a reimbursement to the employee (home), or a settlement with a roaming partner.",
   "grain": "charge × month",
   "owner": "Finance owner",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fi_restore",
@@ -564,7 +564,7 @@
   "definition": "Per site and month: the time from the start of each outage to its end, by outage type and by the intervention that ended it, and the share of outages a remote action resolved. A charging point reset again and again within the month is flagged for an on-site repair.",
   "grain": "site × month",
   "owner": "Charging operations lead — Mobility",
-  "release": "V0.4 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fi_revenue",
@@ -573,7 +573,7 @@
   "definition": "Charging revenue per site and month, by Edenred's role: invoiced to clients, and paid on the spot by card.",
   "grain": "site × role × month",
   "owner": "Business-line management — Mobility, with Finance owner",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fi_util",
@@ -582,7 +582,7 @@
   "definition": "Charges, energy delivered and occupancy (time charging against time available) per site, charging point and month.",
   "grain": "site × month",
   "owner": "Network manager — Mobility",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fm_active",
@@ -591,7 +591,7 @@
   "definition": "Outlets with at least one payment in the month, and payment volume per merchant, month by month, each payment counted at its outlet as of the payment date.",
   "grain": "merchant × month",
   "owner": "Network manager — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fm_earn",
@@ -600,7 +600,7 @@
   "definition": "Commission and payment volume per merchant, month by month, under the contract terms in force on each payment date.",
   "grain": "merchant × month",
   "owner": "Finance owner, with Business-line data owner",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fm_gaps",
@@ -609,7 +609,7 @@
   "definition": "Areas where users spend far from home or work at outlets of the same category, in aggregate, compared with the outlets that accept us there.",
   "grain": "area × category × month",
   "owner": "Merchant acquisition lead — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fm_identity",
@@ -618,7 +618,7 @@
   "definition": "The merchant's legal name, tax identifier, chain and outlets on one card, with a grade A to D that says how sure we are it is the same company everywhere. Another business line learns only: known to Edenred — contact the owner.",
   "grain": "merchant",
   "owner": "Group data owner (Group for identity; the business line for segment)",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fm_next",
@@ -627,7 +627,7 @@
   "definition": "Outlets in the gap areas that do not accept us, with no open acquisition deal; a company already known to another business line is only flagged.",
   "grain": "outlet",
   "owner": "Merchant acquisition lead — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fm_offer",
@@ -636,7 +636,7 @@
   "definition": "For each sponsored offer, the merchants and outlets that took part, and the change in visits and spend of the targeted users against a comparable group.",
   "grain": "offer × merchant",
   "owner": "Retail media lead — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fm_paid",
@@ -645,7 +645,7 @@
   "definition": "Each settlement compared with the payments it pays, less the commission under the merchant contract in force on the payment date.",
   "grain": "settlement",
   "owner": "Finance owner",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fm_quiet",
@@ -654,7 +654,7 @@
   "definition": "Outlets with no payment for more than their usual gap, and terminals whose declines rise above their usual share.",
   "grain": "outlet × day",
   "owner": "Network manager — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fm_risk",
@@ -663,7 +663,7 @@
   "definition": "Outlets whose payments break their usual pattern — repeated equal amounts, bursts, payments outside opening hours — raised as signals for a person to review.",
   "grain": "outlet × day",
   "owner": "Business-line data owner — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fu_allowed",
@@ -672,7 +672,7 @@
   "definition": "Before any activation or sharing: consent for the purpose is recorded, the purpose is logged, the audience or group is above the minimum size, and nothing crosses to another business line.",
   "grain": "use × date",
   "owner": "Data protection officer, with Business-line data owner",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fu_audience",
@@ -681,7 +681,7 @@
   "definition": "Groups of users built from spending patterns, with consent for personalised offers, above the minimum size. Activated in our own channels; the list of people never leaves Edenred.",
   "grain": "audience × week",
   "owner": "Retail media lead — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fu_employer",
@@ -690,7 +690,7 @@
   "definition": "Adoption, use rate and satisfaction per employer, shown only in aggregate and above the minimum size — never one employee.",
   "grain": "client × month",
   "owner": "Account manager — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fu_engage",
@@ -699,7 +699,7 @@
   "definition": "Monthly sign-ins, key events (balance check, wallet added, offer opened) and satisfaction, per user — counted on a pseudonymous ID.",
   "grain": "user × month",
   "owner": "Product manager — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fu_gaps",
@@ -708,7 +708,7 @@
   "definition": "Areas where users' cards are declined at non-partner merchants, or where users travel far to the nearest accepting merchant.",
   "grain": "area × month",
   "owner": "Merchant acquisition lead — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fu_held",
@@ -717,7 +717,7 @@
   "definition": "Per user and month: the solutions the employer funds for them, and the ones they used at least once.",
   "grain": "user × solution × month",
   "owner": "Business-line data owner — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fu_next",
@@ -726,7 +726,7 @@
   "definition": "Among the solutions the employer can fund, the one this user is most likely to value, from their use and from users like them. Proposed to the employer first; shown in the app only once it is funded.",
   "grain": "user × solution × month",
   "owner": "Business-line data owner — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fu_spend",
@@ -735,7 +735,7 @@
   "definition": "Spending by merchant category, area and time of day, for groups above the minimum size. Product-level detail comes from basket lines, where a merchant data contract exists.",
   "grain": "group × category × area × week",
   "owner": "Retail media lead — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fu_unused",
@@ -744,7 +744,7 @@
   "definition": "Dormant cards (no purchase in 60 days), balance left unspent, and solutions funded but never activated.",
   "grain": "user × solution × month",
   "owner": "Business-line data owner — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fu_uplift",
@@ -753,7 +753,7 @@
   "definition": "The difference in spending between users who saw a sponsored offer and the control group held back from the same audience, at the brand's merchants, during and after the offer.",
   "grain": "offer × week",
   "owner": "Retail media lead — Benefits & Engagement",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fv_budget",
@@ -762,7 +762,7 @@
   "definition": "Costs rolled up the way the client is organised — by site and cost centre, as of the date of each cost.",
   "grain": "cost centre × month",
   "owner": "Business-line data owner — Mobility (the client's fleet manager defines the tree; Mobility certifies)",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fv_calendar",
@@ -771,7 +771,7 @@
   "definition": "One calendar of what is owed, and when: taxes and registration fees, inspections, unpaid fines.",
   "grain": "vehicle × date",
   "owner": "Business-line data owner — Mobility",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fv_co2",
@@ -780,7 +780,7 @@
   "definition": "Emissions from energy used, with the CO₂ factor of each fuel or of electricity by country and hour. Exact emission class needs a VIN (grades A and B).",
   "grain": "vehicle × month",
   "owner": "Business-line data owner — Mobility",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fv_cpk",
@@ -789,7 +789,7 @@
   "definition": "Energy cost per vehicle and month divided by trusted distance. Certified only where telematics covers the period; absolute cost is published for the rest (coverage rule).",
   "grain": "vehicle × month",
   "owner": "Business-line data owner — Mobility",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fv_cpk_full",
@@ -798,7 +798,7 @@
   "definition": "Full cost of ownership per vehicle and month divided by trusted distance. Certified only where telematics covers the period and every cost source is connected; absolute cost is published for the rest (coverage rule).",
   "grain": "vehicle × month",
   "owner": "Business-line data owner — Mobility",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fv_distance",
@@ -807,7 +807,7 @@
   "definition": "Distance driven per vehicle and month — from telematics first; the odometer typed at the pump only as a flagged fallback.",
   "grain": "vehicle × month",
   "owner": "Business-line data owner — Mobility",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fv_driver",
@@ -816,7 +816,7 @@
   "definition": "Consumption per driver on the same vehicle model — for coaching. Driver figures are personal data: they are read only with a recorded reason.",
   "grain": "driver × model × month",
   "owner": "Business-line data owner — Mobility",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fv_energy",
@@ -825,7 +825,7 @@
   "definition": "Fuel and energy spend per vehicle and month, from fill-ups and charging payments tied to the vehicle through its card, as of the transaction date.",
   "grain": "vehicle × month",
   "owner": "Business-line data owner — Mobility (per country)",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fv_ev",
@@ -834,7 +834,7 @@
   "definition": "Cost per km of electric vehicles — public, depot and home charging split — against comparable diesel vehicles.",
   "grain": "vehicle × month",
   "owner": "Business-line data owner — Mobility",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fv_index",
@@ -843,7 +843,7 @@
   "definition": "Price paid against the regional price index of the same product and day.",
   "grain": "acceptance point × month",
   "owner": "Business-line data owner — Mobility",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fv_mileage",
@@ -852,7 +852,7 @@
   "definition": "Projected mileage against the lease contract's limit, months ahead, from the trusted distance.",
   "grain": "vehicle × month",
   "owner": "Business-line data owner — Mobility",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fv_misuse",
@@ -861,7 +861,7 @@
   "definition": "Fill bigger than the tank, two fills in an hour, a fill far from base — each a flag that a person checks, recorded as a derived Business Signal — never an automatic block. Observed signals, such as a vehicle fault or a card blocked for fraud, are read alongside.",
   "grain": "card × day",
   "owner": "Risk owner — Mobility",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fv_pricesite",
@@ -870,7 +870,7 @@
   "definition": "Price per litre or kWh paid at each acceptance point, per month.",
   "grain": "acceptance point × month",
   "owner": "Business-line data owner — Mobility",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fv_replace",
@@ -879,7 +879,7 @@
   "definition": "When to replace each vehicle, from cost trends, downtime and resale value, against the end of its lease.",
   "grain": "vehicle × month",
   "owner": "Business-line data owner — Mobility",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fv_tco",
@@ -888,7 +888,7 @@
   "definition": "All costs per vehicle and month: energy, tolls, maintenance, tyres, lease, insurance, taxes and fines, each as of its date.",
   "grain": "vehicle × month",
   "owner": "Business-line data owner — Mobility",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fv_tcomix",
@@ -897,7 +897,7 @@
   "definition": "The fleet's total cost of ownership split by fleet cost type — energy, tolls, maintenance, tyres, lease, insurance, taxes and fees, fines — month by month, with each type's share and its change over the last three months. Each cost counts in the month it was incurred, not the month it was invoiced.",
   "grain": "fleet × fleet cost type × month",
   "owner": "Business-line data owner — Mobility",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "id": "ca.fv_toll",
@@ -906,6 +906,6 @@
   "definition": "Toll passages tied to the vehicle through its tag, or through its plate as of the passage date for free-flow tolls.",
   "grain": "vehicle × month",
   "owner": "Business-line data owner — Mobility",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  }
 ]

@@ -2,7 +2,7 @@ id: sor.telematics
 type: sor-type
 name: Telematics
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -14,4 +14,4 @@ domains:
 - dom.d13
 domains_text: D13 Fleet & Telematics
 tags:
-- V0.3 Baseline
+- V1 Baseline

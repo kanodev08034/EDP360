@@ -2,7 +2,7 @@ id: vs.language
 type: value-set
 name: Language
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: role.register-steward
@@ -28,8 +28,8 @@ dimensions:
       fr: afar
       es: afar
       pt: afar
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ab
     label:
@@ -37,8 +37,8 @@ dimensions:
       fr: abkhaze
       es: abjasio
       pt: abcázio
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: af
     label:
@@ -46,8 +46,8 @@ dimensions:
       fr: afrikaans
       es: afrikáans
       pt: africâner
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ak
     label:
@@ -55,8 +55,8 @@ dimensions:
       fr: akan
       es: akan
       pt: akan
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: am
     label:
@@ -64,8 +64,8 @@ dimensions:
       fr: amharique
       es: amárico
       pt: amárico
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ar
     label:
@@ -73,8 +73,8 @@ dimensions:
       fr: arabe
       es: árabe
       pt: árabe
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: an
     label:
@@ -82,8 +82,8 @@ dimensions:
       fr: aragonais
       es: aragonés
       pt: aragonês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: as
     label:
@@ -91,8 +91,8 @@ dimensions:
       fr: assamais
       es: asamés
       pt: assamês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: av
     label:
@@ -100,8 +100,8 @@ dimensions:
       fr: avar
       es: avar
       pt: avárico
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ae
     label:
@@ -109,8 +109,8 @@ dimensions:
       fr: avestique
       es: avéstico
       pt: avéstico
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ay
     label:
@@ -118,8 +118,8 @@ dimensions:
       fr: aymara
       es: aimara
       pt: aimará
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: az
     label:
@@ -127,8 +127,8 @@ dimensions:
       fr: azerbaïdjanais
       es: azerbaiyano
       pt: azerbaijano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ba
     label:
@@ -136,8 +136,8 @@ dimensions:
       fr: bachkir
       es: baskir
       pt: bashkir
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: bm
     label:
@@ -145,8 +145,8 @@ dimensions:
       fr: bambara
       es: bambara
       pt: bambara
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: be
     label:
@@ -154,8 +154,8 @@ dimensions:
       fr: biélorusse
       es: bielorruso
       pt: bielorrusso
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: bn
     label:
@@ -163,8 +163,8 @@ dimensions:
       fr: bengali
       es: bengalí
       pt: bengali
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: bh
     label:
@@ -172,8 +172,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: bi
     label:
@@ -181,8 +181,8 @@ dimensions:
       fr: bichelamar
       es: bislama
       pt: bislamá
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: bo
     label:
@@ -190,8 +190,8 @@ dimensions:
       fr: tibétain
       es: tibetano
       pt: tibetano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: bs
     label:
@@ -199,8 +199,8 @@ dimensions:
       fr: bosniaque
       es: bosnio
       pt: bósnio
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: br
     label:
@@ -208,8 +208,8 @@ dimensions:
       fr: breton
       es: bretón
       pt: bretão
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: bg
     label:
@@ -217,8 +217,8 @@ dimensions:
       fr: bulgare
       es: búlgaro
       pt: búlgaro
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ca
     label:
@@ -226,8 +226,8 @@ dimensions:
       fr: catalan
       es: catalán
       pt: catalão
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: cs
     label:
@@ -235,8 +235,8 @@ dimensions:
       fr: tchèque
       es: checo
       pt: tcheco
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ch
     label:
@@ -244,8 +244,8 @@ dimensions:
       fr: chamorro
       es: chamorro
       pt: chamorro
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ce
     label:
@@ -253,8 +253,8 @@ dimensions:
       fr: tchétchène
       es: checheno
       pt: checheno
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: cu
     label:
@@ -262,8 +262,8 @@ dimensions:
       fr: slavon d’église
       es: eslavo eclesiástico
       pt: eslavo eclesiástico
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: cv
     label:
@@ -271,8 +271,8 @@ dimensions:
       fr: tchouvache
       es: chuvasio
       pt: tchuvache
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: kw
     label:
@@ -280,8 +280,8 @@ dimensions:
       fr: cornique
       es: córnico
       pt: córnico
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: co
     label:
@@ -289,8 +289,8 @@ dimensions:
       fr: corse
       es: corso
       pt: corso
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: cr
     label:
@@ -298,8 +298,8 @@ dimensions:
       fr: cree
       es: cree
       pt: cree
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: cy
     label:
@@ -307,8 +307,8 @@ dimensions:
       fr: gallois
       es: galés
       pt: galês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: da
     label:
@@ -316,8 +316,8 @@ dimensions:
       fr: danois
       es: danés
       pt: dinamarquês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: de
     label:
@@ -325,8 +325,8 @@ dimensions:
       fr: allemand
       es: alemán
       pt: alemão
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: dv
     label:
@@ -334,8 +334,8 @@ dimensions:
       fr: maldivien
       es: divehi
       pt: divehi
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: dz
     label:
@@ -343,8 +343,8 @@ dimensions:
       fr: dzongkha
       es: dzongkha
       pt: dzonga
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: el
     label:
@@ -352,8 +352,8 @@ dimensions:
       fr: grec
       es: griego
       pt: grego
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: en
     label:
@@ -361,8 +361,8 @@ dimensions:
       fr: anglais
       es: inglés
       pt: inglês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: eo
     label:
@@ -370,8 +370,8 @@ dimensions:
       fr: espéranto
       es: esperanto
       pt: esperanto
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: et
     label:
@@ -379,8 +379,8 @@ dimensions:
       fr: estonien
       es: estonio
       pt: estoniano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: eu
     label:
@@ -388,8 +388,8 @@ dimensions:
       fr: basque
       es: euskera
       pt: basco
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ee
     label:
@@ -397,8 +397,8 @@ dimensions:
       fr: éwé
       es: ewé
       pt: ewe
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: fo
     label:
@@ -406,8 +406,8 @@ dimensions:
       fr: féroïen
       es: feroés
       pt: feroês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: fa
     label:
@@ -415,8 +415,8 @@ dimensions:
       fr: persan
       es: persa
       pt: persa
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: fj
     label:
@@ -424,8 +424,8 @@ dimensions:
       fr: fidjien
       es: fiyiano
       pt: fijiano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: fi
     label:
@@ -433,8 +433,8 @@ dimensions:
       fr: finnois
       es: finés
       pt: finlandês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: fr
     label:
@@ -442,8 +442,8 @@ dimensions:
       fr: français
       es: francés
       pt: francês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: fy
     label:
@@ -451,8 +451,8 @@ dimensions:
       fr: frison occidental
       es: frisón occidental
       pt: frísio ocidental
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ff
     label:
@@ -460,8 +460,8 @@ dimensions:
       fr: peul
       es: fula
       pt: fula
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: gd
     label:
@@ -469,8 +469,8 @@ dimensions:
       fr: gaélique écossais
       es: gaélico escocés
       pt: gaélico escocês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ga
     label:
@@ -478,8 +478,8 @@ dimensions:
       fr: irlandais
       es: irlandés
       pt: irlandês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: gl
     label:
@@ -487,8 +487,8 @@ dimensions:
       fr: galicien
       es: gallego
       pt: galego
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: gv
     label:
@@ -496,8 +496,8 @@ dimensions:
       fr: mannois
       es: manés
       pt: manx
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: gn
     label:
@@ -505,8 +505,8 @@ dimensions:
       fr: guarani
       es: guaraní
       pt: guarani
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: gu
     label:
@@ -514,8 +514,8 @@ dimensions:
       fr: goudjarati
       es: guyaratí
       pt: guzerate
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ht
     label:
@@ -523,8 +523,8 @@ dimensions:
       fr: créole haïtien
       es: criollo haitiano
       pt: haitiano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ha
     label:
@@ -532,8 +532,8 @@ dimensions:
       fr: haoussa
       es: hausa
       pt: hauçá
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: he
     label:
@@ -541,8 +541,8 @@ dimensions:
       fr: hébreu
       es: hebreo
       pt: hebraico
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: hz
     label:
@@ -550,8 +550,8 @@ dimensions:
       fr: héréro
       es: herero
       pt: herero
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: hi
     label:
@@ -559,8 +559,8 @@ dimensions:
       fr: hindi
       es: hindi
       pt: híndi
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ho
     label:
@@ -568,8 +568,8 @@ dimensions:
       fr: hiri motu
       es: hiri motu
       pt: hiri motu
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: hr
     label:
@@ -577,8 +577,8 @@ dimensions:
       fr: croate
       es: croata
       pt: croata
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: hu
     label:
@@ -586,8 +586,8 @@ dimensions:
       fr: hongrois
       es: húngaro
       pt: húngaro
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: hy
     label:
@@ -595,8 +595,8 @@ dimensions:
       fr: arménien
       es: armenio
       pt: armênio
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ig
     label:
@@ -604,8 +604,8 @@ dimensions:
       fr: igbo
       es: igbo
       pt: igbo
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: io
     label:
@@ -613,8 +613,8 @@ dimensions:
       fr: ido
       es: ido
       pt: ido
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ii
     label:
@@ -622,8 +622,8 @@ dimensions:
       fr: yi du Sichuan
       es: yi de Sichuán
       pt: sichuan yi
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: iu
     label:
@@ -631,8 +631,8 @@ dimensions:
       fr: inuktitut
       es: inuktitut
       pt: inuktitut
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ie
     label:
@@ -640,8 +640,8 @@ dimensions:
       fr: interlingue
       es: interlingue
       pt: interlingue
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ia
     label:
@@ -649,8 +649,8 @@ dimensions:
       fr: interlingua
       es: interlingua
       pt: interlíngua
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: id
     label:
@@ -658,8 +658,8 @@ dimensions:
       fr: indonésien
       es: indonesio
       pt: indonésio
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ik
     label:
@@ -667,8 +667,8 @@ dimensions:
       fr: inupiaq
       es: inupiaq
       pt: inupiaque
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: is
     label:
@@ -676,8 +676,8 @@ dimensions:
       fr: islandais
       es: islandés
       pt: islandês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: it
     label:
@@ -685,8 +685,8 @@ dimensions:
       fr: italien
       es: italiano
       pt: italiano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: jv
     label:
@@ -694,8 +694,8 @@ dimensions:
       fr: javanais
       es: javanés
       pt: javanês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ja
     label:
@@ -703,8 +703,8 @@ dimensions:
       fr: japonais
       es: japonés
       pt: japonês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: kl
     label:
@@ -712,8 +712,8 @@ dimensions:
       fr: groenlandais
       es: groenlandés
       pt: groenlandês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: kn
     label:
@@ -721,8 +721,8 @@ dimensions:
       fr: kannada
       es: canarés
       pt: canarim
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ks
     label:
@@ -730,8 +730,8 @@ dimensions:
       fr: cachemiri
       es: cachemir
       pt: caxemira
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ka
     label:
@@ -739,8 +739,8 @@ dimensions:
       fr: géorgien
       es: georgiano
       pt: georgiano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: kr
     label:
@@ -748,8 +748,8 @@ dimensions:
       fr: kanouri
       es: kanuri
       pt: canúri
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: kk
     label:
@@ -757,8 +757,8 @@ dimensions:
       fr: kazakh
       es: kazajo
       pt: cazaque
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: km
     label:
@@ -766,8 +766,8 @@ dimensions:
       fr: khmer
       es: jemer
       pt: khmer
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ki
     label:
@@ -775,8 +775,8 @@ dimensions:
       fr: kikuyu
       es: kikuyu
       pt: quicuio
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: rw
     label:
@@ -784,8 +784,8 @@ dimensions:
       fr: kinyarwanda
       es: kinyarwanda
       pt: quiniaruanda
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ky
     label:
@@ -793,8 +793,8 @@ dimensions:
       fr: kirghize
       es: kirguís
       pt: quirguiz
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: kv
     label:
@@ -802,8 +802,8 @@ dimensions:
       fr: komi
       es: komi
       pt: komi
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: kg
     label:
@@ -811,8 +811,8 @@ dimensions:
       fr: kikongo
       es: kongo
       pt: congolês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ko
     label:
@@ -820,8 +820,8 @@ dimensions:
       fr: coréen
       es: coreano
       pt: coreano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: kj
     label:
@@ -829,8 +829,8 @@ dimensions:
       fr: kuanyama
       es: kuanyama
       pt: cuanhama
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ku
     label:
@@ -838,8 +838,8 @@ dimensions:
       fr: kurde
       es: kurdo
       pt: curdo
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: lo
     label:
@@ -847,8 +847,8 @@ dimensions:
       fr: lao
       es: lao
       pt: laosiano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: la
     label:
@@ -856,8 +856,8 @@ dimensions:
       fr: latin
       es: latín
       pt: latim
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: lv
     label:
@@ -865,8 +865,8 @@ dimensions:
       fr: letton
       es: letón
       pt: letão
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: li
     label:
@@ -874,8 +874,8 @@ dimensions:
       fr: limbourgeois
       es: limburgués
       pt: limburguês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ln
     label:
@@ -883,8 +883,8 @@ dimensions:
       fr: lingala
       es: lingala
       pt: lingala
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: lt
     label:
@@ -892,8 +892,8 @@ dimensions:
       fr: lituanien
       es: lituano
       pt: lituano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: lb
     label:
@@ -901,8 +901,8 @@ dimensions:
       fr: luxembourgeois
       es: luxemburgués
       pt: luxemburguês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: lu
     label:
@@ -910,8 +910,8 @@ dimensions:
       fr: luba-katanga (kiluba)
       es: luba-katanga
       pt: luba-catanga
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: lg
     label:
@@ -919,8 +919,8 @@ dimensions:
       fr: ganda
       es: ganda
       pt: luganda
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: mh
     label:
@@ -928,8 +928,8 @@ dimensions:
       fr: marshallais
       es: marshalés
       pt: marshalês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ml
     label:
@@ -937,8 +937,8 @@ dimensions:
       fr: malayalam
       es: malayálam
       pt: malaiala
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: mr
     label:
@@ -946,8 +946,8 @@ dimensions:
       fr: marathi
       es: maratí
       pt: marati
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: mk
     label:
@@ -955,8 +955,8 @@ dimensions:
       fr: macédonien
       es: macedonio
       pt: macedônio
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: mg
     label:
@@ -964,8 +964,8 @@ dimensions:
       fr: malgache
       es: malgache
       pt: malgaxe
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: mt
     label:
@@ -973,8 +973,8 @@ dimensions:
       fr: maltais
       es: maltés
       pt: maltês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: mn
     label:
@@ -982,8 +982,8 @@ dimensions:
       fr: mongol
       es: mongol
       pt: mongol
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: mi
     label:
@@ -991,8 +991,8 @@ dimensions:
       fr: maori
       es: maorí
       pt: maori
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ms
     label:
@@ -1000,8 +1000,8 @@ dimensions:
       fr: malais
       es: malayo
       pt: malaio
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: my
     label:
@@ -1009,8 +1009,8 @@ dimensions:
       fr: birman
       es: birmano
       pt: birmanês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: na
     label:
@@ -1018,8 +1018,8 @@ dimensions:
       fr: nauruan
       es: nauruano
       pt: nauruano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: nv
     label:
@@ -1027,8 +1027,8 @@ dimensions:
       fr: navajo
       es: navajo
       pt: navajo
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: nr
     label:
@@ -1036,8 +1036,8 @@ dimensions:
       fr: ndébélé du Sud
       es: ndebele meridional
       pt: ndebele do sul
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: nd
     label:
@@ -1045,8 +1045,8 @@ dimensions:
       fr: ndébélé du Nord
       es: ndebele septentrional
       pt: ndebele do norte
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ng
     label:
@@ -1054,8 +1054,8 @@ dimensions:
       fr: ndonga
       es: ndonga
       pt: dongo
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ne
     label:
@@ -1063,8 +1063,8 @@ dimensions:
       fr: népalais
       es: nepalí
       pt: nepalês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: nl
     label:
@@ -1072,8 +1072,8 @@ dimensions:
       fr: néerlandais
       es: neerlandés
       pt: holandês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: nn
     label:
@@ -1081,8 +1081,8 @@ dimensions:
       fr: norvégien nynorsk
       es: noruego nynorsk
       pt: nynorsk norueguês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: nb
     label:
@@ -1090,8 +1090,8 @@ dimensions:
       fr: norvégien bokmål
       es: noruego bokmal
       pt: bokmål norueguês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: 'no'
     label:
@@ -1099,8 +1099,8 @@ dimensions:
       fr: norvégien
       es: noruego
       pt: norueguês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ny
     label:
@@ -1108,8 +1108,8 @@ dimensions:
       fr: chewa
       es: nyanja
       pt: nianja
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: oc
     label:
@@ -1117,8 +1117,8 @@ dimensions:
       fr: occitan
       es: occitano
       pt: occitânico
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: oj
     label:
@@ -1126,8 +1126,8 @@ dimensions:
       fr: ojibwa
       es: ojibwa
       pt: ojibwa
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: or
     label:
@@ -1135,8 +1135,8 @@ dimensions:
       fr: odia
       es: oriya
       pt: oriá
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: om
     label:
@@ -1144,8 +1144,8 @@ dimensions:
       fr: oromo
       es: oromo
       pt: oromo
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: os
     label:
@@ -1153,8 +1153,8 @@ dimensions:
       fr: ossète
       es: osético
       pt: osseto
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: pa
     label:
@@ -1162,8 +1162,8 @@ dimensions:
       fr: pendjabi
       es: punyabí
       pt: panjabi
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: pi
     label:
@@ -1171,8 +1171,8 @@ dimensions:
       fr: pali
       es: pali
       pt: páli
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: pl
     label:
@@ -1180,8 +1180,8 @@ dimensions:
       fr: polonais
       es: polaco
       pt: polonês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: pt
     label:
@@ -1189,8 +1189,8 @@ dimensions:
       fr: portugais
       es: portugués
       pt: português
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ps
     label:
@@ -1198,8 +1198,8 @@ dimensions:
       fr: pachto
       es: pastún
       pt: pashto
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: qu
     label:
@@ -1207,8 +1207,8 @@ dimensions:
       fr: quechua
       es: quechua
       pt: quíchua
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: rm
     label:
@@ -1216,8 +1216,8 @@ dimensions:
       fr: romanche
       es: romanche
       pt: romanche
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ro
     label:
@@ -1225,8 +1225,8 @@ dimensions:
       fr: roumain
       es: rumano
       pt: romeno
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: rn
     label:
@@ -1234,8 +1234,8 @@ dimensions:
       fr: roundi
       es: kirundi
       pt: rundi
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ru
     label:
@@ -1243,8 +1243,8 @@ dimensions:
       fr: russe
       es: ruso
       pt: russo
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: sg
     label:
@@ -1252,8 +1252,8 @@ dimensions:
       fr: sango
       es: sango
       pt: sango
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: sa
     label:
@@ -1261,8 +1261,8 @@ dimensions:
       fr: sanskrit
       es: sánscrito
       pt: sânscrito
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: si
     label:
@@ -1270,8 +1270,8 @@ dimensions:
       fr: cingalais
       es: cingalés
       pt: cingalês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: sk
     label:
@@ -1279,8 +1279,8 @@ dimensions:
       fr: slovaque
       es: eslovaco
       pt: eslovaco
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: sl
     label:
@@ -1288,8 +1288,8 @@ dimensions:
       fr: slovène
       es: esloveno
       pt: esloveno
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: se
     label:
@@ -1297,8 +1297,8 @@ dimensions:
       fr: same du Nord
       es: sami septentrional
       pt: sami setentrional
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: sm
     label:
@@ -1306,8 +1306,8 @@ dimensions:
       fr: samoan
       es: samoano
       pt: samoano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: sn
     label:
@@ -1315,8 +1315,8 @@ dimensions:
       fr: shona
       es: shona
       pt: xona
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: sd
     label:
@@ -1324,8 +1324,8 @@ dimensions:
       fr: sindhi
       es: sindi
       pt: sindi
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: so
     label:
@@ -1333,8 +1333,8 @@ dimensions:
       fr: somali
       es: somalí
       pt: somali
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: st
     label:
@@ -1342,8 +1342,8 @@ dimensions:
       fr: sotho du Sud
       es: sotho meridional
       pt: soto do sul
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: es
     label:
@@ -1351,8 +1351,8 @@ dimensions:
       fr: espagnol
       es: español
       pt: espanhol
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: sq
     label:
@@ -1360,8 +1360,8 @@ dimensions:
       fr: albanais
       es: albanés
       pt: albanês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: sc
     label:
@@ -1369,8 +1369,8 @@ dimensions:
       fr: sarde
       es: sardo
       pt: sardo
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: sr
     label:
@@ -1378,8 +1378,8 @@ dimensions:
       fr: serbe
       es: serbio
       pt: sérvio
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ss
     label:
@@ -1387,8 +1387,8 @@ dimensions:
       fr: swati
       es: suazi
       pt: suázi
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: su
     label:
@@ -1396,8 +1396,8 @@ dimensions:
       fr: soundanais
       es: sundanés
       pt: sundanês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: sw
     label:
@@ -1405,8 +1405,8 @@ dimensions:
       fr: swahili
       es: suajili
       pt: suaíli
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: sv
     label:
@@ -1414,8 +1414,8 @@ dimensions:
       fr: suédois
       es: sueco
       pt: sueco
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ty
     label:
@@ -1423,8 +1423,8 @@ dimensions:
       fr: tahitien
       es: tahitiano
       pt: taitiano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ta
     label:
@@ -1432,8 +1432,8 @@ dimensions:
       fr: tamoul
       es: tamil
       pt: tâmil
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: tt
     label:
@@ -1441,8 +1441,8 @@ dimensions:
       fr: tatar
       es: tártaro
       pt: tártaro
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: te
     label:
@@ -1450,8 +1450,8 @@ dimensions:
       fr: télougou
       es: telugu
       pt: télugo
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: tg
     label:
@@ -1459,8 +1459,8 @@ dimensions:
       fr: tadjik
       es: tayiko
       pt: tadjique
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: tl
     label:
@@ -1468,8 +1468,8 @@ dimensions:
       fr: tagalog
       es: tagalo
       pt: tagalo
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: th
     label:
@@ -1477,8 +1477,8 @@ dimensions:
       fr: thaï
       es: tailandés
       pt: tailandês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ti
     label:
@@ -1486,8 +1486,8 @@ dimensions:
       fr: tigrigna
       es: tigriña
       pt: tigrínia
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: to
     label:
@@ -1495,8 +1495,8 @@ dimensions:
       fr: tongien
       es: tongano
       pt: tonganês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: tn
     label:
@@ -1504,8 +1504,8 @@ dimensions:
       fr: tswana
       es: setsuana
       pt: tswana
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ts
     label:
@@ -1513,8 +1513,8 @@ dimensions:
       fr: tsonga
       es: tsonga
       pt: tsonga
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: tk
     label:
@@ -1522,8 +1522,8 @@ dimensions:
       fr: turkmène
       es: turcomano
       pt: turcomeno
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: tr
     label:
@@ -1531,8 +1531,8 @@ dimensions:
       fr: turc
       es: turco
       pt: turco
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: tw
     label:
@@ -1540,8 +1540,8 @@ dimensions:
       fr: twi
       es: twi
       pt: twi
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ug
     label:
@@ -1549,8 +1549,8 @@ dimensions:
       fr: ouïghour
       es: uigur
       pt: uigur
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: uk
     label:
@@ -1558,8 +1558,8 @@ dimensions:
       fr: ukrainien
       es: ucraniano
       pt: ucraniano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ur
     label:
@@ -1567,8 +1567,8 @@ dimensions:
       fr: ourdou
       es: urdu
       pt: urdu
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: uz
     label:
@@ -1576,8 +1576,8 @@ dimensions:
       fr: ouzbek
       es: uzbeko
       pt: uzbeque
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ve
     label:
@@ -1585,8 +1585,8 @@ dimensions:
       fr: venda
       es: venda
       pt: venda
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: vi
     label:
@@ -1594,8 +1594,8 @@ dimensions:
       fr: vietnamien
       es: vietnamita
       pt: vietnamita
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: vo
     label:
@@ -1603,8 +1603,8 @@ dimensions:
       fr: volapük
       es: volapük
       pt: volapuque
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: wa
     label:
@@ -1612,8 +1612,8 @@ dimensions:
       fr: wallon
       es: valón
       pt: valão
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: wo
     label:
@@ -1621,8 +1621,8 @@ dimensions:
       fr: wolof
       es: wólof
       pt: uolofe
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: xh
     label:
@@ -1630,8 +1630,8 @@ dimensions:
       fr: xhosa
       es: xhosa
       pt: xhosa
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: yi
     label:
@@ -1639,8 +1639,8 @@ dimensions:
       fr: yiddish
       es: yidis
       pt: iídiche
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: yo
     label:
@@ -1648,8 +1648,8 @@ dimensions:
       fr: yoruba
       es: yoruba
       pt: iorubá
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: za
     label:
@@ -1657,8 +1657,8 @@ dimensions:
       fr: zhuang
       es: zhuang
       pt: zhuang
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: zh
     label:
@@ -1666,8 +1666,8 @@ dimensions:
       fr: chinois
       es: chino
       pt: chinês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: zu
     label:
@@ -1675,8 +1675,8 @@ dimensions:
       fr: zoulou
       es: zulú
       pt: zulu
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
 tags:
-- V0.3 Baseline
+- V1 Baseline

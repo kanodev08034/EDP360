@@ -2,7 +2,7 @@ id: term.charger-uptime
 type: term
 name: Charger uptime
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null
@@ -12,4 +12,4 @@ plain: The share of time a charging point could charge, counted from the day it 
 example: 'Point 7: 91% of October, 94% excluding a planned maintenance day.'
 not: 'Not the share of time the charger is busy: that is occupancy, in Site use.'
 tags:
-- V0.4 Baseline
+- V1 Baseline

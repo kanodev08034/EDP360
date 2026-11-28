@@ -2,7 +2,7 @@ id: vs.currency
 type: value-set
 name: Currency
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: role.register-steward
@@ -29,8 +29,8 @@ dimensions:
       fr: dirham des Émirats arabes unis
       es: dírham de los Emiratos Árabes Unidos
       pt: Dirham dos Emirados Árabes Unidos
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: AFN
     label:
@@ -38,8 +38,8 @@ dimensions:
       fr: afghani afghan
       es: afgani afgano
       pt: Afegane afegão
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ALL
     label:
@@ -47,8 +47,8 @@ dimensions:
       fr: lek albanais
       es: lek albanés
       pt: Lek albanês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: AMD
     label:
@@ -56,8 +56,8 @@ dimensions:
       fr: dram arménien
       es: dram armenio
       pt: Dram armênio
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ANG
     label:
@@ -65,8 +65,8 @@ dimensions:
       fr: florin antillais
       es: florín antillano
       pt: Florim das Antilhas Holandesas
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: AOA
     label:
@@ -74,8 +74,8 @@ dimensions:
       fr: kwanza angolais
       es: kuanza angoleño
       pt: Kwanza angolano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ARS
     label:
@@ -83,8 +83,8 @@ dimensions:
       fr: peso argentin
       es: peso argentino
       pt: Peso argentino
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: AUD
     label:
@@ -92,8 +92,8 @@ dimensions:
       fr: dollar australien
       es: dólar australiano
       pt: Dólar australiano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: AWG
     label:
@@ -101,8 +101,8 @@ dimensions:
       fr: florin arubais
       es: florín arubeño
       pt: Florim arubano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: AZN
     label:
@@ -110,8 +110,8 @@ dimensions:
       fr: manat azéri
       es: manat azerbaiyano
       pt: Manat azeri
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: BAM
     label:
@@ -119,8 +119,8 @@ dimensions:
       fr: mark convertible bosniaque
       es: marco convertible de Bosnia y Herzegovina
       pt: Marco conversível da Bósnia e Herzegovina
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: BBD
     label:
@@ -128,8 +128,8 @@ dimensions:
       fr: dollar barbadien
       es: dólar barbadense
       pt: Dólar barbadense
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: BDT
     label:
@@ -137,8 +137,8 @@ dimensions:
       fr: taka bangladeshi
       es: taka bangladesí
       pt: Taka bengali
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: BGN
     label:
@@ -146,8 +146,8 @@ dimensions:
       fr: lev bulgare
       es: leva búlgara
       pt: Lev búlgaro
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: BHD
     label:
@@ -155,8 +155,8 @@ dimensions:
       fr: dinar bahreïni
       es: dinar bareiní
       pt: Dinar bareinita
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: BIF
     label:
@@ -164,8 +164,8 @@ dimensions:
       fr: franc burundais
       es: franco burundés
       pt: Franco burundiano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: BMD
     label:
@@ -173,8 +173,8 @@ dimensions:
       fr: dollar bermudien
       es: dólar bermudeño
       pt: Dólar bermudense
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: BND
     label:
@@ -182,8 +182,8 @@ dimensions:
       fr: dollar brunéien
       es: dólar bruneano
       pt: Dólar bruneano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: BOB
     label:
@@ -191,8 +191,8 @@ dimensions:
       fr: boliviano bolivien
       es: boliviano
       pt: Boliviano da Bolívia
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: BOV
     label:
@@ -200,8 +200,8 @@ dimensions:
       fr: mvdol bolivien
       es: MVDOL boliviano
       pt: Mvdol boliviano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: BRL
     label:
@@ -209,8 +209,8 @@ dimensions:
       fr: réal brésilien
       es: real brasileño
       pt: Real brasileiro
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: BSD
     label:
@@ -218,8 +218,8 @@ dimensions:
       fr: dollar bahaméen
       es: dólar bahameño
       pt: Dólar bahamense
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: BTN
     label:
@@ -227,8 +227,8 @@ dimensions:
       fr: ngultrum bouthanais
       es: gultrum butanés
       pt: Ngultrum butanês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: BWP
     label:
@@ -236,8 +236,8 @@ dimensions:
       fr: pula botswanais
       es: pula botsuano
       pt: Pula botsuanesa
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: BYN
     label:
@@ -245,8 +245,8 @@ dimensions:
       fr: rouble biélorusse
       es: rublo bielorruso
       pt: Rublo bielorrusso
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: BZD
     label:
@@ -254,8 +254,8 @@ dimensions:
       fr: dollar bélizéen
       es: dólar beliceño
       pt: Dólar belizenho
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CAD
     label:
@@ -263,8 +263,8 @@ dimensions:
       fr: dollar canadien
       es: dólar canadiense
       pt: Dólar canadense
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CDF
     label:
@@ -272,8 +272,8 @@ dimensions:
       fr: franc congolais
       es: franco congoleño
       pt: Franco congolês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CHE
     label:
@@ -281,8 +281,8 @@ dimensions:
       fr: euro WIR
       es: euro WIR
       pt: Euro WIR
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CHF
     label:
@@ -290,8 +290,8 @@ dimensions:
       fr: franc suisse
       es: franco suizo
       pt: Franco suíço
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CHW
     label:
@@ -299,8 +299,8 @@ dimensions:
       fr: franc WIR
       es: franco WIR
       pt: Franco WIR
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CLF
     label:
@@ -308,8 +308,8 @@ dimensions:
       fr: unité d’investissement chilienne
       es: unidad de fomento chilena
       pt: Unidades de Fomento chilenas
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CLP
     label:
@@ -317,8 +317,8 @@ dimensions:
       fr: peso chilien
       es: peso chileno
       pt: Peso chileno
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CNY
     label:
@@ -326,8 +326,8 @@ dimensions:
       fr: yuan renminbi chinois
       es: yuan renminbi
       pt: Yuan chinês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: COP
     label:
@@ -335,8 +335,8 @@ dimensions:
       fr: peso colombien
       es: peso colombiano
       pt: Peso colombiano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: COU
     label:
@@ -344,8 +344,8 @@ dimensions:
       fr: unité de valeur réelle colombienne
       es: unidad de valor real colombiana
       pt: Unidade de Valor Real
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CRC
     label:
@@ -353,8 +353,8 @@ dimensions:
       fr: colón costaricain
       es: colón costarricense
       pt: Colón costarriquenho
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CUC
     label:
@@ -362,8 +362,8 @@ dimensions:
       fr: peso cubain convertible
       es: peso cubano convertible
       pt: Peso cubano conversível
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CUP
     label:
@@ -371,8 +371,8 @@ dimensions:
       fr: peso cubain
       es: peso cubano
       pt: Peso cubano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CVE
     label:
@@ -380,8 +380,8 @@ dimensions:
       fr: escudo capverdien
       es: escudo de Cabo Verde
       pt: Escudo cabo-verdiano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CZK
     label:
@@ -389,8 +389,8 @@ dimensions:
       fr: couronne tchèque
       es: corona checa
       pt: Coroa tcheca
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: DJF
     label:
@@ -398,8 +398,8 @@ dimensions:
       fr: franc djiboutien
       es: franco yibutiano
       pt: Franco djiboutiano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: DKK
     label:
@@ -407,8 +407,8 @@ dimensions:
       fr: couronne danoise
       es: corona danesa
       pt: Coroa dinamarquesa
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: DOP
     label:
@@ -416,8 +416,8 @@ dimensions:
       fr: peso dominicain
       es: peso dominicano
       pt: Peso dominicano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: DZD
     label:
@@ -425,8 +425,8 @@ dimensions:
       fr: dinar algérien
       es: dinar argelino
       pt: Dinar argelino
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: EGP
     label:
@@ -434,8 +434,8 @@ dimensions:
       fr: livre égyptienne
       es: libra egipcia
       pt: Libra egípcia
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ERN
     label:
@@ -443,8 +443,8 @@ dimensions:
       fr: nafka érythréen
       es: nakfa eritreo
       pt: Nakfa da Eritreia
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ETB
     label:
@@ -452,8 +452,8 @@ dimensions:
       fr: birr éthiopien
       es: bir etíope
       pt: Birr etíope
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: EUR
     label:
@@ -461,8 +461,8 @@ dimensions:
       fr: euro
       es: euro
       pt: Euro
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: FJD
     label:
@@ -470,8 +470,8 @@ dimensions:
       fr: dollar fidjien
       es: dólar fiyiano
       pt: Dólar fijiano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: FKP
     label:
@@ -479,8 +479,8 @@ dimensions:
       fr: livre des îles Malouines
       es: libra malvinense
       pt: Libra malvinense
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: GBP
     label:
@@ -488,8 +488,8 @@ dimensions:
       fr: livre sterling
       es: libra esterlina
       pt: Libra esterlina
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: GEL
     label:
@@ -497,8 +497,8 @@ dimensions:
       fr: lari géorgien
       es: lari georgiano
       pt: Lari georgiano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: GHS
     label:
@@ -506,8 +506,8 @@ dimensions:
       fr: cédi ghanéen
       es: cedi ghanés
       pt: Cedi ganês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: GIP
     label:
@@ -515,8 +515,8 @@ dimensions:
       fr: livre de Gibraltar
       es: libra gibraltareña
       pt: Libra de Gibraltar
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: GMD
     label:
@@ -524,8 +524,8 @@ dimensions:
       fr: dalasi gambien
       es: dalasi gambiano
       pt: Dalasi gambiano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: GNF
     label:
@@ -533,8 +533,8 @@ dimensions:
       fr: franc guinéen
       es: franco guineano
       pt: Franco guineano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: GTQ
     label:
@@ -542,8 +542,8 @@ dimensions:
       fr: quetzal guatémaltèque
       es: quetzal guatemalteco
       pt: Quetzal guatemalteco
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: GYD
     label:
@@ -551,8 +551,8 @@ dimensions:
       fr: dollar du Guyana
       es: dólar guyanés
       pt: Dólar guianense
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: HKD
     label:
@@ -560,8 +560,8 @@ dimensions:
       fr: dollar de Hong Kong
       es: dólar hongkonés
       pt: Dólar de Hong Kong
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: HNL
     label:
@@ -569,8 +569,8 @@ dimensions:
       fr: lempira hondurien
       es: lempira hondureño
       pt: Lempira hondurenha
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: HRK
     label:
@@ -578,8 +578,8 @@ dimensions:
       fr: kuna croate
       es: kuna croata
       pt: Kuna croata
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: HTG
     label:
@@ -587,8 +587,8 @@ dimensions:
       fr: gourde haïtienne
       es: gurde haitiano
       pt: Gourde haitiano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: HUF
     label:
@@ -596,8 +596,8 @@ dimensions:
       fr: forint hongrois
       es: forinto húngaro
       pt: Florim húngaro
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: IDR
     label:
@@ -605,8 +605,8 @@ dimensions:
       fr: roupie indonésienne
       es: rupia indonesia
       pt: Rupia indonésia
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ILS
     label:
@@ -614,8 +614,8 @@ dimensions:
       fr: nouveau shekel israélien
       es: nuevo séquel israelí
       pt: Novo shekel israelense
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: INR
     label:
@@ -623,8 +623,8 @@ dimensions:
       fr: roupie indienne
       es: rupia india
       pt: Rupia indiana
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: IQD
     label:
@@ -632,8 +632,8 @@ dimensions:
       fr: dinar irakien
       es: dinar iraquí
       pt: Dinar iraquiano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: IRR
     label:
@@ -641,8 +641,8 @@ dimensions:
       fr: riyal iranien
       es: rial iraní
       pt: Rial iraniano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ISK
     label:
@@ -650,8 +650,8 @@ dimensions:
       fr: couronne islandaise
       es: corona islandesa
       pt: Coroa islandesa
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: JMD
     label:
@@ -659,8 +659,8 @@ dimensions:
       fr: dollar jamaïcain
       es: dólar jamaicano
       pt: Dólar jamaicano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: JOD
     label:
@@ -668,8 +668,8 @@ dimensions:
       fr: dinar jordanien
       es: dinar jordano
       pt: Dinar jordaniano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: JPY
     label:
@@ -677,8 +677,8 @@ dimensions:
       fr: yen japonais
       es: yen japonés
       pt: Iene japonês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: KES
     label:
@@ -686,8 +686,8 @@ dimensions:
       fr: shilling kényan
       es: chelín keniano
       pt: Xelim queniano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: KGS
     label:
@@ -695,8 +695,8 @@ dimensions:
       fr: som kirghize
       es: som kirguís
       pt: Som quirguiz
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: KHR
     label:
@@ -704,8 +704,8 @@ dimensions:
       fr: riel cambodgien
       es: riel camboyano
       pt: Riel cambojano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: KMF
     label:
@@ -713,8 +713,8 @@ dimensions:
       fr: franc comorien
       es: franco comorense
       pt: Franco comoriano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: KPW
     label:
@@ -722,8 +722,8 @@ dimensions:
       fr: won nord-coréen
       es: won norcoreano
       pt: Won norte-coreano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: KRW
     label:
@@ -731,8 +731,8 @@ dimensions:
       fr: won sud-coréen
       es: won surcoreano
       pt: Won sul-coreano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: KWD
     label:
@@ -740,8 +740,8 @@ dimensions:
       fr: dinar koweïtien
       es: dinar kuwaití
       pt: Dinar kuwaitiano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: KYD
     label:
@@ -749,8 +749,8 @@ dimensions:
       fr: dollar des îles Caïmans
       es: dólar de las Islas Caimán
       pt: Dólar das Ilhas Cayman
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: KZT
     label:
@@ -758,8 +758,8 @@ dimensions:
       fr: tenge kazakh
       es: tengue kazajo
       pt: Tenge cazaque
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: LAK
     label:
@@ -767,8 +767,8 @@ dimensions:
       fr: kip laotien
       es: kip laosiano
       pt: Kip laosiano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: LBP
     label:
@@ -776,8 +776,8 @@ dimensions:
       fr: livre libanaise
       es: libra libanesa
       pt: Libra libanesa
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: LKR
     label:
@@ -785,8 +785,8 @@ dimensions:
       fr: roupie srilankaise
       es: rupia esrilanquesa
       pt: Rupia cingalesa
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: LRD
     label:
@@ -794,8 +794,8 @@ dimensions:
       fr: dollar libérien
       es: dólar liberiano
       pt: Dólar liberiano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: LSL
     label:
@@ -803,8 +803,8 @@ dimensions:
       fr: loti lesothan
       es: loti lesotense
       pt: Loti lesotiano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: LYD
     label:
@@ -812,8 +812,8 @@ dimensions:
       fr: dinar libyen
       es: dinar libio
       pt: Dinar líbio
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MAD
     label:
@@ -821,8 +821,8 @@ dimensions:
       fr: dirham marocain
       es: dírham marroquí
       pt: Dirham marroquino
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MDL
     label:
@@ -830,8 +830,8 @@ dimensions:
       fr: leu moldave
       es: leu moldavo
       pt: Leu moldávio
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MGA
     label:
@@ -839,8 +839,8 @@ dimensions:
       fr: ariary malgache
       es: ariari malgache
       pt: Ariary malgaxe
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MKD
     label:
@@ -848,8 +848,8 @@ dimensions:
       fr: denar macédonien
       es: dinar macedonio
       pt: Dinar macedônio
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MMK
     label:
@@ -857,8 +857,8 @@ dimensions:
       fr: kyat myanmarais
       es: kiat de Myanmar
       pt: Quiate mianmarense
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MNT
     label:
@@ -866,8 +866,8 @@ dimensions:
       fr: tugrik mongol
       es: tugrik mongol
       pt: Tugrik mongol
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MOP
     label:
@@ -875,8 +875,8 @@ dimensions:
       fr: pataca macanaise
       es: pataca macaense
       pt: Pataca macaense
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MRU
     label:
@@ -884,8 +884,8 @@ dimensions:
       fr: ouguiya mauritanien
       es: uguiya mauritano
       pt: Ouguiya mauritana
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MUR
     label:
@@ -893,8 +893,8 @@ dimensions:
       fr: roupie mauricienne
       es: rupia mauriciana
       pt: Rupia mauriciana
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MVR
     label:
@@ -902,8 +902,8 @@ dimensions:
       fr: rufiyaa maldivienne
       es: rufiya maldiva
       pt: Rupia maldivana
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MWK
     label:
@@ -911,8 +911,8 @@ dimensions:
       fr: kwacha malawite
       es: kuacha malauí
       pt: Kwacha malauiana
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MXN
     label:
@@ -920,8 +920,8 @@ dimensions:
       fr: peso mexicain
       es: peso mexicano
       pt: Peso mexicano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MXV
     label:
@@ -929,8 +929,8 @@ dimensions:
       fr: unité de conversion mexicaine (UDI)
       es: unidad de inversión (UDI) mexicana
       pt: Unidade Mexicana de Investimento (UDI)
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MYR
     label:
@@ -938,8 +938,8 @@ dimensions:
       fr: ringgit malais
       es: ringit malasio
       pt: Ringgit malaio
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MZN
     label:
@@ -947,8 +947,8 @@ dimensions:
       fr: metical mozambicain
       es: metical mozambiqueño
       pt: Metical moçambicano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: NAD
     label:
@@ -956,8 +956,8 @@ dimensions:
       fr: dollar namibien
       es: dólar namibio
       pt: Dólar namibiano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: NGN
     label:
@@ -965,8 +965,8 @@ dimensions:
       fr: naira nigérian
       es: naira nigeriano
       pt: Naira nigeriana
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: NIO
     label:
@@ -974,8 +974,8 @@ dimensions:
       fr: córdoba oro nicaraguayen
       es: córdoba oro
       pt: Córdoba nicaraguense
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: NOK
     label:
@@ -983,8 +983,8 @@ dimensions:
       fr: couronne norvégienne
       es: corona noruega
       pt: Coroa norueguesa
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: NPR
     label:
@@ -992,8 +992,8 @@ dimensions:
       fr: roupie népalaise
       es: rupia nepalí
       pt: Rupia nepalesa
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: NZD
     label:
@@ -1001,8 +1001,8 @@ dimensions:
       fr: dollar néo-zélandais
       es: dólar neozelandés
       pt: Dólar neozelandês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: OMR
     label:
@@ -1010,8 +1010,8 @@ dimensions:
       fr: riyal omanais
       es: rial omaní
       pt: Rial omanense
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PAB
     label:
@@ -1019,8 +1019,8 @@ dimensions:
       fr: balboa panaméen
       es: balboa panameño
       pt: Balboa panamenho
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PEN
     label:
@@ -1028,8 +1028,8 @@ dimensions:
       fr: sol péruvien
       es: sol peruano
       pt: Novo sol peruano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PGK
     label:
@@ -1037,8 +1037,8 @@ dimensions:
       fr: kina papouan-néo-guinéen
       es: kina papú
       pt: Kina papuásia
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PHP
     label:
@@ -1046,8 +1046,8 @@ dimensions:
       fr: peso philippin
       es: peso filipino
       pt: Peso filipino
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PKR
     label:
@@ -1055,8 +1055,8 @@ dimensions:
       fr: roupie pakistanaise
       es: rupia pakistaní
       pt: Rupia paquistanesa
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PLN
     label:
@@ -1064,8 +1064,8 @@ dimensions:
       fr: zloty polonais
       es: esloti polaco
       pt: Zloty polonês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PYG
     label:
@@ -1073,8 +1073,8 @@ dimensions:
       fr: guaraní paraguayen
       es: guaraní paraguayo
       pt: Guarani paraguaio
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: QAR
     label:
@@ -1082,8 +1082,8 @@ dimensions:
       fr: riyal qatari
       es: rial catarí
       pt: Rial catariano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: RON
     label:
@@ -1091,8 +1091,8 @@ dimensions:
       fr: leu roumain
       es: leu rumano
       pt: Leu romeno
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: RSD
     label:
@@ -1100,8 +1100,8 @@ dimensions:
       fr: dinar serbe
       es: dinar serbio
       pt: Dinar sérvio
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: RUB
     label:
@@ -1109,8 +1109,8 @@ dimensions:
       fr: rouble russe
       es: rublo ruso
       pt: Rublo russo
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: RWF
     label:
@@ -1118,8 +1118,8 @@ dimensions:
       fr: franc rwandais
       es: franco ruandés
       pt: Franco ruandês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SAR
     label:
@@ -1127,8 +1127,8 @@ dimensions:
       fr: riyal saoudien
       es: rial saudí
       pt: Riyal saudita
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SBD
     label:
@@ -1136,8 +1136,8 @@ dimensions:
       fr: dollar des îles Salomon
       es: dólar salomonense
       pt: Dólar das Ilhas Salomão
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SCR
     label:
@@ -1145,8 +1145,8 @@ dimensions:
       fr: roupie des Seychelles
       es: rupia seychellense
       pt: Rupia seichelense
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SDG
     label:
@@ -1154,8 +1154,8 @@ dimensions:
       fr: livre soudanaise
       es: libra sudanesa
       pt: Libra sudanesa
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SEK
     label:
@@ -1163,8 +1163,8 @@ dimensions:
       fr: couronne suédoise
       es: corona sueca
       pt: Coroa sueca
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SGD
     label:
@@ -1172,8 +1172,8 @@ dimensions:
       fr: dollar de Singapour
       es: dólar singapurense
       pt: Dólar singapuriano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SHP
     label:
@@ -1181,8 +1181,8 @@ dimensions:
       fr: livre de Sainte-Hélène
       es: libra de Santa Elena
       pt: Libra de Santa Helena
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SLE
     label:
@@ -1190,8 +1190,8 @@ dimensions:
       fr: leone sierra-léonais
       es: leona sierraleonesa
       pt: Leone de Serra Leoa
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SLL
     label:
@@ -1199,8 +1199,8 @@ dimensions:
       fr: leone sierra-léonais (1964—2022)
       es: leona sierraleonesa (1964–2022)
       pt: Leone de Serra Leoa (1964—2022)
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SOS
     label:
@@ -1208,8 +1208,8 @@ dimensions:
       fr: shilling somalien
       es: chelín somalí
       pt: Xelim somali
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SRD
     label:
@@ -1217,8 +1217,8 @@ dimensions:
       fr: dollar surinamais
       es: dólar surinamés
       pt: Dólar surinamês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SSP
     label:
@@ -1226,8 +1226,8 @@ dimensions:
       fr: livre sud-soudanaise
       es: libra sursudanesa
       pt: Libra sul-sudanesa
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: STN
     label:
@@ -1235,8 +1235,8 @@ dimensions:
       fr: dobra santoméen
       es: dobra santotomense
       pt: Dobra de São Tomé e Príncipe
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SVC
     label:
@@ -1244,8 +1244,8 @@ dimensions:
       fr: colón salvadorien
       es: colón salvadoreño
       pt: Colom salvadorenho
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SYP
     label:
@@ -1253,8 +1253,8 @@ dimensions:
       fr: livre syrienne
       es: libra siria
       pt: Libra síria
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SZL
     label:
@@ -1262,8 +1262,8 @@ dimensions:
       fr: lilangeni swazi
       es: lilangeni esuatiní
       pt: Lilangeni suazi
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: THB
     label:
@@ -1271,8 +1271,8 @@ dimensions:
       fr: baht thaïlandais
       es: bat tailandés
       pt: Baht tailandês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: TJS
     label:
@@ -1280,8 +1280,8 @@ dimensions:
       fr: somoni tadjik
       es: somoni tayiko
       pt: Somoni tadjique
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: TMT
     label:
@@ -1289,8 +1289,8 @@ dimensions:
       fr: nouveau manat turkmène
       es: manat turcomano
       pt: Manat turcomeno
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: TND
     label:
@@ -1298,8 +1298,8 @@ dimensions:
       fr: dinar tunisien
       es: dinar tunecino
       pt: Dinar tunisiano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: TOP
     label:
@@ -1307,8 +1307,8 @@ dimensions:
       fr: pa’anga tongan
       es: paanga tongano
       pt: Paʻanga tonganesa
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: TRY
     label:
@@ -1316,8 +1316,8 @@ dimensions:
       fr: livre turque
       es: lira turca
       pt: Lira turca
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: TTD
     label:
@@ -1325,8 +1325,8 @@ dimensions:
       fr: dollar de Trinité-et-Tobago
       es: dólar de Trinidad y Tobago
       pt: Dólar de Trinidad e Tobago
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: TWD
     label:
@@ -1334,8 +1334,8 @@ dimensions:
       fr: nouveau dollar taïwanais
       es: nuevo dólar taiwanés
       pt: Novo dólar taiwanês
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: TZS
     label:
@@ -1343,8 +1343,8 @@ dimensions:
       fr: shilling tanzanien
       es: chelín tanzano
       pt: Xelim tanzaniano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: UAH
     label:
@@ -1352,8 +1352,8 @@ dimensions:
       fr: hryvnia ukrainienne
       es: grivna ucraniana
       pt: Hryvnia ucraniano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: UGX
     label:
@@ -1361,8 +1361,8 @@ dimensions:
       fr: shilling ougandais
       es: chelín ugandés
       pt: Xelim ugandense
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: USD
     label:
@@ -1370,8 +1370,8 @@ dimensions:
       fr: dollar des États-Unis
       es: dólar estadounidense
       pt: Dólar americano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: USN
     label:
@@ -1379,8 +1379,8 @@ dimensions:
       fr: dollar des Etats-Unis (jour suivant)
       es: dólar estadounidense (día siguiente)
       pt: Dólar norte-americano (Dia seguinte)
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: UYI
     label:
@@ -1388,8 +1388,8 @@ dimensions:
       fr: peso uruguayen (unités indexées)
       es: peso uruguayo en unidades indexadas
       pt: Peso uruguaio en unidades indexadas
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: UYU
     label:
@@ -1397,8 +1397,8 @@ dimensions:
       fr: peso uruguayen
       es: peso uruguayo
       pt: Peso uruguaio
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: UYW
     label:
@@ -1406,8 +1406,8 @@ dimensions:
       fr: unité de salaire nominal uruguayenne
       es: unidad previsional uruguayo
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: UZS
     label:
@@ -1415,8 +1415,8 @@ dimensions:
       fr: sum ouzbek
       es: sum uzbeko
       pt: Som uzbeque
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: VED
     label:
@@ -1424,8 +1424,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: VES
     label:
@@ -1433,8 +1433,8 @@ dimensions:
       fr: bolivar vénézuélien
       es: bolívar venezolano
       pt: Bolívar venezuelano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: VND
     label:
@@ -1442,8 +1442,8 @@ dimensions:
       fr: dông vietnamien
       es: dong vietnamita
       pt: Dong vietnamita
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: VUV
     label:
@@ -1451,8 +1451,8 @@ dimensions:
       fr: vatu vanuatuan
       es: vatu vanuatense
       pt: Vatu de Vanuatu
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: WST
     label:
@@ -1460,8 +1460,8 @@ dimensions:
       fr: tala samoan
       es: tala samoano
       pt: Tala samoano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: XAF
     label:
@@ -1469,8 +1469,8 @@ dimensions:
       fr: franc CFA (BEAC)
       es: franco CFA de África Central
       pt: Franco CFA de BEAC
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: XAG
     label:
@@ -1478,8 +1478,8 @@ dimensions:
       fr: argent
       es: plata
       pt: Prata
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: XAU
     label:
@@ -1487,8 +1487,8 @@ dimensions:
       fr: or
       es: oro
       pt: Ouro
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: XBA
     label:
@@ -1496,8 +1496,8 @@ dimensions:
       fr: unité européenne composée
       es: unidad compuesta europea
       pt: Unidade Composta Europeia
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: XBB
     label:
@@ -1505,8 +1505,8 @@ dimensions:
       fr: unité monétaire européenne
       es: unidad monetaria europea
       pt: Unidade Monetária Europeia
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: XBC
     label:
@@ -1514,8 +1514,8 @@ dimensions:
       fr: unité de compte européenne (XBC)
       es: unidad de cuenta europea (XBC)
       pt: Unidade de Conta Europeia (XBC)
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: XBD
     label:
@@ -1523,8 +1523,8 @@ dimensions:
       fr: unité de compte européenne (XBD)
       es: unidad de cuenta europea (XBD)
       pt: Unidade de Conta Europeia (XBD)
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: XCD
     label:
@@ -1532,8 +1532,8 @@ dimensions:
       fr: dollar des Caraïbes orientales
       es: dólar del Caribe Oriental
       pt: Dólar do Caribe Oriental
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: XDR
     label:
@@ -1541,8 +1541,8 @@ dimensions:
       fr: droit de tirage spécial
       es: derechos especiales de giro
       pt: Direitos Especiais de Giro
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: XOF
     label:
@@ -1550,8 +1550,8 @@ dimensions:
       fr: franc CFA (BCEAO)
       es: franco CFA de África Occidental
       pt: Franco CFA de BCEAO
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: XPD
     label:
@@ -1559,8 +1559,8 @@ dimensions:
       fr: palladium
       es: paladio
       pt: Paládio
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: XPF
     label:
@@ -1568,8 +1568,8 @@ dimensions:
       fr: franc CFP
       es: franco CFP
       pt: Franco CFP
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: XPT
     label:
@@ -1577,8 +1577,8 @@ dimensions:
       fr: platine
       es: platino
       pt: Platina
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: XSU
     label:
@@ -1586,8 +1586,8 @@ dimensions:
       fr: sucre
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: XTS
     label:
@@ -1595,8 +1595,8 @@ dimensions:
       fr: (devise de test)
       es: código reservado para pruebas
       pt: Código de Moeda de Teste
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: XUA
     label:
@@ -1604,8 +1604,8 @@ dimensions:
       fr: unité de compte ADB
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: XXX
     label:
@@ -1613,8 +1613,8 @@ dimensions:
       fr: devise inconnue ou non valide
       es: moneda desconocida
       pt: Moeda desconhecida
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: YER
     label:
@@ -1622,8 +1622,8 @@ dimensions:
       fr: riyal yéménite
       es: rial yemení
       pt: Rial iemenita
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ZAR
     label:
@@ -1631,8 +1631,8 @@ dimensions:
       fr: rand sud-africain
       es: rand sudafricano
       pt: Rand sul-africano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ZMW
     label:
@@ -1640,8 +1640,8 @@ dimensions:
       fr: kwacha zambien
       es: kuacha zambiano
       pt: Kwacha zambiano
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ZWL
     label:
@@ -1649,8 +1649,8 @@ dimensions:
       fr: dollar zimbabwéen (2009)
       es: dólar zimbabuense
       pt: Dólar do Zimbábue (2009)
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
 tags:
-- V0.3 Baseline
+- V1 Baseline

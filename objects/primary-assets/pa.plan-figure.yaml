@@ -2,7 +2,7 @@ id: pa.plan-figure
 type: primary-asset
 name: Plan Figure
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -14,4 +14,4 @@ kind: Resolved document
 assets:
   a360.finance360: built_on
 tags:
-- V0.4 Baseline
+- V1 Baseline

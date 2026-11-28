@@ -2,7 +2,7 @@ id: vs.vehicle-class-powertrain-emission-class
 type: value-set
 name: Vehicle class, powertrain, emission class
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: role.register-steward
@@ -27,7 +27,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: M2
     label:
@@ -35,7 +35,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: M3
     label:
@@ -43,7 +43,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: N1
     label:
@@ -51,7 +51,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: N2
     label:
@@ -59,7 +59,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: N3
     label:
@@ -67,7 +67,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: L
     label:
@@ -75,7 +75,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: O
     label:
@@ -83,7 +83,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: powertrain
   values:
@@ -93,7 +93,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: HYBRID
     label:
@@ -101,7 +101,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PLUG_IN_HYBRID
     label:
@@ -109,7 +109,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: BATTERY_ELECTRIC
     label:
@@ -117,7 +117,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: FUEL_CELL
     label:
@@ -125,7 +125,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: FLEX_FUEL
     label:
@@ -133,7 +133,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: emission class
   values:
@@ -143,8 +143,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: EURO_2
     label:
@@ -152,8 +152,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: EURO_3
     label:
@@ -161,8 +161,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: EURO_4
     label:
@@ -170,8 +170,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: EURO_5
     label:
@@ -179,8 +179,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: EURO_6
     label:
@@ -188,8 +188,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: EURO_7
     label:
@@ -197,8 +197,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: HD_EURO_I
     label:
@@ -206,8 +206,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: HD_EURO_II
     label:
@@ -215,8 +215,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: HD_EURO_III
     label:
@@ -224,8 +224,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: HD_EURO_IV
     label:
@@ -233,8 +233,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: HD_EURO_V
     label:
@@ -242,8 +242,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: HD_EURO_VI
     label:
@@ -251,8 +251,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ZERO_EMISSION
     label:
@@ -260,8 +260,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
 tags:
-- V0.3 Baseline
+- V1 Baseline

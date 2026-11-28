@@ -2,7 +2,7 @@ id: pa.knowledge-article
 type: primary-asset
 name: Knowledge Article
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null
@@ -12,4 +12,4 @@ class: document
 kind: Resolved document
 re_keyed_to: —
 tags:
-- V0.3 Baseline
+- V1 Baseline

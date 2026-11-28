@@ -2,7 +2,7 @@ id: pa.charger-outage
 type: primary-asset
 name: Charger Outage
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -21,4 +21,4 @@ coverage: Outages still open after a day; excluded outages with no reason
 assets:
   EVinfra360: built_on
 tags:
-- V0.4 Baseline
+- V1 Baseline

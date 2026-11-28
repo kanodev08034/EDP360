@@ -2,7 +2,7 @@ id: tool.open-deals
 type: tool
 name: Open deals
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each

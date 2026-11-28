@@ -2,7 +2,7 @@ id: ent.work-item
 type: entity
 name: Work Item
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-function-owner
   note: which function holds it is to confirm
@@ -61,7 +61,7 @@ key_fields:
   holds: Components
   type: tags
 tags:
-- V0.3 Baseline
+- V1 Baseline
 definition: 'A unit of project or engineering work: a story, a bug, a task or an epic, on a team''s board.'
 relations:
 - field: assignee_employee_ref

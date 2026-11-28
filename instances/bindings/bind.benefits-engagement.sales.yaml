@@ -1,8 +1,8 @@
 id: bind.benefits-engagement.sales
 type: binding
 name: Benefits & Engagement — Sales
-status: draft
-release: V0.3 Baseline
+status: baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Benefits & Engagement

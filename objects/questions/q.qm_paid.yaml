@@ -2,7 +2,7 @@ id: q.qm_paid
 type: question
 name: Is every merchant paid right and on time?
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Benefits & Engagement

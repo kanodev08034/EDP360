@@ -1,0 +1,12 @@
+id: prop.v1-baseline
+type: proposal
+name: Make the whole repository the V1 Baseline and start from a clean version
+raised_by: GC
+raised_on: '2026-11-28'
+status: ruled
+review_by: role.group-data-owner
+source: 'GC instruction, 2026-11-28: the whole repository is the new baseline, called V1; earlier versions are not kept'
+targets:
+- rel.v1-baseline
+comments: []
+ruling: rul.v1-baseline

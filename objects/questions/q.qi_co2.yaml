@@ -2,7 +2,7 @@ id: q.qi_co2
 type: question
 name: How much CO₂ did the charging avoid, for each client?
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility

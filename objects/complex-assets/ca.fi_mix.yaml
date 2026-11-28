@@ -2,7 +2,7 @@ id: ca.fi_mix
 type: complex-asset
 name: Who charges here
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.network-manager
   business_line: Mobility
@@ -37,4 +37,4 @@ reads_text:
 - Client
 - Transaction
 tags:
-- V0.3 Baseline
+- V1 Baseline

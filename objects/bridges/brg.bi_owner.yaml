@@ -2,7 +2,7 @@ id: brg.bi_owner
 type: bridge
 name: Site owner (dated)
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -14,7 +14,7 @@ entities:
 - ent.charging-site
 - ent.client
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: Charging site
   to: the client that owns or hosts the site

@@ -2,7 +2,7 @@ id: vs.collections-stage
 type: value-set
 name: Collections stage
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   steward: role.register-steward
@@ -24,7 +24,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: REMINDER
     label:
@@ -32,7 +32,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SECOND_REMINDER
     label:
@@ -40,7 +40,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: FORMAL_NOTICE
     label:
@@ -48,7 +48,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SERVICE_SUSPENDED
     label:
@@ -56,7 +56,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PAYMENT_PLAN
     label:
@@ -64,7 +64,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: EXTERNAL_COLLECTION
     label:
@@ -72,7 +72,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: LEGAL_ACTION
     label:
@@ -80,7 +80,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: WRITTEN_OFF
     label:
@@ -88,7 +88,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SETTLED
     label:
@@ -96,7 +96,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
 tags:
-- V0.3 Baseline
+- V1 Baseline

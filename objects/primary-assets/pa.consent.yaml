@@ -2,7 +2,7 @@ id: pa.consent
 type: primary-asset
 name: Consent
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -16,4 +16,4 @@ assets:
   a360.client360: reads
   a360.user360: reads
 tags:
-- V0.3 Baseline
+- V1 Baseline

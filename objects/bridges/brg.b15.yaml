@@ -2,7 +2,7 @@ id: brg.b15
 type: bridge
 name: Same company in another business line
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -13,7 +13,7 @@ example: 'Also a client of another business line: contact the owner'
 entities:
 - ent.legal-entity
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: Client
   to: the same Legal Entity in another business line

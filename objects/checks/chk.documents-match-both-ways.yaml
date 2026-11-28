@@ -2,7 +2,7 @@ id: chk.documents-match-both-ways
 type: check
 name: Documents match both ways
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null

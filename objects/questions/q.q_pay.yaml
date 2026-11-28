@@ -2,7 +2,7 @@ id: q.q_pay
 type: question
 name: Does the client pay on time, and is it solvent?
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Benefits & Engagement

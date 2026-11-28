@@ -2,7 +2,7 @@ id: pa.distribution-partner
 type: primary-asset
 name: Distribution Partner
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -15,4 +15,4 @@ anchor: Its Legal Entity (role bridge)
 assets:
   a360.client360: reads
 tags:
-- V0.3 Baseline
+- V1 Baseline

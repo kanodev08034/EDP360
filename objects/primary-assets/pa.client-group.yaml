@@ -2,7 +2,7 @@ id: pa.client-group
 type: primary-asset
 name: Client Group
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -15,4 +15,4 @@ anchor: Group ID from the CRM's account hierarchy, dated — the group above one
 assets:
   a360.client360: built_on
 tags:
-- V0.3 Baseline
+- V1 Baseline

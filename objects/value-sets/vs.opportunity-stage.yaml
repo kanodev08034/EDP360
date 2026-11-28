@@ -2,7 +2,7 @@ id: vs.opportunity-stage
 type: value-set
 name: Opportunity stage
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -26,7 +26,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: QUALIFICATION
     label:
@@ -34,7 +34,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: NEEDS_ANALYSIS
     label:
@@ -42,7 +42,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: VALUE_PROPOSITION
     label:
@@ -50,7 +50,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: DECISION_MAKERS_IDENTIFIED
     label:
@@ -58,7 +58,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PROPOSAL
     label:
@@ -66,7 +66,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: NEGOTIATION
     label:
@@ -74,7 +74,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CLOSED_WON
     label:
@@ -82,7 +82,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CLOSED_LOST
     label:
@@ -90,7 +90,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
 tags:
-- V0.3 Baseline
+- V1 Baseline

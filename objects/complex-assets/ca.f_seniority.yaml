@@ -2,7 +2,7 @@ id: ca.f_seniority
 type: complex-asset
 name: Client seniority per product
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Benefits & Engagement
@@ -32,4 +32,4 @@ reads_text:
 - Client Program
 - Solution
 tags:
-- V0.3 Baseline
+- V1 Baseline

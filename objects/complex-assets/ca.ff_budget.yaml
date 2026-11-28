@@ -2,7 +2,7 @@ id: ca.ff_budget
 type: complex-asset
 name: Actual against budget and forecast
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   note: Business-unit finance; Group Finance owns the plan versions
@@ -37,4 +37,4 @@ reads_text:
 - GL Account
 - Business Unit
 tags:
-- V0.4 Baseline
+- V1 Baseline

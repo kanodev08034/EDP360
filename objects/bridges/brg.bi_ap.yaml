@@ -2,7 +2,7 @@ id: brg.bi_ap
 type: bridge
 name: Acceptance point at the same Place
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -14,7 +14,7 @@ entities:
 - ent.acceptance-point
 - ent.place
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: Charging site
   to: an acceptance point at the same Place

@@ -2,7 +2,7 @@ id: q.qm_gaps
 type: question
 name: Where do users want to spend but find no merchant that accepts us?
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Benefits & Engagement

@@ -2,7 +2,7 @@ id: q.qv_cpk
 type: question
 name: What does each vehicle cost me per km?
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility

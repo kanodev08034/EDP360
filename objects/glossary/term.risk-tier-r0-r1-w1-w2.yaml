@@ -2,7 +2,7 @@ id: term.risk-tier-r0-r1-w1-w2
 type: term
 name: Risk tier (R0 · R1 · W1 · W2)
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null

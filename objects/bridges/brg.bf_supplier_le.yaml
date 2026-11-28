@@ -2,7 +2,7 @@ id: brg.bf_supplier_le
 type: bridge
 name: Supplier ↔ Legal Entity, by tax identifier
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -27,4 +27,4 @@ entities:
 - ent.supplier
 - ent.legal-entity
 tags:
-- V0.4 Baseline
+- V1 Baseline

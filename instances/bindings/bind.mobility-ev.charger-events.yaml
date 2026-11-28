@@ -1,8 +1,8 @@
 id: bind.mobility-ev.charger-events
 type: binding
 name: Mobility EV charging — Charger events (OCPP)
-status: draft
-release: V0.4 Baseline
+status: baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -26,7 +26,7 @@ target:
   pattern: null
   freshness: null
   by: null
-  basis: the stations' OCPP messages, from an OCPP integration platform still to identify (V0.4 Baseline)
+  basis: the stations' OCPP messages, from an OCPP integration platform still to identify
   confirmed: false
 candidates: []
-source: 'seeded from the V0.4 Baseline: the charger_events role'
+source: 'seeded from the baseline: the charger_events role'

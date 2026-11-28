@@ -2,7 +2,7 @@ id: ent.partner-merchant
 type: entity
 name: Partner Merchant
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -67,4 +67,4 @@ relations:
   kind: role
   note: A role of the Legal Entity, linked by a dated bridge at Primary.
 tags:
-- V0.3 Baseline
+- V1 Baseline

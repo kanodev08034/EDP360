@@ -2,7 +2,7 @@ id: vs.chart-of-accounts
 type: value-set
 name: Chart of accounts
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   steward: role.register-steward
@@ -25,7 +25,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CURRENT_ASSETS
     label:
@@ -33,7 +33,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: RESTRICTED_CASH
     label:
@@ -41,7 +41,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CASH_AND_CASH_EQUIVALENTS
     label:
@@ -49,7 +49,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: EQUITY
     label:
@@ -57,7 +57,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: NON_CURRENT_LIABILITIES
     label:
@@ -65,7 +65,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CURRENT_LIABILITIES
     label:
@@ -73,7 +73,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: FUNDS_TO_BE_REDEEMED
     label:
@@ -81,7 +81,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: OPERATING_REVENUE
     label:
@@ -89,7 +89,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: OTHER_REVENUE_FLOAT_INCOME
     label:
@@ -97,7 +97,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: OPERATING_EXPENSES
     label:
@@ -105,7 +105,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: FINANCIAL_RESULT
     label:
@@ -113,7 +113,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: INCOME_TAX
     label:
@@ -121,7 +121,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
 tags:
-- V0.3 Baseline
+- V1 Baseline

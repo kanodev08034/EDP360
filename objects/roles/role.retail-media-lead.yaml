@@ -2,7 +2,7 @@ id: role.retail-media-lead
 type: role
 name: Retail media lead
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.productops-head
   steward: null

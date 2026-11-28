@@ -2,7 +2,7 @@ id: sor.invoicing-receivables
 type: sor-type
 name: Invoicing & receivables
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -15,4 +15,4 @@ domains:
 - dom.d10
 domains_text: D10 Finance & Invoicing
 tags:
-- V0.3 Baseline
+- V1 Baseline

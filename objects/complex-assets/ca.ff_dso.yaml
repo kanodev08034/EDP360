@@ -2,7 +2,7 @@ id: ca.ff_dso
 type: complex-asset
 name: Days sales outstanding
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   note: Business-unit finance (D10 Finance & Invoicing)
@@ -24,4 +24,4 @@ reads_text:
 - Receivables ageing
 - Revenue by business unit
 tags:
-- V0.4 Baseline
+- V1 Baseline

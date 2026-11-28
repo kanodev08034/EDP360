@@ -2,7 +2,7 @@ id: ent.charging-session
 type: entity
 name: Charging Session
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -102,4 +102,4 @@ relations:
   to: ent.charge-token
   kind: reference
 tags:
-- V0.4 Baseline
+- V1 Baseline

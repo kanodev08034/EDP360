@@ -34,6 +34,12 @@
   "option": {
    "type": "string"
   },
+  "decisions": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
   "proposals": {
    "type": "array",
    "minItems": 1,

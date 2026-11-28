@@ -1,8 +1,8 @@
 id: rdy.mobility.company-reference
 type: readiness
 name: Mobility — Company reference
-status: draft
-release: V0.3 Baseline
+status: baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility

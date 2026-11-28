@@ -2,7 +2,7 @@ id: ca.fi_price
 type: complex-asset
 name: Price against the area
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.pricing-owner
   business_line: Mobility
@@ -32,4 +32,4 @@ reads_text:
 - Place
 - EVSE
 tags:
-- V0.3 Baseline
+- V1 Baseline

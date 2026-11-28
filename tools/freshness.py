@@ -1,4 +1,4 @@
-"""What freshness each System of Record must deliver, pulled by the strictest question it feeds (F1 A, rul.freshness).
+"""What freshness each System of Record must deliver, pulled by the strictest question it feeds (F1 A, rul.v1-baseline).
 Usage: python3 tools/freshness.py            prints one line per System-of-Record type and business line."""
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

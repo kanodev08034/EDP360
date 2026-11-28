@@ -2,7 +2,7 @@ id: sor.product-analytics
 type: sor-type
 name: Product analytics
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -14,4 +14,4 @@ domains:
 - dom.d11
 domains_text: D11 Customer & Service
 tags:
-- V0.3 Baseline
+- V1 Baseline

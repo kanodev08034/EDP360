@@ -2,7 +2,7 @@ id: brg.bi_token
 type: bridge
 name: Charge token holder (dated)
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -15,7 +15,7 @@ entities:
 - ent.driver
 - ent.vehicle
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: Each charging session
   to: 'the charge token''s holder: driver, vehicle, client fleet — personal data'

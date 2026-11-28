@@ -2,7 +2,7 @@ id: pa.vehicle
 type: primary-asset
 name: Vehicle
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -17,4 +17,4 @@ assets:
   a360.vehicle360: built_on
   a360.infrastructure360: reads
 tags:
-- V0.3 Baseline
+- V1 Baseline

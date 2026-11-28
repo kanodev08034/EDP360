@@ -2,7 +2,7 @@ id: ca.ff_margin
 type: complex-asset
 name: Margin by solution and client
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   note: Business-unit finance (D10 Finance & Invoicing)
@@ -32,4 +32,4 @@ reads_text:
 - Client
 - Solution
 tags:
-- V0.4 Baseline
+- V1 Baseline

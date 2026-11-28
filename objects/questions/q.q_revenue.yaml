@@ -2,7 +2,7 @@ id: q.q_revenue
 type: question
 name: Is revenue going up or down?
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Benefits & Engagement

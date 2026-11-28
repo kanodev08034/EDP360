@@ -2,7 +2,7 @@ id: sor.sales
 type: sor-type
 name: Sales
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -23,4 +23,4 @@ domains:
 - dom.d12
 domains_text: D11 Customer & Service · D12 Marketing, Prospects & Leads · D08 B2B Commerce & Contracts
 tags:
-- V0.3 Baseline
+- V1 Baseline

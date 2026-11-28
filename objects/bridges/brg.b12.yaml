@@ -2,7 +2,7 @@ id: brg.b12
 type: bridge
 name: Official register entry
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -14,7 +14,7 @@ entities:
 - ent.legal-entity
 - ent.business-verification
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: Client
   to: the official company register entry, by tax identifier

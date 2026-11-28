@@ -2,7 +2,7 @@ id: brg.bi_evse
 type: bridge
 name: Published EVSE ID
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -13,7 +13,7 @@ example: EVSE 7 ↔ DE*…*E0012345*1
 entities:
 - ent.evse
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: Charging site
   to: the published EVSE ID that roaming partners use

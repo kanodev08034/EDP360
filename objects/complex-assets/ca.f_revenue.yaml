@@ -2,7 +2,7 @@ id: ca.f_revenue
 type: complex-asset
 name: Revenue trend
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   consulted:
@@ -32,4 +32,4 @@ reads_text:
 - Billing account
 - Finance customer
 tags:
-- V0.3 Baseline
+- V1 Baseline

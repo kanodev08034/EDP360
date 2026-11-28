@@ -2,7 +2,7 @@ id: brg.b2
 type: bridge
 name: Billing account
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -13,7 +13,7 @@ example: 000184 ↔ ML-1001, since March 2024
 entities:
 - ent.billing-account
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: Client
   to: each billing account in the billing system

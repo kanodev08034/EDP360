@@ -2,7 +2,7 @@ id: brg.bv4
 type: bridge
 name: Toll tag
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -13,7 +13,7 @@ example: Vehicle 004521 ↔ tag 88-2019
 entities:
 - ent.toll-tag
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: Vehicle
   to: the toll tag

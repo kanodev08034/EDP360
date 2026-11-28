@@ -2,7 +2,7 @@ id: pa.maintenance-order
 type: primary-asset
 name: Maintenance Order
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -15,4 +15,4 @@ re_keyed_to: Vehicle and the workshop (an Acceptance Point), as of the job
 assets:
   a360.vehicle360: built_on
 tags:
-- V0.3 Baseline
+- V1 Baseline

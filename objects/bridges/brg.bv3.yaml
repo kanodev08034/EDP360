@@ -2,7 +2,7 @@ id: brg.bv3
 type: bridge
 name: Plate (dated)
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -13,7 +13,7 @@ example: ABC1234 → ABC1C34 (Mercosur), 2024
 entities:
 - ent.vehicle
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: Vehicle
   to: the plate, which can change or move

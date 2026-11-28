@@ -2,7 +2,7 @@ id: ca.fm_offer
 type: complex-asset
 name: Merchants in sponsored offers, and the uplift
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.retail-media-lead
   business_line: Benefits & Engagement

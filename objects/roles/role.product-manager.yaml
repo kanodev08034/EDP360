@@ -2,7 +2,7 @@ id: role.product-manager
 type: role
 name: Product manager
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.productops-head
   steward: null

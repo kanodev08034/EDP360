@@ -2,7 +2,7 @@ id: q.qu_unused
 type: question
 name: Which users leave part of their benefits unused?
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Benefits & Engagement

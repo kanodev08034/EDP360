@@ -2,7 +2,7 @@ id: brg.bv12
 type: bridge
 name: Charge card or depot charge point
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -14,7 +14,7 @@ entities:
 - ent.charge-token
 - ent.evse
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: Vehicle
   to: the charge card or the depot charge point

@@ -2,7 +2,7 @@ id: ca.fu_uplift
 type: complex-asset
 name: Offer uplift
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.retail-media-lead
   business_line: Benefits & Engagement
@@ -31,4 +31,4 @@ reads_text:
 - Transaction
 - Acceptance Point
 tags:
-- V0.3 Baseline
+- V1 Baseline

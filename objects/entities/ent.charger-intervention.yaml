@@ -2,7 +2,7 @@ id: ent.charger-intervention
 type: entity
 name: Charger Intervention
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -74,4 +74,4 @@ relations:
   to: ent.evse
   kind: reference
 tags:
-- V0.4 Baseline
+- V1 Baseline

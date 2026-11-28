@@ -2,7 +2,7 @@ id: q.qm_quiet
 type: question
 name: Which outlets went quiet, or have terminals that stopped accepting?
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Benefits & Engagement

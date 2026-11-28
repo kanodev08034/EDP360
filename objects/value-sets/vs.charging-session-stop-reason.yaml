@@ -2,7 +2,7 @@ id: vs.charging-session-stop-reason
 type: value-set
 name: Charging session stop reason
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -17,7 +17,7 @@ standard: OCPP 1.6 Reason; OCPP 2.0.1 ReasonEnumType — OCPI sessions do not ca
 conformance: conforms
 review_date: null
 enumerated: true
-proposal_basis: 'derived from the V0.4 Baseline summary: one value per item, codes and labels to confirm by a steward'
+proposal_basis: 'derived from the baseline summary: one value per item, codes and labels to confirm by a steward'
 dimensions:
 - name: values
   values:
@@ -27,8 +27,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
   - code: REMOTE_COMMAND
     label:
@@ -36,8 +35,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
   - code: VEHICLE_UNPLUGGED_OR_FULL
     label:
@@ -45,8 +43,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
   - code: LIMIT_REACHED
     label:
@@ -54,8 +51,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
   - code: DE_AUTHORISED
     label:
@@ -63,8 +59,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
   - code: EMERGENCY_STOP
     label:
@@ -72,8 +67,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
   - code: POWER_LOSS
     label:
@@ -81,8 +75,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
   - code: REBOOT_OR_RESET
     label:
@@ -90,8 +83,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
   - code: UNLOCK
     label:
@@ -99,8 +91,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
 tags:
-- V0.4 Baseline
+- V1 Baseline

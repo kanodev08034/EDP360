@@ -2,7 +2,7 @@ id: pa.client
 type: primary-asset
 name: Client
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -18,4 +18,4 @@ assets:
   a360.vehicle360: reads
   a360.infrastructure360: reads
 tags:
-- V0.3 Baseline
+- V1 Baseline

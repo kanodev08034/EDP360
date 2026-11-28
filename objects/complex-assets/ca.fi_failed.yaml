@@ -2,7 +2,7 @@ id: ca.fi_failed
 type: complex-asset
 name: Charging success
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.charging-operations
   business_line: Mobility
@@ -44,5 +44,5 @@ reads_text:
 - Charging Connector
 - Published EVSE ID
 tags:
-- V0.4 Baseline
+- V1 Baseline
 why: 'It measures the driver''s experience, not only the charger''s: a driver who needed three tries is counted.'

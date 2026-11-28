@@ -2,7 +2,7 @@ id: brg.bm_other
 type: bridge
 name: Same company in another business line
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null

@@ -2,7 +2,7 @@ id: ca.ff_spend
 type: complex-asset
 name: Spend by supplier and category
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-function-owner
   note: Procurement lead (D10 Finance & Invoicing)
@@ -39,4 +39,4 @@ reads_text:
 - Cost Centre
 - Reference lists
 tags:
-- V0.4 Baseline
+- V1 Baseline

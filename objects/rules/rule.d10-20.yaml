@@ -2,7 +2,7 @@ id: rule.d10-20
 type: rule
 name: D10.20
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   steward: null
@@ -12,7 +12,7 @@ rule: A Plan Figure's Business Unit and GL Account resolve to existing records, 
 severity: quarantine
 kind: reference
 tags:
-- V0.4 Baseline
+- V1 Baseline
 entities:
 - ent.client-invoice
 - ent.client-payment

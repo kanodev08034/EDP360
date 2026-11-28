@@ -2,7 +2,7 @@ id: sor.workplace-facilities
 type: sor-type
 name: Workplace & facilities
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -14,4 +14,4 @@ domains:
 - dom.d04
 domains_text: D04 People & Collaboration
 tags:
-- V0.3 Baseline
+- V1 Baseline

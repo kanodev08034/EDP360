@@ -2,7 +2,7 @@ id: role.finance-owner
 type: role
 name: Finance owner
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.productops-head
   steward: null

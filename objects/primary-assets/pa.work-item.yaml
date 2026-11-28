@@ -2,7 +2,7 @@ id: pa.work-item
 type: primary-asset
 name: Work Item
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-function-owner
   note: which function holds it is to confirm
@@ -13,4 +13,4 @@ class: document
 kind: Resolved document
 re_keyed_to: —
 tags:
-- V0.3 Baseline
+- V1 Baseline

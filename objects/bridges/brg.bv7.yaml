@@ -2,7 +2,7 @@ id: brg.bv7
 type: bridge
 name: Point of interaction
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -13,7 +13,7 @@ example: Fill-up → station 0412
 entities:
 - ent.acceptance-point
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: Each fill-up of the vehicle
   to: the acceptance point where each fill-up happened

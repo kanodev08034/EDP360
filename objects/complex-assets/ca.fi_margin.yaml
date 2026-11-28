@@ -2,7 +2,7 @@ id: ca.fi_margin
 type: complex-asset
 name: Margin per site
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   consulted:
@@ -29,4 +29,4 @@ reads_text:
 - Site Owner Payout
 - Roaming Settlement
 tags:
-- V0.3 Baseline
+- V1 Baseline

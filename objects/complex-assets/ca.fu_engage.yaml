@@ -2,7 +2,7 @@ id: ca.fu_engage
 type: complex-asset
 name: App engagement
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.product-manager
   business_line: Benefits & Engagement
@@ -31,4 +31,4 @@ reads_text:
 - Survey Response
 - Digital account
 tags:
-- V0.3 Baseline
+- V1 Baseline

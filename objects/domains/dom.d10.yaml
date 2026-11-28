@@ -2,7 +2,7 @@ id: dom.d10
 type: domain
 name: D10 Finance & Invoicing
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each

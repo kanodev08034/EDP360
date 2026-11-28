@@ -2,7 +2,7 @@ id: sor.ev-charging
 type: sor-type
 name: Charge point management and e-mobility service (CPMS / eMSP)
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -25,4 +25,4 @@ domains:
 - dom.d13
 domains_text: D13 Fleet & Telematics · D07 Cards, Programs & Users · D10 Finance & Invoicing · D06 Payments & Settlement
 tags:
-- V0.4 Baseline
+- V1 Baseline

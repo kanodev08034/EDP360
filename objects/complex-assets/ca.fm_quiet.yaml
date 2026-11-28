@@ -2,7 +2,7 @@ id: ca.fm_quiet
 type: complex-asset
 name: Quiet outlets and terminals
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.network-manager
   business_line: Benefits & Engagement

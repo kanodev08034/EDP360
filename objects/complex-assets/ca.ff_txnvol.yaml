@@ -2,7 +2,7 @@ id: ca.ff_txnvol
 type: complex-asset
 name: Transaction volume
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -39,4 +39,4 @@ reads_text:
 - Client
 - Reference lists
 tags:
-- V0.4 Baseline
+- V1 Baseline

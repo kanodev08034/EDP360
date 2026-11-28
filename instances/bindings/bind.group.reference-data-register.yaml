@@ -1,8 +1,8 @@
 id: bind.group.reference-data-register
 type: binding
 name: Group — Reference-data register
-status: draft
-release: V0.3 Baseline
+status: baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null

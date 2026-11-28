@@ -2,7 +2,7 @@ id: vs.charging-visit-outcome
 type: value-set
 name: Charging visit outcome
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -14,7 +14,7 @@ tier: 2
 used_by_text: Charging Visit
 review_date: null
 enumerated: true
-proposal_basis: 'derived from the V0.4 Baseline summary: one value per item, codes and labels to confirm by a steward'
+proposal_basis: 'derived from the baseline summary: one value per item, codes and labels to confirm by a steward'
 dimensions:
 - name: values
   values:
@@ -24,8 +24,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
   - code: TROUBLED_SUCCESS
     label:
@@ -33,8 +32,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
   - code: FAILED
     label:
@@ -42,8 +40,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
 tags:
-- V0.4 Baseline
+- V1 Baseline

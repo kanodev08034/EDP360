@@ -2,7 +2,7 @@ id: ca.ff_unlinked
 type: complex-asset
 name: Invoices linked to no client
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   note: Business-unit finance (D10 Finance & Invoicing)
@@ -33,4 +33,4 @@ reads_text:
 - Finance customer
 - Client
 tags:
-- V0.4 Baseline
+- V1 Baseline

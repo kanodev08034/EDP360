@@ -2,7 +2,7 @@ id: ca.ff_order_invoice
 type: complex-asset
 name: Orders billed
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -31,4 +31,4 @@ reads_text:
 - Client Invoice
 - Client
 tags:
-- V0.4 Baseline
+- V1 Baseline

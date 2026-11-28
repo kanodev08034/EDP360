@@ -2,7 +2,7 @@ id: rule.d07-1
 type: rule
 name: D07.1
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each

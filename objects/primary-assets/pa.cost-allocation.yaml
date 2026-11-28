@@ -2,7 +2,7 @@ id: pa.cost-allocation
 type: primary-asset
 name: Cost Allocation
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -16,4 +16,4 @@ assets:
   a360.client360: built_on
   a360.infrastructure360: reads
 tags:
-- V0.3 Baseline
+- V1 Baseline

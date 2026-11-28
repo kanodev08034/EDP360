@@ -2,7 +2,7 @@ id: ca.ff_settle
 type: complex-asset
 name: Settlements match transactions
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -31,4 +31,4 @@ reads_text:
 - Transaction
 - Partner Merchant
 tags:
-- V0.4 Baseline
+- V1 Baseline

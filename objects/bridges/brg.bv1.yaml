@@ -2,7 +2,7 @@ id: brg.bv1
 type: bridge
 name: Fuel card
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -13,7 +13,7 @@ example: Vehicle 004521 ↔ card **** 4471, 1 March → 30 June
 entities:
 - ent.card
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: Vehicle
   to: each fuel card, as it moves between vehicles

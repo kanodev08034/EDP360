@@ -2,7 +2,7 @@ id: a360.client360
 type: asset-360
 name: Client360
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Benefits & Engagement
@@ -32,7 +32,7 @@ primary_assets:
   - ent.legal-entity
   - ent.business-verification
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_client
   primary_asset: pa.client
   name: Client
@@ -51,7 +51,7 @@ primary_assets:
   entities:
   - ent.client
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_group
   primary_asset: pa.client-group
   name: Client Group
@@ -70,7 +70,7 @@ primary_assets:
   entities:
   - ent.client-group
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_unit
   primary_asset: pa.client-unit
   name: Client Unit
@@ -88,7 +88,7 @@ primary_assets:
   entities:
   - ent.client-unit
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_contact
   primary_asset: pa.client-contact
   name: Client Contact
@@ -106,7 +106,7 @@ primary_assets:
   entities:
   - ent.client-contact
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_program
   primary_asset: pa.client-program
   name: Client Program
@@ -125,7 +125,7 @@ primary_assets:
   entities:
   - ent.client-program
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_billacc
   primary_asset: pa.billing-account
   name: Billing Account
@@ -143,7 +143,7 @@ primary_assets:
   entities:
   - ent.billing-account
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_dacc
   primary_asset: pa.digital-account
   name: Digital Account
@@ -160,7 +160,7 @@ primary_assets:
   entities:
   - ent.digital-account
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_solution
   primary_asset: pa.solution
   name: Solution
@@ -177,7 +177,7 @@ primary_assets:
   entities:
   - ent.solution
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_txn
   primary_asset: pa.transaction
   name: Transaction
@@ -195,7 +195,7 @@ primary_assets:
   entities:
   - ent.transaction
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_invoice
   primary_asset: pa.client-invoice
   name: Client Invoice
@@ -213,7 +213,7 @@ primary_assets:
   entities:
   - ent.client-invoice
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_payment
   primary_asset: pa.client-payment
   name: Client Payment
@@ -231,7 +231,7 @@ primary_assets:
   entities:
   - ent.client-payment
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_subscription
   primary_asset: pa.subscription
   name: Subscription
@@ -249,7 +249,7 @@ primary_assets:
   entities:
   - ent.subscription
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_contract
   primary_asset: pa.client-contract
   name: Client Contract
@@ -267,7 +267,7 @@ primary_assets:
   entities:
   - ent.client-contract
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_opportunity
   primary_asset: pa.opportunity
   name: Opportunity
@@ -285,7 +285,7 @@ primary_assets:
   entities:
   - ent.opportunity
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_quote
   primary_asset: pa.quote
   name: Quote
@@ -303,7 +303,7 @@ primary_assets:
   entities:
   - ent.quote
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_salesorder
   primary_asset: pa.sales-order
   name: Sales Order & Final Order
@@ -322,7 +322,7 @@ primary_assets:
   - ent.sales-order
   - ent.final-order
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_case
   primary_asset: pa.service-case
   name: Service Case
@@ -340,7 +340,7 @@ primary_assets:
   entities:
   - ent.service-case
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_interaction
   primary_asset: pa.interaction
   name: Interaction
@@ -364,7 +364,7 @@ primary_assets:
   - ent.marketing-activation-event
   - ent.survey-response
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_signal
   primary_asset: pa.business-signal
   name: Business Signal
@@ -381,7 +381,7 @@ primary_assets:
   entities:
   - ent.business-signal
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_reco
   primary_asset: pa.recommendation
   name: Recommendation
@@ -398,7 +398,7 @@ primary_assets:
   entities:
   - ent.recommendation
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_activation
   primary_asset: pa.marketing-activation-event
   name: Marketing Activation Event
@@ -416,7 +416,7 @@ primary_assets:
   entities:
   - ent.marketing-activation-event
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_feedback
   primary_asset: pa.survey-response
   name: Survey Response
@@ -434,7 +434,7 @@ primary_assets:
   entities:
   - ent.survey-response
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_signin
   primary_asset: pa.sign-in
   name: Sign-in
@@ -451,7 +451,7 @@ primary_assets:
   entities:
   - ent.sign-in
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_pevent
   primary_asset: pa.digital-usage-event
   name: Digital Usage Event
@@ -469,7 +469,7 @@ primary_assets:
   entities:
   - ent.digital-usage-event
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_verif
   primary_asset: pa.business-verification
   name: Business Verification
@@ -486,7 +486,7 @@ primary_assets:
   entities:
   - ent.business-verification
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_pricelist
   primary_asset: pa.price-list
   name: Price List
@@ -504,7 +504,7 @@ primary_assets:
   entities:
   - ent.price-list
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: r_ref
   value_sets:
   - vs.client-segment
@@ -525,7 +525,7 @@ primary_assets:
   - reference_data_register
   entities: []
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: b1
   bridge: brg.b1
 - local_id: b2
@@ -572,7 +572,7 @@ primary_assets:
   entities:
   - ent.cost-allocation
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: p_partner
   primary_asset: pa.distribution-partner
   name: Distribution Partner
@@ -591,8 +591,8 @@ primary_assets:
   - ent.distribution-partner
   tags: []
 tags:
-- V0.3 Baseline
-- V0.4 Baseline
+- V1 Baseline
+- V1 Baseline
 group: across_business_lines
 anchor:
   key: Tax identifier

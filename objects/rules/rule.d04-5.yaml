@@ -2,7 +2,7 @@ id: rule.d04-5
 type: rule
 name: D04.5
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-function-owner
   steward: null

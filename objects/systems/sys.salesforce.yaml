@@ -2,7 +2,7 @@ id: sys.salesforce
 type: system
 name: Salesforce
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null
@@ -47,4 +47,4 @@ default_integration:
   - Change Data Capture keeps events 72 hours; a consumer down longer catches up from a full run.
   - Daily event delivery allocations depend on the org's edition and add-ons; to size per org at SCOPE.
   - Change Data Capture is switched on object by object; the number of objects without the add-on is limited.
-  proposal: prop.events-and-integration-profiles
+  proposal: prop.v1-baseline

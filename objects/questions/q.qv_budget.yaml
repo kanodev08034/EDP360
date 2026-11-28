@@ -2,7 +2,7 @@ id: q.qv_budget
 type: question
 name: Which sites or cost centres are over budget?
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility

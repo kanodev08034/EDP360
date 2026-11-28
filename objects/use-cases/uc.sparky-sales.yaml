@@ -1,8 +1,8 @@
 id: uc.sparky-sales
 type: use-case
 name: Sparky Sales
-status: draft
-release: V0.3 Baseline
+status: baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.sales-lead
   business_line: Mobility

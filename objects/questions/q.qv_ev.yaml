@@ -2,7 +2,7 @@ id: q.qv_ev
 type: question
 name: What are my emissions, and what changes if I electrify?
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility

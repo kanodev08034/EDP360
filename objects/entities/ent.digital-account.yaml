@@ -2,7 +2,7 @@ id: ent.digital-account
 type: entity
 name: Digital Account
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null
@@ -63,4 +63,4 @@ relations:
   to: ent.driver
   kind: reference
 tags:
-- V0.3 Baseline
+- V1 Baseline

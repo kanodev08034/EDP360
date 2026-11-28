@@ -2,7 +2,7 @@ id: ca.fu_gaps
 type: complex-asset
 name: Acceptance network gaps
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.merchant-acquisition-lead
   business_line: Benefits & Engagement
@@ -27,4 +27,4 @@ reads_text:
 - Acceptance Point
 - Place
 tags:
-- V0.3 Baseline
+- V1 Baseline

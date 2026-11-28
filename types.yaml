@@ -46,7 +46,7 @@ types:
   integration-pattern: {prefix: pat, folder: objects/integration-patterns, master: git, required: [tools, freshness_classes, when, target_allowed]}
   instance:       {prefix: inst, folder: instances,                master: git,       required: [country, business_line]}
   binding:        {prefix: bind, folder: instances/bindings,       master: git,       required: [instance, sor_type, current, target]}
-  event-type:     {prefix: evt,  folder: objects/event-types,      master: git,       required: [entity, sor_type, direction, topic, key, change_kinds, transitions, privacy]}   # rul.events-and-business-line-bindings
+  event-type:     {prefix: evt,  folder: objects/event-types,      master: git,       required: [entity, sor_type, direction, topic, key, change_kinds, transitions, privacy]}   # rul.v1-baseline
   tool:           {prefix: tool, folder: objects/tools,            master: git,       required: [domain, tier, action, name_status, zone]}
   use-case:       {prefix: uc,   folder: objects/use-cases,        master: git,       required: [experience_product, persona, intent, journeys, assessment]}
   readiness:      {prefix: rdy,  folder: instances/readiness,      master: git,       required: [instance, tool, ready_from, basis]}

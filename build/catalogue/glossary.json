@@ -5,7 +5,7 @@
   "definition": "The most complete Complex asset about one thing — Client360, Vehicle360. It is never finished — it has an owner who keeps it up.",
   "example": null,
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.acceptance-point",
@@ -13,7 +13,7 @@
   "definition": "One place where our cards are accepted — the card acceptor of payment networks — with its own category code and terminals.",
   "example": "One restaurant of a chain, with three payment terminals.",
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.anchor",
@@ -21,7 +21,7 @@
   "definition": "The strongest outside identifier of a thing.",
   "example": "The tax identifier for a company; the VIN for a vehicle.",
   "not": "A name or a plate — never a key.",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.binding",
@@ -29,7 +29,7 @@
   "definition": "The translation from one product's own field names to the entity's fields. It is the only place where vendor field names are written.",
   "example": "The billing system's AcctNo becomes billing_account_number.",
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.bridge",
@@ -37,7 +37,7 @@
   "definition": "A dated link between a thing and a key that a system carries. A bridge is never overwritten — a change closes one link and opens another.",
   "example": "Client 000184 ↔ billing account GH-1001, since March 2024.",
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.bundle",
@@ -45,7 +45,7 @@
   "definition": "A few entities from one system that must arrive together to stay consistent — created, changed and closed as one, and accepted whole or not at all. Most entities travel alone.",
   "example": "A program and its 1,200 cards close in the same delivery, so no report shows a closed program with active cards.",
   "not": "A domain.",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.business-unit",
@@ -53,7 +53,7 @@
   "definition": "How Edenred organises and owns: a business line in a country, or a group of countries. A management view, linked with dates to the Edenred Companies that run it.",
   "example": "A Benefits & Engagement business unit covering two countries, run by three Edenred Companies.",
   "not": "The operational business unit of the finance system, which processes transactions. Where a source delivers one, it is a source attribute only.",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.canonical-model",
@@ -61,7 +61,7 @@
   "definition": "Our common language for data, in three parts — the entities, the bundles that keep some of them together, and the contracts they must meet to be certified. One model, applied one country and one business line at a time.",
   "example": "Clients in two countries follow the same description, and are never mixed in one list.",
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.certification-score-a-e",
@@ -69,7 +69,7 @@
   "definition": "What a Primary asset is ready for. A — ready for money and customers; B — ready for daily work; C — ready for analysis; D — not ready, tests only; E — do not use. It comes from twelve checks; the lowest check gives the letter. Proposed.",
   "example": "Client, in one country of Benefits & Engagement: C · 21 points of 36 · Local use only (invented).",
   "not": "Not the identity grade A–D, which is on one record. Not said of people — people earn belts and habilitations.",
-  "release": "V0.4 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.certified",
@@ -77,7 +77,7 @@
   "definition": "Data that met its contract, one system at a time. It is not yet joined with any other system.",
   "example": null,
   "not": "Said of people — people earn belts and habilitations.",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.charger-uptime",
@@ -85,7 +85,7 @@
   "definition": "The share of time a charging point could charge, counted from the day it went live. Shown raw, and excluding outages that carry a recorded reason.",
   "example": "Point 7: 91% of October, 94% excluding a planned maintenance day.",
   "not": "Not the share of time the charger is busy: that is occupancy, in Site use.",
-  "release": "V0.4 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.charging-visit",
@@ -93,7 +93,7 @@
   "definition": "One driver's trip to a site, with all the attempts it took to charge. It is counted only: it never holds the driver, the vehicle or the token.",
   "example": "Three attempts at 08:12, success at the third: one visit, a troubled success.",
   "not": "Not a Charging Session: a visit can hold several sessions, or none.",
-  "release": "V0.4 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.complex-asset",
@@ -101,7 +101,7 @@
   "definition": "A trusted answer to a business question, built from Primary assets with business rules and arithmetic only.",
   "example": "Revenue down 8% over 12 months.",
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.contract-entity-contract",
@@ -109,7 +109,7 @@
   "definition": "What an entity's data must meet to be certified — its fields, its keys, its rules and its freshness.",
   "example": "A billing account has a unique number and at least one link to a client.",
   "not": "The commercial Client Contract with a client, which is an entity of its own.",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.core-issuing-payments-platform",
@@ -117,7 +117,7 @@
   "definition": "Edenred's processing platform, where programs and cards are issued and every transaction happens — loads, payments, merchant acceptance and settlement. It is Paytech, in every country and both business lines.",
   "example": "A meal card is loaded on the 1st and used in a restaurant on the 3rd — both happen in Paytech.",
   "not": "Core360, which holds certified data.",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.core360",
@@ -125,7 +125,7 @@
   "definition": "The certified core of EDP 360, where Certified, Primary and Complex assets live and where identity is decided.",
   "example": null,
   "not": "The Core Issuing & Payments Platform.",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.coverage",
@@ -133,7 +133,7 @@
   "definition": "The share of the population a number is certified for, shown beside it. Poor data makes an answer smaller, not later.",
   "example": "Revenue computed for 94% of invoices.",
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.crosswalk",
@@ -141,7 +141,7 @@
   "definition": "The mapping from a system's local codes to the group codes.",
   "example": "The platform's product code TR-GIFT-02 maps to the solution family gift.",
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.data-class",
@@ -149,7 +149,7 @@
   "definition": "The kind of data an entity is. A master is a thing with an identity; a document is a record with a life; an event is a fact that happened; a reference is a shared list. The class sets how the entity is kept and checked.",
   "example": "Client is a master, Client Invoice a document, Transaction an event, Price List a reference.",
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.domain",
@@ -157,7 +157,7 @@
   "definition": "One of 13 areas of the business that owns the meaning of its entities. Always written with its code and name.",
   "example": "D11 Customer & Service.",
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.edenred-reference-framework",
@@ -165,7 +165,7 @@
   "definition": "The pick lists we compare across countries and business lines, governed in three tiers — one group list, a group frame with local detail, or a local list mapped to the group.",
   "example": "One country's \"Perdido — precio\" and another country's \"Churn — concorrência\" both map to lost · price or lost · competitor.",
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.entity",
@@ -173,7 +173,7 @@
   "definition": "One kind of business thing, with one Edenred name that every business line recognises. The model has 60.",
   "example": "Client, Client Program, Transaction, Client Invoice, Vehicle.",
   "not": "A system's object name, such as Account or Lead.",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.envelope",
@@ -181,7 +181,7 @@
   "definition": "The few fields every row carries to say where it comes from — system, instance, record number, country, business line, dates and run.",
   "example": null,
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.external-reference",
@@ -189,7 +189,7 @@
   "definition": "A key that a record carries from another system. Bridges are built from them.",
   "example": "A billing account carries the CRM's client number; an invoice carries the client's tax identifier.",
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.feature",
@@ -197,7 +197,7 @@
   "definition": "One column of a 360's monthly row — active status, revenue trend, cost per km.",
   "example": null,
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.generic-system-of-record-role",
@@ -205,7 +205,7 @@
   "definition": "A System of Record named by what it masters, not by its brand — Sales, Billing & subscription, Invoicing & receivables. There are 34 roles. In each country and business line, one product plays each role.",
   "example": "Contract management is played by the CRM in one country and by a contract tool in another. The Client Contract entity stays the same.",
   "not": "A vendor name.",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.identity-grade-a-d",
@@ -213,7 +213,7 @@
   "definition": "How sure we are that a record is one real thing. A — anchor confirmed; B — anchor present; C — two facts agree; D — one record only. The grade travels with every number.",
   "example": null,
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.identity-registry",
@@ -221,7 +221,7 @@
   "definition": "The role, played by Core360, that decides one Legal Entity and one Place across all systems. Nothing is written back to the systems.",
   "example": null,
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.key-check",
@@ -229,7 +229,7 @@
   "definition": "One of the two checks of the certification score that are needed for any advanced use and any use beyond the business unit: the same data language in every system, and one Edenred ID for each record.",
   "example": "A Vehicle asset that still carries the local platform's codes is marked Local use only.",
   "not": "Not a bonus: a key check is a condition.",
-  "release": "V0.4 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.legal-entity-and-roles",
@@ -237,7 +237,7 @@
   "definition": "Every company is one Legal Entity, anchored on its tax identifier. Being a Client, a Prospect, a Partner Merchant, a Distribution Partner or an Edenred Company is a role it plays.",
   "example": "A supermarket chain is a Client of Mobility and a Partner Merchant of Benefits & Engagement — one Legal Entity, two roles.",
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.lineage",
@@ -245,7 +245,7 @@
   "definition": "The chain from an answer back to the systems it comes from — built backwards, from the question to the Systems of Record.",
   "example": null,
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.pipeline",
@@ -253,7 +253,7 @@
   "definition": "The channel that brings one entity's data in, in the standard shape. Built once, reused by every business unit that runs the same system.",
   "example": "The Billing Account pipeline written for one country is reused for the next by configuration only.",
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.place",
@@ -261,7 +261,7 @@
   "definition": "A physical location, recognised once, that sites, acceptance points and charging sites point to.",
   "example": "A depot that is both a client's site and a charging site.",
   "not": "A private home — never registered.",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.primary-asset",
@@ -269,7 +269,7 @@
   "definition": "One trusted record per thing or per fact, with one Edenred ID, linked to every system, dated and graded. Primary assets are derived from the canonical model, not designed per question.",
   "example": "Maison Lemaire's four records in four systems become client 000184.",
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.primary-envelope",
@@ -277,7 +277,7 @@
   "definition": "The technical fields every Primary asset carries beside its own fields: its canonical ID, its scope, its validity dates, its identity grade, the source row and run it came from, when Core360 built it, and its state.",
   "example": "A Client Invoice in Core360 carries client_invoice_id, country, business_line, source_system invoicing_receivables, source_record_id, run_id, built_at and is_resolved.",
   "not": "The envelope of a delivered row, which the source fills at Certified; the Primary envelope is built by Core360.",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.raw",
@@ -285,7 +285,7 @@
   "definition": "Data as it lands from a system, before any check.",
   "example": null,
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.reference-data-register",
@@ -293,7 +293,7 @@
   "definition": "The single home of every internal pick list — segment, reason codes, statuses. Systems copy the lists; they never edit them.",
   "example": null,
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.refinement-ladder",
@@ -301,7 +301,7 @@
   "definition": "Raw → Certified → Primary → Complex. Each step adds trust — a check, then an identity, then a rule.",
   "example": null,
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.resolved-event",
@@ -309,7 +309,7 @@
   "definition": "A fact re-keyed to Edenred IDs as of the day it happened.",
   "example": "A load made on 1 October, tied to client 000184 through its program.",
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.resolved-master",
@@ -317,7 +317,7 @@
   "definition": "A Primary asset for a thing with an identity — one row per client, vehicle or program, with its history.",
   "example": null,
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.risk-tier-r0-r1-w1-w2",
@@ -325,7 +325,7 @@
   "definition": "How much care an action needs, set per action. R0: read ordinary data. R1: read personal or sensitive data, with a recorded reason. W1: a change a person confirms, easy to undo. W2: a change with real impact — money, a customer, a merge — that needs approval and can be reversed.",
   "example": "Reading a client's segment is R0; reading a contact's phone number is R1; reporting a data error to its owner is W1; merging two client records is W2.",
   "not": "A level given to a whole agent or person. The tier belongs to each action.",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.rule-card",
@@ -333,7 +333,7 @@
   "definition": "The written definition of a feature — the formula in words, the owner, the arbitrator who settles disagreements, the coverage and the expiry.",
   "example": null,
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.run-and-run-status",
@@ -341,7 +341,7 @@
   "definition": "One delivery of an entity or a bundle, checked against its contract and published as certified, certified with known gaps, or not fit for use.",
   "example": null,
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.stop-hold-flag",
@@ -349,7 +349,7 @@
   "definition": "What a broken rule does. Stop — the whole run is not used and yesterday's trusted data stays. Hold — the row waits for correction. Flag — the row goes through and the number shows lower coverage.",
   "example": null,
   "not": null,
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  },
  {
   "guid": "term.system-of-record-sor",
@@ -357,6 +357,6 @@
   "definition": "The one system where a kind of information is created and corrected. Copies are useful, but when they disagree, the System of Record wins.",
   "example": "The finance system for invoices, because that is where an invoice becomes legally valid.",
   "not": "A copy, even a good one — such as the view of invoices inside the CRM.",
-  "release": "V0.3 Baseline"
+  "release": "V1 Baseline"
  }
 ]

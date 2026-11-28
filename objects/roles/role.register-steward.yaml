@@ -2,7 +2,7 @@ id: role.register-steward
 type: role
 name: Register steward
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.productops-head
   steward: null
