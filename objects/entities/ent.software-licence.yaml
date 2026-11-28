@@ -2,7 +2,7 @@ id: ent.software-licence
 type: entity
 name: Software Licence
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-function-owner
   steward: null
@@ -57,4 +57,4 @@ relations:
   to: ent.supplier
   kind: reference
 tags:
-- V0.3 Baseline
+- V1 Baseline

@@ -2,7 +2,7 @@ id: ca.fm_earn
 type: complex-asset
 name: Merchant revenue and commission
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   consulted:

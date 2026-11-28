@@ -2,7 +2,7 @@ id: tool.identify-client-or-prospect
 type: tool
 name: 'Identify: client or prospect'
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null

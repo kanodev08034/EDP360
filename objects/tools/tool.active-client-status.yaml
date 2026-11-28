@@ -2,7 +2,7 @@ id: tool.active-client-status
 type: tool
 name: Active client status
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each

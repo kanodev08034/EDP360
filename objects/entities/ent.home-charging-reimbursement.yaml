@@ -2,7 +2,7 @@ id: ent.home-charging-reimbursement
 type: entity
 name: Home-Charging Reimbursement
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -52,4 +52,4 @@ relations:
   to: ent.charge-token
   kind: reference
 tags:
-- V0.3 Baseline
+- V1 Baseline

@@ -2,7 +2,7 @@ id: q.qi_next
 type: question
 name: Where should the next chargers go?
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility

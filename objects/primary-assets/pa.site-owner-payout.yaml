@@ -2,7 +2,7 @@ id: pa.site-owner-payout
 type: primary-asset
 name: Site Owner Payout
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -15,4 +15,4 @@ re_keyed_to: Charging Site and its owner (a Client), per period
 assets:
   a360.infrastructure360: built_on
 tags:
-- V0.3 Baseline
+- V1 Baseline

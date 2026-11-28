@@ -1,9 +1,9 @@
 meta:
-  title: Edenred canonical model — V0.4.1 Baseline
+  title: Edenred canonical model — V1 Baseline
   description: 'Entities, generic Systems of Record, reference lists, bundles and rules, Primary assets and the Complex assets
     of six 360s in three groups, named under one convention across every domain. A starting point, to validate on real use
     cases: every design is a proposal.'
-  version: V0.4.1 Baseline
+  version: V1 Baseline
   date: '2026-11-28'
   status: baseline
   owner: Head of Assets Engineering & Acceleration
@@ -11,12 +11,10 @@ meta:
     meet to be certified — one model, applied one country and one business line at a time.
   rule: No vendor name outside bindings, products and declared systems of record.
   baseline:
-    tag: V0.4.1 Baseline
+    tag: V1 Baseline
     date: '2026-11-28'
-    previous: V0.4 Baseline
-    scope: 'V0.4 Baseline, with two rulings applied: an event type for every entity and a default integration for Salesforce,
-      Jira and Confluence & SharePoint; and each business line''s entities bound only in its own instance. The objects they
-      change carry the release V0.4.1 Baseline; every other object is as in V0.4 Baseline.'
+    scope: 'The first version of the model. Every object is baseline and carries the release V1 Baseline; every reference
+      value is valid from 2026-11-28. One ruling, rul.v1-baseline, holds every decision in force.'
   counts:
     entities: 95
     canonical_entities: 74

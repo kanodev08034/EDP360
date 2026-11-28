@@ -2,7 +2,7 @@ id: vs.marketing-activation-event-type
 type: value-set
 name: Marketing activation event type
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: role.register-steward
@@ -22,7 +22,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SENT
     label:
@@ -30,7 +30,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: DELIVERED
     label:
@@ -38,7 +38,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SHOWN
     label:
@@ -46,7 +46,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: OPENED
     label:
@@ -54,7 +54,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CLICKED
     label:
@@ -62,7 +62,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: REPLIED
     label:
@@ -70,7 +70,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: UNSUBSCRIBED
     label:
@@ -78,7 +78,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: BOUNCED
     label:
@@ -86,7 +86,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CONVERTED
     label:
@@ -94,7 +94,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 tags:
-- V0.3 Baseline
+- V1 Baseline

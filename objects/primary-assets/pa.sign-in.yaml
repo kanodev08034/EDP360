@@ -2,7 +2,7 @@ id: pa.sign-in
 type: primary-asset
 name: Sign-in
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null
@@ -16,4 +16,4 @@ assets:
   a360.user360: reads
   a360.merchant360: reads
 tags:
-- V0.3 Baseline
+- V1 Baseline

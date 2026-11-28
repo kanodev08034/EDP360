@@ -2,7 +2,7 @@ id: ent.expense-report
 type: entity
 name: Expense Report
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   steward: null
@@ -70,4 +70,4 @@ relations:
   to: ent.employee
   kind: reference
 tags:
-- V0.3 Baseline
+- V1 Baseline

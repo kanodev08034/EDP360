@@ -2,7 +2,7 @@ id: pa.tyre-set
 type: primary-asset
 name: Tyre Set
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -15,4 +15,4 @@ anchor: Tyre set ID; its Vehicle, dated
 assets:
   a360.vehicle360: built_on
 tags:
-- V0.3 Baseline
+- V1 Baseline

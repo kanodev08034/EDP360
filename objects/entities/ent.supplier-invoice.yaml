@@ -2,7 +2,7 @@ id: ent.supplier-invoice
 type: entity
 name: Supplier Invoice
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   steward: null
@@ -74,4 +74,4 @@ relations:
   to: ent.cost-centre
   kind: reference
 tags:
-- V0.3 Baseline
+- V1 Baseline

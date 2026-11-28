@@ -2,7 +2,7 @@ id: bnd.client-program
 type: bundle
 name: Client Program
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null

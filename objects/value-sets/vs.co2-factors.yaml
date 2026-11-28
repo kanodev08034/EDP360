@@ -2,7 +2,7 @@ id: vs.co2-factors
 type: value-set
 name: CO₂ factors
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -29,8 +29,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: WELL_TO_TANK
     label:
@@ -38,8 +38,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: WELL_TO_WHEEL
     label:
@@ -47,8 +47,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
 - name: GHG Protocol scope
   values:
@@ -58,8 +58,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SCOPE_2
     label:
@@ -67,8 +67,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SCOPE_3
     label:
@@ -76,8 +76,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
 - name: electricity method
   values:
@@ -87,8 +87,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MARKET_BASED
     label:
@@ -96,8 +96,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
 - name: unit
   values:
@@ -107,8 +107,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: KGCO2E_PER_KWH
     label:
@@ -116,8 +116,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: KGCO2E_PER_KG
     label:
@@ -125,8 +125,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
 tags:
-- V0.3 Baseline
+- V1 Baseline

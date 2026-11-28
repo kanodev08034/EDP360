@@ -2,7 +2,7 @@ id: ent.client
 type: entity
 name: Client
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -91,4 +91,4 @@ relations:
   to: ent.client-group
   kind: reference
 tags:
-- V0.3 Baseline
+- V1 Baseline

@@ -1,7 +1,7 @@
 binding,role,masters,current_system,current_platform_instance,current_pattern,current_freshness,current_label,current_end_date,current_migration_trigger,target_system,target_pattern,target_freshness,target_by,target_basis,candidates,owner
 bind.mobility.billing-subscription,Billing & subscription,Billing Account · Subscription,,,,,discovery,,,,,,,,Salesforce · Zuora,Business-line data owner — Mobility
 bind.mobility.business-verification,Business verification (KYB),Business Verification,,,,,discovery,,,,,,,,KYB and company-data providers,Business-line data owner — Mobility
-bind.mobility.charger-events,Charger events (OCPP),EVSE Status Change · Charging Energy Interval,,,,,discovery,,,,,,,"the stations' OCPP messages, from an OCPP integration platform still to identify (V0.4 Baseline)",,Business-line data owner — Mobility
+bind.mobility.charger-events,Charger events (OCPP),EVSE Status Change · Charging Energy Interval,,,,,discovery,,,,,,,"the stations' OCPP messages, from an OCPP integration platform still to identify",,Business-line data owner — Mobility
 bind.mobility.consent,Consent & preferences,Consent,,,,,discovery,,,,,,,,OneTrust · Didomi,Business-line data owner — Mobility
 bind.mobility.contact-centre,Contact centre (calls),Voice Call,,,,,discovery,,,,,,,,Genesys · Zendesk,Business-line data owner — Mobility
 bind.mobility.contract-management,Contract management,Client Contract · Roaming Agreement,,,,,discovery,,,,,,,,Salesforce,Business-line data owner — Mobility
@@ -23,6 +23,6 @@ bind.mobility.product-analytics,Product analytics,Digital Usage Event,,,,,discov
 bind.mobility.product-catalogue,Product catalogue,Solution,,,,,discovery,,,,,,,,Product master,Business-line data owner — Mobility
 bind.mobility.program-card-management,Program & card management (issuing),Client Program · Card · Client Unit · Card Balance Snapshot,Paytech,,,,discovery,,,Paytech,Event stream,near-real-time,,Paytech plays it in every country and both business lines.,,Business-line data owner — Mobility
 bind.mobility.sales,Sales,Prospect · Client · Client Group · Client Contact · Distribution Partner · Opportunity · Quote · Sales Activity,Salesforce,,,,discovery,,,Salesforce,Connector sync,near-real-time,,"Moonshot runs in the self-serve companion org of Mobility (C32, C33); Salesforce is a Tier 1/2 application source.",,Business-line data owner — Mobility
-bind.mobility.telematics,Telematics,Telematics Device,Fleetlink,,,,discovery,,,Fleetlink,Event stream,near-real-time,,Proposed under F1 (rul.freshness): q.qv_misuse needs this source within minutes; to confirm at SCOPE,,Business-line data owner — Mobility
+bind.mobility.telematics,Telematics,Telematics Device,Fleetlink,,,,discovery,,,Fleetlink,Event stream,near-real-time,,Proposed under F1 (rul.v1-baseline): q.qv_misuse needs this source within minutes; to confirm at SCOPE,,Business-line data owner — Mobility
 bind.mobility.toll-services,Toll services,Toll Tag,,,,,discovery,,,,,,,,Toll platform,Business-line data owner — Mobility
 bind.mobility.transaction-processing,Transaction processing,Transaction,Paytech,,,,discovery,,,Paytech,Event stream,near-real-time,,Paytech plays it in every country and both business lines; transactions and payment events are Tier 3 sources.,,Business-line data owner — Mobility

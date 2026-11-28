@@ -2,7 +2,7 @@ id: sor.reference-data-register
 type: sor-type
 name: Reference-data register
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -16,4 +16,4 @@ domains:
 - dom.d03
 domains_text: D03 Enterprise Data & Referential
 tags:
-- V0.3 Baseline
+- V1 Baseline

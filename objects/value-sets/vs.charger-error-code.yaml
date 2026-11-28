@@ -2,7 +2,7 @@ id: vs.charger-error-code
 type: value-set
 name: Charger error code
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -18,7 +18,7 @@ standard: OCPP 1.6 ChargePointErrorCode; in OCPP 2.x the error arrives as an eve
 conformance: conforms
 review_date: null
 enumerated: true
-proposal_basis: 'derived from the V0.4 Baseline summary: one value per item, codes and labels to confirm by a steward'
+proposal_basis: 'derived from the baseline summary: one value per item, codes and labels to confirm by a steward'
 dimensions:
 - name: values
   values:
@@ -28,8 +28,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
   - code: EV_COMMUNICATION
     label:
@@ -37,8 +36,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
   - code: GROUND_FAILURE
     label:
@@ -46,8 +44,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
   - code: HIGH_TEMPERATURE
     label:
@@ -55,8 +52,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
   - code: INTERNAL
     label:
@@ -64,8 +60,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
   - code: OVER_CURRENT
     label:
@@ -73,8 +68,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
   - code: OVER_VOLTAGE
     label:
@@ -82,8 +76,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
   - code: POWER_METER
     label:
@@ -91,8 +84,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
   - code: POWER_SWITCH
     label:
@@ -100,8 +92,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
   - code: READER
     label:
@@ -109,8 +100,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
   - code: RESET
     label:
@@ -118,8 +108,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
   - code: UNDER_VOLTAGE
     label:
@@ -127,8 +116,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
   - code: WEAK_SIGNAL
     label:
@@ -136,8 +124,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
   - code: OTHER
     label:
@@ -145,8 +132,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
   - code: NO_ERROR
     label:
@@ -154,8 +140,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    proposed: true
-    valid_from: null
+    valid_from: '2026-11-28'
     valid_to: null
 tags:
-- V0.4 Baseline
+- V1 Baseline

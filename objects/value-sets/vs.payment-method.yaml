@@ -2,7 +2,7 @@ id: vs.payment-method
 type: value-set
 name: Payment method
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: role.register-steward
@@ -27,7 +27,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: TRANSFER
     label:
@@ -35,7 +35,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: DIRECT_DEBIT
     label:
@@ -43,7 +43,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: BR_PIX
     label:
@@ -53,7 +53,7 @@ dimensions:
       pt: null
     parent: TRANSFER
     country: BR
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MX_SPEI
     label:
@@ -63,7 +63,7 @@ dimensions:
       pt: null
     parent: TRANSFER
     country: MX
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: EU_SEPA_CT
     label:
@@ -72,7 +72,7 @@ dimensions:
       es: null
       pt: null
     parent: TRANSFER
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: EU_SEPA_INST
     label:
@@ -81,7 +81,7 @@ dimensions:
       es: null
       pt: null
     parent: TRANSFER
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: EU_SEPA_DD
     label:
@@ -90,7 +90,7 @@ dimensions:
       es: null
       pt: null
     parent: DIRECT_DEBIT
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
 tags:
-- V0.3 Baseline
+- V1 Baseline

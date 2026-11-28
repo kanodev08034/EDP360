@@ -2,7 +2,7 @@ id: ent.business-unit
 type: entity
 name: Business Unit
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null
@@ -49,7 +49,7 @@ key_fields:
   value_sets:
   - vs.entity-status
 tags:
-- V0.3 Baseline
+- V1 Baseline
 relations:
 - field: edenred_company_refs
   to: ent.edenred-company

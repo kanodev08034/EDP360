@@ -2,7 +2,7 @@ id: pat.connector-sync
 type: integration-pattern
 name: Connector sync
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null

@@ -2,7 +2,7 @@ id: ca.fi_restore
 type: complex-asset
 name: Time to restore
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.charging-operations
   business_line: Mobility
@@ -36,4 +36,4 @@ reads_text:
 - Charge Point
 - Charging Site
 tags:
-- V0.4 Baseline
+- V1 Baseline

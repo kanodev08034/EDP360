@@ -1,6 +1,6 @@
 # EDP 360 canonical model — working notes for Claude
 
-This repository is the canonical model of EDP 360, written as code: one YAML file per object, checked by JSON Schemas and by `tools/validate.py`. Read `README.md` for the folders, the object types and the rules of the road; `types.yaml` lists every type, its ID prefix and its required fields. The current release is the V0.4.1 Baseline (`governance/releases/rel.v0-4-1-baseline.yaml`). Everything is mastered here; the catalogue (Unity Catalog, UC Metrics, Atlan) only receives projections from `build/`.
+This repository is the canonical model of EDP 360, written as code: one YAML file per object, checked by JSON Schemas and by `tools/validate.py`. Read `README.md` for the folders, the object types and the rules of the road; `types.yaml` lists every type, its ID prefix and its required fields. The current release is the V1 Baseline (`governance/releases/rel.v1-baseline.yaml`), the first version: one ruling, `rul.v1-baseline`, holds every decision in force, and earlier versions are kept only in the git history. Everything is mastered here; the catalogue (Unity Catalog, UC Metrics, Atlan) only receives projections from `build/`.
 
 ## Commands
 
@@ -21,15 +21,15 @@ CI (`.github/workflows/model.yml`) runs the merge gate on pull requests, then va
 ## How a change is made
 
 1. Branch from `main`: `prop/<short-name>` for a model change, `docs/<short-name>` for anything else.
-2. Edit the objects. Never edit `build/` by hand: run `tools/export.py` and commit what it writes. Never edit `docs/`: it holds snapshots of the V0 baseline, not the model.
+2. Edit the objects. Never edit `build/` by hand: run `tools/export.py` and commit what it writes.
 3. Add a proposal, `governance/proposals/prop.<short-name>.yaml`: status `open`, `review_by` a role, and `targets` listing every object it touches. New objects carry `status: proposed` and `release: next`.
 4. Run the validator and the merge gate, then open a pull request whose body starts `Proposal: prop.<id>`.
 5. Only a ruling sets `baseline` or `canonical`. That needs a file in `governance/rulings` and a line `Ruling: rul.<id>` in the pull request; the gate refuses otherwise. Never write a ruling on your own initiative: GC or the Design Authority decides, and Claude only drafts.
 
 ## Rules that are easy to break
 
-- **Business-line instances, no country instances.** Instances are business lines (`inst.mobility`, `inst.mobility-ev`, `inst.benefits-engagement`) or the group (`inst.group`); a country is set when a business unit takes one up. An entity of one business line is never bound in the other's instance (commandment 7). Name no country in new objects or wording. The national codes GC made valid in `rul.reference-values-baseline` (tax identifiers, payment schemes) stay as ruled, beneath their group frame; add a new national value only by proposal. ISO lists (countries, currencies, languages, merchant categories) stay whole.
-- **Edenred vocabulary and the naming convention.** Vendor names appear only in `objects/systems`, bindings and `framework/products.yaml` (commandment 1). Every entity, field and list follows `framework/naming-rules.yaml` (`rul.naming-baseline`): a name reads on its own (`client_invoice_status`, not `status`), references end `_ref`, outside identifiers `_key`, timestamps `_at`, dates `_date`, yes-or-no fields start `is_` or `has_`; one field per name, never a slash.
+- **Business-line instances, no country instances.** Instances are business lines (`inst.mobility`, `inst.mobility-ev`, `inst.benefits-engagement`) or the group (`inst.group`); a country is set when a business unit takes one up. An entity of one business line is never bound in the other's instance (commandment 7). Name no country in new objects or wording. The national codes GC made valid (`rul.v1-baseline`) (tax identifiers, payment schemes) stay as ruled, beneath their group frame; add a new national value only by proposal. ISO lists (countries, currencies, languages, merchant categories) stay whole.
+- **Edenred vocabulary and the naming convention.** Vendor names appear only in `objects/systems`, bindings and `framework/products.yaml` (commandment 1). Every entity, field and list follows `framework/naming-rules.yaml` (`rul.v1-baseline`): a name reads on its own (`client_invoice_status`, not `status`), references end `_ref`, outside identifiers `_key`, timestamps `_at`, dates `_date`, yes-or-no fields start `is_` or `has_`; one field per name, never a slash.
 - **Owners are roles, never names.** `owners.meaning_owner`, `steward` and `consulted` must be IDs from `objects/roles`.
 - **A valid code is never deleted (RD2).** Retire it with a `valid_to` date. A `proposed` value, which was never valid, may be withdrawn; a list dimension may be renamed if every code moves with it.
 - **One System of Record per role and instance.** A second binding for the same pair is refused.

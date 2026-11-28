@@ -2,7 +2,7 @@ id: vs.entity-status
 type: value-set
 name: Entity status
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: role.register-steward
@@ -31,7 +31,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ACTIVE
     label:
@@ -39,7 +39,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SUSPENDED
     label:
@@ -47,7 +47,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CLOSED
     label:
@@ -55,7 +55,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Marketing Audience
   field: audience_status
@@ -66,7 +66,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: APPROVED
     label:
@@ -74,7 +74,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ACTIVE
     label:
@@ -82,7 +82,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: RETIRED
     label:
@@ -90,7 +90,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Beneficiary
   field: beneficiary_status
@@ -101,7 +101,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ACTIVE
     label:
@@ -109,7 +109,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SUSPENDED
     label:
@@ -117,7 +117,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: OFF_BOARDED
     label:
@@ -125,7 +125,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Billing Account
   field: billing_account_status
@@ -136,7 +136,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ON_HOLD
     label:
@@ -144,7 +144,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CLOSED
     label:
@@ -152,7 +152,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Business Unit
   field: business_unit_status
@@ -163,7 +163,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MERGED
     label:
@@ -171,7 +171,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CLOSED
     label:
@@ -179,7 +179,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Marketing Campaign
   field: campaign_status
@@ -190,7 +190,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ACTIVE
     label:
@@ -198,7 +198,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: COMPLETED
     label:
@@ -206,7 +206,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Client
   field: client_status
@@ -217,7 +217,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: LIVE
     label:
@@ -225,7 +225,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SUSPENDED
     label:
@@ -233,7 +233,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: TERMINATED
     label:
@@ -241,7 +241,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Client Payment
   field: payment_status
@@ -252,7 +252,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CONFIRMED
     label:
@@ -260,7 +260,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: RECONCILED
     label:
@@ -268,7 +268,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: FAILED
     label:
@@ -276,7 +276,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Client Program
   field: client_program_status
@@ -287,7 +287,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: LIVE
     label:
@@ -295,7 +295,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SUSPENDED
     label:
@@ -303,7 +303,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CLOSED
     label:
@@ -311,7 +311,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Consent
   field: consent_status
@@ -322,7 +322,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: WITHDRAWN
     label:
@@ -330,7 +330,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Client Contract
   field: client_contract_status
@@ -341,7 +341,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: IN_APPROVAL
     label:
@@ -349,7 +349,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ACTIVATED
     label:
@@ -357,7 +357,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: TERMINATED
     label:
@@ -365,7 +365,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Digital Account
   field: digital_account_status
@@ -376,7 +376,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ACTIVE
     label:
@@ -384,7 +384,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: LOCKED
     label:
@@ -392,7 +392,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CLOSED
     label:
@@ -400,7 +400,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Driver
   field: driver_status
@@ -411,7 +411,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SUSPENDED
     label:
@@ -419,7 +419,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: OFF_BOARDED
     label:
@@ -427,7 +427,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Edenred Company
   field: edenred_company_status
@@ -438,7 +438,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MERGED
     label:
@@ -446,7 +446,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CLOSED
     label:
@@ -454,7 +454,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Final Order
   field: final_order_status
@@ -465,7 +465,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: IN_FULFILMENT
     label:
@@ -473,7 +473,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: FULFILLED
     label:
@@ -481,7 +481,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CANCELLED
     label:
@@ -489,7 +489,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Vehicle Inspection
   field: inspection_result
@@ -500,7 +500,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: FAILED
     label:
@@ -508,7 +508,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Client Invoice
   field: client_invoice_status
@@ -519,7 +519,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PAID
     label:
@@ -527,7 +527,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: OVERDUE
     label:
@@ -535,7 +535,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: DISPUTED
     label:
@@ -543,7 +543,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Knowledge Article
   field: article_status
@@ -554,7 +554,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PUBLISHED
     label:
@@ -562,7 +562,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ARCHIVED
     label:
@@ -570,7 +570,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Merchant Settlement
   field: merchant_settlement_status
@@ -581,7 +581,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PAID
     label:
@@ -589,7 +589,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: RECONCILED
     label:
@@ -597,7 +597,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Metric Definition
   field: metric_certification_status
@@ -608,7 +608,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: DRAFT
     label:
@@ -616,7 +616,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: DEPRECATED
     label:
@@ -624,7 +624,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Marketing Offer
   field: marketing_offer_status
@@ -635,7 +635,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: LIVE
     label:
@@ -643,7 +643,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ENDED
     label:
@@ -651,7 +651,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Partner Merchant
   field: network_membership_status
@@ -662,7 +662,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SUSPENDED
     label:
@@ -670,7 +670,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Place
   field: place_status
@@ -681,7 +681,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CLOSED
     label:
@@ -689,7 +689,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Prospect
   field: prospect_status
@@ -700,7 +700,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: WORKING
     label:
@@ -708,7 +708,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: QUALIFIED
     label:
@@ -716,7 +716,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CONVERTED
     label:
@@ -724,7 +724,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Quote
   field: quote_status
@@ -735,7 +735,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PRESENTED
     label:
@@ -743,7 +743,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ACCEPTED
     label:
@@ -751,7 +751,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: EXPIRED
     label:
@@ -759,7 +759,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Roaming Agreement
   field: roaming_agreement_status
@@ -770,7 +770,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ACTIVE
     label:
@@ -778,7 +778,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ENDED
     label:
@@ -786,7 +786,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Roaming Settlement
   field: roaming_settlement_status
@@ -797,7 +797,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: AGREED
     label:
@@ -805,7 +805,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PAID
     label:
@@ -813,7 +813,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Sales Order
   field: sales_order_status
@@ -824,7 +824,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SUBMITTED
     label:
@@ -832,7 +832,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ACTIVATED
     label:
@@ -840,7 +840,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Business Signal
   field: signal_status
@@ -851,7 +851,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ACKNOWLEDGED
     label:
@@ -859,7 +859,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CLOSED
     label:
@@ -867,7 +867,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Site Owner Payout
   field: payout_status
@@ -878,7 +878,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: APPROVED
     label:
@@ -886,7 +886,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PAID
     label:
@@ -894,7 +894,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Subscription
   field: subscription_status
@@ -905,7 +905,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SUSPENDED
     label:
@@ -913,7 +913,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CANCELLED
     label:
@@ -921,7 +921,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Transaction
   field: transaction_status
@@ -932,7 +932,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CLEARED
     label:
@@ -940,7 +940,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SETTLED
     label:
@@ -948,7 +948,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: REVERSED
     label:
@@ -956,7 +956,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Vehicle
   field: vehicle_status
@@ -967,7 +967,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MAINTENANCE
     label:
@@ -975,7 +975,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: RETIRED
     label:
@@ -983,7 +983,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Vehicle Tax Record
   field: tax_record_status
@@ -994,7 +994,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PAID
     label:
@@ -1002,7 +1002,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Employee
   field: employee_status
@@ -1013,7 +1013,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ON_LEAVE
     label:
@@ -1021,7 +1021,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: LEFT
     label:
@@ -1029,7 +1029,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Organisation Unit
   field: organisation_unit_status
@@ -1040,7 +1040,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CLOSED
     label:
@@ -1048,7 +1048,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Office
   field: office_status
@@ -1059,7 +1059,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CLOSED
     label:
@@ -1067,7 +1067,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Supplier
   field: supplier_status
@@ -1078,7 +1078,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ACTIVE
     label:
@@ -1086,7 +1086,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: BLOCKED
     label:
@@ -1094,7 +1094,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ENDED
     label:
@@ -1102,7 +1102,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Purchase Order
   field: purchase_order_status
@@ -1113,7 +1113,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: APPROVED
     label:
@@ -1121,7 +1121,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ORDERED
     label:
@@ -1129,7 +1129,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: RECEIVED
     label:
@@ -1137,7 +1137,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CLOSED
     label:
@@ -1145,7 +1145,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CANCELLED
     label:
@@ -1153,7 +1153,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Supplier Invoice
   field: supplier_invoice_status
@@ -1164,7 +1164,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MATCHED
     label:
@@ -1172,7 +1172,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: APPROVED
     label:
@@ -1180,7 +1180,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PAID
     label:
@@ -1188,7 +1188,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: DISPUTED
     label:
@@ -1196,7 +1196,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Expense Report
   field: expense_report_status
@@ -1207,7 +1207,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SUBMITTED
     label:
@@ -1215,7 +1215,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: APPROVED
     label:
@@ -1223,7 +1223,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: REJECTED
     label:
@@ -1231,7 +1231,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PAID
     label:
@@ -1239,7 +1239,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Application
   field: application_status
@@ -1250,7 +1250,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: LIVE
     label:
@@ -1258,7 +1258,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: RETIRING
     label:
@@ -1266,7 +1266,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: RETIRED
     label:
@@ -1274,7 +1274,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Device
   field: device_status
@@ -1285,7 +1285,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ASSIGNED
     label:
@@ -1293,7 +1293,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: IN_REPAIR
     label:
@@ -1301,7 +1301,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: RETIRED
     label:
@@ -1309,7 +1309,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: Software Licence
   field: software_licence_status
@@ -1320,7 +1320,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: EXPIRED
     label:
@@ -1328,7 +1328,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
 tags:
-- V0.3 Baseline
+- V1 Baseline

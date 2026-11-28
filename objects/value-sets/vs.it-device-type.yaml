@@ -2,7 +2,7 @@ id: vs.it-device-type
 type: value-set
 name: IT device type
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-function-owner
   steward: role.register-steward
@@ -23,7 +23,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: DESKTOP
     label:
@@ -31,7 +31,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PHONE
     label:
@@ -39,7 +39,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: TABLET
     label:
@@ -47,7 +47,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MONITOR
     label:
@@ -55,7 +55,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: OTHER
     label:
@@ -63,7 +63,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-11-03'
+    valid_from: '2026-11-28'
     valid_to: null
 tags:
-- V0.3 Baseline
+- V1 Baseline

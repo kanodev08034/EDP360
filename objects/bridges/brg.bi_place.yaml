@@ -2,7 +2,7 @@ id: brg.bi_place
 type: bridge
 name: Place (dated)
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -14,7 +14,7 @@ entities:
 - ent.charging-site
 - ent.place
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: Charging site
   to: 'the Place: address and position'

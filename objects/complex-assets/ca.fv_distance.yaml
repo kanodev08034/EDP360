@@ -2,7 +2,7 @@ id: ca.fv_distance
 type: complex-asset
 name: Trusted distance (odometer)
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -26,4 +26,4 @@ reads_text:
 - Telematics Device
 - Telematics device
 tags:
-- V0.3 Baseline
+- V1 Baseline

@@ -2,7 +2,7 @@ id: ca.f_active
 type: complex-asset
 name: Active client status
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Benefits & Engagement
@@ -47,4 +47,4 @@ reads_text:
 - Core Issuing & Payments client ID
 - Platform client code
 tags:
-- V0.3 Baseline
+- V1 Baseline

@@ -2,7 +2,7 @@ id: ca.fv_co2
 type: complex-asset
 name: CO₂ per km
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -33,4 +33,4 @@ reads_text:
 - Vehicle
 - Telematics device
 tags:
-- V0.3 Baseline
+- V1 Baseline

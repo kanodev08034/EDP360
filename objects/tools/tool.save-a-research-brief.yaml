@@ -2,7 +2,7 @@ id: tool.save-a-research-brief
 type: tool
 name: Save a research brief
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null

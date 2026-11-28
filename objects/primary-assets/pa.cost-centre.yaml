@@ -2,7 +2,7 @@ id: pa.cost-centre
 type: primary-asset
 name: Cost Centre
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   steward: null
@@ -12,5 +12,5 @@ class: reference
 kind: Conformed reference
 assets: {}
 tags:
-- V0.3 Baseline
+- V1 Baseline
 versioning: Versioned; from its System of Record

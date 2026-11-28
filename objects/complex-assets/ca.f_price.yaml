@@ -2,7 +2,7 @@ id: ca.f_price
 type: complex-asset
 name: Price realised against list
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.pricing-owner
   business_line: Benefits & Engagement
@@ -30,4 +30,4 @@ reads_text:
 - Client Contract
 - Solution
 tags:
-- V0.3 Baseline
+- V1 Baseline

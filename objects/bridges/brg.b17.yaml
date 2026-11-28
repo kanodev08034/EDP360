@@ -2,7 +2,7 @@ id: brg.b17
 type: bridge
 name: Digital account
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -13,7 +13,7 @@ example: 4 accounts linked
 entities:
 - ent.digital-account
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: Client
   to: the digital accounts of the client's contacts

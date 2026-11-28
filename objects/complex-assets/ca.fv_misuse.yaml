@@ -2,7 +2,7 @@ id: ca.fv_misuse
 type: complex-asset
 name: Card misuse flags
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.risk-owner
   business_line: Mobility
@@ -41,4 +41,4 @@ reads_text:
 - Place
 - Business Signal
 tags:
-- V0.3 Baseline
+- V1 Baseline

@@ -2,7 +2,7 @@ id: ca.fi_fleetdemand
 type: complex-asset
 name: Our fleets' charging elsewhere
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.network-manager
   business_line: Mobility
@@ -34,4 +34,4 @@ reads_text:
 - Vehicle
 - Place
 tags:
-- V0.3 Baseline
+- V1 Baseline

@@ -2,7 +2,7 @@ id: vs.vat-category
 type: value-set
 name: VAT category
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: role.register-steward
@@ -30,8 +30,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: Z
     label:
@@ -39,8 +39,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: E
     label:
@@ -48,8 +48,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: AE
     label:
@@ -57,8 +57,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: K
     label:
@@ -66,8 +66,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: G
     label:
@@ -75,8 +75,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: O
     label:
@@ -84,8 +84,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: L
     label:
@@ -93,8 +93,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: M
     label:
@@ -102,8 +102,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
   - code: B
     label:
@@ -111,8 +111,8 @@ dimensions:
       fr: null
       es: null
       pt: null
-    ruling: rul.standard-values
-    valid_from: '2026-10-30'
+    ruling: rul.v1-baseline
+    valid_from: '2026-11-28'
     valid_to: null
 tags:
-- V0.3 Baseline
+- V1 Baseline

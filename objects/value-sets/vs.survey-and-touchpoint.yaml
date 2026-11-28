@@ -2,7 +2,7 @@ id: vs.survey-and-touchpoint
 type: value-set
 name: Survey and touchpoint
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -25,7 +25,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: TOUCHPOINT_SURVEY
     label:
@@ -33,7 +33,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PRODUCT_SURVEY
     label:
@@ -41,7 +41,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: moment
   values:
@@ -51,7 +51,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: FIRST_USE
     label:
@@ -59,7 +59,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CASE_CLOSED
     label:
@@ -67,7 +67,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: TRANSACTION
     label:
@@ -75,7 +75,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: RENEWAL
     label:
@@ -83,7 +83,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CANCELLATION
     label:
@@ -91,7 +91,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: DIGITAL_JOURNEY
     label:
@@ -99,7 +99,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
 tags:
-- V0.3 Baseline
+- V1 Baseline

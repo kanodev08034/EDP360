@@ -2,7 +2,7 @@ id: chk.orphans-are-counted
 type: check
 name: Orphans are counted
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null

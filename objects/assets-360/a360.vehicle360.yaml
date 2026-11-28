@@ -2,7 +2,7 @@ id: a360.vehicle360
 type: asset-360
 name: Vehicle360
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -28,7 +28,7 @@ primary_assets:
   entities:
   - ent.vehicle
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pv_client
   primary_asset: pa.client
   name: Client
@@ -48,7 +48,7 @@ primary_assets:
   entities:
   - ent.client
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pv_unit
   primary_asset: pa.client-unit
   name: Client Unit
@@ -67,7 +67,7 @@ primary_assets:
   entities:
   - ent.client-unit
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pv_driver
   primary_asset: pa.driver
   name: Driver
@@ -85,7 +85,7 @@ primary_assets:
   entities:
   - ent.driver
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pv_card
   primary_asset: pa.card
   name: Card
@@ -103,7 +103,7 @@ primary_assets:
   entities:
   - ent.card
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pv_tolltag
   primary_asset: pa.toll-tag
   name: Toll Tag
@@ -121,7 +121,7 @@ primary_assets:
   entities:
   - ent.toll-tag
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pv_chargetoken
   primary_asset: pa.charge-token
   name: Charge Token
@@ -139,7 +139,7 @@ primary_assets:
   entities:
   - ent.charge-token
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pv_device
   primary_asset: pa.telematics-device
   name: Telematics Device
@@ -157,7 +157,7 @@ primary_assets:
   entities:
   - ent.telematics-device
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pv_ap
   primary_asset: pa.acceptance-point
   name: Acceptance Point
@@ -176,7 +176,7 @@ primary_assets:
   - ent.acceptance-point
   - ent.partner-merchant
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pv_place
   primary_asset: pa.place
   name: Place
@@ -195,7 +195,7 @@ primary_assets:
   entities:
   - ent.place
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pv_site
   primary_asset: pa.charging-site
   name: Charging infrastructure
@@ -216,7 +216,7 @@ primary_assets:
   - ent.evse
   - ent.charging-connector
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pv_signal
   primary_asset: pa.business-signal
   name: Business Signal
@@ -233,7 +233,7 @@ primary_assets:
   entities:
   - ent.business-signal
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pv_txn
   primary_asset: pa.transaction
   name: Transaction
@@ -251,7 +251,7 @@ primary_assets:
   entities:
   - ent.transaction
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pv_session
   primary_asset: pa.charging-session
   name: Charging Session
@@ -269,7 +269,7 @@ primary_assets:
   entities:
   - ent.charging-session
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pv_invoice
   primary_asset: pa.client-invoice
   name: Client Invoice
@@ -287,7 +287,7 @@ primary_assets:
   entities:
   - ent.client-invoice
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: rv_co2
   value_sets:
   - vs.co2-factors
@@ -307,7 +307,7 @@ primary_assets:
   - reference_data_register
   entities: []
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: rv_energy
   value_sets:
   - vs.energy-and-fuel-product
@@ -326,7 +326,7 @@ primary_assets:
   - reference_data_register
   entities: []
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: bv1
   bridge: brg.bv1
 - local_id: bv2
@@ -362,7 +362,7 @@ primary_assets:
   entities:
   - ent.maintenance-order
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pv_tyre
   primary_asset: pa.tyre-set
   name: Tyre Set
@@ -380,7 +380,7 @@ primary_assets:
   entities:
   - ent.tyre-set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pv_lease
   primary_asset: pa.lease-contract
   name: Lease Contract
@@ -398,7 +398,7 @@ primary_assets:
   entities:
   - ent.lease-contract
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pv_insurance
   primary_asset: pa.insurance-policy
   name: Insurance Policy
@@ -416,7 +416,7 @@ primary_assets:
   entities:
   - ent.insurance-policy
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pv_taxreg
   primary_asset: pa.vehicle-tax-record
   name: Vehicle Tax Record
@@ -434,7 +434,7 @@ primary_assets:
   entities:
   - ent.vehicle-tax-record
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pv_inspection
   primary_asset: pa.vehicle-inspection
   name: Vehicle Inspection
@@ -452,7 +452,7 @@ primary_assets:
   entities:
   - ent.vehicle-inspection
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pv_fine
   primary_asset: pa.traffic-fine
   name: Traffic Fine
@@ -470,7 +470,7 @@ primary_assets:
   entities:
   - ent.traffic-fine
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pv_residual
   primary_asset: pa.residual-value-reference
   name: Residual Value Reference
@@ -489,7 +489,7 @@ primary_assets:
   entities:
   - ent.residual-value-reference
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pv_index
   primary_asset: pa.energy-price-index
   name: Energy Price Index
@@ -508,10 +508,10 @@ primary_assets:
   entities:
   - ent.energy-price-index
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 tags:
-- V0.3 Baseline
-- V0.4 Baseline
+- V1 Baseline
+- V1 Baseline
 group: mobility
 anchor:
   key: VIN, then the national registry number; until then, the plate with two stable facts

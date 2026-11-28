@@ -2,7 +2,7 @@ id: ent.recommendation
 type: entity
 name: Recommendation
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null
@@ -109,4 +109,4 @@ relations:
   to: ent.transaction
   kind: reference
 tags:
-- V0.3 Baseline
+- V1 Baseline

@@ -2,7 +2,7 @@ id: dom.d06
 type: domain
 name: D06 Payments & Settlement
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each

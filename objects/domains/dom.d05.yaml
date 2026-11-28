@@ -2,7 +2,7 @@ id: dom.d05
 type: domain
 name: D05 Work & Service Management
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-function-owner
   note: which function holds it is to confirm

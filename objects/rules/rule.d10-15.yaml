@@ -2,7 +2,7 @@ id: rule.d10-15
 type: rule
 name: D10.15
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   steward: null

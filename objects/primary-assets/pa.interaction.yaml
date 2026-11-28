@@ -2,7 +2,7 @@ id: pa.interaction
 type: primary-asset
 name: Interaction
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -29,4 +29,4 @@ assets:
   Vehicle360: reads
   Merchant360: reads
 tags:
-- V0.3 Baseline
+- V1 Baseline

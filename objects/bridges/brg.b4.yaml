@@ -2,7 +2,7 @@ id: brg.b4
 type: bridge
 name: Platform client code
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -13,7 +13,7 @@ example: Not used by Maison Lemaire
 entities:
 - ent.client-program
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: Client
   to: the client's code on other product platforms

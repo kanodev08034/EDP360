@@ -2,7 +2,7 @@ id: ca.f_satisfaction
 type: complex-asset
 name: Satisfaction score
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.service-owner
   business_line: Benefits & Engagement
@@ -30,4 +30,4 @@ reads_text:
 - Client Contact
 - Contact (dated, personal data)
 tags:
-- V0.3 Baseline
+- V1 Baseline

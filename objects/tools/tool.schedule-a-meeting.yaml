@@ -1,8 +1,8 @@
 id: tool.schedule-a-meeting
 type: tool
 name: Schedule a meeting
-status: draft
-release: V0.3 Baseline
+status: baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-function-owner
   note: which function holds it is to confirm

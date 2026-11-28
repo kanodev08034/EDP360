@@ -2,7 +2,7 @@ id: sor.marketing
 type: sor-type
 name: Marketing and activation
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -17,4 +17,4 @@ domains:
 - dom.d12
 domains_text: D12 Marketing, Prospects & Leads
 tags:
-- V0.3 Baseline
+- V1 Baseline

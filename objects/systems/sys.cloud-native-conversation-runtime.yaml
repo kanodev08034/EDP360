@@ -2,7 +2,7 @@ id: sys.cloud-native-conversation-runtime
 type: system
 name: Cloud-Native conversation runtime
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null

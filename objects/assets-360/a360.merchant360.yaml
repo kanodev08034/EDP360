@@ -2,7 +2,7 @@ id: a360.merchant360
 type: asset-360
 name: Merchant360
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Benefits & Engagement
@@ -286,4 +286,4 @@ identity:
     across business lines.'
   example: 'Casa Ramos: one tax identifier, three restaurants, seven terminals over two years.'
 tags:
-- V0.4 Baseline
+- V1 Baseline

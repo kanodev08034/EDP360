@@ -2,7 +2,7 @@ id: ent.metric-definition
 type: entity
 name: Metric Definition
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null
@@ -56,7 +56,7 @@ key_fields:
   holds: One country and one business line
   type: scope tag
 tags:
-- V0.3 Baseline
+- V1 Baseline
 relations:
 - field: metric_owner_employee_ref
   to: ent.employee

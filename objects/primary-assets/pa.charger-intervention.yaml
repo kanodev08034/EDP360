@@ -2,7 +2,7 @@ id: pa.charger-intervention
 type: primary-asset
 name: Charger Intervention
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -15,4 +15,4 @@ re_keyed_to: Charge Point, EVSE and the Charger Outage it answers, as of the req
 assets:
   a360.infrastructure360: built_on
 tags:
-- V0.4 Baseline
+- V1 Baseline

@@ -2,7 +2,7 @@ id: ca.ff_tie
 type: complex-asset
 name: Tie to the close
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   note: Business-unit finance; Group Finance sets the tolerance
@@ -36,4 +36,4 @@ reads_text:
 - Margin by solution and client
 - Close figures (control totals)
 tags:
-- V0.4 Baseline
+- V1 Baseline

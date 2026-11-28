@@ -2,7 +2,7 @@ id: q.q_usage
 type: question
 name: How do their people use our products?
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Benefits & Engagement

@@ -2,7 +2,7 @@ id: ent.evse-status-change
 type: entity
 name: EVSE Status Change
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -53,4 +53,4 @@ relations:
   to: ent.charging-connector
   kind: reference
 tags:
-- V0.4 Baseline
+- V1 Baseline

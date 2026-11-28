@@ -2,7 +2,7 @@ id: ca.ff_costserve
 type: complex-asset
 name: Cost to serve
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   note: Business-unit finance (D10 Finance & Invoicing)
@@ -38,4 +38,4 @@ reads_text:
 - Solution
 - Reference lists
 tags:
-- V0.4 Baseline
+- V1 Baseline

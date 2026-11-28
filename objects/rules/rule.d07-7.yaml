@@ -2,7 +2,7 @@ id: rule.d07-7
 type: rule
 name: D07.7
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -30,4 +30,4 @@ checks:
   derived: true
 decision: dr-2026-11-user360-one-person
 tags:
-- V0.4 Baseline
+- V1 Baseline

@@ -2,7 +2,7 @@ id: pa.merchant-settlement
 type: primary-asset
 name: Merchant Settlement
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -15,4 +15,4 @@ re_keyed_to: Partner Merchant, Acceptance Point
 assets:
   a360.merchant360: built_on
 tags:
-- V0.3 Baseline
+- V1 Baseline

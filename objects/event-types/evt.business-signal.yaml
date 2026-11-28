@@ -2,7 +2,7 @@ id: evt.business-signal
 type: event-type
 name: Business Signal changes
 status: baseline
-release: V0.4.1 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   consulted:
@@ -44,5 +44,5 @@ privacy:
     handling: carried
     basis: PII when the subject is a person
 derived: true
-proposal: prop.events-and-integration-profiles
+proposal: prop.v1-baseline
 source: drafted by tools/draft_events.py from ent.business-signal

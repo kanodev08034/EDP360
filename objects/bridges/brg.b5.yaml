@@ -2,7 +2,7 @@ id: brg.b5
 type: bridge
 name: Legal Entity, by tax identifier (dated)
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -16,7 +16,7 @@ entities:
 - ent.billing-account
 - ent.client-invoice
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: Client
   to: the Legal Entity, by its tax identifier — the anchor of identity

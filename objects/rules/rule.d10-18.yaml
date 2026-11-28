@@ -2,7 +2,7 @@ id: rule.d10-18
 type: rule
 name: D10.18
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   steward: null
@@ -13,7 +13,7 @@ rule: 'A Plan Figure belongs to one Business Unit, one GL Account and one month,
 severity: block
 kind: entity
 tags:
-- V0.4 Baseline
+- V1 Baseline
 entities:
 - ent.client-invoice
 - ent.client-payment

@@ -2,7 +2,7 @@ id: vs.service-case-taxonomy
 type: value-set
 name: Service case taxonomy
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -26,7 +26,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SERVICE
     label:
@@ -34,7 +34,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PARTNER_AND_MERCHANT_SUPPORT
     label:
@@ -42,7 +42,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: COMPLAINT
     label:
@@ -50,7 +50,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
 - name: type
   values:
@@ -60,7 +60,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CARD_NOT_RECEIVED
     label:
@@ -69,7 +69,7 @@ dimensions:
       es: null
       pt: null
     parent: CARD_AND_INSTRUMENT
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CARD_LOST_OR_STOLEN
     label:
@@ -78,7 +78,7 @@ dimensions:
       es: null
       pt: null
     parent: CARD_AND_INSTRUMENT
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CARD_BLOCKED
     label:
@@ -87,7 +87,7 @@ dimensions:
       es: null
       pt: null
     parent: CARD_AND_INSTRUMENT
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PIN
     label:
@@ -96,7 +96,7 @@ dimensions:
       es: null
       pt: null
     parent: CARD_AND_INSTRUMENT
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ACTIVATION
     label:
@@ -105,7 +105,7 @@ dimensions:
       es: null
       pt: null
     parent: CARD_AND_INSTRUMENT
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: LOAD_AND_BALANCE
     label:
@@ -113,7 +113,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: LOAD_MISSING
     label:
@@ -122,7 +122,7 @@ dimensions:
       es: null
       pt: null
     parent: LOAD_AND_BALANCE
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: WRONG_AMOUNT
     label:
@@ -131,7 +131,7 @@ dimensions:
       es: null
       pt: null
     parent: LOAD_AND_BALANCE
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: BALANCE_QUERY
     label:
@@ -140,7 +140,7 @@ dimensions:
       es: null
       pt: null
     parent: LOAD_AND_BALANCE
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: EXPIRY
     label:
@@ -149,7 +149,7 @@ dimensions:
       es: null
       pt: null
     parent: LOAD_AND_BALANCE
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: TRANSACTION
     label:
@@ -157,7 +157,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: DECLINED
     label:
@@ -166,7 +166,7 @@ dimensions:
       es: null
       pt: null
     parent: TRANSACTION
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: DISPUTE
     label:
@@ -175,7 +175,7 @@ dimensions:
       es: null
       pt: null
     parent: TRANSACTION
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: REFUND
     label:
@@ -184,7 +184,7 @@ dimensions:
       es: null
       pt: null
     parent: TRANSACTION
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: DOUBLE_CHARGE
     label:
@@ -193,7 +193,7 @@ dimensions:
       es: null
       pt: null
     parent: TRANSACTION
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ORDER_AND_DELIVERY
     label:
@@ -201,7 +201,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ORDER_STATUS
     label:
@@ -210,7 +210,7 @@ dimensions:
       es: null
       pt: null
     parent: ORDER_AND_DELIVERY
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: DELIVERY
     label:
@@ -219,7 +219,7 @@ dimensions:
       es: null
       pt: null
     parent: ORDER_AND_DELIVERY
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CHANGE_OF_ORDER
     label:
@@ -228,7 +228,7 @@ dimensions:
       es: null
       pt: null
     parent: ORDER_AND_DELIVERY
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: BILLING_AND_INVOICE
     label:
@@ -236,7 +236,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: INVOICE_QUERY
     label:
@@ -245,7 +245,7 @@ dimensions:
       es: null
       pt: null
     parent: BILLING_AND_INVOICE
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: INVOICE_CORRECTION
     label:
@@ -254,7 +254,7 @@ dimensions:
       es: null
       pt: null
     parent: BILLING_AND_INVOICE
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PAYMENT
     label:
@@ -263,7 +263,7 @@ dimensions:
       es: null
       pt: null
     parent: BILLING_AND_INVOICE
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ACCESS_AND_ACCOUNT
     label:
@@ -271,7 +271,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: LOGIN
     label:
@@ -280,7 +280,7 @@ dimensions:
       es: null
       pt: null
     parent: ACCESS_AND_ACCOUNT
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PASSWORD
     label:
@@ -289,7 +289,7 @@ dimensions:
       es: null
       pt: null
     parent: ACCESS_AND_ACCOUNT
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: USER_MANAGEMENT
     label:
@@ -298,7 +298,7 @@ dimensions:
       es: null
       pt: null
     parent: ACCESS_AND_ACCOUNT
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ACCEPTANCE_AND_NETWORK
     label:
@@ -306,7 +306,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MERCHANT_NOT_ACCEPTING
     label:
@@ -315,7 +315,7 @@ dimensions:
       es: null
       pt: null
     parent: ACCEPTANCE_AND_NETWORK
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: FIND_A_MERCHANT
     label:
@@ -324,7 +324,7 @@ dimensions:
       es: null
       pt: null
     parent: ACCEPTANCE_AND_NETWORK
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MERCHANT_REIMBURSEMENT
     label:
@@ -333,7 +333,7 @@ dimensions:
       es: null
       pt: null
     parent: ACCEPTANCE_AND_NETWORK
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: COMMISSION
     label:
@@ -342,7 +342,7 @@ dimensions:
       es: null
       pt: null
     parent: ACCEPTANCE_AND_NETWORK
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CONTRACT_AND_PROGRAM
     label:
@@ -350,7 +350,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CHANGE_OF_PROGRAM
     label:
@@ -359,7 +359,7 @@ dimensions:
       es: null
       pt: null
     parent: CONTRACT_AND_PROGRAM
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CANCELLATION
     label:
@@ -368,7 +368,7 @@ dimensions:
       es: null
       pt: null
     parent: CONTRACT_AND_PROGRAM
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: RENEWAL
     label:
@@ -377,7 +377,7 @@ dimensions:
       es: null
       pt: null
     parent: CONTRACT_AND_PROGRAM
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: DATA_AND_PRIVACY
     label:
@@ -385,7 +385,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: DATA_ACCESS_REQUEST
     label:
@@ -394,7 +394,7 @@ dimensions:
       es: null
       pt: null
     parent: DATA_AND_PRIVACY
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: DATA_DELETION
     label:
@@ -403,7 +403,7 @@ dimensions:
       es: null
       pt: null
     parent: DATA_AND_PRIVACY
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CONSENT
     label:
@@ -412,7 +412,7 @@ dimensions:
       es: null
       pt: null
     parent: DATA_AND_PRIVACY
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
 tags:
-- V0.3 Baseline
+- V1 Baseline

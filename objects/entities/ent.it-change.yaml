@@ -2,7 +2,7 @@ id: ent.it-change
 type: entity
 name: IT Change
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-function-owner
   note: which function holds it is to confirm
@@ -53,4 +53,4 @@ key_fields:
   holds: How to roll back
   type: text
 tags:
-- V0.3 Baseline
+- V1 Baseline

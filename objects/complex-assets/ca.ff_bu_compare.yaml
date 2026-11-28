@@ -2,7 +2,7 @@ id: ca.ff_bu_compare
 type: complex-asset
 name: Business units side by side
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   note: Group Finance
@@ -43,4 +43,4 @@ reads_text:
 - Tie to the close
 - Business Unit
 tags:
-- V0.4 Baseline
+- V1 Baseline

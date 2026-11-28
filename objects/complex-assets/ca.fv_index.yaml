@@ -2,7 +2,7 @@ id: ca.fv_index
 type: complex-asset
 name: Price against the regional index
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -28,4 +28,4 @@ reads_text:
 - Place
 - Energy Price Index
 tags:
-- V0.3 Baseline
+- V1 Baseline

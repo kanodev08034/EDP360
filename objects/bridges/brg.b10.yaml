@@ -2,7 +2,7 @@ id: brg.b10
 type: bridge
 name: Service case
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -13,7 +13,7 @@ example: 3 cases linked this quarter
 entities:
 - ent.service-case
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: The client
   to: service cases that carry the client's reference

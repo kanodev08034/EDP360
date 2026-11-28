@@ -2,7 +2,7 @@ id: q.qu_engage
 type: question
 name: How engaged is the user in the app, and what keeps them active?
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Benefits & Engagement

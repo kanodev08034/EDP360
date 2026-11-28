@@ -2,7 +2,7 @@ id: brg.bu_employer
 type: bridge
 name: Employer (dated)
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -13,7 +13,7 @@ example: B-55102 → Maison Lemaire, since 2021
 entities:
 - ent.beneficiary
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: User
   to: the employer that funds the user — the client

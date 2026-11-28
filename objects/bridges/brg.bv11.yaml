@@ -2,7 +2,7 @@ id: brg.bv11
 type: bridge
 name: Driver (dated, personal data)
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -13,7 +13,7 @@ example: Vehicle 004521 → driver D-118, since July
 entities:
 - ent.driver
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: Vehicle
   to: the driver — personal data

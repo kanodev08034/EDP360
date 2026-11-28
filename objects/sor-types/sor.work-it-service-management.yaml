@@ -2,7 +2,7 @@ id: sor.work-it-service-management
 type: sor-type
 name: Work & IT service management
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -20,4 +20,4 @@ domains:
 - dom.d05
 domains_text: D05 Work & Service Management
 tags:
-- V0.3 Baseline
+- V1 Baseline

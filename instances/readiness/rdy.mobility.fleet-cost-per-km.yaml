@@ -1,8 +1,8 @@
 id: rdy.mobility.fleet-cost-per-km
 type: readiness
 name: Mobility — Fleet cost per km
-status: draft
-release: V0.3 Baseline
+status: baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility

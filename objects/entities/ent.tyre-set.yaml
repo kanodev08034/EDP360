@@ -2,7 +2,7 @@ id: ent.tyre-set
 type: entity
 name: Tyre Set
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -42,4 +42,4 @@ relations:
   to: ent.vehicle
   kind: reference
 tags:
-- V0.3 Baseline
+- V1 Baseline

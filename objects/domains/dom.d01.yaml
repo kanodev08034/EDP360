@@ -2,7 +2,7 @@ id: dom.d01
 type: domain
 name: D01 Knowledge & Content
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null

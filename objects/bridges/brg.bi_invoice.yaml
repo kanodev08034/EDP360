@@ -2,7 +2,7 @@ id: brg.bi_invoice
 type: bridge
 name: Client Invoice line
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -14,7 +14,7 @@ entities:
 - ent.charging-session
 - ent.client-invoice
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: Each charging session at the site
   to: the invoice line on which each charge was billed

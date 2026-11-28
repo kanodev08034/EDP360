@@ -2,7 +2,7 @@ id: ca.fv_budget
 type: complex-asset
 name: Cost by site and cost centre
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -33,4 +33,4 @@ reads_text:
 - Transaction
 - Client Invoice
 tags:
-- V0.3 Baseline
+- V1 Baseline

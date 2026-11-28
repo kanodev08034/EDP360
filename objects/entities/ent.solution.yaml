@@ -2,7 +2,7 @@ id: ent.solution
 type: entity
 name: Solution
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null
@@ -47,4 +47,4 @@ key_fields:
   value_sets:
   - vs.price-type
 tags:
-- V0.3 Baseline
+- V1 Baseline

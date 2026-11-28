@@ -2,7 +2,7 @@ id: pa.gl-account
 type: primary-asset
 name: GL Account
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null
@@ -12,4 +12,4 @@ class: reference
 kind: Conformed reference
 versioning: Versioned; from its System of Record
 tags:
-- V0.3 Baseline
+- V1 Baseline

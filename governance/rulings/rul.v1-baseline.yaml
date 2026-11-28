@@ -1,0 +1,39 @@
+id: rul.v1-baseline
+type: ruling
+name: The V1 Baseline — the whole model, with every decision in force
+decided_by: GC
+decided_on: '2026-11-28'
+option: GC instruction
+decisions:
+- 'Model as code (1 B · 2 A · 3 A · 4 B): the model is mastered in Git, one file per object; the catalogue only receives
+  projections from each release.'
+- 'Standards conformance (A): EV charging, card payments, e-invoice, fuels and vehicles follow their standards.'
+- 'Reference values, quality checks and system bindings (1 A · 2 A · 3 A · 4 A · 5 A), and the values taken from a standard
+  (6 A).'
+- 'Agentic lineage (A): tools, use cases and readiness are objects of the model. Agentic reconciliation R1 A · R2 A · R3 A
+  · R4 A · R5 A · R6 A.'
+- 'Freshness pulled by the questions (F1 A · F2 A · F3 A): the strictest question a System of Record feeds sets its target
+  freshness.'
+- 'Freshness review (R1 A · R2 A · R3 A): agent-facing tools pull freshness; a faster binding is kept only when justified;
+  the User360 wording.'
+- 'The charging-infrastructure 360 is EVinfra360.'
+- 'Vehicle360 and EVinfra360 review (R1 A · R2 A · R3 A · R4 A): EV charging bound in its own Mobility instance; Energy cost
+  per km and Cost per km; go-live checked once a day; two Vehicle360 questions.'
+- 'Bridges and network review (B1 A · B2 A · N1 A · N2 A): bridges reclassified and completed; Merchant360; partners in
+  Client360.'
+- 'Reference values: instances carry no country until a business unit takes one up. The national codes (tax identifiers,
+  payment schemes) are valid beneath their group frame.'
+- 'One naming convention across every domain (framework/naming-rules.yaml), and the finance Systems of Record.'
+- 'EVinfra360 reliability; a certification score from A to E on each Primary asset; a Plan Figure for budget and forecast,
+  never used to build actuals; Finance360 and the six 360s in three groups.'
+- 'An event type for every entity; a default integration for Salesforce, Jira and Confluence & SharePoint; each business
+  line''s entities bound only in its own instance.'
+- 'The gate items from the eighteen practices (2, 3, 5, 12, 13, 16, 17) on uc.sparky-sales.'
+- 'V1: every object is baseline, drafts included (bindings, readiness, tools, the use case). Every reference value is valid
+  from 2026-11-28, the proposed ones included. Earlier releases, proposals, rulings and the V0 snapshots in docs/ are not
+  kept; the git history holds them.'
+proposals:
+- prop.v1-baseline
+decision_record: chat:edp360-model-2026-11-28
+register_number: null
+applied_in: rel.v1-baseline

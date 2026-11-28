@@ -2,7 +2,7 @@ id: ca.fm_active
 type: complex-asset
 name: Merchant activity and volume trend
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.network-manager
   business_line: Benefits & Engagement

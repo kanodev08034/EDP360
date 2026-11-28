@@ -2,7 +2,7 @@ id: evt.client-payment
 type: event-type
 name: Client Payment changes
 status: baseline
-release: V0.4.1 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -52,5 +52,5 @@ privacy:
     handling: carried
     basis: business-sensitive
 derived: true
-proposal: prop.events-and-integration-profiles
+proposal: prop.v1-baseline
 source: drafted by tools/draft_events.py from ent.client-payment

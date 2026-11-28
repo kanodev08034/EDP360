@@ -2,7 +2,7 @@ id: pa.digital-usage-event
 type: primary-asset
 name: Digital Usage Event
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -18,4 +18,4 @@ assets:
   a360.merchant360: reads
   a360.infrastructure360: reads
 tags:
-- V0.3 Baseline
+- V1 Baseline

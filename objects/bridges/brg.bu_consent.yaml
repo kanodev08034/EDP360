@@ -2,7 +2,7 @@ id: brg.bu_consent
 type: bridge
 name: Consent (dated)
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -13,7 +13,7 @@ example: 'Personalised offers: granted since March 2026'
 entities:
 - ent.consent
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: User
   to: the user's consents, per purpose and channel — personal data

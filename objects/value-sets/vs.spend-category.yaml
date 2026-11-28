@@ -2,7 +2,7 @@ id: vs.spend-category
 type: value-set
 name: Spend category
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   steward: role.register-steward
@@ -22,4 +22,4 @@ external:
 proposal_basis: UNSPSC, the United Nations Standard Products and Services Code
 dimensions: []
 tags:
-- V0.3 Baseline
+- V1 Baseline

@@ -2,7 +2,7 @@ id: ca.ff_revenue_mix
 type: complex-asset
 name: Revenue by solution and client segment
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   note: Business-unit finance (D10 Finance & Invoicing)
@@ -34,4 +34,4 @@ reads_text:
 - Solution
 - Client
 tags:
-- V0.4 Baseline
+- V1 Baseline

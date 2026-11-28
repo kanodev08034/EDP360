@@ -2,7 +2,7 @@ id: q.qv_price
 type: question
 name: Am I paying too much per litre or per kWh?
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility

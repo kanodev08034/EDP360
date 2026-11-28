@@ -2,7 +2,7 @@ id: ent.knowledge-article
 type: entity
 name: Knowledge Article
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null
@@ -52,7 +52,7 @@ key_fields:
   holds: The address an agent cites
   type: uri
 tags:
-- V0.3 Baseline
+- V1 Baseline
 relations:
 - field: content_owner_employee_ref
   to: ent.employee

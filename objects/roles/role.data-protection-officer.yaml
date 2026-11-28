@@ -2,7 +2,7 @@ id: role.data-protection-officer
 type: role
 name: Data protection officer
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.productops-head
   steward: null

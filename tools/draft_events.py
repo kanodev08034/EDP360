@@ -65,7 +65,7 @@ for e in sorted(by["entity"].values(), key=lambda e: e["id"]):
          "payload": "the full record, its key fields, with the envelope",
          "change_kinds": ["created", "updated", "closed"], "transitions": tr,
          **({"gaps": gaps(e, tr)} if gaps(e, tr) else {}),
-         "privacy": {"level": level, "fields": fields}, "derived": True, "proposal": "prop.events-and-integration-profiles",
+         "privacy": {"level": level, "fields": fields}, "derived": True,
          "source": f"drafted by tools/draft_events.py from {e['id']}"}
     yaml.safe_dump(o, open(path, "w"), sort_keys=False, allow_unicode=True, width=120); n += 1
 print(f"{n} event types drafted")

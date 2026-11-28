@@ -2,7 +2,7 @@ id: chk.declared-links-resolve
 type: check
 name: Declared links resolve
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null

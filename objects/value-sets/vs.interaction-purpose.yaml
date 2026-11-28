@@ -2,7 +2,7 @@ id: vs.interaction-purpose
 type: value-set
 name: Interaction purpose
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -24,7 +24,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PROSPECTING
     label:
@@ -33,7 +33,7 @@ dimensions:
       es: null
       pt: null
     parent: COMMERCIAL
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: SALE
     label:
@@ -42,7 +42,7 @@ dimensions:
       es: null
       pt: null
     parent: COMMERCIAL
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: RENEWAL
     label:
@@ -51,7 +51,7 @@ dimensions:
       es: null
       pt: null
     parent: COMMERCIAL
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: ONBOARDING
     label:
@@ -60,7 +60,7 @@ dimensions:
       es: null
       pt: null
     parent: COMMERCIAL
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CARE
     label:
@@ -68,7 +68,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: REQUEST
     label:
@@ -77,7 +77,7 @@ dimensions:
       es: null
       pt: null
     parent: CARE
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: COMPLAINT
     label:
@@ -86,7 +86,7 @@ dimensions:
       es: null
       pt: null
     parent: CARE
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: INCIDENT
     label:
@@ -95,7 +95,7 @@ dimensions:
       es: null
       pt: null
     parent: CARE
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: COLLECTIONS
     label:
@@ -104,7 +104,7 @@ dimensions:
       es: null
       pt: null
     parent: CARE
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
 tags:
-- V0.3 Baseline
+- V1 Baseline

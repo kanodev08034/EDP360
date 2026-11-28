@@ -2,7 +2,7 @@ id: q.qu_held
 type: question
 name: Who is this user, and which of our solutions do they hold and use?
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Benefits & Engagement

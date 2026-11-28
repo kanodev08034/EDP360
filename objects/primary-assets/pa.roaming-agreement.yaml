@@ -2,7 +2,7 @@ id: pa.roaming-agreement
 type: primary-asset
 name: Roaming Agreement
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -15,4 +15,4 @@ re_keyed_to: the partner's Legal Entity
 assets:
   a360.infrastructure360: reads
 tags:
-- V0.3 Baseline
+- V1 Baseline

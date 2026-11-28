@@ -2,7 +2,7 @@ id: a360.infrastructure360
 type: asset-360
 name: EVinfra360
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -28,7 +28,7 @@ primary_assets:
   entities:
   - ent.charging-site
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pi_cp
   primary_asset: pa.charge-point
   name: Charge Point
@@ -46,7 +46,7 @@ primary_assets:
   entities:
   - ent.charge-point
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pi_evse
   primary_asset: pa.evse
   name: EVSE
@@ -64,7 +64,7 @@ primary_assets:
   entities:
   - ent.evse
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pi_connector
   primary_asset: pa.charging-connector
   name: Charging Connector
@@ -82,7 +82,7 @@ primary_assets:
   entities:
   - ent.charging-connector
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pi_session
   primary_asset: pa.charging-session
   name: Charging Session
@@ -100,7 +100,7 @@ primary_assets:
   entities:
   - ent.charging-session
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pi_token
   primary_asset: pa.charge-token
   name: Charge Token
@@ -118,7 +118,7 @@ primary_assets:
   entities:
   - ent.charge-token
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pi_driver
   primary_asset: pa.driver
   name: Driver
@@ -136,7 +136,7 @@ primary_assets:
   entities:
   - ent.driver
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pi_vehicle
   primary_asset: pa.vehicle
   name: Vehicle
@@ -154,7 +154,7 @@ primary_assets:
   entities:
   - ent.vehicle
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pi_owner
   primary_asset: pa.client
   name: Client
@@ -172,7 +172,7 @@ primary_assets:
   entities:
   - ent.client
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pi_le
   primary_asset: pa.legal-entity
   name: Legal Entity
@@ -191,7 +191,7 @@ primary_assets:
   entities:
   - ent.legal-entity
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pi_place
   primary_asset: pa.place
   name: Place
@@ -210,7 +210,7 @@ primary_assets:
   entities:
   - ent.place
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pi_unit
   primary_asset: pa.client-unit
   name: Client Unit
@@ -228,7 +228,7 @@ primary_assets:
   entities:
   - ent.client-unit
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pi_ap
   primary_asset: pa.acceptance-point
   name: Acceptance Point
@@ -246,7 +246,7 @@ primary_assets:
   entities:
   - ent.acceptance-point
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pi_signal
   primary_asset: pa.business-signal
   name: Business Signal
@@ -263,7 +263,7 @@ primary_assets:
   entities:
   - ent.business-signal
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pi_txn
   primary_asset: pa.transaction
   name: Transaction
@@ -281,7 +281,7 @@ primary_assets:
   entities:
   - ent.transaction
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pi_invoice
   primary_asset: pa.client-invoice
   name: Client Invoice
@@ -299,7 +299,7 @@ primary_assets:
   entities:
   - ent.client-invoice
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: ri_tariff
   value_sets:
   - vs.energy-tariffs-time-of-use-prices-grid-fees
@@ -319,7 +319,7 @@ primary_assets:
   - reference_data_register
   entities: []
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: ri_co2
   value_sets:
   - vs.co2-factors
@@ -338,7 +338,7 @@ primary_assets:
   - reference_data_register
   entities: []
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: ri_ref
   value_sets:
   - vs.charging-connector-standard
@@ -359,7 +359,7 @@ primary_assets:
   - reference_data_register
   entities: []
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: bi_place
   bridge: brg.bi_place
 - local_id: bi_owner
@@ -391,7 +391,7 @@ primary_assets:
   entities:
   - ent.evse-status-change
   tags:
-  - V0.4 Baseline
+  - V1 Baseline
 - local_id: pi_payout
   primary_asset: pa.site-owner-payout
   name: Site Owner Payout
@@ -408,7 +408,7 @@ primary_assets:
   entities:
   - ent.site-owner-payout
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pi_reimb
   primary_asset: pa.home-charging-reimbursement
   name: Home-Charging Reimbursement
@@ -426,7 +426,7 @@ primary_assets:
   entities:
   - ent.home-charging-reimbursement
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pi_roamagr
   primary_asset: pa.roaming-agreement
   name: Roaming Agreement
@@ -444,7 +444,7 @@ primary_assets:
   entities:
   - ent.roaming-agreement
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pi_roamset
   primary_asset: pa.roaming-settlement
   name: Roaming Settlement
@@ -462,7 +462,7 @@ primary_assets:
   entities:
   - ent.roaming-settlement
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pi_energy
   primary_asset: pa.energy-supply-invoice
   name: Energy Supply Invoice
@@ -479,7 +479,7 @@ primary_assets:
   entities:
   - ent.energy-supply-invoice
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pi_pevent
   primary_asset: pa.digital-usage-event
   name: Digital Usage Event
@@ -497,7 +497,7 @@ primary_assets:
   entities:
   - ent.digital-usage-event
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pi_outage
   primary_asset: pa.charger-outage
   name: Charger Outage
@@ -517,7 +517,7 @@ primary_assets:
   - ent.evse-status-change
   - ent.charger-intervention
   tags:
-  - V0.4 Baseline
+  - V1 Baseline
 - local_id: pi_visit
   primary_asset: pa.charging-visit
   name: Charging Visit
@@ -538,7 +538,7 @@ primary_assets:
   - ent.evse-status-change
   - ent.charge-token
   tags:
-  - V0.4 Baseline
+  - V1 Baseline
 - local_id: pi_interv
   primary_asset: pa.charger-intervention
   name: Charger Intervention
@@ -556,7 +556,7 @@ primary_assets:
   entities:
   - ent.charger-intervention
   tags:
-  - V0.4 Baseline
+  - V1 Baseline
 - local_id: pi_interval
   primary_asset: pa.charging-energy-interval
   name: Charging Energy Interval
@@ -574,9 +574,9 @@ primary_assets:
   entities:
   - ent.charging-energy-interval
   tags:
-  - V0.4 Baseline
+  - V1 Baseline
 tags:
-- V0.4 Baseline
+- V1 Baseline
 group: mobility
 anchor:
   key: The EVSE uid with the operator party; the platform identity and serial for the charge point; the Place for the site

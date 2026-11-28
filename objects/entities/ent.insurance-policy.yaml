@@ -2,7 +2,7 @@ id: ent.insurance-policy
 type: entity
 name: Insurance Policy
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -51,4 +51,4 @@ relations:
   to: ent.legal-entity
   kind: reference
 tags:
-- V0.3 Baseline
+- V1 Baseline

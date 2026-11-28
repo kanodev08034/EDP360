@@ -2,7 +2,7 @@ id: q.qv_replace
 type: question
 name: Should I keep or replace this vehicle?
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility

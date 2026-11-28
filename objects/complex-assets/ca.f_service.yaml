@@ -2,7 +2,7 @@ id: ca.f_service
 type: complex-asset
 name: Service health
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.service-owner
   business_line: Benefits & Engagement
@@ -26,4 +26,4 @@ reads_text:
 - Interaction
 - Service case
 tags:
-- V0.3 Baseline
+- V1 Baseline

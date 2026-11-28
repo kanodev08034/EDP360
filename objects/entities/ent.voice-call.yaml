@@ -2,7 +2,7 @@ id: ent.voice-call
 type: entity
 name: Voice Call
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -63,4 +63,4 @@ relations:
   to: ent.client-contact
   kind: reference
 tags:
-- V0.3 Baseline
+- V1 Baseline

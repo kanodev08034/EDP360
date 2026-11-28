@@ -2,7 +2,7 @@ id: ca.fu_employer
 type: complex-asset
 name: Employer insight, anonymised
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.account-manager
   business_line: Benefits & Engagement
@@ -30,4 +30,4 @@ reads_text:
 - Sign-in
 - Survey Response
 tags:
-- V0.3 Baseline
+- V1 Baseline

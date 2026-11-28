@@ -2,7 +2,7 @@ id: ca.fi_merchant
 type: complex-asset
 name: Site as a place of acceptance
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   steward: role.identity-steward
   meaning_owner: null
@@ -31,4 +31,4 @@ reads_text:
 - Acceptance Point
 - Acceptance point at the same Place
 tags:
-- V0.3 Baseline
+- V1 Baseline

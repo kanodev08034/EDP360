@@ -2,7 +2,7 @@ id: a360.user360
 type: asset-360
 name: User360
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Benefits & Engagement
@@ -30,7 +30,7 @@ primary_assets:
   entities:
   - ent.beneficiary
   tags:
-  - V0.4 Baseline
+  - V1 Baseline
 - local_id: pu_card
   primary_asset: pa.card
   name: Card
@@ -48,7 +48,7 @@ primary_assets:
   entities:
   - ent.card
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pu_program
   primary_asset: pa.client-program
   name: Client Program
@@ -66,7 +66,7 @@ primary_assets:
   entities:
   - ent.client-program
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pu_client
   primary_asset: pa.client
   name: Client
@@ -84,7 +84,7 @@ primary_assets:
   entities:
   - ent.client
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pu_solution
   primary_asset: pa.solution
   name: Solution
@@ -101,7 +101,7 @@ primary_assets:
   entities:
   - ent.solution
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pu_dacc
   primary_asset: pa.digital-account
   name: Digital Account
@@ -118,7 +118,7 @@ primary_assets:
   entities:
   - ent.digital-account
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pu_ap
   primary_asset: pa.acceptance-point
   name: Acceptance Point
@@ -137,7 +137,7 @@ primary_assets:
   - ent.acceptance-point
   - ent.partner-merchant
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pu_place
   primary_asset: pa.place
   name: Place
@@ -156,7 +156,7 @@ primary_assets:
   entities:
   - ent.place
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pu_reco
   primary_asset: pa.recommendation
   name: Recommendation
@@ -173,7 +173,7 @@ primary_assets:
   entities:
   - ent.recommendation
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pu_txn
   primary_asset: pa.transaction
   name: Transaction
@@ -191,7 +191,7 @@ primary_assets:
   entities:
   - ent.transaction
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pu_signin
   primary_asset: pa.sign-in
   name: Sign-in
@@ -208,7 +208,7 @@ primary_assets:
   entities:
   - ent.sign-in
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pu_pevent
   primary_asset: pa.digital-usage-event
   name: Digital Usage Event
@@ -226,7 +226,7 @@ primary_assets:
   entities:
   - ent.digital-usage-event
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pu_feedback
   primary_asset: pa.survey-response
   name: Survey Response
@@ -244,7 +244,7 @@ primary_assets:
   entities:
   - ent.survey-response
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pu_consent
   primary_asset: pa.consent
   name: Consent
@@ -263,7 +263,7 @@ primary_assets:
   entities:
   - ent.consent
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: ru_ref
   value_sets:
   - vs.merchant-category
@@ -284,7 +284,7 @@ primary_assets:
   - reference_data_register
   entities: []
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: bu_card
   bridge: brg.bu_card
 - local_id: bu_employer
@@ -314,7 +314,7 @@ primary_assets:
   entities:
   - ent.card-balance-snapshot
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pu_offer
   primary_asset: pa.marketing-offer
   name: Marketing Offer
@@ -332,7 +332,7 @@ primary_assets:
   entities:
   - ent.marketing-offer
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pu_activation
   primary_asset: pa.marketing-activation-event
   name: Marketing Activation Event
@@ -350,7 +350,7 @@ primary_assets:
   entities:
   - ent.marketing-activation-event
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pu_audience
   primary_asset: pa.marketing-audience
   name: Marketing Audience
@@ -368,7 +368,7 @@ primary_assets:
   entities:
   - ent.marketing-audience
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - local_id: pu_basket
   primary_asset: pa.basket-line
   name: Basket Line
@@ -386,10 +386,10 @@ primary_assets:
   entities:
   - ent.basket-line
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 tags:
-- V0.3 Baseline
-- V0.4 Baseline
+- V1 Baseline
+- V1 Baseline
 group: benefits_engagement
 anchor:
   key: National identity number where the law allows, used only to match

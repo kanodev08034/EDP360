@@ -1,0 +1,29 @@
+id: rel.v1-baseline
+type: release
+name: V1 Baseline
+date: '2026-11-28'
+status: baseline
+decided_by: GC
+rulings:
+- rul.v1-baseline
+counts:
+  entities: 95
+  canonical_entities: 74
+  group_references: 21
+  by_class:
+    master: 33
+    event: 19
+    reference: 9
+    document: 34
+  generic_sor_types: 39
+  bundles: 10
+  entities_alone: 68
+  rules: 115
+  rules_by_kind:
+    bundle: 12
+    entity: 67
+    reference: 36
+  common_rules: 13
+  key_fields: 903
+summary: 'The first version of the canonical model. Every object is baseline and carries the release V1 Baseline; every
+  reference value is valid from 2026-11-28. One ruling, rul.v1-baseline, holds every decision in force.'

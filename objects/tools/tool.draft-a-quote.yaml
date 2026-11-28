@@ -2,7 +2,7 @@ id: tool.draft-a-quote
 type: tool
 name: Draft a quote
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each

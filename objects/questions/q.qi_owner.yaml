@@ -2,7 +2,7 @@ id: q.qi_owner
 type: question
 name: Who owns and hosts each site, and is it also a client or a merchant we already know?
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility

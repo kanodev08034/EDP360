@@ -2,7 +2,7 @@ id: pa.evse-status-change
 type: primary-asset
 name: EVSE Status Change
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -15,4 +15,4 @@ re_keyed_to: Charging Connector → EVSE → Charge Point → Charging Site, as 
 assets:
   a360.infrastructure360: built_on
 tags:
-- V0.4 Baseline
+- V1 Baseline

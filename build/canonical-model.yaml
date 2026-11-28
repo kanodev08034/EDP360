@@ -1,8 +1,8 @@
 meta:
-  title: Edenred canonical model — V0.4.1 Baseline
+  title: Edenred canonical model — V1 Baseline
   description: 'Entities, generic Systems of Record, reference lists, bundles and rules, Primary assets and the Complex assets of six 360s in three groups, named under one convention across every domain.
     A starting point, to validate on real use cases: every design is a proposal.'
-  version: V0.4.1 Baseline
+  version: V1 Baseline
   date: '2026-11-28'
   status: baseline
   owner: Head of Assets Engineering & Acceleration
@@ -10,11 +10,10 @@ meta:
     a time.
   rule: No vendor name outside bindings, products and declared systems of record.
   baseline:
-    tag: V0.4.1 Baseline
+    tag: V1 Baseline
     date: '2026-11-28'
-    previous: V0.4 Baseline
-    scope: 'V0.4 Baseline, with two rulings applied: an event type for every entity and a default integration for Salesforce, Jira and Confluence & SharePoint; and each business line''s entities bound only
-      in its own instance. The objects they change carry the release V0.4.1 Baseline; every other object is as in V0.4 Baseline.'
+    scope: The first version of the model. Every object is baseline and carries the release V1 Baseline; every reference value is valid from 2026-11-28. One ruling, rul.v1-baseline, holds every decision
+      in force.
   counts:
     entities: 95
     canonical_entities: 74
@@ -5388,7 +5387,7 @@ domains:
     client360_bundle: false
     why: Vehicles and charging belong to Vehicle360 and EVinfra360; the bridge Client ↔ Vehicle is owned by Vehicle360
     tags:
-    - V0.4 Baseline
+    - V1 Baseline
     mcp_server:
       market_anchor: null
       implementation: []
@@ -5650,7 +5649,7 @@ generic_systems_of_record:
       - Beneficiary
       domains: D07 Cards, Programs & Users
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     billing_subscription:
       name: Billing & subscription
       group: Money
@@ -5659,7 +5658,7 @@ generic_systems_of_record:
       - Subscription
       domains: D09 Billing & Subscription
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     business_verification:
       name: Business verification (KYB)
       group: Customer lifecycle
@@ -5667,7 +5666,7 @@ generic_systems_of_record:
       - Business Verification
       domains: D03 Enterprise Data & Referential
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     charger_events:
       name: Charger events (OCPP)
       group: Instruments, programs and operations
@@ -5676,7 +5675,7 @@ generic_systems_of_record:
       - Charging Energy Interval
       domains: D13 Fleet & Telematics
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     consent:
       name: Consent & preferences
       group: Customer lifecycle
@@ -5684,7 +5683,7 @@ generic_systems_of_record:
       - Consent
       domains: D12 Marketing, Prospects & Leads
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     contact_centre:
       name: Contact centre (calls)
       group: Customer lifecycle
@@ -5692,7 +5691,7 @@ generic_systems_of_record:
       - Voice Call
       domains: D11 Customer & Service
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     contract_management:
       name: Contract management
       group: Customer lifecycle
@@ -5701,7 +5700,7 @@ generic_systems_of_record:
       - Roaming Agreement
       domains: D08 B2B Commerce & Contracts
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     conversations:
       name: Conversations (messaging and agent conversations)
       group: Customer lifecycle
@@ -5709,7 +5708,7 @@ generic_systems_of_record:
       - Written Conversation
       domains: D11 Customer & Service
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     customer_feedback:
       name: Customer feedback (surveys)
       group: Customer lifecycle
@@ -5717,7 +5716,7 @@ generic_systems_of_record:
       - Survey Response
       domains: D11 Customer & Service
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     customer_identity_access:
       name: Customer identity & access
       group: Digital channels
@@ -5726,7 +5725,7 @@ generic_systems_of_record:
       - Sign-in
       domains: D02 Governance & Controls
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     customer_service:
       name: Customer service
       group: Customer lifecycle
@@ -5734,7 +5733,7 @@ generic_systems_of_record:
       - Service Case
       domains: D11 Customer & Service
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     ev_charging:
       name: Charge point management and e-mobility service (CPMS / eMSP)
       group: Instruments, programs and operations
@@ -5750,7 +5749,7 @@ generic_systems_of_record:
       - Charger Intervention
       domains: D13 Fleet & Telematics · D07 Cards, Programs & Users · D10 Finance & Invoicing · D06 Payments & Settlement
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     expense_management:
       name: Expense management
       group: Money
@@ -5758,7 +5757,7 @@ generic_systems_of_record:
       - Expense Report
       domains: D10 Finance & Invoicing
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     fleet_management:
       name: Fleet management
       group: Instruments, programs and operations
@@ -5775,7 +5774,7 @@ generic_systems_of_record:
       - Home-Charging Reimbursement
       domains: D13 Fleet & Telematics · D07 Cards, Programs & Users
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     general_ledger:
       name: General ledger
       group: Money
@@ -5789,7 +5788,7 @@ generic_systems_of_record:
       - Supplier Invoice
       domains: D10 Finance & Invoicing
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     human_resources:
       name: Human resources
       group: Internal and data
@@ -5798,7 +5797,7 @@ generic_systems_of_record:
       - Organisation Unit
       domains: D04 People & Collaboration
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     identity_registry:
       name: Identity registry
       group: Internal and data
@@ -5807,7 +5806,7 @@ generic_systems_of_record:
       - Place
       domains: D03 Enterprise Data & Referential
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     invoicing_receivables:
       name: Invoicing & receivables
       group: Money
@@ -5816,7 +5815,7 @@ generic_systems_of_record:
       - Client Payment
       domains: D10 Finance & Invoicing
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     knowledge_documents:
       name: Knowledge & documents
       group: Internal and data
@@ -5825,7 +5824,7 @@ generic_systems_of_record:
       - Workplace Document
       domains: D01 Knowledge & Content · D04 People & Collaboration
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     marketing:
       name: Marketing and activation
       group: Customer lifecycle
@@ -5836,7 +5835,7 @@ generic_systems_of_record:
       - Marketing Offer
       domains: D12 Marketing, Prospects & Leads
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     merchant_acquiring_settlement:
       name: Merchant acquiring & settlement
       group: Instruments, programs and operations
@@ -5847,7 +5846,7 @@ generic_systems_of_record:
       - Basket Line
       domains: D06 Payments & Settlement
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     metric_semantic_catalogue:
       name: Metric & semantic catalogue
       group: Internal and data
@@ -5855,7 +5854,7 @@ generic_systems_of_record:
       - Metric Definition
       domains: D03 Enterprise Data & Referential
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     order_capture:
       name: Order capture
       group: Offer, pricing and orders
@@ -5863,7 +5862,7 @@ generic_systems_of_record:
       - Sales Order
       domains: D08 B2B Commerce & Contracts
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     order_management:
       name: Order management
       group: Offer, pricing and orders
@@ -5871,7 +5870,7 @@ generic_systems_of_record:
       - Final Order
       domains: D08 B2B Commerce & Contracts
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     performance_management:
       name: Performance management
       group: Money
@@ -5880,7 +5879,7 @@ generic_systems_of_record:
       - Plan Figure
       domains: D03 Enterprise Data & Referential
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     pricing_rating:
       name: Pricing & rating
       group: Offer, pricing and orders
@@ -5888,7 +5887,7 @@ generic_systems_of_record:
       - Price List
       domains: D08 B2B Commerce & Contracts
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     procurement:
       name: Procurement
       group: Money
@@ -5897,7 +5896,7 @@ generic_systems_of_record:
       - Purchase Order
       domains: D10 Finance & Invoicing
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     product_analytics:
       name: Product analytics
       group: Digital channels
@@ -5905,7 +5904,7 @@ generic_systems_of_record:
       - Digital Usage Event
       domains: D11 Customer & Service
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     product_catalogue:
       name: Product catalogue
       group: Offer, pricing and orders
@@ -5913,7 +5912,7 @@ generic_systems_of_record:
       - Solution
       domains: D03 Enterprise Data & Referential
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     program_card_management:
       name: Program & card management (issuing)
       group: Instruments, programs and operations
@@ -5924,7 +5923,7 @@ generic_systems_of_record:
       - Card Balance Snapshot
       domains: D07 Cards, Programs & Users · D11 Customer & Service
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     recommendation_log:
       name: Recommendation log
       group: Internal and data
@@ -5932,7 +5931,7 @@ generic_systems_of_record:
       - Recommendation
       domains: D03 Enterprise Data & Referential
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     reference_data_register:
       name: Reference-data register
       group: Internal and data
@@ -5942,7 +5941,7 @@ generic_systems_of_record:
       - Value sets of the register, the Edenred Reference Framework among them (not entities)
       domains: D03 Enterprise Data & Referential
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     sales:
       name: Sales
       group: Customer lifecycle
@@ -5957,7 +5956,7 @@ generic_systems_of_record:
       - Sales Activity
       domains: D11 Customer & Service · D12 Marketing, Prospects & Leads · D08 B2B Commerce & Contracts
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     signal_register:
       name: Signal register
       group: Internal and data
@@ -5965,7 +5964,7 @@ generic_systems_of_record:
       - Business Signal
       domains: D03 Enterprise Data & Referential
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     telematics:
       name: Telematics
       group: Instruments, programs and operations
@@ -5973,7 +5972,7 @@ generic_systems_of_record:
       - Telematics Device
       domains: D13 Fleet & Telematics
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     toll_services:
       name: Toll services
       group: Instruments, programs and operations
@@ -5981,7 +5980,7 @@ generic_systems_of_record:
       - Toll Tag
       domains: D07 Cards, Programs & Users
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     transaction_processing:
       name: Transaction processing
       group: Instruments, programs and operations
@@ -5989,7 +5988,7 @@ generic_systems_of_record:
       - Transaction
       domains: D06 Payments & Settlement
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     work_it_service_management:
       name: Work & IT service management
       group: Internal and data
@@ -6003,7 +6002,7 @@ generic_systems_of_record:
       - Software Licence
       domains: D05 Work & Service Management
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     workplace_facilities:
       name: Workplace & facilities
       group: Internal and data
@@ -6011,7 +6010,7 @@ generic_systems_of_record:
       - Office
       domains: D04 People & Collaboration
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
   external_reference:
     official_register:
       name: Official register
@@ -6067,7 +6066,7 @@ entities:
       kind: located
       note: Points to a Place, decided at Primary.
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     standard: ISO 8583 / ISO 20022 acceptor and terminal identifiers; ISO 18245 merchant category
     conformance: conforms
   Accounting Entry:
@@ -6126,7 +6125,7 @@ entities:
       to: Solution
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Application:
     definition: A software application Edenred runs or subscribes to, with its owner, its instances and the System-of-Record roles it plays. The systems listed in the model are its first entries.
     group: F
@@ -6163,7 +6162,7 @@ entities:
       to: Employee
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Basket Line:
     definition: One product line of a purchase — what was bought, in which category, for how much — received from a partner merchant under a data contract. Counted in groups only, never shown for one person.
     group: C
@@ -6203,7 +6202,7 @@ entities:
       to: Transaction
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     standard: GS1 GTIN and GPC product codes
     conformance: not yet checked
   Beneficiary:
@@ -6288,7 +6287,7 @@ entities:
       to: Consent
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Billing Account:
     definition: The account a Subscription bills against.
     group: C
@@ -6345,7 +6344,7 @@ entities:
       to: Client
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Business Signal:
     definition: 'A change we observe about something we track, inside or outside Edenred, recorded so that it can raise an alert: an insolvency notice, a change of director, a card blocked for fraud, a
       charger going offline, a competitor''s price change. Observed signals come from a source or a data provider; derived signals come from our own models, such as a score crossing a threshold, and say
@@ -6430,7 +6429,7 @@ entities:
       to: EVSE
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Business Unit:
     definition: 'How Edenred organises and owns: a business line in a country, or a group of countries (for example a Benefits & Engagement business unit). It is a management view, not a legal one; it is
       linked, with dates, to the Edenred Companies that run it. Ownership runs Group → business line → Business Unit. It is not the operational business unit of the finance system, which processes transactions;
@@ -6478,7 +6477,7 @@ entities:
       to: Edenred Company
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Business Verification:
     definition: The check of a Client's or Partner Merchant's identity and legitimacy (KYB) and its decision — automated first, a person by exception.
     group: B
@@ -6523,7 +6522,7 @@ entities:
       to: Partner Merchant
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Card Balance Snapshot:
     definition: The balance left on a card or a wallet at a given time, as the issuing platform reports it. It replaces working the balance out from loads and purchases.
     group: C
@@ -6564,7 +6563,7 @@ entities:
       to: Client Program
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Card:
     definition: A physical or virtual card issued under a Client Program — meal, food, gift, fuel or multi-energy. Toll tags and charge tokens are separate instruments.
     group: C
@@ -6629,7 +6628,7 @@ entities:
       to: Driver
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Charge Point:
     definition: One physical charging station.
     group: D
@@ -6668,7 +6667,7 @@ entities:
       to: Charging Site
       kind: reference
     tags:
-    - V0.4 Baseline
+    - V1 Baseline
     standard: OCPP 2.1 (IEC 63584-210) charging station
     conformance: not yet checked
   Charge Token:
@@ -6722,7 +6721,7 @@ entities:
       to: Vehicle
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     standard: OCPI Tokens
     conformance: conforms
   Charger Intervention:
@@ -6792,7 +6791,7 @@ entities:
       to: EVSE
       kind: reference
     tags:
-    - V0.4 Baseline
+    - V1 Baseline
   Charging Connector:
     definition: One plug on an EVSE.
     group: D
@@ -6840,7 +6839,7 @@ entities:
       kind: reference
       note: Each connector belongs to one EVSE (the charging hierarchy).
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     standard: OCPI Connector; IEC 62196 plug types
     conformance: conforms
   Charging Energy Interval:
@@ -6878,7 +6877,7 @@ entities:
       to: Charging Session
       kind: reference
     tags:
-    - V0.4 Baseline
+    - V1 Baseline
     standard: OCPP meter values; OCPI charging periods split by tariff, not by time — to check at binding
     conformance: conforms
   Charging Session:
@@ -6974,7 +6973,7 @@ entities:
       to: Charge Token
       kind: reference
     tags:
-    - V0.4 Baseline
+    - V1 Baseline
     standard: OCPI Sessions and charge detail records (CDR); ISO 15118 vehicle-to-charger
     conformance: conforms
   Charging Site:
@@ -7018,7 +7017,7 @@ entities:
       kind: located
       note: Points to a Place, decided at Primary.
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     standard: OCPI Locations
     conformance: conforms
   Client Contact:
@@ -7100,7 +7099,7 @@ entities:
       to: Employee
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Client Contract:
     definition: A signed commercial agreement with a Client.
     group: B
@@ -7173,7 +7172,7 @@ entities:
       to: Client Program
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Client Group:
     definition: The group or holding above one or more Clients — the key-account view of a relationship.
     group: A
@@ -7208,7 +7207,7 @@ entities:
       to: Employee
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Client Invoice:
     definition: A billing document issued to a Client.
     group: C
@@ -7313,7 +7312,7 @@ entities:
       to: Billing Account
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     standard: EN 16931 European e-invoice (Peppol BIS)
     conformance: conforms
   Client Payment:
@@ -7380,7 +7379,7 @@ entities:
       to: Client
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     standard: ISO 20022 payments and statements (pain, camt)
     conformance: not yet checked
   Client Program:
@@ -7442,7 +7441,7 @@ entities:
       to: Solution
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Client Unit:
     definition: A site, department or cost centre inside a Client, where users are attached and costs roll up — a depot or a cost centre in Mobility, a site or a department in Benefits & Engagement. Two
       depots are two units of one Client, not two Clients.
@@ -7493,7 +7492,7 @@ entities:
       kind: located
       note: Points to a Place, decided at Primary.
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Client:
     definition: A company, non-profit or public institution that buys Edenred solutions — the legal entity, anchored on its tax identifier.
     group: A
@@ -7578,7 +7577,7 @@ entities:
       to: Client Group
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Consent:
     definition: A person's permission per purpose and channel (GDPR, LGPD), including the WhatsApp opt-in — honoured by agents and marketing.
     group: E
@@ -7626,7 +7625,7 @@ entities:
       to: Client Contact
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Cost Allocation:
     definition: 'The share of a cost the ledger allocates to one client, solution or site for a period: service effort, fees, funding cost, energy. It gives the cost to serve, and with revenue, the margin.'
     group: C
@@ -7685,7 +7684,7 @@ entities:
       to: Charging Site
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Cost Centre:
     definition: A unit that collects costs in the books of an Edenred Company, with its owner and its dates. Budgets, purchases, expenses and people's costs are counted per cost centre.
     group: F
@@ -7733,7 +7732,7 @@ entities:
       to: Employee
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Device:
     definition: A laptop, phone or other device Edenred owns, with the person it is assigned to, dated.
     group: F
@@ -7781,7 +7780,7 @@ entities:
       to: Employee
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Digital Account:
     definition: 'One person''s login on an Edenred portal or app: a client''s administrator (an HR manager, a fleet manager), a partner merchant''s user, a beneficiary or a driver. It is not the person:
       the person is the Client Contact, the Beneficiary or the Driver, and one person can hold several Digital Accounts, one per portal.'
@@ -7839,7 +7838,7 @@ entities:
       to: Driver
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Digital Usage Event:
     definition: 'One tracked action in an Edenred portal or app — a screen viewed, a load started, a card blocked — named from the portal''s tracking plan. Example: an HR manager in Benefits & Engagement
       starts a monthly load in the client portal; the analytics source records one Digital Usage Event, order_load_started.'
@@ -7888,7 +7887,7 @@ entities:
       to: Digital Account
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Distribution Partner:
     definition: A reseller, broker or partner that sells or refers Edenred solutions to Clients.
     group: A
@@ -7931,7 +7930,7 @@ entities:
       kind: role
       note: A role of the Legal Entity, linked by a dated bridge at Primary.
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Driver:
     definition: A person operating a fleet vehicle under a Mobility program; transacts at fuel and mobility merchants.
     group: A
@@ -7994,7 +7993,7 @@ entities:
       to: Consent
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Edenred Company:
     definition: 'One of Edenred''s own legal companies: it signs contracts, issues invoices and keeps the books. A role of a Legal Entity. Each invoicing instance in D10 Finance & Invoicing is one Edenred
       Company. Example: the Edenred company that issues Maison Lemaire''s invoices.'
@@ -8047,7 +8046,7 @@ entities:
       to: Business Unit
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Employee:
     definition: 'A person employed by an Edenred Company, as the HR system records them: their company, organisation unit, cost centre, manager and dates of employment. It is the most sensitive data the
       group holds. The person''s sign-in identity stays in the identity directory; an Employee is read as counts, and one person''s record only through an R1 action logged with its purpose. No agent ranks
@@ -8133,7 +8132,7 @@ entities:
       to: Office
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Energy Price Index:
     definition: The average price of fuel or energy by area and day, from an outside source, by version. It tells a fleet manager whether a price paid is high.
     group: D
@@ -8172,7 +8171,7 @@ entities:
       type: date
     relations: []
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     standard: EN 16942 fuel labels, per product
     conformance: conforms
   Energy Supply Invoice:
@@ -8224,7 +8223,7 @@ entities:
       to: Supplier Invoice
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   EVSE Status Change:
     definition: 'Each change of status of a charging point, with its time: available, charging, faulted, offline. It gives the availability of every charger.'
     group: D
@@ -8269,7 +8268,7 @@ entities:
       to: Charging Connector
       kind: reference
     tags:
-    - V0.4 Baseline
+    - V1 Baseline
     standard: OCPP 2.1 status notifications, per connector
     conformance: conforms
   EVSE:
@@ -8306,7 +8305,7 @@ entities:
       to: Charge Point
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     standard: OCPI EVSE (uid, status); EVSE ID in the eMI3 format
     conformance: conforms
   Expense Report:
@@ -8374,7 +8373,7 @@ entities:
       to: Employee
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Final Order:
     definition: The order as executed by the back office — fulfilment, card issuance or loads, credentials — created from one confirmed Sales Order.
     group: B
@@ -8418,7 +8417,7 @@ entities:
       to: Client Invoice
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   GL Account:
     definition: A general-ledger account in the financial backbone.
     group: F
@@ -8462,7 +8461,7 @@ entities:
       to: Edenred Company
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Home-Charging Reimbursement:
     definition: 'What an employer pays back to an employee for charging at home, for a period: the energy, the tariff and the amount. It references the employer; the home address never crosses.'
     group: D
@@ -8508,7 +8507,7 @@ entities:
       to: Charge Token
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Insurance Policy:
     definition: 'The insurance of a vehicle: the insurer, the premium, the dates, and the claims made under it.'
     group: D
@@ -8554,7 +8553,7 @@ entities:
       to: Legal Entity
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   IT Change:
     definition: A planned modification to a service.
     group: F
@@ -8604,7 +8603,7 @@ entities:
       type: text
     relations: []
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   IT Incident:
     definition: An unplanned service disruption.
     group: F
@@ -8666,7 +8665,7 @@ entities:
       to: IT Change
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   IT Problem:
     definition: The root cause behind one or more Incidents.
     group: F
@@ -8711,7 +8710,7 @@ entities:
       to: IT Change
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Knowledge Article:
     definition: A curated, version-controlled knowledge document.
     group: F
@@ -8764,7 +8763,7 @@ entities:
       to: Employee
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Lease Contract:
     definition: 'The lease or rental contract of a vehicle with a third party: monthly rent, term and contract mileage. It is not an Edenred Client Contract.'
     group: D
@@ -8810,7 +8809,7 @@ entities:
       to: Legal Entity
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Legal Entity:
     definition: 'A legal person — a company, a non-profit, a public institution or a sole trader — recognised once per country and anchored on its tax identifier. What it is to Edenred is a role: Client,
       Prospect, Partner Merchant, Distribution Partner, Supplier or Edenred Company. One Legal Entity may play several roles, in several business lines. Example: a supermarket chain is a Client of Mobility
@@ -8882,7 +8881,7 @@ entities:
       kind: located
       note: Points to a Place, decided at Primary.
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     standard: ISO 17442 Legal Entity Identifier (LEI), beside the national tax identifier
     conformance: not yet checked
   Maintenance Order:
@@ -8932,7 +8931,7 @@ entities:
       to: Acceptance Point
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Marketing Activation Event:
     definition: 'One step of one activation for one recipient: held back, sent, delivered, shown, opened, clicked, replied, unsubscribed, bounced or converted. It is an outbound interaction, and the feedback
       loop of marketing and activation: joined to orders, transactions and opportunities as of its date, it shows the impact of a campaign and checks the model that chose the recipient.'
@@ -9006,7 +9005,7 @@ entities:
       to: Driver
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Marketing Audience:
     definition: 'A defined group of clients, users, drivers or merchants selected for one activation: its purpose, its selection rule, its size and the share held back on purpose as a control group. It
       is the unit we activate or sell, never a list of people that leaves Edenred. Example: "Weekday lunch, city centre", 18,400 users with consent for personalised offers, 10% held back.'
@@ -9071,7 +9070,7 @@ entities:
       to: Employee
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Marketing Campaign:
     definition: A marketing action towards Prospects or Clients, including promotion and referral codes.
     group: E
@@ -9142,7 +9141,7 @@ entities:
       to: Marketing Audience
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Marketing Offer:
     definition: 'A sponsored offer from a brand or a partner merchant, shown to a Marketing Audience in our own channels: its brand, its merchants, its budget, its dates and its terms. Marketing Campaign
       is our own marketing; a Marketing Offer is paid for by someone else.'
@@ -9199,7 +9198,7 @@ entities:
       to: Legal Entity
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     standard: GS1 GTIN for the products on offer
     conformance: not yet checked
   Merchant Settlement:
@@ -9260,7 +9259,7 @@ entities:
       to: Partner Merchant
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     standard: ISO 20022 acquiring and settlement messages
     conformance: not yet checked
   Metric Definition:
@@ -9317,7 +9316,7 @@ entities:
       to: Employee
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Office:
     definition: 'A place where Edenred people work: an office or a hub, with its address, its company and its capacity. Its address is resolved to a Place.'
     group: F
@@ -9361,7 +9360,7 @@ entities:
       kind: located
       note: Points to a Place, decided at Primary.
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Opportunity:
     definition: An active sales pursuit against a Client.
     group: B
@@ -9434,7 +9433,7 @@ entities:
       to: Employee
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Organisation Unit:
     definition: One unit of the group's organisation tree — a division, a department, a team — with its parent, its head and its dates. It is how people are organised; the Business Unit is how the group
       owns and steers, and a unit may be linked to one.
@@ -9495,7 +9494,7 @@ entities:
       to: Employee
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Partner Merchant:
     definition: A business that accepts Edenred solutions as payment, under a contract with Edenred — restaurants and retailers in Benefits & Engagement; fuel networks, workshops and toll operators in Mobility.
       Its outlets (stores, stations, workshops) are its Acceptance Points, and together they form the acceptance network (closed, filtered or open loop).
@@ -9554,7 +9553,7 @@ entities:
       kind: role
       note: A role of the Legal Entity, linked by a dated bridge at Primary.
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     standard: ISO 18245 merchant category codes
     conformance: conforms
   Place:
@@ -9600,7 +9599,7 @@ entities:
       - Entity status
     relations: []
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Plan Figure:
     definition: 'One planned amount: a budget or forecast figure for one business unit, account and month, in one scenario and version. It holds the plan only. Actual figures always come from the ledger
       and the other systems of record; a plan figure is compared with them, never used to build them.'
@@ -9660,7 +9659,7 @@ entities:
       to: Solution
       kind: reference
     tags:
-    - V0.4 Baseline
+    - V1 Baseline
   Price List:
     definition: The prices at which a Solution is sold in one country and business line — fees, commissions, subscription rates — with their validity. Quotes and Subscriptions take their prices from it;
       Client pricing (D08 B2B Commerce & Contracts, R1) reads it.
@@ -9724,7 +9723,7 @@ entities:
       to: Solution
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Prospect:
     definition: A company we are pursuing that is not yet a Client. Its propensity score is an attribute, computed in marketing.
     group: A
@@ -9806,7 +9805,7 @@ entities:
       to: Opportunity
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Purchase Order:
     definition: 'An order Edenred places with a Supplier: who buys, for which cost centre, what category, how much, and its approval and receipt.'
     group: F
@@ -9872,7 +9871,7 @@ entities:
       to: Employee
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Quote:
     definition: A priced offer issued to a Client.
     group: B
@@ -9931,7 +9930,7 @@ entities:
       to: Opportunity
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Recommendation:
     definition: 'One recommendation made by one of our models, rule cards or agents to one recipient about one subject: what was proposed, by which model and version, with which score and explanation, and
       how the recipient responded. With the outcome that followed, it is how a model is checked against reality. Example: "Propose gift cards to Maison Lemaire", cross-sell score version 3, shown to the
@@ -10035,7 +10034,7 @@ entities:
       to: Transaction
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Residual Value Reference:
     definition: The expected resale value of a vehicle by make, model, age and distance, from an outside valuation source, by version.
     group: D
@@ -10075,7 +10074,7 @@ entities:
       type: date
     relations: []
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Roaming Agreement:
     definition: 'The contract with a roaming partner that lets our drivers charge on its network, or its drivers charge on ours: the tariffs, the settlement terms and the data rights of each party.'
     group: B
@@ -10117,7 +10116,7 @@ entities:
       to: Legal Entity
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     standard: OCPI roles and credentials
     conformance: not yet checked
   Roaming Settlement:
@@ -10173,7 +10172,7 @@ entities:
       to: Charging Session
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     standard: OCPI charge detail records (CDR)
     conformance: conforms
   Sales Activity:
@@ -10243,7 +10242,7 @@ entities:
       to: Employee
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Sales Order:
     definition: Once confirmed and paid, it is executed as a Final Order in the back-office OMS.
     group: B
@@ -10311,7 +10310,7 @@ entities:
       to: Final Order
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Service Case:
     definition: A customer service interaction record on a Client.
     group: E
@@ -10405,7 +10404,7 @@ entities:
       to: Employee
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Sign-in:
     definition: One attempt to sign in to an Edenred portal or app with a Digital Account — successful or not. It is a digital log-in, not an employee's or an agent's access, which stay with the platform's
       own identity services.
@@ -10455,7 +10454,7 @@ entities:
       to: Digital Account
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Site Owner Payout:
     definition: 'What we pay a site owner for hosting chargers, for a period: the charges it covers, the share agreed and the amount.'
     group: C
@@ -10501,7 +10500,7 @@ entities:
       to: Client
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Software Licence:
     definition: Seats bought for an Application, from a Supplier, for a period, against the seats in use.
     group: F
@@ -10554,7 +10553,7 @@ entities:
       to: Supplier
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Solution:
     definition: An Edenred offer in the catalogue — a meal or food card, a gift card, a fuel or multi-energy card, a toll tag, maintenance, EV charging, a SaaS plan — as sold in one country and business
       line.
@@ -10598,7 +10597,7 @@ entities:
       - Price type
     relations: []
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Subscription:
     definition: A recurring billing arrangement with a Client.
     group: C
@@ -10657,7 +10656,7 @@ entities:
       to: Billing Account
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Supplier Invoice:
     definition: 'An invoice Edenred receives from a Supplier, in payables: its totals, the purchase order it matches and the cost centre it is charged to. An Energy Supply Invoice adds the energy detail
       of one of them.'
@@ -10727,7 +10726,7 @@ entities:
       to: Cost Centre
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Supplier:
     definition: A company that sells to Edenred — a role of its Legal Entity, anchored on its tax identifier, so one supplier is recognised once across every Edenred Company it serves.
     group: F
@@ -10788,7 +10787,7 @@ entities:
       to: Edenred Company
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Survey Response:
     definition: 'One answer to an Edenred survey, given by a merchant''s user, a user (a beneficiary or a driver) or a client''s contact: a score, the survey and the moment it followed, and the themes classified
       at the source. Example: after a case is closed, an HR manager in Benefits & Engagement gives a CSAT of 2 out of 5, with the theme slow load correction.'
@@ -10866,7 +10865,7 @@ entities:
       to: Transaction
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Telematics Device:
     definition: A device in a vehicle that reports distance, trips and status — the source of the trusted odometer.
     group: D
@@ -10898,7 +10897,7 @@ entities:
       to: Vehicle
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     standard: rFMS for trucks; ISO 15143-3 for mixed fleets; ISO 20078 extended vehicle
     conformance: not yet checked
   Toll Tag:
@@ -10933,7 +10932,7 @@ entities:
       to: Vehicle
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     standard: EETS (Directive (EU) 2019/520); ISO 12855 toll data exchange
     conformance: not yet checked
   Traffic Fine:
@@ -10981,7 +10980,7 @@ entities:
       to: Driver
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Transaction:
     definition: 'A money movement on an Edenred instrument: a load funded by the client — the source of issue volume — or a payment made with the instrument — a purchase or a voucher redemption in Benefits
       & Engagement; a fill-up, a toll passage or a charging payment in Mobility — the source of transaction volume. The type tells them apart. Balances and limits are read from the Card and its Transactions.'
@@ -11093,7 +11092,7 @@ entities:
       to: Acceptance Point
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     standard: ISO 8583 card messages for card types (moving to ISO 20022 card and acquiring messages); ISO 12855 for toll passages; OCPI charge detail records for charging payments
     conformance: conforms
   Tyre Set:
@@ -11132,7 +11131,7 @@ entities:
       to: Vehicle
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Vehicle Inspection:
     definition: 'A required inspection or emissions test of a vehicle: when it is due, when it was done, and the result.'
     group: D
@@ -11171,7 +11170,7 @@ entities:
       to: Vehicle
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Vehicle Tax Record:
     definition: 'An annual tax or registration fee owed for a vehicle: what, how much, and when it is due. Vehicle registries enter as dated observations.'
     group: D
@@ -11215,7 +11214,7 @@ entities:
       to: Vehicle
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Vehicle:
     definition: A vehicle in a managed fleet, anchored on its VIN, with the national registry number as second anchor. Its plate, client, cost centre and contract are dated, so a changed plate never splits
       one vehicle into two.
@@ -11288,7 +11287,7 @@ entities:
       to: Driver
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     standard: ISO 3779 Vehicle Identification Number (VIN)
     conformance: conforms
   Voice Call:
@@ -11347,7 +11346,7 @@ entities:
       to: Client Contact
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Work Item:
     definition: 'A unit of project or engineering work: a story, a bug, a task or an epic, on a team''s board.'
     group: F
@@ -11409,7 +11408,7 @@ entities:
       to: Employee
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Workplace Document:
     definition: A shared document or file.
     group: F
@@ -11462,7 +11461,7 @@ entities:
       to: Employee
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   Written Conversation:
     definition: One written conversation with a Client Contact, a user or a Prospect — WhatsApp, web chat, email — handled by an agent, a flow or a person.
     group: E
@@ -11524,7 +11523,7 @@ entities:
       to: Client Contact
       kind: reference
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
 value_sets:
   source_system:
     value_set: generic_sor
@@ -11829,7 +11828,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Approval status
   values: draft · submitted · approved · rejected
   scope: global
@@ -11837,7 +11836,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Authorisation method
   values: AUTH_REQUEST · COMMAND · WHITELIST (OCPI)
   scope: global
@@ -11845,7 +11844,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: OCPI authorisation method
   conformance: conforms
 - value_set: Business line
@@ -11855,7 +11854,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Business signal origin
   values: observed · derived
   scope: global
@@ -11863,7 +11862,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Business signal severity
   values: info · warning · critical
   scope: global
@@ -11871,7 +11870,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Business signal type
   values: 'group frame: company (insolvency notice · change of director · change of address) · relationship (contract ending · sponsor left) · instrument (card blocked for fraud · tag lost) · asset (charger
     offline · vehicle fault) · market (competitor price change) · model (score crossed a threshold); business-line types beneath'
@@ -11880,7 +11879,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Business verification level
   values: light · full
   scope: global
@@ -11888,7 +11887,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Business verification status
   values: Unverified · Pending · Verified · Rejected · Suspended
   scope: global
@@ -11896,7 +11895,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Card message type
   values: authorisation · financial · reversal · chargeback, by ISO 8583 message class
   scope: global
@@ -11904,7 +11903,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: ISO 8583 message type indicator
   conformance: conforms
 - value_set: Card response code
@@ -11914,7 +11913,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: ISO 8583 response code (DE 39)
   conformance: conforms
 - value_set: Charge token type
@@ -11924,7 +11923,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: OCPI token type
   conformance: conforms
 - value_set: Charge token whitelist
@@ -11934,7 +11933,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: OCPI whitelist type
   conformance: conforms
 - value_set: Charger error code
@@ -11945,7 +11944,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.4 Baseline
+  - V1 Baseline
   standard: OCPP 1.6 ChargePointErrorCode; in OCPP 2.x the error arrives as an event notification
   conformance: conforms
 - value_set: Charger intervention channel
@@ -11955,7 +11954,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.4 Baseline
+  - V1 Baseline
 - value_set: Charger intervention outcome
   values: resolved · not resolved · no fault found
   scope: global
@@ -11963,7 +11962,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.4 Baseline
+  - V1 Baseline
 - value_set: Charger intervention type
   values: remote reset · remote unlock · firmware update · on-site repair · part replacement · inspection
   scope: global
@@ -11971,7 +11970,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.4 Baseline
+  - V1 Baseline
 - value_set: Charger outage type
   values: faulted · offline · planned
   scope: global
@@ -11979,7 +11978,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.4 Baseline
+  - V1 Baseline
 - value_set: Charging access
   values: public · private · fleet only
   scope: global
@@ -11987,7 +11986,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Charging connector format
   values: SOCKET · CABLE (OCPI)
   scope: global
@@ -11995,7 +11994,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: OCPI connector format
   conformance: conforms
 - value_set: Charging connector standard
@@ -12006,7 +12005,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: OCPI connector type (IEC 62196 and others)
   conformance: conforms
 - value_set: Charging connector status
@@ -12016,7 +12015,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: OCPP 2.1 connector status
   conformance: conforms
 - value_set: Charging context
@@ -12026,7 +12025,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Charging power type
   values: AC_1_PHASE · AC_2_PHASE · AC_2_PHASE_SPLIT · AC_3_PHASE · DC (OCPI)
   scope: global
@@ -12034,7 +12033,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: OCPI power type
   conformance: conforms
 - value_set: Charging role
@@ -12044,7 +12043,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: OCPI roles (CPO, eMSP)
   conformance: conforms
 - value_set: Charging session status
@@ -12054,7 +12053,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: OCPI session status
   conformance: conforms
 - value_set: Charging session stop reason
@@ -12064,7 +12063,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.4 Baseline
+  - V1 Baseline
   standard: OCPP 1.6 Reason; OCPP 2.0.1 ReasonEnumType — OCPI sessions do not carry it
   conformance: conforms
 - value_set: Charging visit outcome
@@ -12074,7 +12073,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.4 Baseline
+  - V1 Baseline
 - value_set: Chart of accounts
   values: 'group frame: the group chart; each company''s accounts mapped beneath'
   scope: per country
@@ -12082,7 +12081,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Client program type
   values: meal · food · gift · fuel · fleet… — each mapped to a solution family
   scope: per BL
@@ -12090,7 +12089,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Client segment
   values: SME · Middle Market · Key Account
   scope: global
@@ -12098,7 +12097,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Client unit type
   values: site · department · cost centre
   scope: global
@@ -12106,7 +12105,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: CO₂ factors
   values: per litre of fuel; per kWh by country and hour
   scope: per country
@@ -12114,7 +12113,7 @@ reference_framework:
   tier: 3
   kind: reference table
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: ISO 14083; GHG Protocol
   conformance: not yet checked
 - value_set: Collections stage
@@ -12124,7 +12123,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Collective labour agreement
   values: each country's labour agreements (joint committees), mapped
   scope: per country
@@ -12132,7 +12131,7 @@ reference_framework:
   tier: 3
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Company size tier
   values: Micro · Small · Medium · Large
   scope: global
@@ -12140,7 +12139,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Consent purpose and channel
   values: 'group frame: marketing · service · data sharing; WhatsApp · email · SMS · voice; national legal bases beneath'
   scope: per country
@@ -12148,7 +12147,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Contact role and authority level
   values: Owner · Fleet manager · Finance · HR · Other; Explorer · Authorised · Legal representative
   scope: global
@@ -12156,7 +12155,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Contact validation
   values: unverified · channel verified · identity verified
   scope: global
@@ -12164,7 +12163,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Country
   values: ISO 3166-1 alpha-2 — also the data-space partition key
   scope: global
@@ -12172,7 +12171,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: ISO 3166-1
   conformance: conforms
 - value_set: Currency
@@ -12182,7 +12181,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: ISO 4217
   conformance: conforms
 - value_set: Digital device type
@@ -12192,7 +12191,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Distribution partner type
   values: reseller · broker · referral partner
   scope: global
@@ -12200,7 +12199,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Employment type
   values: permanent · fixed term · apprentice · intern; national contract types beneath
   scope: per country
@@ -12208,7 +12207,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Energy and fuel product
   values: 'group level: diesel · petrol · gas · hydrogen · electricity; beneath, the EN 16942 labels: B7 · B10 · B100 and other BX · XTL (diesel), E5 · E10 · E85 (petrol), LPG · CNG · LNG (gas), H2 (hydrogen);
     electricity beneath by OCPI connector type'
@@ -12217,7 +12216,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: EN 16942 fuel labels
   conformance: conforms
 - value_set: Energy tariffs, time-of-use prices, grid fees
@@ -12227,7 +12226,7 @@ reference_framework:
   tier: 3
   kind: reference table
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: OCPI Tariffs
   conformance: not yet checked
 - value_set: Entity status
@@ -12241,7 +12240,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: EVSE status
   values: AVAILABLE · BLOCKED · CHARGING · INOPERATIVE · OUTOFORDER · PLANNED · REMOVED · RESERVED · UNKNOWN (OCPI)
   scope: global
@@ -12249,7 +12248,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: OCPI EVSE status
   conformance: conforms
 - value_set: Expense category
@@ -12259,7 +12258,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Feedback theme
   values: the themes and sentiment classified at the source, versioned
   scope: per BL
@@ -12267,7 +12266,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Fleet cost type
   values: energy · tolls · maintenance · tyres · lease · insurance · taxes and fees · fines
   scope: global
@@ -12275,7 +12274,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: GL account type
   values: asset · liability · income · expense
   scope: global
@@ -12283,7 +12282,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Handler type
   values: agent · digital flow · person
   scope: global
@@ -12291,7 +12290,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Handling team
   values: service · sales
   scope: global
@@ -12299,7 +12298,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Identity grade
   values: A · B · C · D; the anchors behind each grade are rules per entity and country
   scope: global
@@ -12307,7 +12306,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Industry
   values: ISIC Rev. 4 at group level; NACE Rev. 2 at EU level; national classes beneath
   scope: per country
@@ -12315,7 +12314,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: ISIC Rev. 4; NACE Rev. 2
   conformance: not yet checked
 - value_set: Instrument status
@@ -12325,7 +12324,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Interaction channel
   values: phone · email · SMS · WhatsApp · chat · web portal · app · push · in-app · partner portal · meeting
   scope: global
@@ -12333,7 +12332,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Interaction direction
   values: inbound · outbound
   scope: global
@@ -12341,7 +12340,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Interaction outcome
   values: resolved · escalated · converted
   scope: global
@@ -12349,7 +12348,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Interaction purpose
   values: 'group frame: commercial · care; detail beneath — commercial: prospecting · sale · renewal · onboarding; care: request · complaint · incident · collections'
   scope: per BL
@@ -12357,7 +12356,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Invoice line type
   values: face value · commission · fee — an Edenred list, beside the VAT category of each line
   scope: global
@@ -12365,7 +12364,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Invoice type
   values: 380 commercial invoice · 381 credit note · 384 corrected invoice · 386 prepayment invoice (UNTDID 1001)
   scope: global
@@ -12373,7 +12372,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: UNTDID 1001 (EN 16931 BT-3)
   conformance: conforms
 - value_set: IT device type
@@ -12383,7 +12382,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Language
   values: ISO 639-1 codes (fr, nl, en, es, pt…)
   scope: global
@@ -12391,7 +12390,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: ISO 639-1
   conformance: conforms
 - value_set: Legal status
@@ -12401,7 +12400,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Maintenance type
   values: service · repair · tyres · bodywork
   scope: global
@@ -12409,7 +12408,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Marketing activation event type
   values: held back · sent · delivered · shown · opened · clicked · replied · unsubscribed · bounced · converted
   scope: global
@@ -12417,7 +12416,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Marketing campaign type
   values: email · paid media · event · journey
   scope: global
@@ -12425,7 +12424,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Merchant category
   values: ISO 18245 merchant category codes
   scope: global
@@ -12433,7 +12432,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: ISO 18245
   conformance: conforms
 - value_set: Merchant product category
@@ -12443,7 +12442,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: GS1 GPC
   conformance: not yet checked
 - value_set: Metric level
@@ -12453,7 +12452,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Opportunity stage
   values: group stages, with business-line stages beneath
   scope: per BL
@@ -12461,7 +12460,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Organisation unit type
   values: 'group frame: division · department · team; local levels beneath'
   scope: global
@@ -12469,7 +12468,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Outage exclusion reason
   values: planned maintenance · site closed by its owner · grid outage · damage by a third party; set per business line
   scope: global
@@ -12477,7 +12476,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.4 Baseline
+  - V1 Baseline
 - value_set: Party role
   values: Client · Prospect · Partner Merchant · Distribution Partner · Supplier · Edenred Company
   scope: global
@@ -12485,7 +12484,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Payment channel
   values: in store · online · app
   scope: global
@@ -12493,7 +12492,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Payment method
   values: 'group frame: card · transfer · direct debit; national methods beneath'
   scope: per country
@@ -12501,7 +12500,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: ISO 20022 payment method codes
   conformance: not yet checked
 - value_set: Payment terms
@@ -12511,7 +12510,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Person type
   values: client contact · merchant contact · beneficiary · driver
   scope: global
@@ -12519,7 +12518,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Place type
   values: client site · acceptance point · charging site · outside point of interaction · Edenred office
   scope: global
@@ -12527,7 +12526,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Plan scenario
   values: budget · forecast · strategic plan
   scope: global
@@ -12535,7 +12534,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.4 Baseline
+  - V1 Baseline
 - value_set: Plan version status
   values: draft · submitted · approved · superseded
   scope: global
@@ -12543,7 +12542,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.4 Baseline
+  - V1 Baseline
 - value_set: Point-of-sale entry mode
   values: the ISO 8583 point-of-service entry modes (chip · contactless · magnetic stripe · manual · e-commerce · wallet…)
   scope: global
@@ -12551,7 +12550,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: ISO 8583 POS entry mode (DE 22)
   conformance: conforms
 - value_set: Portal and app
@@ -12561,7 +12560,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Price type
   values: commission · fee · subscription rate
   scope: global
@@ -12569,7 +12568,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Program funding model
   values: prepaid · postpaid
   scope: global
@@ -12577,7 +12576,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Public or private sector
   values: Private · Public
   scope: global
@@ -12585,7 +12584,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Reason code
   values: 'group frame: lost · cancelled · not renewed · blocked, each with group reasons (price, competitor, service, fraud…); business-line reasons beneath'
   scope: per BL
@@ -12593,7 +12592,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Recommendation response
   values: accepted · rejected · ignored · expired
   scope: global
@@ -12601,7 +12600,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Roaming direction
   values: our drivers on their network · their drivers on ours · both; we pay · we are paid
   scope: global
@@ -12609,7 +12608,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Sales order type
   values: new · top-up · replacement · amendment
   scope: global
@@ -12617,7 +12616,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Service case taxonomy
   values: record type × type × subtype
   scope: per BL
@@ -12625,7 +12624,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Sign-in method and result
   values: password · single sign-on · one-time code · biometric; success · failure · locked
   scope: global
@@ -12633,7 +12632,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Solution family
   values: meal · food · gift · fuel · multi-energy · toll · maintenance · EV charging · SaaS
   scope: global
@@ -12641,7 +12640,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Solution fulfilment type
   values: card · digital · tag · service
   scope: global
@@ -12649,7 +12648,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Spend category
   values: UNSPSC segments as the group frame; the procurement system's categories mapped beneath
   scope: global
@@ -12657,7 +12656,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: UNSPSC
   conformance: not yet checked
 - value_set: Subscription term type
@@ -12667,7 +12666,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Survey and touchpoint
   values: the surveys and the moments they follow (onboarding, case closed, relationship survey, transaction…), versioned
   scope: per BL
@@ -12675,7 +12674,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Survey score type
   values: NPS 0–10 · CSAT 1–5 · effort score 1–7
   scope: global
@@ -12683,7 +12682,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Tax-identifier type
   values: 'group frame: VAT number · company register number · tax number; national types beneath'
   scope: per country
@@ -12691,7 +12690,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: ISO 17442 LEI beside national types
   conformance: not yet checked
 - value_set: Telematics data type
@@ -12701,7 +12700,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: rFMS; ISO 15143-3
   conformance: not yet checked
 - value_set: Toll network
@@ -12711,7 +12710,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: EETS (Directive (EU) 2019/520)
   conformance: not yet checked
 - value_set: Toll tariffs
@@ -12721,7 +12720,7 @@ reference_framework:
   tier: 3
   kind: reference table
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Tracked subject type
   values: client · legal entity · client contact · beneficiary · driver · vehicle · card · partner merchant · acceptance point · charging site · EVSE
   scope: global
@@ -12729,7 +12728,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Tracking plan
   values: the event names of each portal or app, versioned
   scope: per portal
@@ -12737,7 +12736,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Traffic offence type
   values: 'group frame: speeding · parking · toll · other; national offences beneath'
   scope: per country
@@ -12745,7 +12744,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Transaction type
   values: load · purchase · redemption · fill-up · toll passage · charging payment; card types map to the ISO 8583 processing code, toll passage to ISO 12855, charging payment to the OCPI charge detail
     record
@@ -12754,7 +12753,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: Edenred list; card types map to the ISO 8583 processing code
   conformance: conforms
 - value_set: Tyre type
@@ -12764,7 +12763,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Unit of measure
   values: litre · kWh · km; how consumption is shown (L/100 km or km/L) is a display setting per country
   scope: global
@@ -12772,7 +12771,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: UN/CEFACT Recommendation 20
   conformance: not yet checked
 - value_set: VAT category
@@ -12782,7 +12781,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: UNCL 5305 (EN 16931 BT-151)
   conformance: conforms
 - value_set: Vehicle class, powertrain, emission class
@@ -12792,7 +12791,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: UNECE vehicle categories; Euro emission classes
   conformance: conforms
 - value_set: Vehicle distance source
@@ -12802,7 +12801,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
   standard: rFMS; ISO 15143-3
   conformance: not yet checked
 - value_set: Vehicle inspection type
@@ -12812,7 +12811,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Vehicle tax type
   values: 'group frame: annual tax · registration fee; national taxes beneath'
   scope: per country
@@ -12820,7 +12819,7 @@ reference_framework:
   tier: 2
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 - value_set: Work priority
   values: low · medium · high · urgent
   scope: global
@@ -12828,7 +12827,7 @@ reference_framework:
   tier: 1
   kind: value set
   tags:
-  - V0.3 Baseline
+  - V1 Baseline
 glossary:
 - term: '360'
   group: Assets
@@ -13468,7 +13467,7 @@ domain_rules:
       severity: block
       kind: entity
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
       decision: dr-2026-11-user360-one-person
     - id: D07.8
       rule: A Card Balance Snapshot's card exists; the balance agrees with loads less purchases since the last snapshot, within the tolerance of its rule card.
@@ -13640,19 +13639,19 @@ domain_rules:
       severity: block
       kind: entity
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     - id: D10.19
       rule: A Plan Figure never builds an actual figure. Actual revenue, margin and cost come from the systems of record; plans are compared with them per business unit, account and month only.
       severity: block
       kind: entity
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     - id: D10.20
       rule: A Plan Figure's Business Unit and GL Account resolve to existing records, valid in its period.
       severity: quarantine
       kind: reference
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     bindings_to_check: Oracle Cloud ERP (SAXO) per Edenred legal entity; Oracle EPM for the Business Units; the finance customer key on invoices (bridge 16). Evalua for suppliers and purchase orders; the
       expense tool, to identify.
   D11 Customer & Service:
@@ -13951,7 +13950,7 @@ primary_assets:
       Merchant360: built_on
       EVinfra360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Accounting Entry
     entity: Accounting Entry
     class: event
@@ -13959,7 +13958,7 @@ primary_assets:
     assets:
       Client360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: GL Account, Edenred Company, and the Client and Solution where the ledger carries them
   - name: Application
     entity: Application
@@ -13967,7 +13966,7 @@ primary_assets:
     kind: Resolved master
     assets: {}
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Basket Line
     entity: Basket Line
     class: event
@@ -13976,7 +13975,7 @@ primary_assets:
       User360: built_on
       Merchant360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Transaction → Acceptance Point, counted in groups only
   - name: Beneficiary
     entity: Beneficiary
@@ -13987,7 +13986,7 @@ primary_assets:
       Client360: reads
       User360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Billing Account
     entity: Billing Account
     class: master
@@ -13996,7 +13995,7 @@ primary_assets:
     assets:
       Client360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Business Signal
     entity: Business Signal
     class: event
@@ -14008,7 +14007,7 @@ primary_assets:
       Merchant360: reads
       EVinfra360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: its subject (client, legal entity, user, vehicle, card, merchant, charger), as of the time observed
   - name: Business Unit
     entity: Business Unit
@@ -14021,7 +14020,7 @@ primary_assets:
       Merchant360: reads
       EVinfra360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     versioning: Versioned; from its System of Record
   - name: Business Verification
     entity: Business Verification
@@ -14031,7 +14030,7 @@ primary_assets:
       Client360: built_on
       Merchant360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Legal Entity, Client
   - name: Card Balance Snapshot
     entity: Card Balance Snapshot
@@ -14041,7 +14040,7 @@ primary_assets:
       Client360: reads
       User360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Card → user and Client Program, as of the snapshot
   - name: Card
     entity: Card
@@ -14053,7 +14052,7 @@ primary_assets:
       User360: built_on
       Vehicle360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Charge Point
     entity: Charge Point
     class: master
@@ -14063,7 +14062,7 @@ primary_assets:
       Vehicle360: reads
       EVinfra360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Charge Token
     entity: Charge Token
     class: master
@@ -14074,7 +14073,7 @@ primary_assets:
       Vehicle360: reads
       EVinfra360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Charger Intervention
     entity: Charger Intervention
     class: document
@@ -14082,7 +14081,7 @@ primary_assets:
     assets:
       EVinfra360: built_on
     tags:
-    - V0.4 Baseline
+    - V1 Baseline
     re_keyed_to: Charge Point, EVSE and the Charger Outage it answers, as of the request
   - name: Charging Connector
     entity: Charging Connector
@@ -14093,7 +14092,7 @@ primary_assets:
       Vehicle360: reads
       EVinfra360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Charging Energy Interval
     entity: Charging Energy Interval
     class: event
@@ -14101,7 +14100,7 @@ primary_assets:
     assets:
       EVinfra360: built_on
     tags:
-    - V0.4 Baseline
+    - V1 Baseline
     re_keyed_to: Charging Session → EVSE → site, as of the interval
   - name: Charging Session
     entity: Charging Session
@@ -14112,7 +14111,7 @@ primary_assets:
       Vehicle360: built_on
       EVinfra360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: EVSE, Charging Connector, Charge Token → Vehicle, Client
   - name: Charging Site
     entity: Charging Site
@@ -14123,7 +14122,7 @@ primary_assets:
       Vehicle360: reads
       EVinfra360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Client Contact
     entity: Client Contact
     class: master
@@ -14132,7 +14131,7 @@ primary_assets:
     assets:
       Client360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Client Contract
     entity: Client Contract
     class: document
@@ -14142,7 +14141,7 @@ primary_assets:
       Vehicle360: reads
       Merchant360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Client, Legal Entity
   - name: Client Group
     entity: Client Group
@@ -14152,7 +14151,7 @@ primary_assets:
     assets:
       Client360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Client Invoice
     entity: Client Invoice
     class: document
@@ -14162,7 +14161,7 @@ primary_assets:
       Vehicle360: reads
       EVinfra360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Client (through the billing-account or the finance-customer bridge, as of the issue date), Billing Account, Edenred Company
   - name: Client Payment
     entity: Client Payment
@@ -14171,7 +14170,7 @@ primary_assets:
     assets:
       Client360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Client Invoice, Client
   - name: Client Program
     entity: Client Program
@@ -14183,7 +14182,7 @@ primary_assets:
       User360: built_on
       Vehicle360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Client Unit
     entity: Client Unit
     class: master
@@ -14195,7 +14194,7 @@ primary_assets:
       Vehicle360: reads
       EVinfra360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Client
     entity: Client
     class: master
@@ -14207,7 +14206,7 @@ primary_assets:
       Vehicle360: reads
       EVinfra360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Consent
     entity: Consent
     class: master
@@ -14217,7 +14216,7 @@ primary_assets:
       Client360: reads
       User360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Cost Allocation
     entity: Cost Allocation
     class: document
@@ -14226,7 +14225,7 @@ primary_assets:
       Client360: built_on
       EVinfra360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Client, Solution or Charging Site, per period
   - name: Cost Centre
     entity: Cost Centre
@@ -14234,7 +14233,7 @@ primary_assets:
     kind: Conformed reference
     assets: {}
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     versioning: Versioned; from its System of Record
   - name: Device
     entity: Device
@@ -14242,7 +14241,7 @@ primary_assets:
     kind: Resolved master
     assets: {}
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Digital Account
     entity: Digital Account
     class: master
@@ -14253,7 +14252,7 @@ primary_assets:
       User360: reads
       Merchant360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Digital Usage Event
     entity: Digital Usage Event
     class: event
@@ -14264,7 +14263,7 @@ primary_assets:
       Merchant360: reads
       EVinfra360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Digital Account (pseudonymous) → Client, as counts
   - name: Distribution Partner
     entity: Distribution Partner
@@ -14274,7 +14273,7 @@ primary_assets:
     assets:
       Client360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Driver
     entity: Driver
     class: master
@@ -14285,7 +14284,7 @@ primary_assets:
       Vehicle360: reads
       EVinfra360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Edenred Company
     entity: Edenred Company
     class: master
@@ -14295,14 +14294,14 @@ primary_assets:
       Client360: reads
       Merchant360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Employee
     entity: Employee
     class: master
     kind: Resolved master
     assets: {}
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Energy Price Index
     entity: Energy Price Index
     class: reference
@@ -14310,7 +14309,7 @@ primary_assets:
     assets:
       Vehicle360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     versioning: Versioned; from the register
   - name: Energy Supply Invoice
     entity: Energy Supply Invoice
@@ -14319,7 +14318,7 @@ primary_assets:
     assets:
       EVinfra360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Charging Site and the supplier's Legal Entity, per period
   - name: EVSE Status Change
     entity: EVSE Status Change
@@ -14328,7 +14327,7 @@ primary_assets:
     assets:
       EVinfra360: built_on
     tags:
-    - V0.4 Baseline
+    - V1 Baseline
     re_keyed_to: Charging Connector → EVSE → Charge Point → Charging Site, as of the change
   - name: EVSE
     entity: EVSE
@@ -14339,14 +14338,14 @@ primary_assets:
       Vehicle360: reads
       EVinfra360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Expense Report
     entity: Expense Report
     class: document
     kind: Resolved document
     assets: {}
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Final Order
     entity: Final Order
     class: document
@@ -14354,7 +14353,7 @@ primary_assets:
     assets:
       Client360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Sales Order, Client
   - name: GL Account
     entity: GL Account
@@ -14362,7 +14361,7 @@ primary_assets:
     kind: Conformed reference
     assets: {}
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     versioning: Versioned; from its System of Record
   - name: Home-Charging Reimbursement
     entity: Home-Charging Reimbursement
@@ -14373,7 +14372,7 @@ primary_assets:
       Vehicle360: reads
       EVinfra360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: the employer (a Client) and the Charge Token; never the home address
   - name: Insurance Policy
     entity: Insurance Policy
@@ -14382,7 +14381,7 @@ primary_assets:
     assets:
       Vehicle360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Vehicle and the insurer's Legal Entity
   - name: IT Change
     entity: IT Change
@@ -14390,7 +14389,7 @@ primary_assets:
     kind: Resolved document
     assets: {}
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: —
   - name: IT Incident
     entity: IT Incident
@@ -14398,7 +14397,7 @@ primary_assets:
     kind: Resolved document
     assets: {}
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: —
   - name: IT Problem
     entity: IT Problem
@@ -14406,7 +14405,7 @@ primary_assets:
     kind: Resolved document
     assets: {}
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: —
   - name: Knowledge Article
     entity: Knowledge Article
@@ -14414,7 +14413,7 @@ primary_assets:
     kind: Resolved document
     assets: {}
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: —
   - name: Lease Contract
     entity: Lease Contract
@@ -14423,7 +14422,7 @@ primary_assets:
     assets:
       Vehicle360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Vehicle and the lessor's Legal Entity
   - name: Legal Entity
     entity: Legal Entity
@@ -14436,7 +14435,7 @@ primary_assets:
       Merchant360: built_on
       EVinfra360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Maintenance Order
     entity: Maintenance Order
     class: document
@@ -14444,7 +14443,7 @@ primary_assets:
     assets:
       Vehicle360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Vehicle and the workshop (an Acceptance Point), as of the job
   - name: Marketing Activation Event
     entity: Marketing Activation Event
@@ -14456,7 +14455,7 @@ primary_assets:
       Vehicle360: reads
       Merchant360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Marketing Campaign, Marketing Audience, recipient → Client, user, driver or merchant (pseudonymous for users), as of the event
   - name: Marketing Audience
     entity: Marketing Audience
@@ -14468,7 +14467,7 @@ primary_assets:
       Vehicle360: reads
       Merchant360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: its selection rule (Metric Definition) and version
   - name: Marketing Campaign
     entity: Marketing Campaign
@@ -14478,7 +14477,7 @@ primary_assets:
       Client360: reads
       Merchant360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: —
   - name: Marketing Offer
     entity: Marketing Offer
@@ -14489,7 +14488,7 @@ primary_assets:
       User360: built_on
       Merchant360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: its sponsor (Partner Merchant or Legal Entity) and its Marketing Audience
   - name: Merchant Settlement
     entity: Merchant Settlement
@@ -14498,7 +14497,7 @@ primary_assets:
     assets:
       Merchant360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Partner Merchant, Acceptance Point
   - name: Metric Definition
     entity: Metric Definition
@@ -14511,7 +14510,7 @@ primary_assets:
       Merchant360: reads
       EVinfra360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     versioning: Versioned; from the register
   - name: Office
     entity: Office
@@ -14519,7 +14518,7 @@ primary_assets:
     kind: Resolved master
     assets: {}
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Opportunity
     entity: Opportunity
     class: document
@@ -14528,7 +14527,7 @@ primary_assets:
       Client360: built_on
       Merchant360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Client
   - name: Organisation Unit
     entity: Organisation Unit
@@ -14536,7 +14535,7 @@ primary_assets:
     kind: Conformed reference
     assets: {}
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     versioning: Versioned; from its System of Record
   - name: Partner Merchant
     entity: Partner Merchant
@@ -14548,7 +14547,7 @@ primary_assets:
       Vehicle360: reads
       Merchant360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Place
     entity: Place
     class: master
@@ -14561,7 +14560,7 @@ primary_assets:
       Merchant360: built_on
       EVinfra360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Plan Figure
     entity: Plan Figure
     class: document
@@ -14569,7 +14568,7 @@ primary_assets:
     assets:
       Finance360: built_on
     tags:
-    - V0.4 Baseline
+    - V1 Baseline
   - name: Price List
     entity: Price List
     class: reference
@@ -14578,7 +14577,7 @@ primary_assets:
       Client360: reads
       Merchant360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     versioning: Versioned; from its System of Record
   - name: Prospect
     entity: Prospect
@@ -14588,14 +14587,14 @@ primary_assets:
     assets:
       Client360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Purchase Order
     entity: Purchase Order
     class: document
     kind: Resolved document
     assets: {}
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Quote
     entity: Quote
     class: document
@@ -14603,7 +14602,7 @@ primary_assets:
     assets:
       Client360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Opportunity, Client
   - name: Recommendation
     entity: Recommendation
@@ -14616,7 +14615,7 @@ primary_assets:
       Merchant360: reads
       EVinfra360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: its subject, its model and version, and the outcome that followed
   - name: Residual Value Reference
     entity: Residual Value Reference
@@ -14625,7 +14624,7 @@ primary_assets:
     assets:
       Vehicle360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     versioning: Versioned; from the register
   - name: Roaming Agreement
     entity: Roaming Agreement
@@ -14634,7 +14633,7 @@ primary_assets:
     assets:
       EVinfra360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: the partner's Legal Entity
   - name: Roaming Settlement
     entity: Roaming Settlement
@@ -14643,7 +14642,7 @@ primary_assets:
     assets:
       EVinfra360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Roaming Agreement and the charges it settles
   - name: Sales Activity
     entity: Sales Activity
@@ -14654,7 +14653,7 @@ primary_assets:
       User360: reads
       Merchant360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Client Contact → Client, Prospect or Opportunity, as of the email or meeting
   - name: Sales Order
     entity: Sales Order
@@ -14663,7 +14662,7 @@ primary_assets:
     assets:
       Client360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Client, Client Contract
   - name: Service Case
     entity: Service Case
@@ -14675,7 +14674,7 @@ primary_assets:
       Vehicle360: reads
       Merchant360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Client, Client Contact
   - name: Sign-in
     entity: Sign-in
@@ -14686,7 +14685,7 @@ primary_assets:
       User360: reads
       Merchant360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Digital Account → Client (through the Client Contact)
   - name: Site Owner Payout
     entity: Site Owner Payout
@@ -14695,7 +14694,7 @@ primary_assets:
     assets:
       EVinfra360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Charging Site and its owner (a Client), per period
   - name: Software Licence
     entity: Software Licence
@@ -14703,7 +14702,7 @@ primary_assets:
     kind: Conformed reference
     assets: {}
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     versioning: Versioned; from its System of Record
   - name: Solution
     entity: Solution
@@ -14715,7 +14714,7 @@ primary_assets:
       User360: reads
       Merchant360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Subscription
     entity: Subscription
     class: document
@@ -14723,7 +14722,7 @@ primary_assets:
     assets:
       Client360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Billing Account → Client
   - name: Supplier Invoice
     entity: Supplier Invoice
@@ -14731,14 +14730,14 @@ primary_assets:
     kind: Resolved document
     assets: {}
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Supplier
     entity: Supplier
     class: master
     kind: Resolved master
     assets: {}
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Survey Response
     entity: Survey Response
     class: event
@@ -14748,7 +14747,7 @@ primary_assets:
       User360: reads
       Merchant360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: respondent → Client, Partner Merchant (counts only for users)
   - name: Telematics Device
     entity: Telematics Device
@@ -14758,7 +14757,7 @@ primary_assets:
     assets:
       Vehicle360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Toll Tag
     entity: Toll Tag
     class: master
@@ -14767,7 +14766,7 @@ primary_assets:
     assets:
       Vehicle360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Traffic Fine
     entity: Traffic Fine
     class: event
@@ -14775,7 +14774,7 @@ primary_assets:
     assets:
       Vehicle360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Vehicle and, where the law allows, its Driver, as of the offence
   - name: Transaction
     entity: Transaction
@@ -14788,7 +14787,7 @@ primary_assets:
       Merchant360: built_on
       EVinfra360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Client Program, Card, Acceptance Point → Client, Vehicle (through the card bridge, as of the date)
   - name: Tyre Set
     entity: Tyre Set
@@ -14798,7 +14797,7 @@ primary_assets:
     assets:
       Vehicle360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Vehicle Inspection
     entity: Vehicle Inspection
     class: document
@@ -14806,7 +14805,7 @@ primary_assets:
     assets:
       Vehicle360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Vehicle, as of its due date
   - name: Vehicle Tax Record
     entity: Vehicle Tax Record
@@ -14815,7 +14814,7 @@ primary_assets:
     assets:
       Vehicle360: built_on
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Vehicle, as of its due date
   - name: Vehicle
     entity: Vehicle
@@ -14827,7 +14826,7 @@ primary_assets:
       Vehicle360: built_on
       EVinfra360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
   - name: Voice Call
     entity: Voice Call
     class: event
@@ -14837,7 +14836,7 @@ primary_assets:
       User360: reads
       Merchant360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Client Contact (of a Client or a Prospect) or user → Client
   - name: Work Item
     entity: Work Item
@@ -14845,7 +14844,7 @@ primary_assets:
     kind: Resolved document
     assets: {}
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: —
   - name: Workplace Document
     entity: Workplace Document
@@ -14853,7 +14852,7 @@ primary_assets:
     kind: Resolved document
     assets: {}
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: —
   - name: Written Conversation
     entity: Written Conversation
@@ -14864,7 +14863,7 @@ primary_assets:
       User360: reads
       Merchant360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
     re_keyed_to: Client Contact (of a Client or a Prospect) or user → Client
   across_entities:
   - name: Charger Outage
@@ -14882,7 +14881,7 @@ primary_assets:
     assets:
       EVinfra360: built_on
     tags:
-    - V0.4 Baseline
+    - V1 Baseline
   - name: Charging Visit
     kind: Resolved event, across entities
     built_from:
@@ -14899,7 +14898,7 @@ primary_assets:
     assets:
       EVinfra360: built_on
     tags:
-    - V0.4 Baseline
+    - V1 Baseline
   - name: Interaction
     kind: Resolved event, across entities
     built_from:
@@ -14922,7 +14921,7 @@ primary_assets:
       Vehicle360: reads
       Merchant360: reads
     tags:
-    - V0.3 Baseline
+    - V1 Baseline
 certification_score:
   status: baseline
   decision_record: claude/dr-2026-11-primary-asset-certification-score.md
@@ -15405,7 +15404,7 @@ assets_360:
       - b3
       - b4
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
       why: A client that still orders while its employees stop using the cards is at risk. A client whose employees still spend, but which stopped ordering, is leaving. One signal alone misses both.
     - id: f_churn
       name: Churn risk score
@@ -15433,7 +15432,7 @@ assets_360:
       - p_feedback
       - p_signal
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: f_commission
       name: Commission owed per partner
       business_rule: Commission per partner and month, from the invoices of the clients each partner brought, under the commission terms in force on the invoice date. Computed in EDP 360.
@@ -15478,7 +15477,7 @@ assets_360:
       - p_contact
       - b9
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: f_cost
       name: Cost to serve
       business_rule: Service contacts, fees and funding cost allocated to the client by the ledger's cost allocations, per month. The allocation rule is a Finance rule card.
@@ -15500,7 +15499,7 @@ assets_360:
       - p_txn
       - p_costalloc
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: f_digital
       name: Digital engagement
       business_rule: Monthly sign-ins, active digital accounts and key product events per client. Counts only — never one person's path.
@@ -15528,7 +15527,7 @@ assets_360:
       - b17
       - b9
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: f_eligible
       name: Cross-sell eligibility
       business_rule: 'A client and a product are eligible when: the client is active (Active client status); it is solvent and its credit score is above the threshold; it has business volume in the recent
@@ -15568,7 +15567,7 @@ assets_360:
       - p_solution
       - r_ref
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
       why: Eligibility filters; the score ranks. Keeping them apart lets sales trust the list and challenge the ranking.
     - id: f_explain
       name: Score explanation
@@ -15594,7 +15593,7 @@ assets_360:
       - p_solution
       - r_ref
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: f_funded
       name: Funded population trend
       business_rule: Number of beneficiaries the client funds each month, and its trend. A count, never a list of people.
@@ -15612,7 +15611,7 @@ assets_360:
       - p_program
       - p_client
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: f_group
       name: Group roll-up
       business_rule: Clients rolled up to their Client Group, as of the date, so a key account is seen whole before a renewal. The group is the account hierarchy of the CRM — not the billing tree, and not
@@ -15635,7 +15634,7 @@ assets_360:
       - b7
       - p_le
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: f_identity
       name: Client profile & identity grade
       business_rule: 'One row per client: legal name, tax identifier, industry, segment, size tier, sector, relationship status, distribution partner if any, and identity grade A–D. Name, tax identifier
@@ -15672,7 +15671,7 @@ assets_360:
       - p_verif
       - r_ref
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: f_lastcontact
       name: Last sales contact
       business_rule: The latest date, per client and product, of an exchange with the sales team — a call, a conversation, an email or a meeting — or of a change of stage on an Opportunity. Whether an opportunity
@@ -15693,7 +15692,7 @@ assets_360:
       - p_opportunity
       - p_client
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
       why: Every exchange comes from the Interaction timeline. For emails and meetings only the facts cross, never the content.
     - id: f_ltv
       name: Lifetime value estimate
@@ -15715,7 +15714,7 @@ assets_360:
       - p_subscription
       - p_costalloc
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: f_margin
       name: Margin
       business_rule: Invoiced revenue minus cost to serve, per client and month.
@@ -15732,7 +15731,7 @@ assets_360:
       - p_invoice
       - p_costalloc
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: f_nbo
       name: Next best offer
       business_rule: The solution to propose next, from the cross-sell score, past offers and how they ended (opportunity stages and reason codes), and the recommendations already made and how the account
@@ -15765,7 +15764,7 @@ assets_360:
       - p_signal
       - r_ref
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: f_partner_clients
       name: Clients brought by partners
       business_rule: New and existing clients per partner, from the partner link on each client, as of the date the client signed.
@@ -15803,7 +15802,7 @@ assets_360:
       - p_invoice
       - p_billacc
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: f_price
       name: Price realised against list
       business_rule: The price actually invoiced against the price list for the same solution, segment and currency.
@@ -15826,7 +15825,7 @@ assets_360:
       - p_contract
       - p_solution
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: f_propensity
       name: Cross-sell score
       business_rule: Ranks the eligible clients for each product. Built from criteria such as business volume, active products, funded population, industry, solvency and seniority, each with a weight —
@@ -15859,7 +15858,7 @@ assets_360:
       - p_opportunity
       - r_ref
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: f_revenue
       name: Revenue trend
       business_rule: 'Invoiced revenue: invoices net of credit notes, excluding tax, by issue date, in the invoice currency; trend over 12 months.'
@@ -15882,7 +15881,7 @@ assets_360:
       - b2
       - b16
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: f_satisfaction
       name: Satisfaction score
       business_rule: NPS or CSAT from survey answers, per client and quarter. Covers only the contacts who answer.
@@ -15902,7 +15901,7 @@ assets_360:
       - p_contact
       - b9
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: f_seniority
       name: Client seniority per product
       business_rule: 'The date of the client''s first invoice for each product, from the finance system. The CRM''s first-invoice date is not used: it resets when a contract is renegotiated.'
@@ -15924,7 +15923,7 @@ assets_360:
       - p_program
       - p_solution
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: f_service
       name: Service health
       business_rule: Open and escalated cases, contacts per month and resolution time.
@@ -15943,7 +15942,7 @@ assets_360:
       - p_interaction
       - b10
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: f_sites
       name: Sites without a program
       business_rule: The client's sites that have no program yet. Needs the client's sites, which no bundle feeds into Client360 yet (the site link).
@@ -15963,7 +15962,7 @@ assets_360:
       - p_program
       - b8
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: f_solvency
       name: Solvency and credit risk
       business_rule: Legal status (active, bankrupt, in judicial reorganisation) and the credit score, from the company-data provider, dated. An insolvency notice arrives as a Business Signal and raises
@@ -15986,7 +15985,7 @@ assets_360:
       - p_verif
       - p_signal
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
       why: 'Not the same as “active”: a client can load every month and still be in judicial reorganisation.'
     - id: f_volume
       name: Business volume per product
@@ -16009,7 +16008,7 @@ assets_360:
       - p_solution
       - b3
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
       why: Some countries take it from the ledger instead, filtered by account; the rule card says which.
     - id: f_whitespace
       name: Solutions held and not held
@@ -16033,7 +16032,7 @@ assets_360:
       - p_contract
       - r_ref
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     primary_assets:
     - id: p_le
       name: Legal Entity
@@ -16052,7 +16051,7 @@ assets_360:
       systems_of_record:
       - identity_registry
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_client
       name: Client
       kind: Resolved master
@@ -16066,7 +16065,7 @@ assets_360:
       - Client
       example: Client 000184 in Benefits & Engagement
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_group
       name: Client Group
       kind: Resolved master
@@ -16080,7 +16079,7 @@ assets_360:
       - Client Group
       example: Lemaire Group · key account
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_unit
       name: Client Unit
       kind: Resolved master
@@ -16094,7 +16093,7 @@ assets_360:
       - Client Unit
       example: Liège depot
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_contact
       name: Client Contact
       kind: Resolved master
@@ -16108,7 +16107,7 @@ assets_360:
       - Client Contact
       example: HR manager, authorised signatory
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_program
       name: Client Program
       kind: Resolved master
@@ -16122,7 +16121,7 @@ assets_360:
       - Client Program
       example: Client Program P-221 · meal · monthly loads
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_billacc
       name: Billing Account
       kind: Resolved master
@@ -16136,7 +16135,7 @@ assets_360:
       - Billing Account
       example: ML-1001
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_dacc
       name: Digital Account
       kind: Resolved master
@@ -16150,7 +16149,7 @@ assets_360:
       - Digital Account
       example: 4 administrator accounts on the client portal
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_solution
       name: Solution
       kind: Resolved master
@@ -16164,7 +16163,7 @@ assets_360:
       - Solution
       example: Meal · Gift · Fuel
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_txn
       name: Transaction
       kind: Resolved event
@@ -16178,7 +16177,7 @@ assets_360:
       - Transaction
       example: Load of 1 October → Client Program P-221 → Client 000184
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_invoice
       name: Client Invoice
       kind: Resolved document
@@ -16192,7 +16191,7 @@ assets_360:
       - Client Invoice
       example: Client Invoice F-2210 of 3 September → Client 000184
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_payment
       name: Client Payment
       kind: Resolved event
@@ -16206,7 +16205,7 @@ assets_360:
       - Client Payment
       example: Payment of 20 September → Client Invoice F-2210
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_subscription
       name: Subscription
       kind: Resolved document
@@ -16220,7 +16219,7 @@ assets_360:
       - Subscription
       example: Platform fee plan, annual
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_contract
       name: Client Contract
       kind: Resolved document
@@ -16234,7 +16233,7 @@ assets_360:
       - Client Contract
       example: Renews on 6 January
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_opportunity
       name: Opportunity
       kind: Resolved document
@@ -16248,7 +16247,7 @@ assets_360:
       - Opportunity
       example: Gift cards offered in 2025 — lost · price
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_quote
       name: Quote
       kind: Resolved document
@@ -16262,7 +16261,7 @@ assets_360:
       - Quote
       example: Quote Q-77, 2 versions
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_salesorder
       name: Sales Order & Final Order
       kind: Resolved document
@@ -16277,7 +16276,7 @@ assets_360:
       - Final Order
       example: Monthly load order
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_case
       name: Service Case
       kind: Resolved document
@@ -16291,7 +16290,7 @@ assets_360:
       - Service Case
       example: 3 escalated cases this quarter
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_interaction
       name: Interaction
       kind: Resolved event
@@ -16310,7 +16309,7 @@ assets_360:
       - Survey Response
       example: 12 calls, 3 meetings and 2 emails in September
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_signal
       name: Business Signal
       kind: Resolved event
@@ -16324,7 +16323,7 @@ assets_360:
       - Business Signal
       example: Sponsor left, 2 October · observed in the CRM
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_reco
       name: Recommendation
       kind: Resolved event
@@ -16338,7 +16337,7 @@ assets_360:
       - Recommendation
       example: Gift cards proposed, cross-sell score version 3 · accepted
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_activation
       name: Marketing Activation Event
       kind: Resolved event
@@ -16352,7 +16351,7 @@ assets_360:
       - Marketing Activation Event
       example: Gift-card email sent 3 October, opened, clicked
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_feedback
       name: Survey Response
       kind: Resolved event
@@ -16366,7 +16365,7 @@ assets_360:
       - Survey Response
       example: CSAT 2 of 5 after case C-981
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_signin
       name: Sign-in
       kind: Resolved event
@@ -16380,7 +16379,7 @@ assets_360:
       - Sign-in
       example: 41 sign-ins in September
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_pevent
       name: Digital Usage Event
       kind: Resolved event
@@ -16394,7 +16393,7 @@ assets_360:
       - Digital Usage Event
       example: order_load_started × 9
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_verif
       name: Business Verification
       kind: Resolved document
@@ -16408,7 +16407,7 @@ assets_360:
       - Business Verification
       example: Verified on 2 September 2026
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_pricelist
       name: Price List
       kind: Shared reference list
@@ -16422,7 +16421,7 @@ assets_360:
       - Price List
       example: Meal, Key Account, EUR, 2026
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: r_ref
       name: Reference lists
       kind: Shared reference list
@@ -16437,7 +16436,7 @@ assets_360:
       systems_of_record:
       - reference_data_register
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: b1
       name: CRM record
       kind: Bridge
@@ -16447,7 +16446,7 @@ assets_360:
       - Client
       example: 000184 ↔ CRM record 0015x, since 2021
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: b2
       name: Billing account
       kind: Bridge
@@ -16457,7 +16456,7 @@ assets_360:
       - Billing Account
       example: 000184 ↔ ML-1001, since March 2024
       tags: &id014
-      - V0.3 Baseline
+      - V1 Baseline
     - id: b3
       name: Core Issuing & Payments client ID
       kind: Bridge
@@ -16468,7 +16467,7 @@ assets_360:
       - Client Unit
       example: 000184 ↔ BE-4410, since 2019
       tags: &id016
-      - V0.3 Baseline
+      - V1 Baseline
     - id: b4
       name: Platform client code
       kind: Bridge
@@ -16478,7 +16477,7 @@ assets_360:
       - Client Program
       example: Not used by Maison Lemaire
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: b5
       name: Legal Entity, by tax identifier (dated)
       kind: Bridge
@@ -16491,7 +16490,7 @@ assets_360:
       - Client Invoice
       example: 000184 ↔ company number 0456.789.123
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: b6
       name: Client Contract
       kind: Bridge
@@ -16501,7 +16500,7 @@ assets_360:
       - Client Contract
       example: 000184 ↔ contract CT-118
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: b7
       name: Client group (dated)
       kind: Bridge
@@ -16512,7 +16511,7 @@ assets_360:
       - Client Group
       example: 000184 → Lemaire Group, since 2022
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: b8
       name: Site
       kind: Bridge
@@ -16522,7 +16521,7 @@ assets_360:
       - Client Unit
       example: Not fed yet
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: b9
       name: Contact (dated, personal data)
       kind: Bridge
@@ -16532,7 +16531,7 @@ assets_360:
       - Client Contact
       example: HR manager since 2023
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: b10
       name: Service case
       kind: Bridge
@@ -16542,7 +16541,7 @@ assets_360:
       - Service Case
       example: 3 cases linked this quarter
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: b11
       name: Distribution partner (reseller, broker)
       kind: Bridge
@@ -16552,7 +16551,7 @@ assets_360:
       - Distribution Partner
       example: Not fed yet
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: b12
       name: Official register entry
       kind: Bridge
@@ -16563,7 +16562,7 @@ assets_360:
       - Business Verification
       example: Register entry active, checked September 2026
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: b15
       name: Same company in another business line
       kind: Bridge
@@ -16573,7 +16572,7 @@ assets_360:
       - Legal Entity
       example: 'Also a client of another business line: contact the owner'
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: b16
       name: Finance customer
       kind: Bridge
@@ -16583,7 +16582,7 @@ assets_360:
       - Client Invoice
       example: 000184 ↔ finance customer 77812
       tags: &id015
-      - V0.3 Baseline
+      - V1 Baseline
     - id: b17
       name: Digital account
       kind: Bridge
@@ -16593,7 +16592,7 @@ assets_360:
       - Digital Account
       example: 4 accounts linked
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_costalloc
       name: Cost Allocation
       kind: Resolved document
@@ -16607,7 +16606,7 @@ assets_360:
       - Cost Allocation
       example: 'Service and funding cost, September: €1,150'
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: p_partner
       name: Distribution Partner
       kind: Resolved master
@@ -16622,8 +16621,8 @@ assets_360:
       example: Broker Lumen Seguros · partner since 2022
       tags: []
     tags:
-    - V0.3 Baseline
-    - V0.4 Baseline
+    - V1 Baseline
+    - V1 Baseline
     group: across_business_lines
     anchor:
       key: Tax identifier
@@ -16695,7 +16694,7 @@ assets_360:
       - pf_client
       - bf_billacc
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     - id: ff_breaks
       name: Breaks, explained
       business_rule: 'Splits each break into known causes: credit notes issued after the close, revenue between Edenred companies, invoices linked to no client, postings in another period. What remains
@@ -16718,7 +16717,7 @@ assets_360:
       - pf_entry
       - ff_unlinked
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     - id: ff_bu_compare
       name: Business units side by side
       business_rule: 'Revenue, margin, business volume and days sales outstanding per business unit and month, in one reporting currency, side by side. A business unit is shown only when its money answers
@@ -16746,7 +16745,7 @@ assets_360:
       - ff_tie
       - pf_bu
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
       why: The group sees every business unit the same way, without moving any client's data from one business line to another.
     - id: ff_budget
       name: Actual against budget and forecast
@@ -16772,7 +16771,7 @@ assets_360:
       - pf_gl
       - pf_bu
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
       why: 'The comparison is only as good as its actual side: a plan compared with an untied figure explains nothing.'
     - id: ff_bv
       name: Business volume
@@ -16795,7 +16794,7 @@ assets_360:
       - ff_txnvol
       - pf_solution
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     - id: ff_charging
       name: Charging margin per site
       business_rule: 'What each charging site earned in the month — charging sessions billed, and roaming settlements in our favour — less what it cost: the energy billed by the supplier, the payout to
@@ -16822,7 +16821,7 @@ assets_360:
       - pf_roaming
       - pf_supinv
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     - id: ff_costserve
       name: Cost to serve
       business_rule: The costs the ledger allocates to each client and solution — service effort, fees, funding, energy — per month, by allocated cost type. The allocation rule and its version are recorded
@@ -16847,7 +16846,7 @@ assets_360:
       - pf_gl
       - pf_solution
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     - id: ff_dso
       name: Days sales outstanding
       business_rule: Open receivables at month end divided by the revenue of the last three months, times the days in those months.
@@ -16864,7 +16863,7 @@ assets_360:
       - ff_ageing
       - ff_revenue
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     - id: ff_float
       name: Client money held
       business_rule: Money received from clients for their loads — prefunding and paid load invoices — less what has been paid to merchants, at each day's end. How expired and refunded value is treated
@@ -16888,7 +16887,7 @@ assets_360:
       - pf_program
       - pf_settle
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     - id: ff_issue
       name: Issue volume
       business_rule: Face value of the loads clients funded on their programs, by load date. A reversal cancels its load. Loads are linked to the client through its program, as of the load date. It applies
@@ -16914,7 +16913,7 @@ assets_360:
       - bf_cip
       - pf_client
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     - id: ff_margin
       name: Margin by solution and client
       business_rule: Revenue less the cost to serve, per solution and per client, each month. It uses the allocation as recorded and never allocates again — so it matches the books.
@@ -16936,7 +16935,7 @@ assets_360:
       - pf_client
       - pf_solution
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     - id: ff_order_invoice
       name: Orders billed
       business_rule: Each executed order matched to its client invoice, both ways. Orders with no invoice after the billing cut-off, and invoices with no order, are listed for their owners.
@@ -16956,7 +16955,7 @@ assets_360:
       - pf_invoice
       - pf_client
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     - id: ff_po
       name: Purchase-order coverage
       business_rule: The share of supplier invoice value that matches a purchase order, by cost centre.
@@ -16975,7 +16974,7 @@ assets_360:
       - pf_po
       - pf_cc
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     - id: ff_revenue
       name: Revenue by business unit
       business_rule: 'Invoiced revenue of the Edenred Companies that run the business unit: client invoices net of credit notes, excluding tax, by issue date, converted at the month''s rate. In Mobility,
@@ -17010,7 +17009,7 @@ assets_360:
       - bf_billacc
       - bf_fincust
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
       why: One revenue figure, whichever screen it comes from — and each euro traced to an invoice or a settlement.
     - id: ff_revenue_mix
       name: Revenue by solution and client segment
@@ -17035,7 +17034,7 @@ assets_360:
       - pf_solution
       - pf_client
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     - id: ff_settle
       name: Settlements match transactions
       business_rule: The net amount paid to each merchant compared with the transactions it accepted in the period, less its commission. Breaks are reported to the settlement owner, and the certified money
@@ -17056,7 +17055,7 @@ assets_360:
       - pf_txn
       - pf_merchant
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     - id: ff_spend
       name: Spend by supplier and category
       business_rule: Supplier invoices, excluding tax, by supplier, spend category and cost centre, per month. One supplier is counted once across every Edenred Company it serves, through its tax identifier.
@@ -17083,7 +17082,7 @@ assets_360:
       - pf_po
       - pf_cc
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     - id: ff_tie
       name: Tie to the close
       business_rule: 'Certified revenue, margin and allocated cost, per business unit and month, compared with the closed management figures. Within the tolerance Finance sets, the figure is published.
@@ -17104,7 +17103,7 @@ assets_360:
       - ff_revenue
       - ff_margin
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
       why: 'The management figures check the answer. They never build it: a figure built on already-allocated totals could not be traced back to an invoice.'
     - id: ff_txnvol
       name: Transaction volume
@@ -17130,7 +17129,7 @@ assets_360:
       - bf_cip
       - pf_client
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     - id: ff_unlinked
       name: Invoices linked to no client
       business_rule: Invoice value that cannot be linked to a client through the billing account or the finance customer, as of the issue date. It sets the coverage of every revenue figure.
@@ -17152,7 +17151,7 @@ assets_360:
       - bf_fincust
       - pf_client
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     primary_assets:
     - id: pf_client
       name: Client
@@ -17167,7 +17166,7 @@ assets_360:
       - Client
       example: Client 000184 in Benefits & Engagement
       tags: &id013
-      - V0.4 Baseline
+      - V1 Baseline
       reuses: p_client
     - id: pf_program
       name: Client Program
@@ -17580,7 +17579,7 @@ assets_360:
       - Edenred Company
       example: BU-BE-01 ↔ Edenred company 0012, since 2019
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
       systems_of_record:
       - performance_management
       - general_ledger
@@ -17594,7 +17593,7 @@ assets_360:
       - Legal Entity
       example: Supplier S-0091 ↔ Legal Entity 004211
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
       systems_of_record:
       - procurement
       - identity_registry
@@ -17650,7 +17649,7 @@ assets_360:
       - pi_roamagr
       - ri_ref
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
       why: A home charger shows where a person lives and when they are home.
     - id: fi_avail
       name: Charger availability
@@ -17682,7 +17681,7 @@ assets_360:
       - pi_signal
       - pi_status
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
       why: Counting from commissioning, and showing the excluded time beside the raw figure, keeps uptime comparable between sites and honest.
     - id: fi_cdr
       name: Charge records ready for billing
@@ -17706,7 +17705,7 @@ assets_360:
       - bi_token
       - ri_tariff
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fi_co2
       name: CO₂ avoided per client
       business_rule: Energy charged by a client's fleet × (emissions of the diesel it replaces − emissions of the grid at that hour in that country), from the CO₂ factors by version. The hour comes from
@@ -17738,7 +17737,7 @@ assets_360:
       - pi_owner
       - ri_co2
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     - id: fi_cost
       name: Energy cost per site
       business_rule: What the energy delivered cost us, per site and month, from the energy supplier's invoices.
@@ -17755,7 +17754,7 @@ assets_360:
       - pi_energy
       - pi_site
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fi_demand
       name: Demand with no charger
       business_rule: Failed start attempts and charger searches in the app, by area, where we have no charger. Counted by area only, on pseudonymous accounts.
@@ -17775,7 +17774,7 @@ assets_360:
       - pi_session
       - pi_place
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fi_failed
       name: Charging success
       business_rule: 'Per site and month, from the Charging Visits: the share of visits where the first attempt succeeded, the share that succeeded after two or more attempts (troubled success), and the
@@ -17803,7 +17802,7 @@ assets_360:
       - pi_connector
       - bi_evse
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
       why: 'It measures the driver''s experience, not only the charger''s: a driver who needed three tries is counted.'
     - id: fi_fleetdemand
       name: Our fleets' charging elsewhere
@@ -17828,7 +17827,7 @@ assets_360:
       - pi_vehicle
       - pi_place
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fi_golive
       name: Go-live check
       business_rule: 'A charge point goes live when: its site points to a Place; the site owner is a Client whose Legal Entity is at grade A or B; each EVSE has a published, unique ID; each connector has
@@ -17866,7 +17865,7 @@ assets_360:
       - ri_tariff
       - ri_ref
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
       why: One gate, written once, so a charger never takes money before it can bill it correctly.
     - id: fi_margin
       name: Margin per site
@@ -17888,7 +17887,7 @@ assets_360:
       - pi_payout
       - pi_roamset
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fi_merchant
       name: Site as a place of acceptance
       business_rule: Whether a charging site shares its Place with an acceptance point, or its owner's Legal Entity with a partner merchant. Shown as a link only.
@@ -17910,7 +17909,7 @@ assets_360:
       - pi_ap
       - bi_ap
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fi_mix
       name: Who charges here
       business_rule: 'Share of charges and energy by Edenred''s role and by who charged: our client fleets (their charge tokens), roaming drivers, or card payments on the spot. Counted only — never one
@@ -17937,7 +17936,7 @@ assets_360:
       - pi_owner
       - pi_txn
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fi_owner
       name: Site owner and host
       business_rule: 'Per site: its owner (a Client, through its Legal Entity and its grade), its Place, and the client''s depot when the site is one.'
@@ -17966,7 +17965,7 @@ assets_360:
       - bi_unit
       - pi_unit
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fi_price
       name: Price against the area
       business_rule: Our price per kWh against our other sites in the same area and power class. Other operators' prices would need outside data, which the model does not hold.
@@ -17988,7 +17987,7 @@ assets_360:
       - pi_place
       - pi_evse
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fi_recon
       name: Money reconciled, by role
       business_rule: 'Every charge ends in exactly one place, by Edenred''s role: an invoice to the client (service provider), a payout to the site owner (operator), a reimbursement to the employee (home),
@@ -18017,7 +18016,7 @@ assets_360:
       - pi_roamset
       - pi_roamagr
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fi_restore
       name: Time to restore
       business_rule: 'Per site and month: the time from the start of each outage to its end, by outage type and by the intervention that ended it, and the share of outages a remote action resolved. A charging
@@ -18042,7 +18041,7 @@ assets_360:
       - pi_cp
       - pi_site
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
       why: It is the answer that lets a person, or an agent, learn which fixes work.
     - id: fi_revenue
       name: Charging revenue per site, by role
@@ -18066,7 +18065,7 @@ assets_360:
       - pi_txn
       - pi_site
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fi_util
       name: Site use
       business_rule: Charges, energy delivered and occupancy (time charging against time available) per site, charging point and month.
@@ -18087,7 +18086,7 @@ assets_360:
       - pi_cp
       - pi_site
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     primary_assets:
     - id: pi_site
       name: Charging Site
@@ -18102,7 +18101,7 @@ assets_360:
       - Charging Site
       example: Rheinpark car park · 8 charge points · public
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pi_cp
       name: Charge Point
       kind: Resolved master
@@ -18116,7 +18115,7 @@ assets_360:
       - Charge Point
       example: CP-0417 · 150 kW · 2 charging points
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pi_evse
       name: EVSE
       kind: Resolved master
@@ -18130,7 +18129,7 @@ assets_360:
       - EVSE
       example: DE*…*E0012345*1 · available
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pi_connector
       name: Charging Connector
       kind: Resolved master
@@ -18144,7 +18143,7 @@ assets_360:
       - Charging Connector
       example: Connector 2 · CCS · 150 kW
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pi_session
       name: Charging Session
       kind: Resolved event
@@ -18158,7 +18157,7 @@ assets_360:
       - Charging Session
       example: Charge of 14 October, 38 kWh, service provider
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pi_token
       name: Charge Token
       kind: Resolved master
@@ -18172,7 +18171,7 @@ assets_360:
       - Charge Token
       example: RFID 04A7… · fleet card of Bauer Logistik
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pi_driver
       name: Driver
       kind: Resolved master
@@ -18186,7 +18185,7 @@ assets_360:
       - Driver
       example: Driver D-2210 of Bauer Logistik
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pi_vehicle
       name: Vehicle
       kind: Resolved master
@@ -18200,7 +18199,7 @@ assets_360:
       - Vehicle
       example: Electric van 007710
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pi_owner
       name: Client
       kind: Resolved master
@@ -18214,7 +18213,7 @@ assets_360:
       - Client
       example: Rheinpark Hotels · Bauer Logistik
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pi_le
       name: Legal Entity
       kind: Resolved master
@@ -18230,7 +18229,7 @@ assets_360:
       systems_of_record:
       - identity_registry
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pi_place
       name: Place
       kind: Resolved master
@@ -18246,7 +18245,7 @@ assets_360:
       systems_of_record:
       - identity_registry
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pi_unit
       name: Client Unit
       kind: Resolved master
@@ -18260,7 +18259,7 @@ assets_360:
       - Client Unit
       example: Bauer Logistik depot
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pi_ap
       name: Acceptance Point
       kind: Resolved master
@@ -18274,7 +18273,7 @@ assets_360:
       - Acceptance Point
       example: Fuel-card acceptance point at the same car park
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pi_signal
       name: Business Signal
       kind: Resolved event
@@ -18288,7 +18287,7 @@ assets_360:
       - Business Signal
       example: EVSE 7 offline, 14 October 18:40 · alert raised
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pi_txn
       name: Transaction
       kind: Resolved event
@@ -18302,7 +18301,7 @@ assets_360:
       - Transaction
       example: €22.40 paid by card at EVSE 7
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pi_invoice
       name: Client Invoice
       kind: Resolved document
@@ -18316,7 +18315,7 @@ assets_360:
       - Client Invoice
       example: Client Invoice of October to Bauer Logistik, 214 charges
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: ri_tariff
       name: Tariffs
       kind: Shared reference list
@@ -18331,7 +18330,7 @@ assets_360:
       systems_of_record:
       - reference_data_register
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: ri_co2
       name: CO₂ factors
       kind: Shared reference list
@@ -18346,7 +18345,7 @@ assets_360:
       systems_of_record:
       - reference_data_register
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: ri_ref
       name: Reference lists
       kind: Shared reference list
@@ -18361,7 +18360,7 @@ assets_360:
       systems_of_record:
       - reference_data_register
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: bi_place
       name: Place (dated)
       kind: Bridge
@@ -18372,7 +18371,7 @@ assets_360:
       - Place
       example: Rheinpark car park → 4 Riverside Road
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: bi_owner
       name: Site owner (dated)
       kind: Bridge
@@ -18383,7 +18382,7 @@ assets_360:
       - Client
       example: Rheinpark car park → Rheinpark Hotels, since 2025
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: bi_evse
       name: Published EVSE ID
       kind: Bridge
@@ -18393,7 +18392,7 @@ assets_360:
       - EVSE
       example: EVSE 7 ↔ DE*…*E0012345*1
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: bi_token
       name: Charge token holder (dated)
       kind: Bridge
@@ -18405,7 +18404,7 @@ assets_360:
       - Vehicle
       example: RFID 04A7… → driver D-2210 → Bauer Logistik, since March
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: bi_invoice
       name: Client Invoice line
       kind: Bridge
@@ -18416,7 +18415,7 @@ assets_360:
       - Client Invoice
       example: Charge of 14 October → invoice line 37
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: bi_unit
       name: Client depot
       kind: Bridge
@@ -18426,7 +18425,7 @@ assets_360:
       - Client Unit
       example: Not fed yet
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: bi_ap
       name: Acceptance point at the same Place
       kind: Bridge
@@ -18437,7 +18436,7 @@ assets_360:
       - Place
       example: Car park ↔ fuel-card acceptance point
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pi_status
       name: EVSE Status Change
       kind: Resolved event
@@ -18451,7 +18450,7 @@ assets_360:
       - EVSE Status Change
       example: 'EVSE 7: faulted 18:40 (ground failure), available 21:05'
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     - id: pi_payout
       name: Site Owner Payout
       kind: Resolved document
@@ -18465,7 +18464,7 @@ assets_360:
       - Site Owner Payout
       example: 'Rheinpark Hotels, October: €2,100'
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pi_reimb
       name: Home-Charging Reimbursement
       kind: Resolved document
@@ -18479,7 +18478,7 @@ assets_360:
       - Home-Charging Reimbursement
       example: 'Driver of Bauer Logistik, October: 210 kWh, €63'
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pi_roamagr
       name: Roaming Agreement
       kind: Resolved document
@@ -18493,7 +18492,7 @@ assets_360:
       - Roaming Agreement
       example: 'Partner network A: both directions; charges may be analysed in aggregate'
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pi_roamset
       name: Roaming Settlement
       kind: Resolved document
@@ -18507,7 +18506,7 @@ assets_360:
       - Roaming Settlement
       example: 'October: we pay partner A €3,400'
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pi_energy
       name: Energy Supply Invoice
       kind: Resolved document
@@ -18521,7 +18520,7 @@ assets_360:
       - Energy Supply Invoice
       example: 'October: 31 MWh, €6,200'
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pi_pevent
       name: Digital Usage Event
       kind: Resolved event
@@ -18535,7 +18534,7 @@ assets_360:
       - Digital Usage Event
       example: charger_search × 1,300 around one business park
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pi_outage
       name: Charger Outage
       kind: Resolved event
@@ -18550,7 +18549,7 @@ assets_360:
       - Charger Intervention
       example: 'EVSE 7: faulted 18:40 to 21:05, ground failure, ended by a remote reset'
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     - id: pi_visit
       name: Charging Visit
       kind: Resolved event
@@ -18566,7 +18565,7 @@ assets_360:
       - Charge Token
       example: 'Rheinpark car park, 14 October 08:12: three attempts, success at the third — a troubled success'
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     - id: pi_interv
       name: Charger Intervention
       kind: Resolved document
@@ -18580,7 +18579,7 @@ assets_360:
       - Charger Intervention
       example: '14 October: remote reset of EVSE 7, resolved in 6 minutes'
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     - id: pi_interval
       name: Charging Energy Interval
       kind: Resolved event
@@ -18594,9 +18593,9 @@ assets_360:
       - Charging Energy Interval
       example: 'Charge of 14 October, 18:00–18:15: 11.2 kWh'
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     tags:
-    - V0.4 Baseline
+    - V1 Baseline
     group: mobility
     anchor:
       key: The EVSE uid with the operator party; the platform identity and serial for the charge point; the Place for the site
@@ -19058,7 +19057,7 @@ assets_360:
       - Legal Entity
       example: 'Also a client of another business line: contact the owner'
     tags:
-    - V0.4 Baseline
+    - V1 Baseline
     group: benefits_engagement
     anchor:
       key: Tax identifier for the company; acceptor key for each outlet
@@ -19122,7 +19121,7 @@ assets_360:
       - pu_audience
       - ru_ref
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
       why: 'Trust is the product: a use that fails the check is stopped, whatever its value.'
     - id: fu_audience
       name: Consented audiences
@@ -19147,7 +19146,7 @@ assets_360:
       - pu_dacc
       - pu_audience
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fu_employer
       name: Employer insight, anonymised
       business_rule: Adoption, use rate and satisfaction per employer, shown only in aggregate and above the minimum size — never one employee.
@@ -19170,7 +19169,7 @@ assets_360:
       - pu_signin
       - pu_feedback
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fu_engage
       name: App engagement
       business_rule: Monthly sign-ins, key events (balance check, wallet added, offer opened) and satisfaction, per user — counted on a pseudonymous ID.
@@ -19193,7 +19192,7 @@ assets_360:
       - pu_feedback
       - bu_dacc
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fu_gaps
       name: Acceptance network gaps
       business_rule: Areas where users' cards are declined at non-partner merchants, or where users travel far to the nearest accepting merchant.
@@ -19212,7 +19211,7 @@ assets_360:
       - pu_ap
       - pu_place
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fu_held
       name: Solutions held and used per user
       business_rule: 'Per user and month: the solutions the employer funds for them, and the ones they used at least once.'
@@ -19239,7 +19238,7 @@ assets_360:
       - bu_card
       - bu_employer
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fu_next
       name: Next solution for this user
       business_rule: Among the solutions the employer can fund, the one this user is most likely to value, from their use and from users like them. Proposed to the employer first; shown in the app only
@@ -19268,7 +19267,7 @@ assets_360:
       - pu_activation
       - ru_ref
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
       why: 'The employer decides what is funded: the offer goes to the employer first, then to the user. Each proposal is recorded as a Recommendation, and the app''s activation events show whether it worked.'
     - id: fu_spend
       name: Spending patterns, in aggregate
@@ -19295,7 +19294,7 @@ assets_360:
       - ru_ref
       - pu_basket
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fu_unused
       name: Unused benefits
       business_rule: Dormant cards (no purchase in 60 days), balance left unspent, and solutions funded but never activated.
@@ -19318,7 +19317,7 @@ assets_360:
       - pu_signin
       - pu_balance
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fu_uplift
       name: Offer uplift
       business_rule: The difference in spending between users who saw a sponsored offer and the control group held back from the same audience, at the brand's merchants, during and after the offer.
@@ -19341,7 +19340,7 @@ assets_360:
       - pu_txn
       - pu_ap
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     primary_assets:
     - id: pu_ben
       name: Beneficiary
@@ -19357,7 +19356,7 @@ assets_360:
       - Beneficiary
       example: Beneficiary B-55102 · employee of Maison Lemaire · grade A
       tags:
-      - V0.4 Baseline
+      - V1 Baseline
     - id: pu_card
       name: Card
       kind: Resolved master
@@ -19371,7 +19370,7 @@ assets_360:
       - Card
       example: Card **** 2207 · meal vouchers
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pu_program
       name: Client Program
       kind: Resolved master
@@ -19385,7 +19384,7 @@ assets_360:
       - Client Program
       example: Meal vouchers and eco-cheques, funded by Maison Lemaire
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pu_client
       name: Client
       kind: Resolved master
@@ -19399,7 +19398,7 @@ assets_360:
       - Client
       example: Maison Lemaire
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pu_solution
       name: Solution
       kind: Resolved master
@@ -19413,7 +19412,7 @@ assets_360:
       - Solution
       example: Meal vouchers · eco-cheques · gift cards
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pu_dacc
       name: Digital Account
       kind: Resolved master
@@ -19427,7 +19426,7 @@ assets_360:
       - Digital Account
       example: Benefits app account, since 2024
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pu_ap
       name: Acceptance Point
       kind: Resolved master
@@ -19442,7 +19441,7 @@ assets_360:
       - Partner Merchant
       example: Restaurant on Rue Neuve, 3 terminals
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pu_place
       name: Place
       kind: Resolved master
@@ -19458,7 +19457,7 @@ assets_360:
       systems_of_record:
       - identity_registry
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pu_reco
       name: Recommendation
       kind: Resolved event
@@ -19472,7 +19471,7 @@ assets_360:
       - Recommendation
       example: Gift cards proposed to the employer · accepted
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pu_txn
       name: Transaction
       kind: Resolved event
@@ -19486,7 +19485,7 @@ assets_360:
       - Transaction
       example: Purchase of €11.40 at 12:47 on 14 October
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pu_signin
       name: Sign-in
       kind: Resolved event
@@ -19500,7 +19499,7 @@ assets_360:
       - Sign-in
       example: 12 sign-ins in October
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pu_pevent
       name: Digital Usage Event
       kind: Resolved event
@@ -19514,7 +19513,7 @@ assets_360:
       - Digital Usage Event
       example: wallet_added · offer_opened
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pu_feedback
       name: Survey Response
       kind: Resolved event
@@ -19528,7 +19527,7 @@ assets_360:
       - Survey Response
       example: App rating 4 of 5
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pu_consent
       name: Consent
       kind: Resolved master
@@ -19542,7 +19541,7 @@ assets_360:
       - Consent
       example: 'Personalised offers: granted 3 March 2026'
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: ru_ref
       name: Reference lists
       kind: Shared reference list
@@ -19557,7 +19556,7 @@ assets_360:
       systems_of_record:
       - reference_data_register
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: bu_card
       name: Card (dated)
       kind: Bridge
@@ -19567,7 +19566,7 @@ assets_360:
       - Card
       example: B-55102 ↔ card **** 2207, since 2024
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: bu_employer
       name: Employer (dated)
       kind: Bridge
@@ -19577,7 +19576,7 @@ assets_360:
       - Beneficiary
       example: B-55102 → Maison Lemaire, since 2021
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: bu_dacc
       name: Digital account
       kind: Bridge
@@ -19587,7 +19586,7 @@ assets_360:
       - Digital Account
       example: B-55102 ↔ app account A-9910
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: bu_consent
       name: Consent (dated)
       kind: Bridge
@@ -19597,7 +19596,7 @@ assets_360:
       - Consent
       example: 'Personalised offers: granted since March 2026'
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: bu_ap
       name: Point of sale
       kind: Bridge
@@ -19607,7 +19606,7 @@ assets_360:
       - Acceptance Point
       example: Purchase → restaurant on Rue Neuve
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pu_balance
       name: Card Balance Snapshot
       kind: Resolved event
@@ -19623,7 +19622,7 @@ assets_360:
       systems_of_record:
       - program_card_management
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pu_offer
       name: Marketing Offer
       kind: Resolved document
@@ -19637,7 +19636,7 @@ assets_360:
       - Marketing Offer
       example: 10% off at a bakery chain, weekday lunch
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pu_activation
       name: Marketing Activation Event
       kind: Resolved event
@@ -19651,7 +19650,7 @@ assets_360:
       - Marketing Activation Event
       example: Marketing Offer shown in the app on 14 October, then clicked
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pu_audience
       name: Marketing Audience
       kind: Resolved document
@@ -19665,7 +19664,7 @@ assets_360:
       - Marketing Audience
       example: '“Weekday lunch, city centre”: 18,400 users, 10% held back'
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pu_basket
       name: Basket Line
       kind: Resolved event
@@ -19679,10 +19678,10 @@ assets_360:
       - Basket Line
       example: Sandwich and drink, €11.40
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     tags:
-    - V0.3 Baseline
-    - V0.4 Baseline
+    - V1 Baseline
+    - V1 Baseline
     group: benefits_engagement
     anchor:
       key: National identity number where the law allows, used only to match
@@ -19760,7 +19759,7 @@ assets_360:
       - pv_txn
       - pv_invoice
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fv_calendar
       name: Taxes, inspections and fines calendar
       business_rule: 'One calendar of what is owed, and when: taxes and registration fees, inspections, unpaid fines.'
@@ -19783,7 +19782,7 @@ assets_360:
       - pv_inspection
       - pv_fine
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fv_co2
       name: CO₂ per km
       business_rule: Emissions from energy used, with the CO₂ factor of each fuel or of electricity by country and hour. Exact emission class needs a VIN (grades A and B).
@@ -19805,7 +19804,7 @@ assets_360:
       - pv_vehicle
       - bv2
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fv_cpk
       name: Energy cost per km
       business_rule: Energy cost per vehicle and month divided by trusted distance. Certified only where telematics covers the period; absolute cost is published for the rest (coverage rule).
@@ -19831,7 +19830,7 @@ assets_360:
       - bv2
       - bv4
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
       why: 'Cost per km fails on the distance, not on the costs: without telematics, we have no distance we can trust.'
     - id: fv_cpk_full
       name: Cost per km
@@ -19851,7 +19850,7 @@ assets_360:
       - fv_tco
       - fv_distance
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
       why: 'What a vehicle really costs per km needs every cost, not only energy: maintenance, tyres, lease, insurance, taxes and fines.'
     - id: fv_distance
       name: Trusted distance (odometer)
@@ -19871,7 +19870,7 @@ assets_360:
       - pv_device
       - bv2
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fv_driver
       name: Fuel per 100 km by driver, same model
       business_rule: 'Consumption per driver on the same vehicle model — for coaching. Driver figures are personal data: they are read only with a recorded reason.'
@@ -19895,7 +19894,7 @@ assets_360:
       - pv_txn
       - pv_vehicle
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fv_energy
       name: Energy cost per vehicle per month
       business_rule: Fuel and energy spend per vehicle and month, from fill-ups and charging payments tied to the vehicle through its card, as of the transaction date.
@@ -19916,7 +19915,7 @@ assets_360:
       - pv_card
       - bv1
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fv_ev
       name: Electric against diesel cost per km
       business_rule: Cost per km of electric vehicles — public, depot and home charging split — against comparable diesel vehicles.
@@ -19941,7 +19940,7 @@ assets_360:
       - pv_txn
       - pv_vehicle
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fv_index
       name: Price against the regional index
       business_rule: Price paid against the regional price index of the same product and day.
@@ -19962,7 +19961,7 @@ assets_360:
       - pv_place
       - pv_index
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fv_mileage
       name: Mileage forecast against contract
       business_rule: Projected mileage against the lease contract's limit, months ahead, from the trusted distance.
@@ -19981,7 +19980,7 @@ assets_360:
       - bv2
       - pv_lease
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fv_misuse
       name: Card misuse flags
       business_rule: Fill bigger than the tank, two fills in an hour, a fill far from base — each a flag that a person checks, recorded as a derived Business Signal — never an automatic block. Observed
@@ -20012,7 +20011,7 @@ assets_360:
       - pv_place
       - pv_signal
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fv_pricesite
       name: Price paid by site
       business_rule: Price per litre or kWh paid at each acceptance point, per month.
@@ -20033,7 +20032,7 @@ assets_360:
       - bv7
       - pv_place
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fv_replace
       name: Replace or keep
       business_rule: When to replace each vehicle, from cost trends, downtime and resale value, against the end of its lease.
@@ -20056,7 +20055,7 @@ assets_360:
       - pv_residual
       - pv_lease
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fv_tco
       name: Full cost of ownership
       business_rule: 'All costs per vehicle and month: energy, tolls, maintenance, tyres, lease, insurance, taxes and fines, each as of its date.'
@@ -20087,7 +20086,7 @@ assets_360:
       - pv_taxreg
       - pv_fine
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fv_tcomix
       name: Fleet cost by type, and its trend
       business_rule: The fleet's total cost of ownership split by fleet cost type — energy, tolls, maintenance, tyres, lease, insurance, taxes and fees, fines — month by month, with each type's share and
@@ -20121,7 +20120,7 @@ assets_360:
       - pv_taxreg
       - pv_fine
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: fv_toll
       name: Toll cost per vehicle
       business_rule: Toll passages tied to the vehicle through its tag, or through its plate as of the passage date for free-flow tolls.
@@ -20144,7 +20143,7 @@ assets_360:
       - pv_txn
       - pv_vehicle
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     primary_assets:
     - id: pv_vehicle
       name: Vehicle
@@ -20159,7 +20158,7 @@ assets_360:
       - Vehicle
       example: Vehicle 004521 · pickup · grade C
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pv_client
       name: Client
       kind: Resolved master
@@ -20175,7 +20174,7 @@ assets_360:
       systems_of_record:
       - identity_registry
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pv_unit
       name: Client Unit
       kind: Resolved master
@@ -20189,7 +20188,7 @@ assets_360:
       - Client Unit
       example: North depot
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pv_driver
       name: Driver
       kind: Resolved master
@@ -20203,7 +20202,7 @@ assets_360:
       - Driver
       example: Driver D-118
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pv_card
       name: Card
       kind: Resolved master
@@ -20217,7 +20216,7 @@ assets_360:
       - Card
       example: Card **** 4471
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pv_tolltag
       name: Toll Tag
       kind: Resolved master
@@ -20231,7 +20230,7 @@ assets_360:
       - Toll Tag
       example: Tag 88-2019
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pv_chargetoken
       name: Charge Token
       kind: Resolved master
@@ -20245,7 +20244,7 @@ assets_360:
       - Charge Token
       example: RFID 04A7…
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pv_device
       name: Telematics Device
       kind: Resolved master
@@ -20259,7 +20258,7 @@ assets_360:
       - Telematics Device
       example: Device TD-5521
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pv_ap
       name: Acceptance Point
       kind: Resolved master
@@ -20274,7 +20273,7 @@ assets_360:
       - Partner Merchant
       example: Station 0412, 6 terminals
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pv_place
       name: Place
       kind: Resolved master
@@ -20290,7 +20289,7 @@ assets_360:
       systems_of_record:
       - identity_registry
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pv_site
       name: Charging infrastructure
       kind: Resolved master
@@ -20307,7 +20306,7 @@ assets_360:
       - Charging Connector
       example: Depot charging site, 8 charge points
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pv_signal
       name: Business Signal
       kind: Resolved event
@@ -20321,7 +20320,7 @@ assets_360:
       - Business Signal
       example: Engine fault reported by the tracker, 2 October
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pv_txn
       name: Transaction
       kind: Resolved event
@@ -20335,7 +20334,7 @@ assets_360:
       - Transaction
       example: Fill-up of 3 September → card **** 4471 → Vehicle 004521
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pv_session
       name: Charging Session
       kind: Resolved event
@@ -20349,7 +20348,7 @@ assets_360:
       - Charging Session
       example: Session of 2 October, 41 kWh
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pv_invoice
       name: Client Invoice
       kind: Resolved document
@@ -20363,7 +20362,7 @@ assets_360:
       - Client Invoice
       example: Fiscal invoice 33019
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: rv_co2
       name: CO₂ factors and fuel types
       kind: Shared reference list
@@ -20378,7 +20377,7 @@ assets_360:
       systems_of_record:
       - reference_data_register
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: rv_energy
       name: Energy and fuel products
       kind: Shared reference list
@@ -20393,7 +20392,7 @@ assets_360:
       systems_of_record:
       - reference_data_register
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: bv1
       name: Fuel card
       kind: Bridge
@@ -20403,7 +20402,7 @@ assets_360:
       - Card
       example: Vehicle 004521 ↔ card **** 4471, 1 March → 30 June
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: bv2
       name: Telematics device
       kind: Bridge
@@ -20413,7 +20412,7 @@ assets_360:
       - Telematics Device
       example: Vehicle 004521 ↔ device TD-5521, since 2025
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: bv3
       name: Plate (dated)
       kind: Bridge
@@ -20423,7 +20422,7 @@ assets_360:
       - Vehicle
       example: ABC1234 → ABC1C34 (Mercosur), 2024
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: bv4
       name: Toll tag
       kind: Bridge
@@ -20433,7 +20432,7 @@ assets_360:
       - Toll Tag
       example: Vehicle 004521 ↔ tag 88-2019
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: bv5
       name: Site and cost centre
       kind: Bridge
@@ -20443,7 +20442,7 @@ assets_360:
       - Client Unit
       example: Vehicle 004521 → North depot, since 2025
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: bv6
       name: Client legal entity
       kind: Bridge
@@ -20454,7 +20453,7 @@ assets_360:
       - Client
       example: Vehicle 004521 → Transportes Aurora
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: bv7
       name: Point of interaction
       kind: Bridge
@@ -20464,7 +20463,7 @@ assets_360:
       - Acceptance Point
       example: Fill-up → station 0412
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: bv11
       name: Driver (dated, personal data)
       kind: Bridge
@@ -20474,7 +20473,7 @@ assets_360:
       - Driver
       example: Vehicle 004521 → driver D-118, since July
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: bv12
       name: Charge card or depot charge point
       kind: Bridge
@@ -20485,7 +20484,7 @@ assets_360:
       - EVSE
       example: Van 007710 ↔ RFID 04A7…
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pv_maint
       name: Maintenance Order
       kind: Resolved document
@@ -20499,7 +20498,7 @@ assets_360:
       - Maintenance Order
       example: Brake repair, 12 September, €1,400, 2 days off the road
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pv_tyre
       name: Tyre Set
       kind: Resolved master
@@ -20513,7 +20512,7 @@ assets_360:
       - Tyre Set
       example: All-season set fitted at 82,000 km
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pv_lease
       name: Lease Contract
       kind: Resolved document
@@ -20527,7 +20526,7 @@ assets_360:
       - Lease Contract
       example: 36 months, 120,000 km
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pv_insurance
       name: Insurance Policy
       kind: Resolved document
@@ -20541,7 +20540,7 @@ assets_360:
       - Insurance Policy
       example: Premium €4,200 a year; one claim in 2026
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pv_taxreg
       name: Vehicle Tax Record
       kind: Resolved document
@@ -20555,7 +20554,7 @@ assets_360:
       - Vehicle Tax Record
       example: Annual tax due 31 March
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pv_inspection
       name: Vehicle Inspection
       kind: Resolved document
@@ -20569,7 +20568,7 @@ assets_360:
       - Vehicle Inspection
       example: Emissions test due in November
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pv_fine
       name: Traffic Fine
       kind: Resolved event
@@ -20583,7 +20582,7 @@ assets_360:
       - Traffic Fine
       example: Speeding fine, 4 October, unpaid
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pv_residual
       name: Residual Value Reference
       kind: Shared reference list
@@ -20599,7 +20598,7 @@ assets_360:
       systems_of_record:
       - reference_data_register
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     - id: pv_index
       name: Energy Price Index
       kind: Shared reference list
@@ -20615,10 +20614,10 @@ assets_360:
       systems_of_record:
       - reference_data_register
       tags:
-      - V0.3 Baseline
+      - V1 Baseline
     tags:
-    - V0.3 Baseline
-    - V0.4 Baseline
+    - V1 Baseline
+    - V1 Baseline
     group: mobility
     anchor:
       key: VIN, then the national registry number; until then, the plate with two stable facts

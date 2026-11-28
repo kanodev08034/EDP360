@@ -2,7 +2,7 @@ id: sor.order-management
 type: sor-type
 name: Order management
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -14,4 +14,4 @@ domains:
 - dom.d08
 domains_text: D08 B2B Commerce & Contracts
 tags:
-- V0.3 Baseline
+- V1 Baseline

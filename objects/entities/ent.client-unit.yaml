@@ -2,7 +2,7 @@ id: ent.client-unit
 type: entity
 name: Client Unit
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -56,4 +56,4 @@ relations:
   kind: located
   note: Points to a Place, decided at Primary.
 tags:
-- V0.3 Baseline
+- V1 Baseline

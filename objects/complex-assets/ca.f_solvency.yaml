@@ -2,7 +2,7 @@ id: ca.f_solvency
 type: complex-asset
 name: Solvency and credit risk
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   note: credit
@@ -34,4 +34,4 @@ reads_text:
 - Business Verification
 - Business Signal
 tags:
-- V0.3 Baseline
+- V1 Baseline

@@ -2,7 +2,7 @@ id: ca.ff_bv
 type: complex-asset
 name: Business volume
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -36,4 +36,4 @@ reads_text:
 - Transaction volume
 - Solution
 tags:
-- V0.4 Baseline
+- V1 Baseline

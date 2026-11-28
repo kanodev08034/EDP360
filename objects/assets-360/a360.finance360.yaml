@@ -2,7 +2,7 @@ id: a360.finance360
 type: asset-360
 name: Finance360
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   steward: null
@@ -30,7 +30,7 @@ primary_assets:
   entities:
   - ent.client
   tags: &id001
-  - V0.4 Baseline
+  - V1 Baseline
 - local_id: pf_program
   primary_asset: pa.client-program
   name: Client Program

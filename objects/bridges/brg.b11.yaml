@@ -2,7 +2,7 @@ id: brg.b11
 type: bridge
 name: Distribution partner (reseller, broker)
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -13,7 +13,7 @@ example: Not fed yet
 entities:
 - ent.distribution-partner
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: Client
   to: the reseller or broker that brought the client

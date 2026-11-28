@@ -2,7 +2,7 @@ id: ca.f_contract_risk
 type: complex-asset
 name: Contract at risk
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Benefits & Engagement
@@ -33,4 +33,4 @@ reads_text:
 - Client Contact
 - Contact (dated, personal data)
 tags:
-- V0.3 Baseline
+- V1 Baseline

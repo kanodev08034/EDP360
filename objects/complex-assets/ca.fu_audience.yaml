@@ -2,7 +2,7 @@ id: ca.fu_audience
 type: complex-asset
 name: Consented audiences
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.retail-media-lead
   business_line: Benefits & Engagement
@@ -34,4 +34,4 @@ reads_text:
 - Digital Account
 - Marketing Audience
 tags:
-- V0.3 Baseline
+- V1 Baseline

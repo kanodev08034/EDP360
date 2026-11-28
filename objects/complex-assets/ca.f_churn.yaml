@@ -2,7 +2,7 @@ id: ca.f_churn
 type: complex-asset
 name: Churn risk score
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Benefits & Engagement
@@ -35,4 +35,4 @@ reads_text:
 - Survey Response
 - Business Signal
 tags:
-- V0.3 Baseline
+- V1 Baseline

@@ -2,7 +2,7 @@ id: ent.charging-connector
 type: entity
 name: Charging Connector
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -55,4 +55,4 @@ relations:
   kind: reference
   note: Each connector belongs to one EVSE (the charging hierarchy).
 tags:
-- V0.3 Baseline
+- V1 Baseline

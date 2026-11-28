@@ -2,7 +2,7 @@ id: ent.energy-price-index
 type: entity
 name: Energy Price Index
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null
@@ -45,4 +45,4 @@ key_fields:
   holds: Valid to
   type: date
 tags:
-- V0.3 Baseline
+- V1 Baseline

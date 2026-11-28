@@ -2,7 +2,7 @@ id: ent.charge-point
 type: entity
 name: Charge Point
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -46,4 +46,4 @@ relations:
   to: ent.charging-site
   kind: reference
 tags:
-- V0.4 Baseline
+- V1 Baseline

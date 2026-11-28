@@ -2,7 +2,7 @@ id: sor.billing-subscription
 type: sor-type
 name: Billing & subscription
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -15,4 +15,4 @@ domains:
 - dom.d09
 domains_text: D09 Billing & Subscription
 tags:
-- V0.3 Baseline
+- V1 Baseline

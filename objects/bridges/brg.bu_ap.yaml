@@ -2,7 +2,7 @@ id: brg.bu_ap
 type: bridge
 name: Point of sale
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -13,7 +13,7 @@ example: Purchase → restaurant on Rue Neuve
 entities:
 - ent.acceptance-point
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: Each purchase of the user
   to: the acceptance point where each purchase happened

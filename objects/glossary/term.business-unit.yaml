@@ -2,7 +2,7 @@ id: term.business-unit
 type: term
 name: Business Unit
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null
@@ -13,4 +13,4 @@ example: A Benefits & Engagement business unit covering two countries, run by th
 not: The operational business unit of the finance system, which processes transactions. Where a source delivers one, it is
   a source attribute only.
 tags:
-- V0.3 Baseline
+- V1 Baseline

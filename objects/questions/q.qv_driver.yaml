@@ -2,7 +2,7 @@ id: q.qv_driver
 type: question
 name: Which drivers use more fuel on the same model?
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility

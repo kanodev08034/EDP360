@@ -1,8 +1,8 @@
 id: bind.group.procurement
 type: binding
 name: Group — Procurement
-status: draft
-release: V0.3 Baseline
+status: baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   steward: null

@@ -29,7 +29,7 @@ def main(path):
         n = 1; day = row["Date"][:10]
         while f"cmt.{day}-{n}.yaml" in have: n += 1
         cid = f"cmt.{day}-{n}"; have.add(cid + ".yaml")
-        yaml.safe_dump({"id": cid, "type": "comment", "target": t, "release": row.get("Baseline") or "V0 Baseline", "kind": KIND.get(row["Type of comment"], "question"),
+        yaml.safe_dump({"id": cid, "type": "comment", "target": t, "release": row.get("Baseline") or "V1 Baseline", "kind": KIND.get(row["Type of comment"], "question"),
                         "status": re.sub(r"\s+", "-", (row.get("Status") or "new").strip().lower()), "from_role": row.get("From") or "",
                         "created": row["Date"], "page": row.get("Page", ""), "text": row["Comment"]},
                        open(os.path.join(folder, cid + ".yaml"), "w"), sort_keys=False, allow_unicode=True)

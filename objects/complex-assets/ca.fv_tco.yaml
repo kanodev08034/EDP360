@@ -2,7 +2,7 @@ id: ca.fv_tco
 type: complex-asset
 name: Full cost of ownership
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility
@@ -39,4 +39,4 @@ reads_text:
 - Vehicle Tax Record
 - Traffic Fine
 tags:
-- V0.3 Baseline
+- V1 Baseline

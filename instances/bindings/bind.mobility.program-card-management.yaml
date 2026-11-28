@@ -1,8 +1,8 @@
 id: bind.mobility.program-card-management
 type: binding
 name: Mobility — Program & card management (issuing)
-status: draft
-release: V0.3 Baseline
+status: baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Mobility

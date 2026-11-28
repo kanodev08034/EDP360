@@ -2,7 +2,7 @@ id: vs.client-program-type
 type: value-set
 name: Client program type
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each
@@ -29,7 +29,7 @@ dimensions:
     maps_to:
       value_set: Solution family
       code: MEAL
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: FOOD
     label:
@@ -40,7 +40,7 @@ dimensions:
     maps_to:
       value_set: Solution family
       code: FOOD
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: GIFT
     label:
@@ -51,7 +51,7 @@ dimensions:
     maps_to:
       value_set: Solution family
       code: GIFT
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CULTURE
     label:
@@ -59,7 +59,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CHILDCARE
     label:
@@ -67,7 +67,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MOBILITY_ALLOWANCE
     label:
@@ -75,7 +75,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: WELLBEING
     label:
@@ -83,7 +83,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: INCENTIVE_AND_REWARDS
     label:
@@ -91,7 +91,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: FUEL
     label:
@@ -102,7 +102,7 @@ dimensions:
     maps_to:
       value_set: Solution family
       code: FUEL
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: FLEET
     label:
@@ -113,7 +113,7 @@ dimensions:
     maps_to:
       value_set: Solution family
       code: MULTI_ENERGY
-    valid_from: '2026-10-29'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: TOLL
     label:
@@ -124,7 +124,7 @@ dimensions:
     maps_to:
       value_set: Solution family
       code: TOLL
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: MAINTENANCE
     label:
@@ -135,7 +135,7 @@ dimensions:
     maps_to:
       value_set: Solution family
       code: MAINTENANCE
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: EV_CHARGING
     label:
@@ -146,7 +146,7 @@ dimensions:
     maps_to:
       value_set: Solution family
       code: EV_CHARGING
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: CORPORATE_PAYMENT
     label:
@@ -154,7 +154,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
   - code: PUBLIC_SOCIAL_PROGRAM
     label:
@@ -162,7 +162,7 @@ dimensions:
       fr: null
       es: null
       pt: null
-    valid_from: '2026-10-31'
+    valid_from: '2026-11-28'
     valid_to: null
 tags:
-- V0.3 Baseline
+- V1 Baseline

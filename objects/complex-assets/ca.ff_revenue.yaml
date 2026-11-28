@@ -2,7 +2,7 @@ id: ca.ff_revenue
 type: complex-asset
 name: Revenue by business unit
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   note: Business-unit finance (D10 Finance & Invoicing)
@@ -51,4 +51,4 @@ reads_text:
 - Finance customer
 - Reference lists
 tags:
-- V0.4 Baseline
+- V1 Baseline

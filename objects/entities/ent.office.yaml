@@ -2,7 +2,7 @@ id: ent.office
 type: entity
 name: Office
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-function-owner
   steward: null
@@ -49,4 +49,4 @@ relations:
   kind: located
   note: Points to a Place, decided at Primary.
 tags:
-- V0.3 Baseline
+- V1 Baseline

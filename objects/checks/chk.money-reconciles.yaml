@@ -2,7 +2,7 @@ id: chk.money-reconciles
 type: check
 name: Money reconciles
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null

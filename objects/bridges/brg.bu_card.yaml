@@ -2,7 +2,7 @@ id: brg.bu_card
 type: bridge
 name: Card (dated)
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null
@@ -13,7 +13,7 @@ example: B-55102 ↔ card **** 2207, since 2024
 entities:
 - ent.card
 tags:
-- V0.3 Baseline
+- V1 Baseline
 ends:
   from: User
   to: each card the user holds

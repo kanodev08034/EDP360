@@ -2,7 +2,7 @@ id: term.generic-system-of-record-role
 type: term
 name: Generic System-of-Record role
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.group-data-owner
   steward: null

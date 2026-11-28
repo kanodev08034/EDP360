@@ -2,7 +2,7 @@ id: ca.ff_breaks
 type: complex-asset
 name: Breaks, explained
 status: baseline
-release: V0.4 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.finance-owner
   note: Business-unit finance (D10 Finance & Invoicing)
@@ -33,4 +33,4 @@ reads_text:
 - Accounting Entry
 - Invoices linked to no client
 tags:
-- V0.4 Baseline
+- V1 Baseline

@@ -2,7 +2,7 @@ id: chk.links-are-right
 type: check
 name: Links are right
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: null
   steward: null

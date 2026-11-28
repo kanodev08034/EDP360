@@ -2,7 +2,7 @@ id: rule.d13-8
 type: rule
 name: D13.8
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: each

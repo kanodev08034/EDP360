@@ -2,7 +2,7 @@ id: ca.f_partner_clients
 type: complex-asset
 name: Clients brought by partners
 status: baseline
-release: V0.3 Baseline
+release: V1 Baseline
 owners:
   meaning_owner: role.bl-data-owner
   business_line: Benefits & Engagement
