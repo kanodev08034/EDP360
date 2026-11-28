@@ -1,0 +1,11 @@
+id: prop.validator-output
+type: proposal
+name: The validator prints each warning once, and no empty warning
+raised_by: Claude (draft, on request)
+raised_on: '2026-11-28'
+status: open
+review_by: role.group-data-owner
+source: 'tools/validate.py --warnings on the V0.4.1 Baseline: 13 warning lines printed twice, and "lists not yet fully enumerated · 0:" shown as a warning'
+targets:
+- tools/validate.py
+comments: []
