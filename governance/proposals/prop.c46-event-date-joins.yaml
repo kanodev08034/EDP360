@@ -1,0 +1,16 @@
+id: prop.c46-event-date-joins
+type: proposal
+name: Nine resolved events in four 360s say their join is made as of the event date (C46)
+raised_by: Claude (draft, on request)
+raised_on: '2026-11-28'
+status: open
+review_by: role.bl-data-owner
+source: 'tools/validate.py --warnings on the V1 Baseline: 9 C46 warnings. Each resolution now names the date its join is made
+  at, worded as the other resolved events: sign-ins as of the sign-in, usage events as of the event, survey responses as of
+  the response date, basket lines as of the payment or the transaction.'
+targets:
+- a360.client360
+- a360.infrastructure360
+- a360.merchant360
+- a360.user360
+comments: []

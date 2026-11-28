@@ -424,7 +424,7 @@ primary_assets:
   summary: survey answers
   identity: Survey Response ID.
   history: Append-only.
-  resolution: Respondent → Client; users only as counts.
+  resolution: Respondent → Client, as of the response date; users only as counts.
   coverage: Answers with no client.
   owners:
     meaning_owner: role.bl-data-owner
@@ -442,7 +442,7 @@ primary_assets:
   summary: digital log-ins
   identity: Sign-in ID.
   history: Append-only.
-  resolution: Digital Account → Client Contact → Client.
+  resolution: Digital Account → Client Contact → Client, as of the sign-in.
   coverage: Sign-ins with no client.
   owners:
     meaning_owner: role.group-data-owner
@@ -459,7 +459,7 @@ primary_assets:
   summary: portal and app events
   identity: Event ID.
   history: Append-only.
-  resolution: Pseudonymous account → Client, as counts only.
+  resolution: Pseudonymous account → Client, as of the event; as counts only.
   coverage: Events with no client.
   owners:
     meaning_owner: role.bl-data-owner

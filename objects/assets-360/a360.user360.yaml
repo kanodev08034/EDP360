@@ -199,7 +199,7 @@ primary_assets:
   summary: app log-ins
   identity: Sign-in ID.
   history: Append-only.
-  resolution: Digital Account → user.
+  resolution: Digital Account → user, as of the sign-in.
   coverage: Sign-ins with no user.
   owners:
     meaning_owner: role.group-data-owner
@@ -216,7 +216,7 @@ primary_assets:
   summary: app events, pseudonymous
   identity: Event ID.
   history: Append-only.
-  resolution: Pseudonymous account → user, counted only.
+  resolution: Pseudonymous account → user, as of the event; counted only.
   coverage: Events with no account.
   owners:
     meaning_owner: role.bl-data-owner
@@ -234,7 +234,7 @@ primary_assets:
   summary: survey answers
   identity: Survey Response ID.
   history: Append-only.
-  resolution: Respondent → user, pseudonymous.
+  resolution: Respondent → user, as of the response date; pseudonymous.
   coverage: Answers with no user.
   owners:
     meaning_owner: role.bl-data-owner
@@ -376,7 +376,7 @@ primary_assets:
   summary: what was bought, under contract
   identity: Basket line ID.
   history: Append-only.
-  resolution: Transaction → acceptance point, counted in groups only.
+  resolution: Transaction → acceptance point, as of the transaction; counted in groups only.
   coverage: Purchases with no basket.
   owners:
     meaning_owner: role.bl-data-owner

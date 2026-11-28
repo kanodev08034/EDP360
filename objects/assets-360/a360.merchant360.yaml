@@ -117,7 +117,7 @@ primary_assets:
   summary: what was bought, under a data contract
   identity: Receipt line ID.
   history: Append-only.
-  resolution: Payment → receipt line, where a merchant data contract exists.
+  resolution: Payment → receipt line, as of the payment, where a merchant data contract exists.
   coverage: Payments with no receipt data.
   owners:
     meaning_owner: role.bl-data-owner

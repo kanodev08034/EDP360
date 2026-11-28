@@ -16358,7 +16358,7 @@ assets_360:
       summary: survey answers
       identity: Survey Response ID.
       history: Append-only.
-      resolution: Respondent → Client; users only as counts.
+      resolution: Respondent → Client, as of the response date; users only as counts.
       coverage: Answers with no client.
       owners: Business-line data owner — Benefits & Engagement
       entities:
@@ -16372,7 +16372,7 @@ assets_360:
       summary: digital log-ins
       identity: Sign-in ID.
       history: Append-only.
-      resolution: Digital Account → Client Contact → Client.
+      resolution: Digital Account → Client Contact → Client, as of the sign-in.
       coverage: Sign-ins with no client.
       owners: Group data owner
       entities:
@@ -16386,7 +16386,7 @@ assets_360:
       summary: portal and app events
       identity: Event ID.
       history: Append-only.
-      resolution: Pseudonymous account → Client, as counts only.
+      resolution: Pseudonymous account → Client, as of the event; as counts only.
       coverage: Events with no client.
       owners: Business-line data owner — Benefits & Engagement
       entities:
@@ -18527,7 +18527,7 @@ assets_360:
       summary: charger searches in the app
       identity: Event ID.
       history: Append-only.
-      resolution: Pseudonymous account → area, counted only.
+      resolution: Pseudonymous account → area, as of the event; counted only.
       coverage: Searches with no area.
       owners: Business-line data owner — Mobility
       entities:
@@ -18901,7 +18901,7 @@ assets_360:
       summary: what was bought, under a data contract
       identity: Receipt line ID.
       history: Append-only.
-      resolution: Payment → receipt line, where a merchant data contract exists.
+      resolution: Payment → receipt line, as of the payment, where a merchant data contract exists.
       coverage: Payments with no receipt data.
       owners: Business-line data owner — Benefits & Engagement
       entities:
@@ -19492,7 +19492,7 @@ assets_360:
       summary: app log-ins
       identity: Sign-in ID.
       history: Append-only.
-      resolution: Digital Account → user.
+      resolution: Digital Account → user, as of the sign-in.
       coverage: Sign-ins with no user.
       owners: Group data owner
       entities:
@@ -19506,7 +19506,7 @@ assets_360:
       summary: app events, pseudonymous
       identity: Event ID.
       history: Append-only.
-      resolution: Pseudonymous account → user, counted only.
+      resolution: Pseudonymous account → user, as of the event; counted only.
       coverage: Events with no account.
       owners: Business-line data owner — Benefits & Engagement
       entities:
@@ -19520,7 +19520,7 @@ assets_360:
       summary: survey answers
       identity: Survey Response ID.
       history: Append-only.
-      resolution: Respondent → user, pseudonymous.
+      resolution: Respondent → user, as of the response date; pseudonymous.
       coverage: Answers with no user.
       owners: Business-line data owner — Benefits & Engagement
       entities:
@@ -19671,7 +19671,7 @@ assets_360:
       summary: what was bought, under contract
       identity: Basket line ID.
       history: Append-only.
-      resolution: Transaction → acceptance point, counted in groups only.
+      resolution: Transaction → acceptance point, as of the transaction; counted in groups only.
       coverage: Purchases with no basket.
       owners: Business-line data owner — Benefits & Engagement
       entities:
