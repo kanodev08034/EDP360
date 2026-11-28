@@ -59,7 +59,7 @@ def deep_checks(objs, err, warn, info):
                         err.append(f"{p}: {v['code']} maps to {mt['value_set']}:{mt['code']}, which does not exist")
     warn.append(f"RD4 · {miss_lbl} labels missing across the group's languages ({', '.join(T['languages'][1:])})")
     warn.append(f"RD1 · {no_review} lists without a review date")
-    warn.append(f"lists not yet fully enumerated · {len(to_enum)}: " + ", ".join(x.split('.', 1)[1] for x in to_enum))
+    if to_enum: warn.append(f"lists not yet fully enumerated · {len(to_enum)}: " + ", ".join(x.split('.', 1)[1] for x in to_enum))
     # --- key fields that point to a list with no codes ---
     for i, (o, p) in by.get("entity", {}).items():
         for f in o.get("key_fields", []):
@@ -320,11 +320,11 @@ def main():
     stew = sum(1 for w in warn if "steward" in w); mo = sum(1 for w in warn if "meaning owner" in w)
     print(f"errors: {len(err)} · warnings: {len(warn)} ({stew} without steward, {mo} without meaning owner)")
     for x in info: print("INFO ", x)
+    # Without --warnings, only the summary warnings are shown; with it, every warning, each once.
+    full = "--warnings" in sys.argv
     for w in warn:
-        if w.startswith(("RD", "lists", "C46")): print("WARN ", w)
+        if full or w.startswith(("RD", "lists", "C46")): print("WARN ", w)
     for e in err[:50]: print("ERROR", e)
-    if "--warnings" in sys.argv:
-        for w in warn: print("WARN ", w)
     return 1 if err else 0
 
 if __name__ == "__main__": sys.exit(main())
