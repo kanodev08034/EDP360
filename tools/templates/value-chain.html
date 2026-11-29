@@ -33,6 +33,7 @@
   --good:#45D193; --good-t:#123326; --shadow:0 12px 34px rgba(0,0,0,.45); color-scheme:dark}
 
 *{box-sizing:border-box}
+html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--f-body);-webkit-font-smoothing:antialiased}
 .wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 h1,h2,h3{font-family:var(--f-display);letter-spacing:-.01em;text-wrap:balance;margin:0}
@@ -53,11 +54,45 @@ code{font-family:var(--f-mono);font-size:.88em;background:var(--surface2);paddin
 #heroCanvas{width:100%;height:150px;display:block}
 .dirs{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13.5px;color:var(--muted);padding:4px 6px 6px}
 .dirs b{color:var(--ink)}
-.toc{display:flex;flex-wrap:wrap;gap:8px}
-.toc a{text-decoration:none;color:var(--ink2);font-weight:700;font-size:14px;padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
-.toc a:hover{border-color:var(--ink2)}
+/* chapter overview: the whole page at a glance, in reading order */
+.chapters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:ch}
+.chap{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:14px;padding:12px;min-width:0;transition:transform .2s,box-shadow .2s}
+.chap:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.chap .num{font:600 11.5px var(--f-mono);color:var(--c);letter-spacing:.05em}
+.chap b{font:700 15px var(--f-display);line-height:1.2}
+.chap span.d{font-size:13px;color:var(--muted);line-height:1.4}
+.chap .t{margin-top:auto;padding-top:4px;font:500 11.5px var(--f-mono);color:var(--muted)}
+.chap.seen{background:var(--surface2)} .chap.seen .t::after{content:" · seen";color:var(--good)}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.cta a{text-decoration:none}
 
-section.blk{padding-block:44px 8px;display:grid;gap:16px;scroll-margin-top:12px}
+/* sticky chapter bar: appears once the title has scrolled away */
+.chapnav{position:fixed;left:0;right:0;top:0;padding-top:env(safe-area-inset-top,0px);z-index:40;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transform:translateY(-110%);transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.chapnav.show{transform:none}
+.chapnav .in{display:flex;align-items:center;gap:10px;height:56px}
+.chapnav .home{flex:none;border:0;background:none;font:700 14px var(--f-display);color:var(--ink);padding:6px 8px;border-radius:8px;white-space:nowrap}
+.chapnav .scroller{flex:1;min-width:0;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;scroll-behavior:smooth;mask-image:linear-gradient(90deg,transparent,#000 14px,#000 calc(100% - 14px),transparent)}
+.chapnav .scroller::-webkit-scrollbar{display:none}
+.chapnav .pill{flex:none;display:inline-flex;gap:6px;align-items:center;text-decoration:none;color:var(--muted);font-weight:700;font-size:13.5px;padding:6px 12px;border-radius:999px;border:1px solid transparent;white-space:nowrap}
+.chapnav .pill i{width:8px;height:8px;border-radius:50%;background:var(--c);opacity:.5}
+.chapnav .pill:hover{color:var(--ink)}
+.chapnav .pill[aria-current="true"]{color:var(--ink);background:var(--surface);border-color:var(--line);box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.chapnav .pill[aria-current="true"] i{opacity:1}
+.chapnav .count{flex:none;font:600 12px var(--f-mono);color:var(--muted);white-space:nowrap}
+.chapnav .prog{position:absolute;left:0;bottom:-1px;height:3px;width:0;background:var(--pc,var(--cert));transition:background .3s}
+.nextch{margin-top:8px;display:flex;justify-content:flex-end}
+.nextch a{display:inline-flex;gap:12px;align-items:center;text-decoration:none;color:var(--ink);border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:10px 16px;transition:border-color .2s,transform .2s}
+.nextch a:hover{border-color:var(--c);transform:translateX(3px)}
+.nextch small{display:block;font:600 11px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.nextch b{font:700 16px var(--f-display)}
+.nextch .arr{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--c);color:var(--surface);font-weight:800}
+.totop{position:fixed;right:max(16px,calc(env(safe-area-inset-right,0px) + 16px));bottom:calc(env(safe-area-inset-bottom,0px) + 16px);z-index:39;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow);display:grid;place-items:center;opacity:0;pointer-events:none;transform:translateY(10px);transition:all .3s}
+.totop.show{opacity:1;pointer-events:auto;transform:none}
+.totop svg{width:20px;height:20px}
+section.blk{scroll-margin-top:calc(env(safe-area-inset-top,0px) + 70px)}
+.swipehint{display:none;font-size:12.5px;color:var(--muted);text-align:center}
+
+section.blk{padding-block:44px 8px;display:grid;gap:16px}
 section.blk>h2{font-size:clamp(26px,3.2vw,36px)}
 section.blk>.sub{color:var(--ink2);max-width:64ch;font-size:17px}
 .panel{background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow)}
@@ -313,6 +348,8 @@ footer{padding-block:36px 40px;color:var(--muted);font-size:13.5px;display:grid;
 @keyframes drift{50%{transform:translateY(-3px)}}
 
 @media (max-width:900px){
+  .chapters{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .chapnav .count{display:none}
   .stage,.sofia,.meta,.zt{grid-template-columns:1fr}
   .scene{border-right:0;border-bottom:1px solid var(--line);min-height:470px;padding:16px}
   .sc{inset:16px}
@@ -322,6 +359,9 @@ footer{padding-block:36px 40px;color:var(--muted);font-size:13.5px;display:grid;
   .funnel svg{height:90px;transform:rotate(90deg)}
 }
 @media (max-width:560px){
+  .chapters .chap span.d{display:none}
+  .swipehint{display:block}
+  .chapnav .home{display:none}
   .metro .nm{font-size:10.5px}
   .st .dot{width:26px;height:26px;border-width:4px}
   .metro::before,.metro .fill{top:20px}
@@ -333,6 +373,7 @@ footer{padding-block:36px 40px;color:var(--muted);font-size:13.5px;display:grid;
   .xwalk .arrowcol{transform:rotate(90deg);height:60px;justify-self:center}
 }
 @media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto!important}
   *,*::before,*::after{animation-duration:.001s!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
 }
 </style>
@@ -347,10 +388,15 @@ footer{padding-block:36px 40px;color:var(--muted);font-size:13.5px;display:grid;
     <canvas id="heroCanvas"></canvas>
     <div class="dirs"><span>We <b>plan</b> from the question, right to left ←</span><span>→ We <b>build</b> from the systems, left to right</span></div>
   </div>
-  <nav class="toc" aria-label="On this page">
-    <a href="#sofia">Meet Sofia</a><a href="#steps">The six steps</a><a href="#canon">The canonical model</a><a href="#lists">Reference lists</a><a href="#local">Global and local</a><a href="#meta">Metadata and agents</a><a href="#words">The words</a><a href="#quiz">Check yourself</a>
-  </nav>
+  <div class="cta"><a class="btn primary" href="#sofia">Start with Sofia →</a><a class="btn" href="#steps">Go to the six steps</a></div>
+  <nav aria-label="Chapters"><div class="chapters" id="chapters"></div></nav>
 </header>
+
+<nav class="chapnav" id="chapnav" aria-label="Chapters">
+  <div class="wrap in"><button class="home" id="navTop" title="Back to the top">EDP 360 · value chain</button>
+    <div class="scroller" id="navPills"></div><span class="count" id="navCount"></span></div>
+  <span class="prog" id="navProg"></span>
+</nav>
 
 <main class="wrap">
   <!-- ============ Sofia ============ -->
@@ -395,6 +441,7 @@ footer{padding-block:36px 40px;color:var(--muted);font-size:13.5px;display:grid;
         <div class="scene" id="scene" aria-live="polite"></div>
         <div class="explain" id="explain"></div>
       </div>
+      <p class="swipehint">Swipe the picture left or right to change step.</p>
     </div>
   </section>
 
@@ -508,7 +555,7 @@ footer{padding-block:36px 40px;color:var(--muted);font-size:13.5px;display:grid;
   </section>
 
   <!-- ============ shared ============ -->
-  <section class="blk" aria-labelledby="h-shared">
+  <section class="blk" id="reuse" aria-labelledby="h-shared">
     <span class="eyebrow">Why it saves time</span>
     <h2 id="h-shared">Built once, used twice</h2>
     <p class="sub">The same payments feed both examples. The card transaction is recognised once, as one primary asset. Client360 uses it to see if people use their cards. Vehicle360 uses it to count fuel. Nobody builds it a second time.</p>
@@ -542,7 +589,7 @@ footer{padding-block:36px 40px;color:var(--muted);font-size:13.5px;display:grid;
     <div class="words" id="wordgrid"></div>
   </section>
 
-  <section class="blk" aria-labelledby="h-rules">
+  <section class="blk" id="rules" aria-labelledby="h-rules">
     <span class="eyebrow">Remember these</span>
     <h2 id="h-rules">Four rules</h2>
     <div class="rules">
@@ -559,6 +606,7 @@ footer{padding-block:36px 40px;color:var(--muted);font-size:13.5px;display:grid;
     <div class="panel quiz" id="quizbox"></div>
   </section>
 </main>
+<button class="totop" id="totop" aria-label="Back to the top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 
 <footer class="wrap">
   <p>Built from the EDP 360 canonical model, <span data-v="version"></span>. The questions, systems, entities, lists, rules, standards and grades are the model's own. Company names, IDs, field names of systems and numbers are invented examples.</p>
@@ -867,7 +915,69 @@ $('#final').innerHTML = `Yes, active. It ordered every month and 95% of its empl
 $$('[data-v="entities"]').forEach(e => e.textContent = VC.counts.entities);
 $$('[data-v="version"]').forEach(e => e.textContent = VC.meta.version + (VC.meta.build ? ' · ' + VC.meta.build : ''));
 
+/* ---------- navigation: chapters, sticky bar with scrollspy, next links, back to top, swipe ---------- */
+const CH = [
+  ['sofia', 'Meet Sofia', 'Why a shared model saves weeks', 1, 'meta'],
+  ['steps', 'The six steps', 'From system to decision, with a client or a vehicle', 3, 'q'],
+  ['canon', 'The canonical model', 'One common language, inspired by the best', 2, 'cert'],
+  ['lists', 'Reference lists', 'Codes, not free text', 2, 'cert'],
+  ['local', 'Global and local', 'Converge where it helps, localise where it matters', 1, 'prim'],
+  ['meta', 'Metadata and agents', 'The label that makes data safe to use', 2, 'meta'],
+  ['reuse', 'Built once', 'One asset, two 360s', 1, 'prim'],
+  ['words', 'The words', 'Sixteen words, one line each', 2, 'sor'],
+  ['rules', 'Four rules', 'What to remember', 1, 'cx'],
+  ['quiz', 'Check yourself', 'Six quick questions', 2, 'q']
+].filter(c => document.getElementById(c[0]));
+const seen = new Set(); try { JSON.parse(localStorage.getItem('vc-seen') || '[]').forEach(x => seen.add(x)); } catch(e) {}
+$('#chapters').innerHTML = CH.map((c, i) => `<a class="chap ${seen.has(c[0]) ? 'seen' : ''}" href="#${c[0]}" style="--c:${C(c[4])}"><span class="num">${String(i + 1).padStart(2, '0')}</span><b>${esc(c[1])}</b><span class="d">${esc(c[2])}</span><span class="t">${c[3]} min</span></a>`).join('');
+$('#navPills').innerHTML = CH.map(c => `<a class="pill" href="#${c[0]}" data-ch="${c[0]}" style="--c:${C(c[4])}"><i></i>${esc(c[1])}</a>`).join('');
+CH.forEach((c, i) => {
+  const n = CH[i + 1], sec = document.getElementById(c[0]);
+  if (n) sec.insertAdjacentHTML('beforeend', `<div class="nextch" style="--c:${C(n[4])}"><a href="#${n[0]}"><span><small>Next · ${i + 2} of ${CH.length}</small><b>${esc(n[1])}</b></span><span class="arr">→</span></a></div>`);
+  else sec.insertAdjacentHTML('beforeend', `<div class="nextch" style="--c:${C('sor')}"><a href="#top-of-page"><span><small>The end</small><b>Back to the overview</b></span><span class="arr">↑</span></a></div>`);
+});
+document.querySelector('header.hero').id = 'top-of-page';
+let cur = null;
+function setCurrent(id){
+  if (id === cur) return; cur = id;
+  const i = CH.findIndex(c => c[0] === id);
+  $$('#navPills .pill').forEach(p => p.setAttribute('aria-current', p.dataset.ch === id));
+  $('#navCount').textContent = i >= 0 ? `${i + 1} of ${CH.length}` : '';
+  if (i >= 0) {
+    document.getElementById('chapnav').style.setProperty('--pc', C(CH[i][4]));
+    const pill = $(`#navPills [data-ch="${id}"]`), sc = $('#navPills');
+    if (pill) sc.scrollTo({left: pill.offsetLeft - sc.clientWidth / 2 + pill.clientWidth / 2, behavior: RM ? 'auto' : 'smooth'});
+    if (!seen.has(id)) { seen.add(id); try { localStorage.setItem('vc-seen', JSON.stringify([...seen])); } catch(e) {} }
+    try { history.replaceState(null, '', '#' + id); } catch(e) {}
+  }
+}
+function onScroll(){
+  const y = scrollY, heroEnd = document.querySelector('header.hero').getBoundingClientRect().bottom;
+  $('#chapnav').classList.toggle('show', heroEnd < 40);
+  $('#totop').classList.toggle('show', y > innerHeight * 1.2);
+  const max = document.documentElement.scrollHeight - innerHeight;
+  $('#navProg').style.width = (max > 0 ? Math.min(100, y / max * 100) : 0) + '%';
+  let id = null; const line = innerHeight * .3;
+  for (const c of CH) { const t = document.getElementById(c[0]).getBoundingClientRect().top; if (t <= line) id = c[0]; }
+  if (heroEnd > 40) id = null;
+  if (id) setCurrent(id); else if (cur) { cur = null; $$('#navPills .pill').forEach(p => p.setAttribute('aria-current', 'false')); $('#navCount').textContent = ''; }
+}
+let ticking = false;
+addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { onScroll(); ticking = false; }); } }, {passive: true});
+addEventListener('resize', onScroll);
+const toTop = () => { scrollTo({top: 0, behavior: RM ? 'auto' : 'smooth'}); try { history.replaceState(null, '', location.pathname + location.search); } catch(e) {} };
+$('#totop').onclick = toTop; $('#navTop').onclick = toTop;
+/* open on the chapter named in the link */
+const startAt = (location.hash || '').slice(1);
+if (startAt && document.getElementById(startAt)) setTimeout(() => document.getElementById(startAt).scrollIntoView({behavior: 'instant'}), 60);
+/* swipe the six steps on touch screens */
+let sx = null, sy = null;
+$('#scene').addEventListener('touchstart', e => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, {passive: true});
+$('#scene').addEventListener('touchend', e => { if (sx === null) return; const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy; sx = null;
+  if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) { stop(); go(Math.max(0, Math.min(5, step + (dx < 0 ? 1 : -1)))); } }, {passive: true});
+
 render();
+onScroll();
 })();
 </script>
 </body>
