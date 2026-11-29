@@ -6,6 +6,8 @@ register:
   generated_by: tools/register.py from the model; never edit this file
   how_to_use:
   - Each object lists its owners (roles from roles:) and its open governance items (gaps:).
+  - 'business_lines: says which business lines an object applies to (Benefits & Engagement, Mobility, Group), read from the
+    model by tools/business_lines.py; filter on it to map governance per business line. by_business_line: counts it.'
   - Change an object in the repository through a proposal, never here; this file is rebuilt on every export.
   - 'summary: counts what is still open, section by section.'
 summary:
@@ -44,6 +46,73 @@ summary:
     with_open_items: 51
     no_meaning_owner: 0
     no_steward: 51
+by_business_line:
+  Benefits & Engagement:
+    domains:
+      objects: 9
+      with_open_items: 9
+    systems_of_record:
+      objects: 23
+      with_open_items: 23
+    entities:
+      objects: 47
+      with_open_items: 47
+    reference_lists:
+      objects: 72
+      with_open_items: 72
+    primary_assets:
+      objects: 48
+      with_open_items: 48
+    complex_assets:
+      objects: 65
+      with_open_items: 65
+    questions:
+      objects: 30
+      with_open_items: 30
+  Mobility:
+    domains:
+      objects: 10
+      with_open_items: 10
+    systems_of_record:
+      objects: 27
+      with_open_items: 27
+    entities:
+      objects: 72
+      with_open_items: 72
+    reference_lists:
+      objects: 105
+      with_open_items: 105
+    primary_assets:
+      objects: 75
+      with_open_items: 75
+    complex_assets:
+      objects: 63
+      with_open_items: 63
+    questions:
+      objects: 21
+      with_open_items: 21
+  Group:
+    domains:
+      objects: 5
+      with_open_items: 5
+    systems_of_record:
+      objects: 11
+      with_open_items: 11
+    entities:
+      objects: 21
+      with_open_items: 21
+    reference_lists:
+      objects: 18
+      with_open_items: 18
+    primary_assets:
+      objects: 21
+      with_open_items: 21
+    complex_assets:
+      objects: 0
+      with_open_items: 0
+    questions:
+      objects: 0
+      with_open_items: 0
 principles:
   commandments:
   - n: 1
@@ -1418,6 +1487,8 @@ roles:
 domains:
 - id: dom.d01
   name: D01 Knowledge & Content
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -1433,6 +1504,9 @@ domains:
   - 'RD1: no steward'
 - id: dom.d02
   name: D02 Governance & Controls
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -1449,6 +1523,10 @@ domains:
   - 'RD1: no steward'
 - id: dom.d03
   name: D03 Enterprise Data & Referential
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -1473,6 +1551,8 @@ domains:
   - 'RD1: no steward'
 - id: dom.d04
   name: D04 People & Collaboration
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -1490,6 +1570,8 @@ domains:
   - 'RD1: no steward'
 - id: dom.d05
   name: D05 Work & Service Management
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -1510,6 +1592,9 @@ domains:
   - 'RD1: no steward'
 - id: dom.d06
   name: D06 Payments & Settlement
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -1530,6 +1615,9 @@ domains:
   - 'RD1: no steward'
 - id: dom.d07
   name: D07 Cards, Programs & Users
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -1552,6 +1640,9 @@ domains:
   - 'RD1: no steward'
 - id: dom.d08
   name: D08 B2B Commerce & Contracts
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -1572,6 +1663,9 @@ domains:
   - 'RD1: no steward'
 - id: dom.d09
   name: D09 Billing & Subscription
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -1588,6 +1682,10 @@ domains:
   - 'RD1: no steward'
 - id: dom.d10
   name: D10 Finance & Invoicing
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -1616,6 +1714,9 @@ domains:
   - 'RD1: no steward'
 - id: dom.d11
   name: D11 Customer & Service
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -1643,6 +1744,9 @@ domains:
   - 'RD1: no steward'
 - id: dom.d12
   name: D12 Marketing, Prospects & Leads
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -1664,6 +1768,8 @@ domains:
   - 'RD1: no steward'
 - id: dom.d13
   name: D13 Fleet & Telematics
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -1698,6 +1804,8 @@ domains:
 systems_of_record:
 - id: sor.beneficiary-management
   name: Beneficiary management
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -1714,6 +1822,8 @@ systems_of_record:
   bindings:
   - binding: bind.benefits-engagement.beneficiary-management
     instance: inst.benefits-engagement
+    business_lines:
+    - Benefits & Engagement
     status: baseline
     current:
       system: Benefits & Engagement platform
@@ -1730,6 +1840,9 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.billing-subscription
   name: Billing & subscription
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -1748,6 +1861,8 @@ systems_of_record:
   bindings:
   - binding: bind.benefits-engagement.billing-subscription
     instance: inst.benefits-engagement
+    business_lines:
+    - Benefits & Engagement
     status: baseline
     current:
       label: discovery
@@ -1760,6 +1875,8 @@ systems_of_record:
     - no target freshness
   - binding: bind.mobility.billing-subscription
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       label: discovery
@@ -1775,6 +1892,9 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.business-verification
   name: Business verification (KYB)
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -1791,6 +1911,8 @@ systems_of_record:
   bindings:
   - binding: bind.benefits-engagement.business-verification
     instance: inst.benefits-engagement
+    business_lines:
+    - Benefits & Engagement
     status: baseline
     current:
       label: discovery
@@ -1803,6 +1925,8 @@ systems_of_record:
     - no target freshness
   - binding: bind.mobility.business-verification
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       label: discovery
@@ -1818,6 +1942,8 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.charger-events
   name: Charger events (OCPP)
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -1834,6 +1960,8 @@ systems_of_record:
   bindings:
   - binding: bind.mobility-ev.charger-events
     instance: inst.mobility-ev
+    business_lines:
+    - Mobility
     status: baseline
     current:
       label: discovery
@@ -1847,6 +1975,8 @@ systems_of_record:
     - no target freshness
   - binding: bind.mobility.charger-events
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       label: discovery
@@ -1862,6 +1992,9 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.consent
   name: Consent & preferences
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -1879,6 +2012,8 @@ systems_of_record:
   bindings:
   - binding: bind.benefits-engagement.consent
     instance: inst.benefits-engagement
+    business_lines:
+    - Benefits & Engagement
     status: baseline
     current:
       label: discovery
@@ -1892,6 +2027,8 @@ systems_of_record:
     - no target system
   - binding: bind.mobility.consent
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       label: discovery
@@ -1907,6 +2044,9 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.contact-centre
   name: Contact centre (calls)
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -1924,6 +2064,8 @@ systems_of_record:
   bindings:
   - binding: bind.benefits-engagement.contact-centre
     instance: inst.benefits-engagement
+    business_lines:
+    - Benefits & Engagement
     status: baseline
     current:
       label: discovery
@@ -1936,6 +2078,8 @@ systems_of_record:
     - no target freshness
   - binding: bind.mobility.contact-centre
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       label: discovery
@@ -1951,6 +2095,9 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.contract-management
   name: Contract management
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -1968,6 +2115,8 @@ systems_of_record:
   bindings:
   - binding: bind.benefits-engagement.contract-management
     instance: inst.benefits-engagement
+    business_lines:
+    - Benefits & Engagement
     status: baseline
     current:
       label: discovery
@@ -1980,6 +2129,8 @@ systems_of_record:
     - no target freshness
   - binding: bind.mobility.contract-management
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       label: discovery
@@ -1995,6 +2146,9 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.conversations
   name: Conversations (messaging and agent conversations)
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -2012,6 +2166,8 @@ systems_of_record:
   bindings:
   - binding: bind.benefits-engagement.conversations
     instance: inst.benefits-engagement
+    business_lines:
+    - Benefits & Engagement
     status: baseline
     current:
       label: discovery
@@ -2024,6 +2180,8 @@ systems_of_record:
     - no target freshness
   - binding: bind.mobility.conversations
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       system: Cloud-Native conversation runtime
@@ -2041,6 +2199,9 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.customer-feedback
   name: Customer feedback (surveys)
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -2057,6 +2218,8 @@ systems_of_record:
   bindings:
   - binding: bind.benefits-engagement.customer-feedback
     instance: inst.benefits-engagement
+    business_lines:
+    - Benefits & Engagement
     status: baseline
     current:
       label: discovery
@@ -2069,6 +2232,8 @@ systems_of_record:
     - no target freshness
   - binding: bind.mobility.customer-feedback
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       label: discovery
@@ -2084,6 +2249,9 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.customer-identity-access
   name: Customer identity & access
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -2101,6 +2269,8 @@ systems_of_record:
   bindings:
   - binding: bind.benefits-engagement.customer-identity-access
     instance: inst.benefits-engagement
+    business_lines:
+    - Benefits & Engagement
     status: baseline
     current:
       label: discovery
@@ -2113,6 +2283,8 @@ systems_of_record:
     - no target freshness
   - binding: bind.mobility.customer-identity-access
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       label: discovery
@@ -2128,6 +2300,9 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.customer-service
   name: Customer service
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -2144,6 +2319,8 @@ systems_of_record:
   bindings:
   - binding: bind.benefits-engagement.customer-service
     instance: inst.benefits-engagement
+    business_lines:
+    - Benefits & Engagement
     status: baseline
     current:
       label: discovery
@@ -2156,6 +2333,8 @@ systems_of_record:
     - no target freshness
   - binding: bind.mobility.customer-service
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       label: discovery
@@ -2171,6 +2350,8 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.ev-charging
   name: Charge point management and e-mobility service (CPMS / eMSP)
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -2195,6 +2376,8 @@ systems_of_record:
   bindings:
   - binding: bind.mobility-ev.ev-charging
     instance: inst.mobility-ev
+    business_lines:
+    - Mobility
     status: baseline
     current:
       system: Spirii
@@ -2209,6 +2392,8 @@ systems_of_record:
     - still in discovery
   - binding: bind.mobility.ev-charging
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       label: discovery
@@ -2226,6 +2411,8 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.expense-management
   name: Expense management
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -2240,6 +2427,8 @@ systems_of_record:
   bindings:
   - binding: bind.group.expense-management
     instance: inst.group
+    business_lines:
+    - Group
     status: baseline
     current:
       label: discovery
@@ -2255,6 +2444,8 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.fleet-management
   name: Fleet management
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -2280,6 +2471,8 @@ systems_of_record:
   bindings:
   - binding: bind.mobility.fleet-management
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       system: Mobility platform
@@ -2296,6 +2489,9 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.general-ledger
   name: General ledger
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -2318,6 +2514,8 @@ systems_of_record:
   bindings:
   - binding: bind.benefits-engagement.general-ledger
     instance: inst.benefits-engagement
+    business_lines:
+    - Benefits & Engagement
     status: baseline
     current:
       label: discovery
@@ -2330,6 +2528,8 @@ systems_of_record:
     - no target freshness
   - binding: bind.mobility.general-ledger
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       label: discovery
@@ -2345,6 +2545,8 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.human-resources
   name: Human resources
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -2362,6 +2564,8 @@ systems_of_record:
   bindings:
   - binding: bind.group.human-resources
     instance: inst.group
+    business_lines:
+    - Group
     status: baseline
     current:
       system: Workday
@@ -2378,6 +2582,8 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.identity-registry
   name: Identity registry
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -2395,6 +2601,8 @@ systems_of_record:
   bindings:
   - binding: bind.group.identity-registry
     instance: inst.group
+    business_lines:
+    - Group
     status: baseline
     current:
       system: Core360 registry
@@ -2411,6 +2619,9 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.invoicing-receivables
   name: Invoicing & receivables
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -2428,6 +2639,8 @@ systems_of_record:
   bindings:
   - binding: bind.benefits-engagement.invoicing-receivables
     instance: inst.benefits-engagement
+    business_lines:
+    - Benefits & Engagement
     status: baseline
     current:
       label: discovery
@@ -2440,6 +2653,8 @@ systems_of_record:
     - no target freshness
   - binding: bind.mobility.invoicing-receivables
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       label: discovery
@@ -2455,6 +2670,8 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.knowledge-documents
   name: Knowledge & documents
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -2472,6 +2689,8 @@ systems_of_record:
   bindings:
   - binding: bind.group.knowledge-documents
     instance: inst.group
+    business_lines:
+    - Group
     status: baseline
     current:
       system: Confluence & SharePoint · Microsoft 365
@@ -2488,6 +2707,9 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.marketing
   name: Marketing and activation
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -2509,6 +2731,8 @@ systems_of_record:
   bindings:
   - binding: bind.benefits-engagement.marketing
     instance: inst.benefits-engagement
+    business_lines:
+    - Benefits & Engagement
     status: baseline
     current:
       label: discovery
@@ -2521,6 +2745,8 @@ systems_of_record:
     - no target freshness
   - binding: bind.mobility.marketing
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       label: discovery
@@ -2536,6 +2762,9 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.merchant-acquiring-settlement
   name: Merchant acquiring & settlement
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -2555,6 +2784,8 @@ systems_of_record:
   bindings:
   - binding: bind.benefits-engagement.merchant-acquiring-settlement
     instance: inst.benefits-engagement
+    business_lines:
+    - Benefits & Engagement
     status: baseline
     current:
       label: discovery
@@ -2567,6 +2798,8 @@ systems_of_record:
     - no target freshness
   - binding: bind.mobility.merchant-acquiring-settlement
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       system: Paytech
@@ -2585,6 +2818,8 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.metric-semantic-catalogue
   name: Metric & semantic catalogue
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -2602,6 +2837,8 @@ systems_of_record:
   bindings:
   - binding: bind.group.metric-semantic-catalogue
     instance: inst.group
+    business_lines:
+    - Group
     status: baseline
     current:
       system: Unity Catalog + Atlan
@@ -2618,6 +2855,9 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.order-capture
   name: Order capture
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -2634,6 +2874,8 @@ systems_of_record:
   bindings:
   - binding: bind.benefits-engagement.order-capture
     instance: inst.benefits-engagement
+    business_lines:
+    - Benefits & Engagement
     status: baseline
     current:
       label: discovery
@@ -2646,6 +2888,8 @@ systems_of_record:
     - no target freshness
   - binding: bind.mobility.order-capture
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       label: discovery
@@ -2661,6 +2905,9 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.order-management
   name: Order management
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -2677,6 +2924,8 @@ systems_of_record:
   bindings:
   - binding: bind.benefits-engagement.order-management
     instance: inst.benefits-engagement
+    business_lines:
+    - Benefits & Engagement
     status: baseline
     current:
       label: discovery
@@ -2689,6 +2938,8 @@ systems_of_record:
     - no target freshness
   - binding: bind.mobility.order-management
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       label: discovery
@@ -2704,6 +2955,9 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.performance-management
   name: Performance management
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -2721,6 +2975,8 @@ systems_of_record:
   bindings:
   - binding: bind.benefits-engagement.performance-management
     instance: inst.benefits-engagement
+    business_lines:
+    - Benefits & Engagement
     status: baseline
     current:
       label: discovery
@@ -2733,6 +2989,8 @@ systems_of_record:
     - no target freshness
   - binding: bind.mobility.performance-management
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       label: discovery
@@ -2748,6 +3006,9 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.pricing-rating
   name: Pricing & rating
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -2766,6 +3027,8 @@ systems_of_record:
   bindings:
   - binding: bind.benefits-engagement.pricing-rating
     instance: inst.benefits-engagement
+    business_lines:
+    - Benefits & Engagement
     status: baseline
     current:
       label: discovery
@@ -2778,6 +3041,8 @@ systems_of_record:
     - no target freshness
   - binding: bind.mobility.pricing-rating
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       label: discovery
@@ -2793,6 +3058,8 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.procurement
   name: Procurement
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -2810,6 +3077,8 @@ systems_of_record:
   bindings:
   - binding: bind.group.procurement
     instance: inst.group
+    business_lines:
+    - Group
     status: baseline
     current:
       system: Evalua
@@ -2826,6 +3095,9 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.product-analytics
   name: Product analytics
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -2843,6 +3115,8 @@ systems_of_record:
   bindings:
   - binding: bind.benefits-engagement.product-analytics
     instance: inst.benefits-engagement
+    business_lines:
+    - Benefits & Engagement
     status: baseline
     current:
       label: discovery
@@ -2855,6 +3129,8 @@ systems_of_record:
     - no target freshness
   - binding: bind.mobility.product-analytics
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       label: discovery
@@ -2870,6 +3146,9 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.product-catalogue
   name: Product catalogue
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -2886,6 +3165,8 @@ systems_of_record:
   bindings:
   - binding: bind.benefits-engagement.product-catalogue
     instance: inst.benefits-engagement
+    business_lines:
+    - Benefits & Engagement
     status: baseline
     current:
       label: discovery
@@ -2898,6 +3179,8 @@ systems_of_record:
     - no target freshness
   - binding: bind.mobility.product-catalogue
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       label: discovery
@@ -2913,6 +3196,9 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.program-card-management
   name: Program & card management (issuing)
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -2933,6 +3219,8 @@ systems_of_record:
   bindings:
   - binding: bind.benefits-engagement.program-card-management
     instance: inst.benefits-engagement
+    business_lines:
+    - Benefits & Engagement
     status: baseline
     current:
       system: Paytech
@@ -2948,6 +3236,8 @@ systems_of_record:
     - still in discovery
   - binding: bind.mobility.program-card-management
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       system: Paytech
@@ -2965,6 +3255,8 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.recommendation-log
   name: Recommendation log
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -2981,6 +3273,8 @@ systems_of_record:
   bindings:
   - binding: bind.group.recommendation-log
     instance: inst.group
+    business_lines:
+    - Group
     status: baseline
     current:
       system: Core360
@@ -2997,6 +3291,8 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.reference-data-register
   name: Reference-data register
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -3016,6 +3312,8 @@ systems_of_record:
   bindings:
   - binding: bind.group.reference-data-register
     instance: inst.group
+    business_lines:
+    - Group
     status: baseline
     current:
       system: Unity Catalog + Atlan
@@ -3032,6 +3330,9 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.sales
   name: Sales
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -3055,6 +3356,8 @@ systems_of_record:
   bindings:
   - binding: bind.benefits-engagement.sales
     instance: inst.benefits-engagement
+    business_lines:
+    - Benefits & Engagement
     status: baseline
     current:
       system: Salesforce
@@ -3069,6 +3372,8 @@ systems_of_record:
     - still in discovery
   - binding: bind.mobility.sales
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       system: Salesforce
@@ -3086,6 +3391,8 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.signal-register
   name: Signal register
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -3102,6 +3409,8 @@ systems_of_record:
   bindings:
   - binding: bind.group.signal-register
     instance: inst.group
+    business_lines:
+    - Group
     status: baseline
     current:
       system: Core360
@@ -3118,6 +3427,8 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.telematics
   name: Telematics
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -3134,6 +3445,8 @@ systems_of_record:
   bindings:
   - binding: bind.mobility.telematics
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       system: Fleetlink
@@ -3151,6 +3464,8 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.toll-services
   name: Toll services
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -3167,6 +3482,8 @@ systems_of_record:
   bindings:
   - binding: bind.mobility.toll-services
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       label: discovery
@@ -3182,6 +3499,9 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.transaction-processing
   name: Transaction processing
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -3199,6 +3519,8 @@ systems_of_record:
   bindings:
   - binding: bind.benefits-engagement.transaction-processing
     instance: inst.benefits-engagement
+    business_lines:
+    - Benefits & Engagement
     status: baseline
     current:
       label: discovery
@@ -3213,6 +3535,8 @@ systems_of_record:
     - no target system
   - binding: bind.mobility.transaction-processing
     instance: inst.mobility
+    business_lines:
+    - Mobility
     status: baseline
     current:
       system: Paytech
@@ -3230,6 +3554,8 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.work-it-service-management
   name: Work & IT service management
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -3252,6 +3578,8 @@ systems_of_record:
   bindings:
   - binding: bind.group.work-it-service-management
     instance: inst.group
+    business_lines:
+    - Group
     status: baseline
     current:
       system: Jira
@@ -3268,6 +3596,8 @@ systems_of_record:
   - 'RD1: no steward'
 - id: sor.workplace-facilities
   name: Workplace & facilities
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -3284,6 +3614,8 @@ systems_of_record:
   bindings:
   - binding: bind.group.workplace-facilities
     instance: inst.group
+    business_lines:
+    - Group
     status: baseline
     current:
       system: Workday
@@ -3301,6 +3633,9 @@ systems_of_record:
 entities:
 - id: ent.acceptance-point
   name: Acceptance Point
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -3402,6 +3737,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.accounting-entry
   name: Accounting Entry
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -3536,6 +3874,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.application
   name: Application
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -3599,6 +3939,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.basket-line
   name: Basket Line
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -3685,6 +4027,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.beneficiary
   name: Beneficiary
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -3820,6 +4164,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.billing-account
   name: Billing Account
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -3912,6 +4259,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.business-signal
   name: Business Signal
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -4059,6 +4409,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.business-unit
   name: Business Unit
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -4162,6 +4514,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.business-verification
   name: Business Verification
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -4268,6 +4623,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.card
   name: Card
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -4385,6 +4743,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.card-balance-snapshot
   name: Card Balance Snapshot
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -4467,6 +4828,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.charge-point
   name: Charge Point
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -4562,6 +4925,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.charge-token
   name: Charge Token
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -4666,6 +5031,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.charger-intervention
   name: Charger Intervention
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -4764,6 +5131,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.charging-connector
   name: Charging Connector
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -4868,6 +5237,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.charging-energy-interval
   name: Charging Energy Interval
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -4936,6 +5307,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.charging-session
   name: Charging Session
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -5096,6 +5469,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.charging-site
   name: Charging Site
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -5195,6 +5570,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.client
   name: Client
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -5360,6 +5738,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.client-contact
   name: Client Contact
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -5519,6 +5900,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.client-contract
   name: Client Contract
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -5634,6 +6018,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.client-group
   name: Client Group
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -5741,6 +6128,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.client-invoice
   name: Client Invoice
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -5930,6 +6320,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.client-payment
   name: Client Payment
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -6082,6 +6475,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.client-program
   name: Client Program
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -6190,6 +6586,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.client-unit
   name: Client Unit
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -6314,6 +6713,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.consent
   name: Consent
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -6409,6 +6811,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.cost-allocation
   name: Cost Allocation
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -6546,6 +6951,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.cost-centre
   name: Cost Centre
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -6636,6 +7043,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.device
   name: Device
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -6709,6 +7118,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.digital-account
   name: Digital Account
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -6801,6 +7213,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.digital-usage-event
   name: Digital Usage Event
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -6926,6 +7341,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.distribution-partner
   name: Distribution Partner
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -7043,6 +7461,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.driver
   name: Driver
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -7155,6 +7575,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.edenred-company
   name: Edenred Company
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -7285,6 +7707,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.employee
   name: Employee
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -7406,6 +7830,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.energy-price-index
   name: Energy Price Index
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -7501,6 +7927,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.energy-supply-invoice
   name: Energy Supply Invoice
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -7629,6 +8057,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.evse
   name: EVSE
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -7730,6 +8160,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.evse-status-change
   name: EVSE Status Change
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -7838,6 +8270,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.expense-report
   name: Expense Report
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -7952,6 +8386,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.final-order
   name: Final Order
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -8037,6 +8474,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.gl-account
   name: GL Account
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -8157,6 +8596,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.home-charging-reimbursement
   name: Home-Charging Reimbursement
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -8260,6 +8701,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.insurance-policy
   name: Insurance Policy
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -8360,6 +8803,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.it-change
   name: IT Change
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -8436,6 +8881,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.it-incident
   name: IT Incident
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -8525,6 +8972,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.it-problem
   name: IT Problem
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -8597,6 +9046,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.knowledge-article
   name: Knowledge Article
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -8669,6 +9120,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.lease-contract
   name: Lease Contract
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -8770,6 +9223,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.legal-entity
   name: Legal Entity
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -8902,6 +9358,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.maintenance-order
   name: Maintenance Order
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -9005,6 +9463,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.marketing-activation-event
   name: Marketing Activation Event
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -9122,6 +9583,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.marketing-audience
   name: Marketing Audience
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -9233,6 +9697,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.marketing-campaign
   name: Marketing Campaign
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -9347,6 +9814,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.marketing-offer
   name: Marketing Offer
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -9450,6 +9920,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.merchant-settlement
   name: Merchant Settlement
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -9561,6 +10034,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.metric-definition
   name: Metric Definition
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -9675,6 +10150,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.office
   name: Office
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -9747,6 +10224,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.opportunity
   name: Opportunity
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -9892,6 +10372,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.organisation-unit
   name: Organisation Unit
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -9983,6 +10465,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.partner-merchant
   name: Partner Merchant
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -10094,6 +10579,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.place
   name: Place
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -10193,6 +10681,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.plan-figure
   name: Plan Figure
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -10279,6 +10770,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.price-list
   name: Price List
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -10385,6 +10879,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.prospect
   name: Prospect
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -10514,6 +11011,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.purchase-order
   name: Purchase Order
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -10629,6 +11128,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.quote
   name: Quote
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -10728,6 +11230,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.recommendation
   name: Recommendation
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -10890,6 +11395,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.residual-value-reference
   name: Residual Value Reference
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -10984,6 +11491,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.roaming-agreement
   name: Roaming Agreement
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -11068,6 +11577,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.roaming-settlement
   name: Roaming Settlement
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -11171,6 +11682,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.sales-activity
   name: Sales Activity
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -11315,6 +11829,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.sales-order
   name: Sales Order
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -11422,6 +11939,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.service-case
   name: Service Case
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -11593,6 +12113,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.sign-in
   name: Sign-in
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -11670,6 +12193,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.site-owner-payout
   name: Site Owner Payout
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -11798,6 +12323,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.software-licence
   name: Software Licence
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -11872,6 +12399,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.solution
   name: Solution
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -11969,6 +12499,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.subscription
   name: Subscription
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -12061,6 +12594,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.supplier
   name: Supplier
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -12170,6 +12705,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.supplier-invoice
   name: Supplier Invoice
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -12285,6 +12822,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.survey-response
   name: Survey Response
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -12438,6 +12978,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.telematics-device
   name: Telematics Device
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -12528,6 +13070,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.toll-tag
   name: Toll Tag
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -12609,6 +13153,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.traffic-fine
   name: Traffic Fine
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -12712,6 +13258,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.transaction
   name: Transaction
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -12879,6 +13428,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.tyre-set
   name: Tyre Set
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -12970,6 +13521,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.vehicle
   name: Vehicle
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -13106,6 +13659,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.vehicle-inspection
   name: Vehicle Inspection
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -13199,6 +13754,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.vehicle-tax-record
   name: Vehicle Tax Record
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -13301,6 +13858,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.voice-call
   name: Voice Call
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -13433,6 +13993,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.work-item
   name: Work Item
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -13524,6 +14086,8 @@ entities:
   - 'RD1: no steward'
 - id: ent.workplace-document
   name: Workplace Document
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -13606,6 +14170,9 @@ entities:
   - 'RD1: no steward'
 - id: ent.written-conversation
   name: Written Conversation
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -13745,6 +14312,9 @@ entities:
 reference_lists:
 - id: vs.allocated-cost-type
   name: Allocated cost type
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -13780,6 +14350,9 @@ reference_lists:
   - 'RD4: 12 labels missing of 16'
 - id: vs.approval-status
   name: Approval status
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -13815,6 +14388,8 @@ reference_lists:
   - 'RD4: 12 labels missing of 16'
 - id: vs.authorisation-method
   name: Authorisation method
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -13848,6 +14423,10 @@ reference_lists:
   - 'RD4: 9 labels missing of 12'
 - id: vs.business-line
   name: Business line
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -13879,6 +14458,9 @@ reference_lists:
   - 'RD4: 9 labels missing of 12'
 - id: vs.business-signal-origin
   name: Business signal origin
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -13906,6 +14488,9 @@ reference_lists:
   - 'RD4: 6 labels missing of 8'
 - id: vs.business-signal-severity
   name: Business signal severity
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -13937,6 +14522,9 @@ reference_lists:
   - 'RD4: 9 labels missing of 12'
 - id: vs.business-signal-type
   name: Business signal type
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -14038,6 +14626,9 @@ reference_lists:
   - 'RD4: 51 labels missing of 68'
 - id: vs.business-verification-level
   name: Business verification level
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -14065,6 +14656,9 @@ reference_lists:
   - 'RD4: 6 labels missing of 8'
 - id: vs.business-verification-status
   name: Business verification status
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -14104,6 +14698,9 @@ reference_lists:
   - 'RD4: 15 labels missing of 20'
 - id: vs.card-message-type
   name: Card message type
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -14141,6 +14738,9 @@ reference_lists:
   - 'RD4: 12 labels missing of 16'
 - id: vs.card-response-code
   name: Card response code
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -14163,6 +14763,8 @@ reference_lists:
   - 'RD1: no review date'
 - id: vs.charge-token-type
   name: Charge token type
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -14204,6 +14806,8 @@ reference_lists:
   - 'RD4: 15 labels missing of 20'
 - id: vs.charge-token-whitelist
   name: Charge token whitelist
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -14241,6 +14845,8 @@ reference_lists:
   - 'RD4: 12 labels missing of 16'
 - id: vs.charger-error-code
   name: Charger error code
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -14325,6 +14931,8 @@ reference_lists:
   - 'RD4: 45 labels missing of 60'
 - id: vs.charger-intervention-channel
   name: Charger intervention channel
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -14353,6 +14961,8 @@ reference_lists:
   - 'RD4: 6 labels missing of 8'
 - id: vs.charger-intervention-outcome
   name: Charger intervention outcome
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -14385,6 +14995,8 @@ reference_lists:
   - 'RD4: 9 labels missing of 12'
 - id: vs.charger-intervention-type
   name: Charger intervention type
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -14429,6 +15041,8 @@ reference_lists:
   - 'RD4: 18 labels missing of 24'
 - id: vs.charger-outage-type
   name: Charger outage type
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -14461,6 +15075,8 @@ reference_lists:
   - 'RD4: 9 labels missing of 12'
 - id: vs.charging-access
   name: Charging access
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -14492,6 +15108,8 @@ reference_lists:
   - 'RD4: 9 labels missing of 12'
 - id: vs.charging-connector-format
   name: Charging connector format
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -14521,6 +15139,8 @@ reference_lists:
   - 'RD4: 6 labels missing of 8'
 - id: vs.charging-connector-standard
   name: Charging connector standard
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -14713,6 +15333,8 @@ reference_lists:
   - 'RD4: 126 labels missing of 168'
 - id: vs.charging-connector-status
   name: Charging connector status
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -14754,6 +15376,8 @@ reference_lists:
   - 'RD4: 15 labels missing of 20'
 - id: vs.charging-context
   name: Charging context
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -14785,6 +15409,8 @@ reference_lists:
   - 'RD4: 9 labels missing of 12'
 - id: vs.charging-power-type
   name: Charging power type
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -14826,6 +15452,8 @@ reference_lists:
   - 'RD4: 15 labels missing of 20'
 - id: vs.charging-role
   name: Charging role
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -14855,6 +15483,8 @@ reference_lists:
   - 'RD4: 6 labels missing of 8'
 - id: vs.charging-session-status
   name: Charging session status
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -14896,6 +15526,8 @@ reference_lists:
   - 'RD4: 15 labels missing of 20'
 - id: vs.charging-session-stop-reason
   name: Charging session stop reason
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -14955,6 +15587,8 @@ reference_lists:
   - 'RD4: 27 labels missing of 36'
 - id: vs.charging-visit-outcome
   name: Charging visit outcome
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -14987,6 +15621,8 @@ reference_lists:
   - 'RD4: 9 labels missing of 12'
 - id: vs.chart-of-accounts
   name: Chart of accounts
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -15059,6 +15695,9 @@ reference_lists:
   - 'RD4: 39 labels missing of 52'
 - id: vs.client-program-type
   name: Client program type
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -15139,6 +15778,9 @@ reference_lists:
   - 'RD4: 45 labels missing of 60'
 - id: vs.client-segment
   name: Client segment
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -15170,6 +15812,9 @@ reference_lists:
   - 'RD4: 9 labels missing of 12'
 - id: vs.client-unit-type
   name: Client unit type
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -15201,6 +15846,8 @@ reference_lists:
   - 'RD4: 9 labels missing of 12'
 - id: vs.co2-factors
   name: CO₂ factors
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -15276,6 +15923,9 @@ reference_lists:
   - 'RD4: 33 labels missing of 44'
 - id: vs.collections-stage
   name: Collections stage
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -15336,6 +15986,9 @@ reference_lists:
   - 'RD4: 30 labels missing of 40'
 - id: vs.collective-labour-agreement
   name: Collective labour agreement
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -15372,6 +16025,9 @@ reference_lists:
   - 'RD4: 12 labels missing of 16'
 - id: vs.company-size-tier
   name: Company size tier
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -15407,6 +16063,9 @@ reference_lists:
   - 'RD4: 12 labels missing of 16'
 - id: vs.consent-purpose-and-channel
   name: Consent purpose and channel
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -15458,6 +16117,9 @@ reference_lists:
   - 'RD4: 21 labels missing of 28'
 - id: vs.contact-role-and-authority-level
   name: Contact role and authority level
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -15516,6 +16178,9 @@ reference_lists:
   - 'RD4: 27 labels missing of 36'
 - id: vs.contact-validation
   name: Contact validation
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -15547,6 +16212,10 @@ reference_lists:
   - 'RD4: 9 labels missing of 12'
 - id: vs.country
   name: Country
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -15571,6 +16240,10 @@ reference_lists:
   - 'RD1: no review date'
 - id: vs.currency
   name: Currency
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -15594,6 +16267,9 @@ reference_lists:
   - 'RD1: no review date'
 - id: vs.digital-device-type
   name: Digital device type
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -15625,6 +16301,9 @@ reference_lists:
   - 'RD4: 9 labels missing of 12'
 - id: vs.distribution-partner-type
   name: Distribution partner type
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -15656,6 +16335,8 @@ reference_lists:
   - 'RD4: 9 labels missing of 12'
 - id: vs.employment-type
   name: Employment type
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -15691,6 +16372,8 @@ reference_lists:
   - 'RD4: 12 labels missing of 16'
 - id: vs.energy-and-fuel-product
   name: Energy and fuel product
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -15789,6 +16472,8 @@ reference_lists:
   - 'RD4: 48 labels missing of 64'
 - id: vs.energy-tariffs-time-of-use-prices-grid-fees
   name: Energy tariffs, time-of-use prices, grid fees
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -15884,6 +16569,10 @@ reference_lists:
   - 'RD4: 48 labels missing of 64'
 - id: vs.entity-status
   name: Entity status
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -16627,6 +17316,8 @@ reference_lists:
   - 'RD4: 441 labels missing of 588'
 - id: vs.evse-status
   name: EVSE status
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -16684,6 +17375,8 @@ reference_lists:
   - 'RD4: 27 labels missing of 36'
 - id: vs.expense-category
   name: Expense category
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -16723,6 +17416,9 @@ reference_lists:
   - 'RD4: 15 labels missing of 20'
 - id: vs.feedback-theme
   name: Feedback theme
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -16803,6 +17499,8 @@ reference_lists:
   - 'RD4: 42 labels missing of 56'
 - id: vs.fleet-cost-type
   name: Fleet cost type
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -16854,6 +17552,8 @@ reference_lists:
   - 'RD4: 24 labels missing of 32'
 - id: vs.gl-account-type
   name: GL account type
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -16889,6 +17589,9 @@ reference_lists:
   - 'RD4: 12 labels missing of 16'
 - id: vs.handler-type
   name: Handler type
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -16920,6 +17623,9 @@ reference_lists:
   - 'RD4: 9 labels missing of 12'
 - id: vs.handling-team
   name: Handling team
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -16947,6 +17653,9 @@ reference_lists:
   - 'RD4: 6 labels missing of 8'
 - id: vs.identity-grade
   name: Identity grade
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -16982,6 +17691,9 @@ reference_lists:
   - 'RD4: 12 labels missing of 16'
 - id: vs.industry
   name: Industry
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -17005,6 +17717,9 @@ reference_lists:
   - 'RD1: no review date'
 - id: vs.instrument-status
   name: Instrument status
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -17044,6 +17759,9 @@ reference_lists:
   - 'RD4: 15 labels missing of 20'
 - id: vs.interaction-channel
   name: Interaction channel
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -17107,6 +17825,9 @@ reference_lists:
   - 'RD4: 33 labels missing of 44'
 - id: vs.interaction-direction
   name: Interaction direction
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -17134,6 +17855,9 @@ reference_lists:
   - 'RD4: 6 labels missing of 8'
 - id: vs.interaction-outcome
   name: Interaction outcome
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -17165,6 +17889,9 @@ reference_lists:
   - 'RD4: 9 labels missing of 12'
 - id: vs.interaction-purpose
   name: Interaction purpose
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -17234,6 +17961,9 @@ reference_lists:
   - 'RD4: 30 labels missing of 40'
 - id: vs.invoice-line-type
   name: Invoice line type
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -17265,6 +17995,9 @@ reference_lists:
   - 'RD4: 9 labels missing of 12'
 - id: vs.invoice-type
   name: Invoice type
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -17302,6 +18035,8 @@ reference_lists:
   - 'RD4: 12 labels missing of 16'
 - id: vs.it-device-type
   name: IT device type
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -17345,6 +18080,10 @@ reference_lists:
   - 'RD4: 18 labels missing of 24'
 - id: vs.language
   name: Language
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -17367,6 +18106,9 @@ reference_lists:
   - 'RD1: no review date'
 - id: vs.legal-status
   name: Legal status
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -17399,6 +18141,8 @@ reference_lists:
   - 'RD4: 9 labels missing of 12'
 - id: vs.maintenance-type
   name: Maintenance type
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -17434,6 +18178,9 @@ reference_lists:
   - 'RD4: 12 labels missing of 16'
 - id: vs.marketing-activation-event-type
   name: Marketing activation event type
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -17493,6 +18240,9 @@ reference_lists:
   - 'RD4: 30 labels missing of 40'
 - id: vs.marketing-campaign-type
   name: Marketing campaign type
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -17528,6 +18278,9 @@ reference_lists:
   - 'RD4: 12 labels missing of 16'
 - id: vs.merchant-category
   name: Merchant category
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -17550,6 +18303,8 @@ reference_lists:
   - 'RD1: no review date'
 - id: vs.merchant-product-category
   name: Merchant product category
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -17632,6 +18387,8 @@ reference_lists:
   - 'RD4: 45 labels missing of 60'
 - id: vs.metric-level
   name: Metric level
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -17667,6 +18424,9 @@ reference_lists:
   - 'RD4: 12 labels missing of 16'
 - id: vs.opportunity-stage
   name: Opportunity stage
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -17724,6 +18484,8 @@ reference_lists:
   - 'RD4: 27 labels missing of 36'
 - id: vs.organisation-unit-type
   name: Organisation unit type
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -17755,6 +18517,8 @@ reference_lists:
   - 'RD4: 9 labels missing of 12'
 - id: vs.outage-exclusion-reason
   name: Outage exclusion reason
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -17791,6 +18555,9 @@ reference_lists:
   - 'RD4: 12 labels missing of 16'
 - id: vs.party-role
   name: Party role
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -17834,6 +18601,9 @@ reference_lists:
   - 'RD4: 18 labels missing of 24'
 - id: vs.payment-channel
   name: Payment channel
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -17865,6 +18635,9 @@ reference_lists:
   - 'RD4: 9 labels missing of 12'
 - id: vs.payment-method
   name: Payment method
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -17924,6 +18697,10 @@ reference_lists:
   - 'RD4: 24 labels missing of 32'
 - id: vs.payment-terms
   name: Payment terms
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -17976,6 +18753,9 @@ reference_lists:
   - 'RD4: 24 labels missing of 32'
 - id: vs.person-type
   name: Person type
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -18011,6 +18791,9 @@ reference_lists:
   - 'RD4: 12 labels missing of 16'
 - id: vs.place-type
   name: Place type
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -18050,6 +18833,9 @@ reference_lists:
   - 'RD4: 15 labels missing of 20'
 - id: vs.plan-scenario
   name: Plan scenario
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -18082,6 +18868,9 @@ reference_lists:
   - 'RD4: 9 labels missing of 12'
 - id: vs.plan-version-status
   name: Plan version status
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -18118,6 +18907,9 @@ reference_lists:
   - 'RD4: 12 labels missing of 16'
 - id: vs.point-of-sale-entry-mode
   name: Point-of-sale entry mode
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -18140,6 +18932,9 @@ reference_lists:
   - 'RD1: no review date'
 - id: vs.portal-and-app
   name: Portal and app
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -18194,6 +18989,9 @@ reference_lists:
   - 'RD4: 24 labels missing of 32'
 - id: vs.price-type
   name: Price type
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -18225,6 +19023,9 @@ reference_lists:
   - 'RD4: 9 labels missing of 12'
 - id: vs.program-funding-model
   name: Program funding model
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -18252,6 +19053,9 @@ reference_lists:
   - 'RD4: 6 labels missing of 8'
 - id: vs.public-or-private-sector
   name: Public or private sector
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -18279,6 +19083,9 @@ reference_lists:
   - 'RD4: 6 labels missing of 8'
 - id: vs.reason-code
   name: Reason code
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -18368,6 +19175,9 @@ reference_lists:
   - 'RD4: 48 labels missing of 64'
 - id: vs.recommendation-response
   name: Recommendation response
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -18403,6 +19213,8 @@ reference_lists:
   - 'RD4: 12 labels missing of 16'
 - id: vs.roaming-direction
   name: Roaming direction
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -18445,6 +19257,9 @@ reference_lists:
   - 'RD4: 15 labels missing of 20'
 - id: vs.sales-order-type
   name: Sales order type
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -18480,6 +19295,9 @@ reference_lists:
   - 'RD4: 12 labels missing of 16'
 - id: vs.service-case-taxonomy
   name: Service case taxonomy
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -18716,6 +19534,9 @@ reference_lists:
   - 'RD4: 135 labels missing of 180'
 - id: vs.sign-in-method-and-result
   name: Sign-in method and result
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -18766,6 +19587,9 @@ reference_lists:
   - 'RD4: 21 labels missing of 28'
 - id: vs.solution-family
   name: Solution family
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -18821,6 +19645,9 @@ reference_lists:
   - 'RD4: 27 labels missing of 36'
 - id: vs.solution-fulfilment-type
   name: Solution fulfilment type
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -18856,6 +19683,8 @@ reference_lists:
   - 'RD4: 12 labels missing of 16'
 - id: vs.spend-category
   name: Spend category
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -18876,6 +19705,9 @@ reference_lists:
   - 'RD1: no review date'
 - id: vs.subscription-term-type
   name: Subscription term type
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -18903,6 +19735,9 @@ reference_lists:
   - 'RD4: 6 labels missing of 8'
 - id: vs.survey-and-touchpoint
   name: Survey and touchpoint
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -18966,6 +19801,9 @@ reference_lists:
   - 'RD4: 30 labels missing of 40'
 - id: vs.survey-score-type
   name: Survey score type
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -18997,6 +19835,10 @@ reference_lists:
   - 'RD4: 9 labels missing of 12'
 - id: vs.tax-identifier-type
   name: Tax-identifier type
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -19076,6 +19918,8 @@ reference_lists:
   - 'RD4: 36 labels missing of 48'
 - id: vs.telematics-data-type
   name: Telematics data type
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -19113,6 +19957,8 @@ reference_lists:
   - 'RD4: 12 labels missing of 16'
 - id: vs.toll-network
   name: Toll network
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -19152,6 +19998,8 @@ reference_lists:
   - 'RD4: 12 labels missing of 16'
 - id: vs.toll-tariffs
   name: Toll tariffs
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -19230,6 +20078,9 @@ reference_lists:
   - 'RD4: 39 labels missing of 52'
 - id: vs.tracked-subject-type
   name: Tracked subject type
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -19294,6 +20145,9 @@ reference_lists:
   - 'RD4: 33 labels missing of 44'
 - id: vs.tracking-plan
   name: Tracking plan
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -19367,6 +20221,8 @@ reference_lists:
   - 'RD4: 39 labels missing of 52'
 - id: vs.traffic-offence-type
   name: Traffic offence type
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -19403,6 +20259,9 @@ reference_lists:
   - 'RD4: 12 labels missing of 16'
 - id: vs.transaction-type
   name: Transaction type
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -19449,6 +20308,8 @@ reference_lists:
   - 'RD4: 18 labels missing of 24'
 - id: vs.tyre-type
   name: Tyre type
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -19480,6 +20341,8 @@ reference_lists:
   - 'RD4: 9 labels missing of 12'
 - id: vs.unit-of-measure
   name: Unit of measure
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -19513,6 +20376,9 @@ reference_lists:
   - 'RD4: 9 labels missing of 12'
 - id: vs.vat-category
   name: VAT category
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -19537,6 +20403,8 @@ reference_lists:
   - 'RD1: no review date'
 - id: vs.vehicle-class-powertrain-emission-class
   name: Vehicle class, powertrain, emission class
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -19678,6 +20546,8 @@ reference_lists:
   - 'RD4: 84 labels missing of 112'
 - id: vs.vehicle-distance-source
   name: Vehicle distance source
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -19707,6 +20577,8 @@ reference_lists:
   - 'RD4: 6 labels missing of 8'
 - id: vs.vehicle-inspection-type
   name: Vehicle inspection type
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -19735,6 +20607,8 @@ reference_lists:
   - 'RD4: 6 labels missing of 8'
 - id: vs.vehicle-tax-type
   name: Vehicle tax type
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -19763,6 +20637,10 @@ reference_lists:
   - 'RD4: 6 labels missing of 8'
 - id: vs.work-priority
   name: Work priority
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -19799,6 +20677,9 @@ reference_lists:
 primary_assets:
 - id: pa.acceptance-point
   name: Acceptance Point
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -19866,6 +20747,9 @@ primary_assets:
   - no certification score
 - id: pa.accounting-entry
   name: Accounting Entry
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -19898,6 +20782,8 @@ primary_assets:
   - no certification score
 - id: pa.application
   name: Application
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -19913,6 +20799,8 @@ primary_assets:
   - no certification score
 - id: pa.basket-line
   name: Basket Line
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -19953,6 +20841,8 @@ primary_assets:
   - no certification score
 - id: pa.beneficiary
   name: Beneficiary
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -19987,6 +20877,9 @@ primary_assets:
   - no certification score
 - id: pa.billing-account
   name: Billing Account
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -20018,6 +20911,9 @@ primary_assets:
   - no certification score
 - id: pa.business-signal
   name: Business Signal
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -20081,6 +20977,8 @@ primary_assets:
   - no certification score
 - id: pa.business-unit
   name: Business Unit
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -20115,6 +21013,9 @@ primary_assets:
   - no certification score
 - id: pa.business-verification
   name: Business Verification
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -20146,6 +21047,9 @@ primary_assets:
   - no certification score
 - id: pa.card
   name: Card
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -20189,6 +21093,9 @@ primary_assets:
   - no certification score
 - id: pa.card-balance-snapshot
   name: Card Balance Snapshot
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -20220,6 +21127,8 @@ primary_assets:
   - no certification score
 - id: pa.charge-point
   name: Charge Point
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -20254,6 +21163,8 @@ primary_assets:
   - no certification score
 - id: pa.charge-token
   name: Charge Token
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -20299,6 +21210,8 @@ primary_assets:
   - no certification score
 - id: pa.charger-intervention
   name: Charger Intervention
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -20329,6 +21242,8 @@ primary_assets:
   - no certification score
 - id: pa.charger-outage
   name: Charger Outage
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -20366,6 +21281,8 @@ primary_assets:
   - no certification score
 - id: pa.charging-connector
   name: Charging Connector
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -20398,6 +21315,8 @@ primary_assets:
   - no certification score
 - id: pa.charging-energy-interval
   name: Charging Energy Interval
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -20428,6 +21347,8 @@ primary_assets:
   - no certification score
 - id: pa.charging-session
   name: Charging Session
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -20487,6 +21408,8 @@ primary_assets:
   - no certification score
 - id: pa.charging-site
   name: Charging Site
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -20543,6 +21466,8 @@ primary_assets:
   - no certification score
 - id: pa.charging-visit
   name: Charging Visit
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -20581,6 +21506,9 @@ primary_assets:
   - no certification score
 - id: pa.client
   name: Client
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -20672,6 +21600,9 @@ primary_assets:
   - no certification score
 - id: pa.client-contact
   name: Client Contact
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -20704,6 +21635,9 @@ primary_assets:
   - no certification score
 - id: pa.client-contract
   name: Client Contract
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -20752,6 +21686,9 @@ primary_assets:
   - no certification score
 - id: pa.client-group
   name: Client Group
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -20784,6 +21721,9 @@ primary_assets:
   - no certification score
 - id: pa.client-invoice
   name: Client Invoice
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -20859,6 +21799,9 @@ primary_assets:
   - no certification score
 - id: pa.client-payment
   name: Client Payment
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -20900,6 +21843,9 @@ primary_assets:
   - no certification score
 - id: pa.client-program
   name: Client Program
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -20964,6 +21910,9 @@ primary_assets:
   - no certification score
 - id: pa.client-unit
   name: Client Unit
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -21015,6 +21964,9 @@ primary_assets:
   - no certification score
 - id: pa.consent
   name: Consent
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -21047,6 +21999,9 @@ primary_assets:
   - no certification score
 - id: pa.cost-allocation
   name: Cost Allocation
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -21089,6 +22044,8 @@ primary_assets:
   - no certification score
 - id: pa.cost-centre
   name: Cost Centre
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -21117,6 +22074,8 @@ primary_assets:
   - no certification score
 - id: pa.device
   name: Device
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -21132,6 +22091,9 @@ primary_assets:
   - no certification score
 - id: pa.digital-account
   name: Digital Account
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -21173,6 +22135,9 @@ primary_assets:
   - no certification score
 - id: pa.digital-usage-event
   name: Digital Usage Event
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -21224,6 +22189,9 @@ primary_assets:
   - no certification score
 - id: pa.distribution-partner
   name: Distribution Partner
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -21255,6 +22223,8 @@ primary_assets:
   - no certification score
 - id: pa.driver
   name: Driver
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -21298,6 +22268,8 @@ primary_assets:
   - no certification score
 - id: pa.edenred-company
   name: Edenred Company
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -21328,6 +22300,8 @@ primary_assets:
   - no certification score
 - id: pa.employee
   name: Employee
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -21343,6 +22317,8 @@ primary_assets:
   - no certification score
 - id: pa.energy-price-index
   name: Energy Price Index
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -21371,6 +22347,8 @@ primary_assets:
   - no certification score
 - id: pa.energy-supply-invoice
   name: Energy Supply Invoice
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -21411,6 +22389,8 @@ primary_assets:
   - no certification score
 - id: pa.evse
   name: EVSE
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -21447,6 +22427,8 @@ primary_assets:
   - no certification score
 - id: pa.evse-status-change
   name: EVSE Status Change
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -21477,6 +22459,8 @@ primary_assets:
   - no certification score
 - id: pa.expense-report
   name: Expense Report
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -21492,6 +22476,9 @@ primary_assets:
   - no certification score
 - id: pa.final-order
   name: Final Order
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -21511,6 +22498,8 @@ primary_assets:
   - no certification score
 - id: pa.gl-account
   name: GL Account
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -21539,6 +22528,8 @@ primary_assets:
   - no certification score
 - id: pa.home-charging-reimbursement
   name: Home-Charging Reimbursement
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -21571,6 +22562,8 @@ primary_assets:
   - no certification score
 - id: pa.insurance-policy
   name: Insurance Policy
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -21602,6 +22595,9 @@ primary_assets:
   - no certification score
 - id: pa.interaction
   name: Interaction
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -21647,6 +22643,8 @@ primary_assets:
   - no certification score
 - id: pa.it-change
   name: IT Change
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -21663,6 +22661,8 @@ primary_assets:
   - no certification score
 - id: pa.it-incident
   name: IT Incident
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -21679,6 +22679,8 @@ primary_assets:
   - no certification score
 - id: pa.it-problem
   name: IT Problem
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -21695,6 +22697,8 @@ primary_assets:
   - no certification score
 - id: pa.knowledge-article
   name: Knowledge Article
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -21711,6 +22715,8 @@ primary_assets:
   - no certification score
 - id: pa.lease-contract
   name: Lease Contract
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -21744,6 +22750,9 @@ primary_assets:
   - no certification score
 - id: pa.legal-entity
   name: Legal Entity
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -21804,6 +22813,8 @@ primary_assets:
   - no certification score
 - id: pa.maintenance-order
   name: Maintenance Order
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -21836,6 +22847,9 @@ primary_assets:
   - no certification score
 - id: pa.marketing-activation-event
   name: Marketing Activation Event
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -21889,6 +22903,9 @@ primary_assets:
   - no certification score
 - id: pa.marketing-audience
   name: Marketing Audience
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -21924,6 +22941,9 @@ primary_assets:
   - no certification score
 - id: pa.marketing-campaign
   name: Marketing Campaign
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -21944,6 +22964,9 @@ primary_assets:
   - no certification score
 - id: pa.marketing-offer
   name: Marketing Offer
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -21985,6 +23008,9 @@ primary_assets:
   - no certification score
 - id: pa.merchant-settlement
   name: Merchant Settlement
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -22027,6 +23053,8 @@ primary_assets:
   - no certification score
 - id: pa.metric-definition
   name: Metric Definition
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -22048,6 +23076,8 @@ primary_assets:
   - no certification score
 - id: pa.office
   name: Office
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -22063,6 +23093,9 @@ primary_assets:
   - no certification score
 - id: pa.opportunity
   name: Opportunity
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -22106,6 +23139,8 @@ primary_assets:
   - no certification score
 - id: pa.organisation-unit
   name: Organisation Unit
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -22121,6 +23156,9 @@ primary_assets:
   - no certification score
 - id: pa.partner-merchant
   name: Partner Merchant
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -22165,6 +23203,9 @@ primary_assets:
   - no certification score
 - id: pa.place
   name: Place
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -22234,6 +23275,9 @@ primary_assets:
   - no certification score
 - id: pa.plan-figure
   name: Plan Figure
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -22263,6 +23307,9 @@ primary_assets:
   - no certification score
 - id: pa.price-list
   name: Price List
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -22293,6 +23340,9 @@ primary_assets:
   - no certification score
 - id: pa.prospect
   name: Prospect
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -22313,6 +23363,8 @@ primary_assets:
   - no certification score
 - id: pa.purchase-order
   name: Purchase Order
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -22340,6 +23392,9 @@ primary_assets:
   - no certification score
 - id: pa.quote
   name: Quote
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -22370,6 +23425,9 @@ primary_assets:
   - no certification score
 - id: pa.recommendation
   name: Recommendation
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -22412,6 +23470,8 @@ primary_assets:
   - no certification score
 - id: pa.residual-value-reference
   name: Residual Value Reference
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -22440,6 +23500,8 @@ primary_assets:
   - no certification score
 - id: pa.roaming-agreement
   name: Roaming Agreement
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -22471,6 +23533,8 @@ primary_assets:
   - no certification score
 - id: pa.roaming-settlement
   name: Roaming Settlement
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -22511,6 +23575,9 @@ primary_assets:
   - no certification score
 - id: pa.sales-activity
   name: Sales Activity
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -22532,6 +23599,9 @@ primary_assets:
   - no certification score
 - id: pa.sales-order
   name: Sales Order
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -22572,6 +23642,9 @@ primary_assets:
   - no certification score
 - id: pa.service-case
   name: Service Case
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -22609,6 +23682,9 @@ primary_assets:
   - no certification score
 - id: pa.sign-in
   name: Sign-in
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -22652,6 +23728,8 @@ primary_assets:
   - no certification score
 - id: pa.site-owner-payout
   name: Site Owner Payout
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -22692,6 +23770,8 @@ primary_assets:
   - no certification score
 - id: pa.software-licence
   name: Software Licence
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -22707,6 +23787,9 @@ primary_assets:
   - no certification score
 - id: pa.solution
   name: Solution
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -22767,6 +23850,9 @@ primary_assets:
   - no certification score
 - id: pa.subscription
   name: Subscription
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -22798,6 +23884,8 @@ primary_assets:
   - no certification score
 - id: pa.supplier
   name: Supplier
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -22824,6 +23912,8 @@ primary_assets:
   - no certification score
 - id: pa.supplier-invoice
   name: Supplier Invoice
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -22852,6 +23942,9 @@ primary_assets:
   - no certification score
 - id: pa.survey-response
   name: Survey Response
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -22895,6 +23988,8 @@ primary_assets:
   - no certification score
 - id: pa.telematics-device
   name: Telematics Device
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -22927,6 +24022,8 @@ primary_assets:
   - no certification score
 - id: pa.toll-tag
   name: Toll Tag
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -22957,6 +24054,8 @@ primary_assets:
   - no certification score
 - id: pa.traffic-fine
   name: Traffic Fine
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -22989,6 +24088,9 @@ primary_assets:
   - no certification score
 - id: pa.transaction
   name: Transaction
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -23102,6 +24204,8 @@ primary_assets:
   - no certification score
 - id: pa.tyre-set
   name: Tyre Set
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -23133,6 +24237,8 @@ primary_assets:
   - no certification score
 - id: pa.vehicle
   name: Vehicle
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -23188,6 +24294,8 @@ primary_assets:
   - no certification score
 - id: pa.vehicle-inspection
   name: Vehicle Inspection
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -23218,6 +24326,8 @@ primary_assets:
   - no certification score
 - id: pa.vehicle-tax-record
   name: Vehicle Tax Record
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -23250,6 +24360,9 @@ primary_assets:
   - no certification score
 - id: pa.voice-call
   name: Voice Call
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -23271,6 +24384,8 @@ primary_assets:
   - no certification score
 - id: pa.work-item
   name: Work Item
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -23287,6 +24402,8 @@ primary_assets:
   - no certification score
 - id: pa.workplace-document
   name: Workplace Document
+  business_lines:
+  - Group
   status: baseline
   release: V1 Baseline
   owners:
@@ -23303,6 +24420,9 @@ primary_assets:
   - no certification score
 - id: pa.written-conversation
   name: Written Conversation
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -23325,6 +24445,8 @@ primary_assets:
 complex_assets:
 - id: ca.f_active
   name: Active client status
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -23365,6 +24487,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.f_churn
   name: Churn risk score
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -23393,6 +24517,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.f_commission
   name: Commission owed per partner
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -23423,6 +24550,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.f_contract_risk
   name: Contract at risk
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -23450,6 +24579,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.f_cost
   name: Cost to serve
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -23477,6 +24609,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.f_digital
   name: Digital engagement
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -23508,6 +24642,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.f_eligible
   name: Cross-sell eligibility
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -23549,6 +24685,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.f_explain
   name: Score explanation
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -23577,6 +24715,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.f_funded
   name: Funded population trend
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -23603,6 +24743,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.f_group
   name: Group roll-up
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -23631,6 +24773,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.f_identity
   name: Client profile & identity grade
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -23680,6 +24825,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.f_lastcontact
   name: Last sales contact
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -23709,6 +24856,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.f_ltv
   name: Lifetime value estimate
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -23735,6 +24885,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.f_margin
   name: Margin
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -23756,6 +24909,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.f_nbo
   name: Next best offer
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -23795,6 +24950,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.f_partner_clients
   name: Clients brought by partners
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -23819,6 +24976,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.f_payment
   name: Payment behaviour
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -23841,6 +25001,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.f_price
   name: Price realised against list
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -23866,6 +25028,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.f_propensity
   name: Cross-sell score
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -23909,6 +25073,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.f_revenue
   name: Revenue trend
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -23936,6 +25103,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.f_satisfaction
   name: Satisfaction score
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -23963,6 +25132,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.f_seniority
   name: Client seniority per product
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -23991,6 +25162,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.f_service
   name: Service health
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -24014,6 +25187,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.f_sites
   name: Sites without a program
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -24041,6 +25216,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.f_solvency
   name: Solvency and credit risk
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24070,6 +25248,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.f_volume
   name: Business volume per product
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -24101,6 +25281,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.f_whitespace
   name: Solutions held and not held
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -24129,6 +25311,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.ff_ageing
   name: Receivables ageing
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24157,6 +25342,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.ff_breaks
   name: Breaks, explained
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24185,6 +25373,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.ff_bu_compare
   name: Business units side by side
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24221,6 +25412,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.ff_budget
   name: Actual against budget and forecast
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24252,6 +25446,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.ff_bv
   name: Business volume
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24284,6 +25481,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.ff_charging
   name: Charging margin per site
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24311,6 +25510,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.ff_costserve
   name: Cost to serve
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24343,6 +25545,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.ff_dso
   name: Days sales outstanding
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24364,6 +25569,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.ff_float
   name: Client money held
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24396,6 +25604,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.ff_issue
   name: Issue volume
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24432,6 +25643,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.ff_margin
   name: Margin by solution and client
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24459,6 +25673,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.ff_order_invoice
   name: Orders billed
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24486,6 +25703,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.ff_po
   name: Purchase-order coverage
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24508,6 +25728,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.ff_revenue
   name: Revenue by business unit
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24549,6 +25772,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.ff_revenue_mix
   name: Revenue by solution and client segment
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24577,6 +25803,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.ff_settle
   name: Settlements match transactions
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24604,6 +25833,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.ff_spend
   name: Spend by supplier and category
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24636,6 +25868,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.ff_tie
   name: Tie to the close
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24668,6 +25903,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.ff_txnvol
   name: Transaction volume
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24701,6 +25939,9 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.ff_unlinked
   name: Invoices linked to no client
+  business_lines:
+  - Benefits & Engagement
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24729,6 +25970,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fi_allowed
   name: Use check
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24760,6 +26003,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fi_avail
   name: Charger availability
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24802,6 +26047,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fi_cdr
   name: Charge records ready for billing
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24832,6 +26079,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fi_co2
   name: CO₂ avoided per client
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24870,6 +26119,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fi_cost
   name: Energy cost per site
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24891,6 +26142,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fi_demand
   name: Demand with no charger
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24918,6 +26171,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fi_failed
   name: Charging success
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24958,6 +26213,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fi_fleetdemand
   name: Our fleets' charging elsewhere
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -24987,6 +26244,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fi_golive
   name: Go-live check
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -25029,6 +26288,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fi_margin
   name: Margin per site
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -25054,6 +26315,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fi_merchant
   name: Site as a place of acceptance
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -25081,6 +26344,8 @@ complex_assets:
   - 'RD1: no meaning owner'
 - id: ca.fi_mix
   name: Who charges here
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -25112,6 +26377,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fi_owner
   name: Site owner and host
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -25142,6 +26409,8 @@ complex_assets:
   - 'RD1: no meaning owner'
 - id: ca.fi_price
   name: Price against the area
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -25170,6 +26439,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fi_recon
   name: Money reconciled, by role
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -25197,6 +26468,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fi_restore
   name: Time to restore
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -25228,6 +26501,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fi_revenue
   name: Charging revenue per site, by role
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -25255,6 +26530,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fi_util
   name: Site use
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -25279,6 +26556,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fm_active
   name: Merchant activity and volume trend
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -25305,6 +26584,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fm_earn
   name: Merchant revenue and commission
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -25330,6 +26611,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fm_gaps
   name: Acceptance network gaps
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -25358,6 +26641,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fm_identity
   name: Merchant profile & identity grade
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -25391,6 +26676,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fm_next
   name: Merchants to sign next
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -25417,6 +26704,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fm_offer
   name: Merchants in sponsored offers, and the uplift
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -25443,6 +26732,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fm_paid
   name: Settlement reconciled
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -25468,6 +26759,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fm_quiet
   name: Quiet outlets and terminals
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -25493,6 +26786,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fm_risk
   name: Unusual merchant patterns
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -25518,6 +26813,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fu_allowed
   name: Use check
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -25547,6 +26844,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fu_audience
   name: Consented audiences
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -25576,6 +26875,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fu_employer
   name: Employer insight, anonymised
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -25602,6 +26903,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fu_engage
   name: App engagement
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -25628,6 +26931,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fu_gaps
   name: Acceptance network gaps
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -25652,6 +26957,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fu_held
   name: Solutions held and used per user
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -25679,6 +26986,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fu_next
   name: Next solution for this user
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -25715,6 +27024,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fu_spend
   name: Spending patterns, in aggregate
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -25747,6 +27058,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fu_unused
   name: Unused benefits
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -25772,6 +27085,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fu_uplift
   name: Offer uplift
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -25798,6 +27113,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fv_budget
   name: Cost by site and cost centre
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -25824,6 +27141,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fv_calendar
   name: Taxes, inspections and fines calendar
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -25849,6 +27168,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fv_co2
   name: CO₂ per km
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -25878,6 +27199,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fv_cpk
   name: Energy cost per km
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -25909,6 +27232,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fv_cpk_full
   name: Cost per km
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -25938,6 +27263,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fv_distance
   name: Trusted distance (odometer)
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -25962,6 +27289,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fv_driver
   name: Fuel per 100 km by driver, same model
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -25991,6 +27320,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fv_energy
   name: Energy cost per vehicle per month
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -26016,6 +27347,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fv_ev
   name: Electric against diesel cost per km
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -26042,6 +27375,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fv_index
   name: Price against the regional index
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -26066,6 +27401,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fv_mileage
   name: Mileage forecast against contract
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -26089,6 +27426,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fv_misuse
   name: Card misuse flags
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -26122,6 +27461,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fv_pricesite
   name: Price paid by site
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -26146,6 +27487,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fv_replace
   name: Replace or keep
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -26171,6 +27514,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fv_tco
   name: Full cost of ownership
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -26201,6 +27546,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fv_tcomix
   name: Fleet cost by type, and its trend
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -26235,6 +27582,8 @@ complex_assets:
   - 'RD1: no steward'
 - id: ca.fv_toll
   name: Toll cost per vehicle
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -26261,6 +27610,8 @@ complex_assets:
 questions:
 - id: q.q_active
   name: Is the client still active?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -26287,6 +27638,8 @@ questions:
   - 'RD1: no steward'
 - id: q.q_crosssell
   name: What should we offer this client next — and why?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -26330,6 +27683,8 @@ questions:
   - 'RD1: no steward'
 - id: q.q_partners
   name: Which partners bring us clients, and what do we owe them?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -26356,6 +27711,8 @@ questions:
   - 'RD1: no steward'
 - id: q.q_pay
   name: Does the client pay on time, and is it solvent?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -26384,6 +27741,8 @@ questions:
   - 'RD1: no steward'
 - id: q.q_profit
   name: Is the client profitable?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -26422,6 +27781,8 @@ questions:
   - 'RD1: no steward'
 - id: q.q_revenue
   name: Is revenue going up or down?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -26447,6 +27808,8 @@ questions:
   - 'RD1: no steward'
 - id: q.q_risk
   name: Which clients are the most likely to churn?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -26478,6 +27841,8 @@ questions:
   - 'RD1: no steward'
 - id: q.q_satisfied
   name: Are they satisfied?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -26507,6 +27872,8 @@ questions:
   - 'RD1: no steward'
 - id: q.q_usage
   name: How do their people use our products?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -26539,6 +27906,8 @@ questions:
   - 'RD1: no steward'
 - id: q.q_who
   name: Who is this client, and how sure are we?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -26570,6 +27939,8 @@ questions:
   - 'RD1: no steward'
 - id: q.q_xs_product
   name: Which clients are the most likely to buy in a cross-selling campaign?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -26606,6 +27977,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qi_allowed
   name: Is this use of charging data allowed?
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -26631,6 +28004,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qi_co2
   name: How much CO₂ did the charging avoid, for each client?
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -26657,6 +28032,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qi_golive
   name: Is this new charger ready to go live?
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -26683,6 +28060,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qi_margin
   name: Does each site make money, by Edenred's role, and is its price right?
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -26720,6 +28099,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qi_money
   name: Does every charge turn into the right money?
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -26754,6 +28135,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qi_next
   name: Where should the next chargers go?
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -26783,6 +28166,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qi_owner
   name: Who owns and hosts each site, and is it also a client or a merchant we already know?
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -26811,6 +28196,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qi_up
   name: Is every charger working, and where do we lose charges?
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -26839,6 +28226,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qi_use
   name: How much is each site used?
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -26862,6 +28251,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qi_who
   name: 'Who charges here: our client fleets, roaming drivers or the public?'
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -26888,6 +28279,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qm_active
   name: Is the merchant active, and is its volume growing or falling?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -26912,6 +28305,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qm_earn
   name: What does each merchant earn us?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -26937,6 +28332,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qm_gaps
   name: Where do users want to spend but find no merchant that accepts us?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -26962,6 +28359,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qm_next
   name: Which merchants should acquisition call next?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -26989,6 +28388,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qm_offer
   name: Which merchants take part in sponsored offers, and did it work?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -27014,6 +28415,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qm_paid
   name: Is every merchant paid right and on time?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -27039,6 +28442,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qm_quiet
   name: Which outlets went quiet, or have terminals that stopped accepting?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -27064,6 +28469,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qm_risk
   name: Which merchants show unusual payment patterns?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -27089,6 +28496,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qm_who
   name: Who is this merchant, and how sure are we?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -27113,6 +28522,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qu_allowed
   name: Is this use of the data allowed?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -27139,6 +28550,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qu_audience
   name: Which audiences can we offer a brand or a merchant?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -27166,6 +28579,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qu_employer
   name: What anonymised insight can we share back with an employer?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -27196,6 +28611,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qu_engage
   name: How engaged is the user in the app, and what keeps them active?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -27221,6 +28638,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qu_gaps
   name: Where do users want to spend but find no merchant that accepts us?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -27247,6 +28666,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qu_held
   name: Who is this user, and which of our solutions do they hold and use?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -27273,6 +28694,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qu_next
   name: Which next solution would this user value, among what their employer can fund?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -27303,6 +28726,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qu_spend
   name: Where, when and on what do users spend?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -27328,6 +28753,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qu_unused
   name: Which users leave part of their benefits unused?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -27356,6 +28783,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qu_uplift
   name: Did a sponsored offer change spending?
+  business_lines:
+  - Benefits & Engagement
   status: baseline
   release: V1 Baseline
   owners:
@@ -27383,6 +28812,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qv_budget
   name: Which sites or cost centres are over budget?
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -27410,6 +28841,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qv_cpk
   name: What does each vehicle cost me per km?
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -27454,6 +28887,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qv_driver
   name: Which drivers use more fuel on the same model?
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -27479,6 +28914,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qv_due
   name: What do I owe, and when, for taxes, inspections and fines?
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -27502,6 +28939,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qv_ev
   name: What are my emissions, and what changes if I electrify?
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -27529,6 +28968,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qv_mileage
   name: Will I exceed the contract mileage?
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -27553,6 +28994,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qv_misuse
   name: Is anyone misusing a card?
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -27585,6 +29028,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qv_price
   name: Am I paying too much per litre or per kWh?
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -27612,6 +29057,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qv_replace
   name: Should I keep or replace this vehicle?
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -27643,6 +29090,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qv_tcodrivers
   name: What drives my fleet's total cost, and how did it change over the last 3 months?
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:
@@ -27683,6 +29132,8 @@ questions:
   - 'RD1: no steward'
 - id: q.qv_top10
   name: What are the 10 most expensive vehicles in my fleet?
+  business_lines:
+  - Mobility
   status: baseline
   release: V1 Baseline
   owners:

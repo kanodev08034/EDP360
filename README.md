@@ -93,6 +93,7 @@ python3 tools/check_pr.py --changed <files> --body <pr.txt>
 python3 tools/draft_events.py           # draft the event type of every entity that has none; never overwrites
 python3 tools/explorer.py               # build/explorer.html, the Explorer page; export.py runs it
 python3 tools/register.py               # build/governance-register.yaml, the governance register; export.py runs it
+python3 tools/business_lines.py [id]    # the business lines each object applies to, read from the model
 ```
 
 `build/canonical-model.yaml` is the release model file of the V1 Baseline, built from the objects.
@@ -104,6 +105,8 @@ python3 tools/register.py               # build/governance-register.yaml, the go
 ## The governance register
 
 `build/governance-register.yaml` is one YAML to govern the design day to day. It holds the principles (commandments, naming rules, System-of-Record rules, severities, register and common rules, envelopes, lane gates, the certification score), every standard with the objects that follow it, the owner roles, and every domain, System of Record (with its bindings per instance), entity, reference list (with its codes and labels), primary asset, complex asset and question. Each object lists its owners and its open governance items (`gaps`); `summary` counts them. `tools/register.py` builds it on every export. Never edit it: change the model.
+
+**Business lines.** Every object carries `business_lines`: Benefits & Engagement, Mobility, Group, or several. The tag is never typed in. `tools/business_lines.py` reads it from what each object already says or links to — an entity's own business line, a question's owner or 360, the instances a System of Record is bound in, the entities that use a list — so a filter on it maps the governance of one business line. `by_business_line` counts objects and open items per business line. The validator warns (BL1) when an owner scoped to one business line owns an object that does not apply to it.
 
 ## Agentic lineage
 

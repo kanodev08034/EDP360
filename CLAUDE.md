@@ -16,6 +16,7 @@ python3 tools/freshness.py                # the freshness each System of Record 
 python3 tools/agentic.py uc.<id> [inst.<id>]   # agentic lineage of a use case: journeys → tools → assets → System of Record
 python3 tools/explorer.py                # build/explorer.html from the model; export.py runs it
 python3 tools/register.py                # build/governance-register.yaml, the governance register; export.py runs it
+python3 tools/business_lines.py [id]     # the business lines an object applies to, read from the model; never type them in
 ```
 
 CI (`.github/workflows/model.yml`) runs the merge gate on pull requests, then validates and builds on every push.

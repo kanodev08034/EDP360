@@ -314,6 +314,14 @@ def main():
     for o in _br:
         if o.get("bridge_kind") is None: err.append(f"{o['id']}: a bridge must say its kind (source-key or relationship)")
     deep_checks(objs, err, warn, info)
+    # BL1: an owner scoped to a business line owns an object that applies to that business line (tags from tools/business_lines.py)
+    from business_lines import business_lines, norm
+    _bl = business_lines(objs)
+    for i, (t, d, o, p) in objs.items():
+        ob = norm((o.get("owners") or {}).get("business_line")) - {"Group"}
+        if ob and _bl.get(i) and not ob <= set(_bl[i]):
+            warn.append(f"BL1 · {i}: owner scoped to {', '.join(sorted(ob))}, but the object applies to {', '.join(_bl[i])}")
+    info.append(f"business lines · {len(_bl)} objects tagged; " + ", ".join(f"{b}: {sum(1 for v in _bl.values() if b in v)}" for b in ("Benefits & Engagement", "Mobility", "Group")))
     by = {}
     for i, (t, *_ ) in objs.items(): by[t] = by.get(t, 0) + 1
     print("objects:", json.dumps(by))

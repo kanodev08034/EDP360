@@ -1,0 +1,16 @@
+id: prop.business-line-tags
+type: proposal
+name: Tag every object with the business lines it applies to, read from the model; warn when an owner's business line does not match
+raised_by: Claude (draft, on request)
+raised_on: '2026-11-29'
+status: open
+review_by: role.group-data-owner
+source: 'Request 2026-11-29: tag each object by business line where it applies, to map the governance. The model said it in five
+  forms (entity business_line Both/Mobility/B&E/Group; 360 business_line; owners.business_line, sometimes each; nothing on lists,
+  rules, tools, domains, Systems of Record). tools/business_lines.py derives one tag set in one vocabulary (Benefits & Engagement,
+  Mobility, Group) for 973 objects from what each already says or links to; the governance register carries it and counts it
+  per business line; the validator warns (BL1) when an owner scoped to one business line owns an object that does not apply to
+  it. No object file changes.'
+targets:
+- rel.v1-baseline
+comments: []
