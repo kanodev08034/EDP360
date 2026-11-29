@@ -9,6 +9,7 @@ import json, os, re, sys
 import yaml
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import validate as V
+from business_lines import business_lines
 
 ROOT = V.ROOT
 OBJ = V.load_all()
@@ -22,6 +23,7 @@ BL_SHORT = {"Benefits & Engagement": "B&E", "Mobility": "Mobility"}
 KIND = {"Resolved master": "master", "Resolved event": "event", "Resolved document": "document", "Bridge": "bridge",
         "Shared reference list": "reference"}
 BRIDGE_KIND = {"source-key": "key", "relationship": "relation", "reference": "reference", "attribute": "attribute"}
+BLT = business_lines(OBJ)   # the business lines each object applies to, read from the model
 dropped = []          # copy whose IDs no longer exist, reported at the end
 
 def key(i): return i.split(".", 1)[1].replace("-", "_")              # sor.ev-charging -> ev_charging
@@ -47,7 +49,7 @@ bundle_of = {e: b for b, o in M["bundles"].items() for e in o.get("entities", []
 entities = {}
 for n, e in M["entities"].items():
     eid = ENT_ID.get(n)
-    entities[n] = {"name": n, **{k: e.get(k) for k in ("class", "domain", "generic_sor", "declared_sor", "assets", "business_line", "group", "definition")},
+    entities[n] = {"name": n, "bl": BLT.get(eid, []), **{k: e.get(k) for k in ("class", "domain", "generic_sor", "declared_sor", "assets", "business_line", "group", "definition")},
                    "bundle": bundle_of.get(n), "rules": sorted(rules_by_ent.get(eid, []), key=lambda x: x["id"]),
                    "fields": [{"field": f["field"], "desc": f.get("holds", ""), "type": f.get("type", ""), "pii": f.get("pii") or "",
                                "value_sets": f.get("value_sets") or [], "renamed": False, "coded": bool(f.get("value_sets"))} for f in e.get("key_fields", [])],
@@ -76,13 +78,14 @@ for k, t in M["generic_systems_of_record"]["types"].items():
                 bls = bound.get((k, p), set())
                 prods.append({"product": p, "about": about, "note": m.group(2) or "",
                               "bl": "Both" if {"B&E", "Mobility"} <= bls else (next(iter(bls)) if len(bls) == 1 else "")})
-    roles[k] = {"key": k, "name": t["name"], "group": t.get("group"), "masters": t.get("masters", []), "domains": t.get("domains"), "products": prods}
+    roles[k] = {"key": k, "bl": BLT.get("sor." + k.replace("_", "-"), []), "name": t["name"], "group": t.get("group"), "masters": t.get("masters", []), "domains": t.get("domains"), "products": prods}
 
 bundles = {b: {"name": b, "sor_role": o.get("sor_role"), "entities": o.get("entities", []), "why": o.get("why"),
                "rules": [{"id": r["name"], "rule": r["rule"]} for r in BY.get("rule", {}).values() if r["name"] in (o.get("bundle_rules") or [])]}
            for b, o in M["bundles"].items()}
 domain_rules = {d: {"entities": o.get("entities", []), "delivered_by": o.get("delivered_by")} for d, o in M["domain_rules"].items()}
-domains = M["domains"]
+DOM_ID = {o["name"]: i for i, o in BY.get("domain", {}).items()}
+domains = {d: {**o, "bl": BLT.get(DOM_ID.get(d), [])} for d, o in M["domains"].items()}
 mcp = {d: o.get("mcp_server") or {"groups": []} for d, o in domains.items()}
 
 # ---------- reference lists ----------
@@ -92,7 +95,7 @@ for r in M["reference_framework"]:
     o = VS_BY_NAME.get(r["value_set"], {})
     codes = [{"d": d["name"], "c": v["code"], "l": (v.get("label") or {}).get("en") or v["code"]} for d in o.get("dimensions", []) for v in d["values"]]
     np_ = sum(1 for d in o.get("dimensions", []) for v in d["values"] if v.get("proposed"))
-    value_sets.append({**r, "nc": len(codes), "np": np_, "codes": codes})
+    value_sets.append({**r, "bl": BLT.get(o.get("id"), []), "nc": len(codes), "np": np_, "codes": codes})
     tiers[str(r.get("tier"))] = tiers.get(str(r.get("tier")), 0) + 1
 
 # ---------- freshness: what each question needs, what each System of Record must deliver ----------
@@ -155,16 +158,22 @@ for vk in [k for k in order if k in M["assets_360"]]:
     qs.sort(key=lambda x: (rank.get(x[0], 999), x[0]))
     if not qs: dropped.append(f"{A['name']} (no question yet, so not shown)"); continue
     questions = [{"id": ql, "layer": "q", "label": q["name"], "who": q.get("asked_by", ""), "decision": q.get("decision", ""),
-                  "answer": q.get("example_answer", ""), "reads": [local(r) for r in q.get("reads", [])]} for ql, q in qs]
+                  "answer": q.get("example_answer", ""), "reads": [local(r) for r in q.get("reads", [])], "bl": BLT.get(QL[ql][0], [])} for ql, q in qs]
+    CA_ID = {o.get("local_id"): i for i, o in BY.get("complex-asset", {}).items() if o.get("asset_360") == "a360." + vk}
+    PA_ID = {p.get("local_id"): p.get("primary_asset") for p in ao.get("primary_assets", [])}
+    # a shared reference entry has no primary asset of its own: it takes the business lines of the lists it holds
+    PA_VS = {p.get("local_id"): sorted({b for v in p.get("value_sets") or [] for b in BLT.get(v, [])}, key=["Benefits & Engagement", "Mobility", "Group"].index)
+             for p in ao.get("primary_assets", [])}
     features = [{"id": c["id"], "layer": "f", "label": c["name"], "status": "defined", "tag": "", "rule": c.get("business_rule", ""),
                  "grain": c.get("counted_per", ""), "owner": c.get("owner", ""), "coverage": c.get("coverage", ""), "example": c.get("example", ""),
-                 "reads": c.get("reads_ids", []), **({"why": c["why"]} if c.get("why") else {})} for c in A.get("complex_assets", [])]
+                 "reads": c.get("reads_ids", []), "bl": BLT.get(CA_ID.get(c["id"]), []), **({"why": c["why"]} if c.get("why") else {})} for c in A.get("complex_assets", [])]
     pdesc = COPY["primary_desc"].get(vk, {})
     primary = []
     for p in A.get("primary_assets", []):
         x = {"id": p["id"], "layer": "p", "label": p["name"], "kind": KIND.get(p["kind"], "master"), "sub": p.get("summary", ""),
              **{k: p.get(k, "") for k in ("identity", "history", "resolution", "coverage", "example", "owners")},
-             "entities": p.get("entities", []), "sor": p.get("systems_of_record", []), "status": "defined"}
+             "entities": p.get("entities", []), "sor": p.get("systems_of_record", []), "status": "defined",
+             "bl": BLT.get(PA_ID.get(p["id"]) or "brg." + p["id"]) or PA_VS.get(p["id"], [])}
         if x["kind"] == "bridge":
             b = BRIDGES.get(p["id"], {})
             m_ = re.match(r"b(\d+)$", p["id"])
@@ -260,7 +269,7 @@ for d, srv in mcp.items():
             for x in t.get("touches", []):
                 ob = x.get("object", ""); tt = {"ent": "e", "pa": "p", "ca": "f", "vs": "r"}.get(ob.split(".", 1)[0], "e")
                 touches.append({"t": tt, "id": name(ob), "label": name(ob), "mode": x.get("mode")})
-            tools.append({"id": a["tool"], "name": a.get("name"), "tier": a.get("tier"), "dom": d, "action": a.get("action"),
+            tools.append({"id": a["tool"], "bl": BLT.get("tool." + a["tool"]) or BLT.get(DOM_ID.get(d), []), "name": a.get("name"), "tier": a.get("tier"), "dom": d, "action": a.get("action"),
                           "def": t.get("definition", ""), "example": t.get("example", ""), "zone": a.get("zone"), "touches": touches,
                           "sor": a.get("systems_of_record", []), "shortcut": t.get("shortcut"), "no_shortcut": t.get("no_shortcut"),
                           "group": g.get("name"), "target": a.get("target"), "transitional": a.get("transitional", []),

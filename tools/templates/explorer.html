@@ -713,6 +713,11 @@ table.fbt td{vertical-align:top} table.fbt details p{margin:4px 0} table.fbt sel
 .impl-t .lbl,.impl-tr .lbl{font-family:var(--mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)} .impl-t p,.impl-tr p{margin:0}
 @media (max-width:1099px){.tlist{display:none} .tpick{display:block} .tbarx{top:56px}}
 @media (max-width:700px){.thead{flex-direction:column}.thead>div:last-child{align-items:flex-start!important;width:100%}}
+/* business line tags: neutral pills, one tint per line, readable in both themes */
+.pill.bl{border:1px solid var(--line2);background:var(--surface2);color:var(--ink2);font-weight:600}
+.pill.bl-b{border-color:var(--c-i)} .pill.bl-m{border-color:var(--c-e)} .pill.bl-g{border-color:var(--c-s)}
+.bltags{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.ocard .row .pill.bl{font-size:10.5px;padding:0 6px}
 /* unique ID of a 360 and the certification score */
 .idbox{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--c-p);border-radius:10px;margin:-4px 0 16px}
 .idbox>summary{list-style:none;cursor:pointer;padding:11px 16px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}
@@ -1140,7 +1145,22 @@ function inspHead(kind, kc, title, sub, icon=''){
      <button class="btn ${['e','s','vs'].includes(kc === 'r' ? 'vs' : kc) ? 'primary' : 'ghost'}" data-comment title="Give feedback on this card">${ic('chat')}Feedback</button>
      <button class="iconbtn" data-copylink title="Copy a link to this view" aria-label="Copy a link">${ic('link')}</button>
      <button class="iconbtn" data-close-insp aria-label="Close">${ic('x')}</button></span></div>
-     <h2>${esc(title)}</h2>${sub ? `<p class="tl">${sub}</p>` : ''}`;
+     <h2>${esc(title)}</h2>${sub ? `<p class="tl">${sub}</p>` : ''}${INSP_BL.length ? `<p class="bltags" title="The business lines this applies to, read from the model">${blPills(INSP_BL, true)}</p>` : ''}`;
+}
+/* ---------- business lines: the tags each object carries, read from the model by tools/business_lines.py ---------- */
+const BL_ALL = ['Benefits & Engagement', 'Mobility', 'Group'], BL_SHORT = {'Benefits & Engagement':'B&E', 'Mobility':'Mobility', 'Group':'Group'};
+const blPills = (bl, full) => (bl || []).map(b => `<span class="pill bl bl-${b === 'Group' ? 'g' : b === 'Mobility' ? 'm' : 'b'}" title="${esc(b)}">${esc(full ? b : BL_SHORT[b] || b)}</span>`).join('');
+let INSP_BL = [];
+function tagBL(o){
+  try {
+    if (['q', 'f', 'p'].includes(o.t) && o.v){ const v = VBY[o.v]; const arr = o.t === 'q' ? v.questions : o.t === 'f' ? v.features : v.primary; return (arr.find(x => x.id === o.id) || {}).bl || []; }
+    if (o.t === 'e') return (ENT[o.id] || {}).bl || [];
+    if (o.t === 's') return (ROLES[o.id] || {}).bl || [];
+    if (o.t === 'vs') return (VSBY[o.id] || {}).bl || [];
+    if (o.t === 'dom') return (DOMS[o.id] || {}).bl || [];
+    if (o.t === 'tool') return ((D.tools || []).find(x => x.id === o.id) || {}).bl || [];
+  } catch(e){}
+  return [];
 }
 
 /* ---------- search ---------- */
@@ -1613,6 +1633,7 @@ const dl = rows => `<dl>${rows.filter(r => r && r[1] !== undefined && r[1] !== n
 const roleOf = k => ROLES[k] ? ROLES[k].name : k;
 
 function inspHTML(o){
+  INSP_BL = tagBL(o);
   const body = o.t === 'q' ? inspQ(o) : o.t === 'f' ? inspF(o) : o.t === 'p' ? inspP(o) : o.t === 'e' ? inspE(o) : o.t === 's' ? inspS(o) : o.t === 'vs' ? inspVS(o) : o.t === 'dom' ? inspDom(o) : o.t === 'tool' ? inspTool(o) : o.t === 'term' ? inspTerm(o) : '';
   return body + fbBlock(o);
 }
@@ -1725,7 +1746,7 @@ function inspE(o){
   return `${inspHead('Canonical model · Entity · ' + (e.group === 'F' ? 'group reference · ' : '') + (KINDNAME[e.class]||e.class), 'e', e.name, gl(e.definition || ''), kic(e.class))}
     ${dl([['Domain', `<button class="links" style="all:unset;cursor:pointer;text-decoration:underline" data-open="dom:${esc(e.domain)}">${esc(e.domain)}</button>`],
           ['System of Record', role ? `<button style="all:unset;cursor:pointer;text-decoration:underline" data-open="s:${esc(e.generic_sor)}">${esc(role.name)}</button>` : esc(e.generic_sor)],
-          ['Declared', esc(e.declared_sor)], ['Business line', esc(e.business_line)],
+          ['Declared', esc(e.declared_sor)], ['Business line', esc((e.bl || []).join(' · ') || e.business_line)],
           ['In the 360s', vs.length ? vs.map(x => `<button style="all:unset;cursor:pointer;text-decoration:underline" data-go="${VID[x]}">${x}</button> <span class="muted">(${e.assets[x] === 'built_on' ? 'built on it' : 'reads it'})</span>`).join('<br>') : '—']])}
     ${toolsFor(x => x.touches.some(t => t.t === 'e' && t.id === e.name)).length ? `<h4>Agent tools</h4>${toolLinks(toolsFor(x => x.touches.some(t => t.t === 'e' && t.id === e.name)))}` : ''}
     <div class="d2">${B ? `<h4>Bundle · ${esc(B.name)}</h4><p class="small">${esc(B.why)}</p><p class="small muted" style="margin-top:4px">With: ${B.entities.filter(x => x !== e.name).map(x => esc(x)).join(', ')}</p>` : ''}
@@ -2896,7 +2917,7 @@ function renderLearn(){
 document.addEventListener('click', e => { const b = e.target.closest('[data-seeit]'); if (!b) return; const [vid, qid] = b.dataset.seeit.split('|'); go({page:'360', v:vid, q: qid || null}); });
 
 /* ================= the model ================= */
-const MF = { q:'', cls:new Set(), v:new Set(), dom:new Set(), tier:new Set() };
+const MF = { q:'', cls:new Set(), v:new Set(), dom:new Set(), tier:new Set(), bl:new Set() };
 function renderModel(){
   const m = ST.route.m; const M = MODEL_ORDER.find(x => x[0] === m) || MODEL_ORDER[0];
   const intro = {
@@ -2949,16 +2970,19 @@ function wireFilters(redraw){
   F.onclick = e => { const b = e.target.closest('[data-k]'); if (!b) return; const set = MF[b.parentElement.dataset.f]; set.has(b.dataset.k) ? set.delete(b.dataset.k) : set.add(b.dataset.k); b.setAttribute('aria-pressed', set.has(b.dataset.k)); redraw(); };
 }
 const hit = s => !MF.q || String(s).toLowerCase().includes(MF.q);
+const blChips = () => chips('bl', MF.bl, BL_ALL.map(b => [b, b]), 'Business line');
+const blHit = x => !MF.bl.size || [...MF.bl].some(b => (x.bl || []).includes(b));
 function dots360(assets){ return `<span class="dots360" title="Used by the 360s">${V360.map(x => `<i class="${assets && assets[x] === 'built_on' ? 'b' : assets && assets[x] ? 'r' : ''}" title="${x}${assets && assets[x] ? ' · ' + (assets[x] === 'built_on' ? 'built on it' : 'reads it') : ''}"></i>`).join('')}</span>`; }
 
 function modelEntities(){
   $('#filters').innerHTML = `<input type="search" id="mq" placeholder="Filter entities and fields" value="${esc(MF.q)}">
     ${chips('cls', MF.cls, [['master','Master'],['document','Document'],['event','Event'],['reference','Reference']], 'Class')}
+    ${blChips()}
     ${chips('v', MF.v, V360.map(x => [x, x]), 'Used by')}
     ${chips('dom', MF.dom, Object.keys(DOMS).map(k => [DCODE(k), DCODE(k)]), 'Domain')}
     <p class="small muted">Filled dot: built on it. Ring: reads it.</p>`;
   const draw = () => {
-    const list = Object.values(ENT).filter(e => !e.pseudo && (!MF.cls.size || MF.cls.has(e.class)) && (!MF.v.size || [...MF.v].some(x => e.assets && e.assets[x])) && (!MF.dom.size || MF.dom.has(DCODE(e.domain)))
+    const list = Object.values(ENT).filter(e => !e.pseudo && (!MF.cls.size || MF.cls.has(e.class)) && (!MF.v.size || [...MF.v].some(x => e.assets && e.assets[x])) && (!MF.dom.size || MF.dom.has(DCODE(e.domain))) && blHit(e)
       && (hit(e.name) || hit(e.definition) || (ST.depth === 3 && (e.fields||[]).some(f => hit(f.field)))));
     const groups = {}; list.forEach(e => (groups[e.domain] = groups[e.domain] || []).push(e));
     $('#mgrid').innerHTML = `<p class="count" style="margin-bottom:8px">${list.length} entities</p><div class="grid">` + Object.keys(groups).sort().map(g => `<div class="groupt">${esc(g)}</div>` + groups[g].sort((a, b) => a.name.localeCompare(b.name)).map(e => `
@@ -2966,36 +2990,37 @@ function modelEntities(){
         <span class="s d1o">${esc((e.definition || '').slice(0, 110))}${(e.definition || '').length > 110 ? '…' : ''}</span>
         <span class="s d2">SoR: ${esc(ROLES[e.generic_sor] ? ROLES[e.generic_sor].name : e.generic_sor)}${e.bundle ? ' · bundle: ' + esc(e.bundle) : ''}</span>
         <span class="s d3">${(e.fields||[]).length} key fields · ${(e.rules||[]).length} rules</span>
-        <span class="row">${dots360(e.assets)}</span></button>`).join('')).join('') + '</div>';
+        <span class="row">${dots360(e.assets)}${blPills(e.bl)}</span></button>`).join('')).join('') + '</div>';
     markModelSel();
   };
   wireFilters(draw); draw();
 }
 function modelSystems(){
-  $('#filters').innerHTML = `<input type="search" id="mq" placeholder="Filter systems and products" value="${esc(MF.q)}">${chips('v', MF.v, V360.map(x => [x, x]), 'Feeds')}
+  $('#filters').innerHTML = `<input type="search" id="mq" placeholder="Filter systems and products" value="${esc(MF.q)}">${blChips()}${chips('v', MF.v, V360.map(x => [x, x]), 'Feeds')}
     `;
   const draw = () => {
-    const list = Object.entries(ROLES).filter(([k, r]) => (hit(r.name) || (r.products||[]).some(p => hit(p.product)) || (r.masters||[]).some(hit)) && (!MF.v.size || [...MF.v].some(x => viewsUsing('s:' + k).some(v => v.title === x))));
+    const list = Object.entries(ROLES).filter(([k, r]) => (hit(r.name) || (r.products||[]).some(p => hit(p.product)) || (r.masters||[]).some(hit)) && blHit(r) && (!MF.v.size || [...MF.v].some(x => viewsUsing('s:' + k).some(v => v.title === x))));
     const groups = {}; list.forEach(([k, r]) => (groups[r.group || 'Other'] = groups[r.group || 'Other'] || []).push([k, r]));
     $('#mgrid').innerHTML = `<p class="count" style="margin-bottom:8px">${list.length} Systems of Record</p><div class="grid">` + Object.keys(groups).map(g => `<div class="groupt">${esc(g)}</div>` + groups[g].map(([k, r]) => { const fed = viewsUsing('s:' + k).map(v => v.title); return `
       <button class="ocard" data-open="s:${esc(k)}" style="--c:var(--c-s)"><b>${esc(r.name)}</b>${(() => { const F = (D.sorfresh || {})[k]; if (!F || !F.by_bl) return ''; return `<span class="s spat">${Object.entries(F.by_bl).map(([b, e]) => { const p = patOf(e); return `<span class="pe">${pic(p.k)}${esc(b)} · ${esc(patShort(p))}</span>`; }).join('')}</span>`; })()}<span class="s">${esc((r.products || []).map(p => p.product).join(' · ') || 'Product not named yet')}</span>
         <span class="s d2">Masters ${(r.masters||[]).length}: ${esc((r.masters||[]).slice(0, 4).join(', '))}${(r.masters||[]).length > 4 ? '…' : ''}</span>
-        <span class="row">${dots360(Object.fromEntries(fed.map(x => [x, 'built_on'])))}</span></button>`; }).join('')).join('') + '</div>';
+        <span class="row">${dots360(Object.fromEntries(fed.map(x => [x, 'built_on'])))}${blPills(r.bl)}</span></button>`; }).join('')).join('') + '</div>';
     markModelSel();
   };
   wireFilters(draw); draw();
 }
 function modelLists(){
   $('#filters').innerHTML = `<input type="search" id="mq" placeholder="Filter lists and codes" value="${esc(MF.q)}">
+    ${blChips()}
     ${chips('tier', MF.tier, [['1','Group list'],['2','Group frame'],['3','Local, mapped']], 'Show')}
     <p class="small muted">A code is never deleted or reused.</p>`;
   const draw = () => {
     const list = VS.filter(x => (hit(x.value_set) || hit(x.values) || (ST.depth === 3 && (x.codes||[]).some(c => hit(c.c) || hit(c.l))))
-      && (!MF.tier.size || [...MF.tier].some(t => t === 'pr' ? x.np > 0 : String(x.tier) === t)));
+      && blHit(x) && (!MF.tier.size || [...MF.tier].some(t => t === 'pr' ? x.np > 0 : String(x.tier) === t)));
     const groups = {}; list.forEach(x => (groups[TIERNAME[x.tier] || 'Other'] = groups[TIERNAME[x.tier] || 'Other'] || []).push(x));
     $('#mgrid').innerHTML = `<p class="count" style="margin-bottom:8px">${list.length} reference lists</p><div class="grid">` + Object.keys(groups).map(g => `<div class="groupt">${esc(g)}</div>` + groups[g].map(x => `
       <button class="ocard" data-open="vs:${esc(x.value_set)}" style="--c:var(--c-r)"><b>${esc(x.value_set)}</b><span class="s">${esc(String(x.values || '').slice(0, 90))}</span>
-        <span class="row"><span class="pill k-r">${x.nc || 0} values</span>${x.np ? `<span class="pill k-f">${x.np} proposed</span>` : ''}<span class="pill k-s d2">${esc(x.scope)}</span>${x.standard ? `<span class="pill k-e d2">${esc(x.standard)}</span>` : ''}</span></button>`).join('')).join('') + '</div>';
+        <span class="row">${blPills(x.bl)}<span class="pill k-r">${x.nc || 0} values</span>${x.np ? `<span class="pill k-f">${x.np} proposed</span>` : ''}<span class="pill k-s d2">${esc(x.scope)}</span>${x.standard ? `<span class="pill k-e d2">${esc(x.standard)}</span>` : ''}</span></button>`).join('')).join('') + '</div>';
     markModelSel();
   };
   wireFilters(draw); draw();
