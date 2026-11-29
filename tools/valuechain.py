@@ -36,6 +36,7 @@ def short(s, n=34):
 def codes(vs):
     return [(v["code"], (v.get("label") or {}).get("en") or v["code"], v.get("parent"), v.get("valid_from"))
             for d in o(vs).get("dimensions", []) for v in d.get("values", [])]
+def SOR_NAME(x): return name(x) if "." in x else name("sor." + x.replace("_", "-"))
 PACE = {"near-real-time": ["every change", "within minutes"], "real-time": ["every event", "as it happens"], "batch": ["once a day", "daily sync"]}
 
 # ---------- the two stories ----------
@@ -70,6 +71,59 @@ for key, s in COPY["stories"].items():
         "q": {"initials": s["initials"], "who": q.get("asked_by", ""), "ask": q.get("name"), "answer": s["answer"], "decision": q.get("decision", ""),
               "fresh": "Needed " + (f.get("cadence") or "")},
         "ex": s["examples"], "calc": s["calc"]}
+
+# ---------- planning from the question: what each step must provide, read backwards ----------
+def reads_closure(q):
+    """Complex assets a question reads, then everything they read, in order."""
+    cas, prims, lists_, seen = [], [], [], set()
+    todo = list(q.get("reads", []))
+    while todo:
+        x = todo.pop(0)
+        if x in seen: continue
+        seen.add(x)
+        if x.startswith("ca."): cas.append(x); todo += o(x).get("reads", [])
+        elif x.startswith(("pa.", "brg.")): prims.append(x)
+        elif x.startswith("vs."): lists_.append(x)
+    return cas, prims, lists_
+for key, s in COPY["stories"].items():
+    q = o(s["question"])
+    if not q or key not in stories: continue
+    cas, prims, lists_ = reads_closure(q)
+    ents = []
+    for p_ in prims:
+        po = o(p_)
+        for e in [po.get("entity")] + (po.get("entities") or []) + (po.get("built_from") or []):
+            if e and e in OBJ and e not in ents: ents.append(e)
+    f = q.get("freshness") or {}
+    stories[key]["plan"] = {
+        "q": [q.get("name"), q.get("asked_by", ""), q.get("decision", ""), f.get("when", "")],
+        "cx": [[name(c), owner_text(o(c))] for c in cas],
+        "prim": [name(p_) for p_ in prims if p_.startswith("pa.")], "bridges": [name(p_) for p_ in prims if p_.startswith("brg.")],
+        "cert": [name(e) for e in ents], "lists": [name(v) for v in lists_],
+        "int": {"when": f.get("when", ""), "pace": [SOR_NAME(p_) for p_ in f.get("pace", [])],
+                "outside": [[name(x["entity"]), x.get("why", ""), x.get("cadence", "")] for x in f.get("outside", [])]},
+        "sor": [name(x) for x in sorted(V.question_sources(OBJ, q))]}
+
+# ---------- complex assets: one question, its answers in layers ----------
+cq = o(COPY["complex_question"])
+def ca_card(c):
+    x = o(c)
+    return {"id": c, "name": x.get("name"), "rules": [[r["text"], r.get("kind")] for r in x.get("business_rules", [])][:3],
+            "per": x.get("counted_per", ""), "coverage": x.get("coverage", ""), "example": x.get("example", ""), "owner": owner_text(x),
+            "reads_ca": [name(r) for r in x.get("reads", []) if r.startswith("ca.")],
+            "reads_pa": [name(r) for r in x.get("reads", []) if r.startswith("pa.")],
+            "reads_vs": [name(r) for r in x.get("reads", []) if r.startswith("vs.")]}
+complex_ = {"question": [cq.get("name"), cq.get("asked_by", ""), (cq.get("freshness") or {}).get("when", "")],
+            "top": [ca_card(c) for c in cq.get("reads", []) if c.startswith("ca.")],
+            "applies_to": (M.get("certification_score") or {}).get("applies_to", "")}
+nested = {r for c in cq.get("reads", []) for r in o(c).get("reads", []) if r.startswith("ca.")}
+complex_["nested"] = {name(c): ca_card(c) for c in sorted(nested)}
+
+# ---------- the agent ----------
+t = o(COPY["agent_tool"])
+agent = {"tool": t.get("name"), "tier": t.get("tier"), "zone": t.get("zone"), "domain": name(t.get("domain")), "action": t.get("action", ""),
+         "definition": t.get("definition", ""), "no_shortcut": re.sub(r"\s*\(§[^)]*\)", "", t.get("no_shortcut", "")), "ask": t.get("ask", ""),
+         "sors": [name(x) for x in t.get("sor_types", [])]}
 
 # ---------- canonical model ----------
 ce = o(COPY["canonical_entity"])
@@ -124,7 +178,7 @@ sofia = {"answer": ca0.get("name"), "question": q0.get("name"), "meaning": COPY[
 
 meta = {"version": M["meta"].get("version"), "date": M["meta"].get("date")}
 if os.environ.get("GITHUB_SHA"): meta["build"] = "commit " + os.environ["GITHUB_SHA"][:7]
-VC = {"meta": meta, "counts": counts, "stories": stories, "canon": canon, "inspire": inspire, "lists": lists, "zoom": zoom, "sofia": sofia}
+VC = {"meta": meta, "counts": counts, "stories": stories, "complex": complex_, "agent": agent, "canon": canon, "inspire": inspire, "lists": lists, "zoom": zoom, "sofia": sofia}
 
 tpl = open(os.path.join(ROOT, "tools/templates/value-chain.html")).read()
 data = json.dumps(VC, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")

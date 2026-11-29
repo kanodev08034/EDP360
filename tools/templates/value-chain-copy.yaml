@@ -71,6 +71,12 @@ stories:
       cx: €3,420 of energy in September ÷ 2,860 km of trusted distance = €1.20 per km.
       q: Marco sees the pickup at the top of his list, and why.
 
+# The complex assets chapter follows this question, whose answers are built in layers.
+complex_question: q.qv_cpk
+
+# The agent version of Sofia calls this tool of a domain product.
+agent_tool: tool.active-client-status
+
 # Sofia's search result: the plain meaning and what it is not. Owner, freshness, sources and business lines come from the model.
 sofia:
   meaning: The client orders every month and its people use the cards.

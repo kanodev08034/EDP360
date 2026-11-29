@@ -91,6 +91,50 @@ code{font-family:var(--f-mono);font-size:.88em;background:var(--surface2);paddin
 .totop svg{width:20px;height:20px}
 section.blk{scroll-margin-top:calc(env(safe-area-inset-top,0px) + 70px)}
 .swipehint{display:none;font-size:12.5px;color:var(--muted);text-align:center}
+/* plan or build: the same six steps, read in two directions */
+.modes{display:inline-flex;background:var(--surface2);border-radius:12px;padding:4px;gap:4px}
+.modes button{border:0;background:transparent;border-radius:9px;padding:8px 14px;font-weight:700;font-size:14px;color:var(--muted)}
+.modes button[aria-pressed="true"]{background:var(--ink);color:var(--surface)}
+.metro.plan .fill{left:auto;right:8.33%;background:linear-gradient(270deg,var(--q),var(--cx),var(--prim),var(--cert),var(--int),var(--sor))}
+.metro .dir{position:absolute;top:-2px;font:700 12px var(--f-mono);color:var(--muted);letter-spacing:.04em}
+.planbox{border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:8px;background:var(--surface2)}
+.planbox .h{font:600 11.5px var(--f-mono);text-transform:uppercase;letter-spacing:.06em;color:var(--c)}
+.planbox ul{margin:0;padding-left:18px;font-size:14.5px;color:var(--ink2);display:flex;flex-direction:column;gap:3px}
+.planbox ul b{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:12.5px;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+.thenbuild{font-size:13.5px;color:var(--muted)}
+.thenbuild b{color:var(--ink)}
+/* complex assets: answers in layers, read from the question back */
+.cxw{padding:18px;display:grid;gap:16px}
+.cxflow{display:grid;grid-template-columns:minmax(0,1fr) 28px minmax(0,1fr) 28px minmax(0,1.15fr) 28px minmax(0,.9fr);gap:8px;align-items:stretch}
+.cxcol{display:flex;flex-direction:column;gap:8px;min-width:0}
+.cxcol>.colh{font:600 11.5px var(--f-mono);text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.arr2{display:grid;place-items:center;color:var(--muted);font-weight:800;pointer-events:none}
+.cxc{border:1px solid var(--line);border-left:4px solid var(--cx);background:var(--surface);border-radius:12px;padding:9px 11px;text-align:left;display:flex;flex-direction:column;gap:2px;opacity:0;transform:translateX(14px);animation:in .45s forwards;transition:box-shadow .2s,opacity .25s,border-color .2s}
+.cxc b{font-size:14px}
+.cxc small{font-size:12px;color:var(--muted)}
+.cxc[aria-pressed="true"]{box-shadow:0 0 0 3px color-mix(in srgb,var(--cx) 45%,transparent);border-color:var(--cx)}
+.pac{border:1px solid var(--line);border-left:4px solid var(--prim);background:var(--surface);border-radius:10px;padding:6px 10px;font-size:13px;font-weight:600;opacity:0;transform:translateX(14px);animation:in .45s forwards;transition:opacity .25s,box-shadow .2s}
+.qcard{border:2px solid var(--q);background:var(--q-t);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:6px;opacity:0;transform:translateX(14px);animation:in .45s forwards}
+.qcard b{font:700 16px var(--f-display);line-height:1.25}
+.qcard small{font-size:12.5px;color:var(--ink2)}
+.cxflow.sel .cxc:not(.on),.cxflow.sel .pac:not(.on){filter:opacity(.3) grayscale(.5)}
+.cxflow.sel .pac.on{box-shadow:0 0 0 3px color-mix(in srgb,var(--prim) 40%,transparent)}
+.cxdetail{border:2px dashed var(--cx);background:var(--cx-t);border-radius:16px;padding:14px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:14px}
+.cxdetail h3{font-size:20px}
+.cxdetail ol{margin:0;padding-left:20px;font-size:14.5px;display:flex;flex-direction:column;gap:4px}
+.cxdetail .k{font:600 10.5px var(--f-mono);text-transform:uppercase;letter-spacing:.05em;color:var(--cx);margin-left:6px}
+.facts2{display:flex;flex-direction:column;gap:8px;font-size:14px}
+.facts2 div span:first-child{display:block;font:600 11px var(--f-mono);text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.trustnote{font-size:13.5px;color:var(--ink2);display:flex;gap:8px;align-items:flex-start}
+/* Sofia or an agent */
+.persona{display:inline-flex;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:4px;gap:4px;align-self:flex-start}
+.persona button{border:0;background:transparent;border-radius:9px;padding:6px 12px;font-weight:700;font-size:13.5px;color:var(--muted)}
+.persona button[aria-pressed="true"]{background:var(--meta-t);color:var(--meta)}
+.toolcall{display:flex;gap:10px;align-items:center;border:2px solid var(--meta);border-radius:12px;padding:10px 12px;background:var(--surface);font:500 14px var(--f-mono);flex-wrap:wrap}
+.toolcall .tag2{font:700 11px var(--f-mono);padding:2px 8px;border-radius:999px;background:var(--meta-t);color:var(--meta)}
+.toolnote{font-size:13.5px;color:var(--ink2);border-left:3px solid var(--meta);padding-left:10px;opacity:0;animation:in .4s 2.6s forwards}
 
 section.blk{padding-block:44px 8px;display:grid;gap:16px}
 section.blk>h2{font-size:clamp(26px,3.2vw,36px)}
@@ -348,6 +392,10 @@ footer{padding-block:36px 40px;color:var(--muted);font-size:13.5px;display:grid;
 @keyframes drift{50%{transform:translateY(-3px)}}
 
 @media (max-width:900px){
+  .cxflow{grid-template-columns:1fr}
+  .cxflow .arr2{display:none}
+  .cxflow{display:flex;flex-direction:column-reverse}
+  .cxdetail{grid-template-columns:1fr}
   .chapters{grid-template-columns:repeat(2,minmax(0,1fr))}
   .chapnav .count{display:none}
   .stage,.sofia,.meta,.zt{grid-template-columns:1fr}
@@ -403,18 +451,12 @@ footer{padding-block:36px 40px;color:var(--muted);font-size:13.5px;display:grid;
   <section class="blk" id="sofia" aria-labelledby="h-sofia">
     <span class="eyebrow">Why this matters</span>
     <h2 id="h-sofia">Sofia does not know the data. That is fine.</h2>
-    <p class="sub">Sofia just joined a team in a business unit. Tomorrow it could be someone in a business line, or an agent. She needs to know if a client is still active. She does not know which system holds clients, what the fields mean, or who to ask.</p>
+    <p class="sub" id="sofiaSub">Sofia just joined a team in a business unit. Tomorrow it could be someone in a business line, or an agent. She needs to know if a client is still active. She does not know which system holds clients, what the fields mean, or who to ask.</p>
     <div class="panel sofia">
       <div class="who-card">
-        <span class="avatar" aria-hidden="true">S</span>
-        <h3>Sofia, analyst</h3>
-        <div class="facts">
-          <span>New in the business unit</span>
-          <span>Has never opened the CRM</span>
-          <span>Does not know the field names</span>
-          <span class="k">Knows her question</span>
-        </div>
-        <div class="toggle" role="group" aria-label="Show Sofia's day"><button id="s-without" aria-pressed="true">Without a shared model</button><button id="s-with" aria-pressed="false">With EDP 360</button></div>
+        <div class="persona" role="group" aria-label="Who asks"><button data-p="sofia" aria-pressed="true">Sofia</button><button data-p="agent" aria-pressed="false">An agent</button></div>
+        <div id="whoBody" style="display:flex;flex-direction:column;gap:12px"></div>
+        <div class="toggle" role="group" aria-label="Show the day"><button id="s-without" aria-pressed="true">Without a shared model</button><button id="s-with" aria-pressed="false">With EDP 360</button></div>
       </div>
       <div class="view" aria-live="polite">
         <div class="vw on" id="v-without"></div>
@@ -426,8 +468,8 @@ footer{padding-block:36px 40px;color:var(--muted);font-size:13.5px;display:grid;
   <!-- ============ the six steps ============ -->
   <section class="blk" id="steps" aria-labelledby="h-steps">
     <span class="eyebrow">The value chain</span>
-    <h2 id="h-steps">One answer, six steps</h2>
-    <p class="sub">Follow one real question from the systems to the decision. Choose a client or a vehicle.</p>
+    <h2 id="h-steps">Plan from the question. Build from the systems.</h2>
+    <p class="sub">We never start from the data we have. We start from the decision someone must take, and walk back to the systems: that is the plan. Then we build in the other direction, from the systems to the answer. Try both, with a client or a vehicle.</p>
     <div class="bar"><div class="barin">
       <div class="seg" role="group" aria-label="Choose an example">
         <button id="b-client" aria-pressed="true" data-story="client"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21V7l9-4 9 4v14"/><path d="M9 21v-6h6v6"/></svg>Client360</button>
@@ -435,6 +477,7 @@ footer{padding-block:36px 40px;color:var(--muted);font-size:13.5px;display:grid;
       </div>
       <p class="who" id="who"></p>
     </div></div>
+    <div class="modes" role="group" aria-label="Direction"><button data-mode="plan" aria-pressed="true">← Plan it: start from the question</button><button data-mode="build" aria-pressed="false">Build it: start from the systems →</button></div>
     <div class="journey">
       <div class="metro" id="metro" role="tablist" aria-label="Steps"><div class="fill" id="fill"></div></div>
       <div class="stage">
@@ -442,6 +485,18 @@ footer{padding-block:36px 40px;color:var(--muted);font-size:13.5px;display:grid;
         <div class="explain" id="explain"></div>
       </div>
       <p class="swipehint">Swipe the picture left or right to change step.</p>
+    </div>
+  </section>
+
+  <!-- ============ complex assets ============ -->
+  <section class="blk" id="complex" aria-labelledby="h-complex">
+    <span class="eyebrow">Step 5, up close</span>
+    <h2 id="h-complex">Complex assets: answers built in layers</h2>
+    <p class="sub">A question is answered by complex assets. Each one is a recipe: a written rule, what it counts, how much it covers, and a named owner. A complex asset can be built from primary assets, or from other complex assets. Read it from right to left, from the question back. Tap an answer to see its recipe and what it is built from.</p>
+    <div class="panel cxw">
+      <div class="cxflow" id="cxflow"></div>
+      <div class="cxdetail" id="cxdetail"></div>
+      <p class="trustnote"><span>🔒</span><span id="cxtrust"></span></p>
     </div>
   </section>
 
@@ -639,7 +694,7 @@ const ONE = {
   cx:   'The answer, calculated with a written business rule and a named owner.',
   q:    'The decision a person must take. Every answer starts here.'
 };
-const VC = {"meta":{"version":"V1 Baseline","date":"2026-11-28"},"counts":{"entities":95,"group_references":21,"lists":116,"systems_of_record":39,"questions":51,"canonical_entities":74},"stories":{"client":{"label":"Client360","who":"<b>Anna<\/b>, account manager, prepares the yearly review of <b>Grupo Herrera<\/b>, an invented client.","sys":[{"n":"Sales","rec":["Account: Grupo Herrera SA","Tax ID: GHE850101AB1","Segment: Key"]},{"n":"Order capture","rec":["Customer: GRUPO HERRERA","Order 4410 · 3 Oct","Meal cards · 1,240"]},{"n":"Transaction processing","rec":["Client code: C-4410","Card payments, Oct","1,180 cards used"]}],"pipes":[["every change","within minutes"],["its own pace","to set at SCOPE"],["every change","within minutes"]],"cert":[{"e":"Client","f":[["Account","legal_name"],["Segment","client_segment"]]},{"e":"Sales Order","f":[["Customer","client_ref"],["Order 4410","sales_order_number"]]},{"e":"Transaction","f":[["Client code","client_program_ref"],["Card payments","transaction_type"]]}],"prim":{"id":"Edenred client ID 000184","anchor":"Anchored on: Tax identifier","grade":"A","gradeWhy":"Tax identifier verified against the official register, or by a business verification marked Verified","bridges":["CRM record","Core Issuing & Payments client ID","Platform client code"]},"cx":{"name":"Active client status","rule":["Two signals, both required, in each month of the window.","The client orders again and again: a load or an order every month.","Its people use what it buys: purchases, redemptions or fill-ups, counted per client, never per person."],"owner":"Business-line data owner, Benefits & Engagement","kind":"client"},"q":{"initials":"A","who":"Country GM, account manager","ask":"Is the client still active?","answer":"Yes. It orders every month, and 95% of its employees used their card.","decision":"Where the retention team spends the quarter","fresh":"Needed once a month"},"ex":{"sor":"Three systems know Grupo Herrera. Each one writes its name in its own way.","int":"Each system sends its data at the pace the questions need.","cert":"\"Account\", \"Customer\" and \"Client code\" all become one entity: the Client.","prim":"Eight records in two CRM organisations, billing and the card platform become one client.","cx":"August, September and October: orders every month. 1,180 of 1,240 employees used their card.","q":"Anna gets her answer before the review, with the rule and the owner behind it."},"calc":"client"},"vehicle":{"label":"Vehicle360","who":"<b>Marco<\/b>, fleet manager, looks for the vehicles that cost the most per km.","sys":[{"n":"Fleet management","rec":["Vehicle: Pickup","Plate: ABC1C34","Depot: North"]},{"n":"Transaction processing","rec":["Card 7781","Fill-up: 62 L diesel","€98.40 · 14 Sep"]},{"n":"Telematics","rec":["Device T-22","Linked to: Pickup","2,860 km in Sept"]}],"pipes":[["its own pace","to set at SCOPE"],["every change","within minutes"],["every change","within minutes"]],"cert":[{"e":"Vehicle","f":[["Plate","registration_plate"],["Pickup","vehicle_class"]]},{"e":"Transaction","f":[["Fill-up","transaction_type"],["Card 7781","card_ref"]]},{"e":"Telematics Device","f":[["Device T-22","telematics_device_id"],["Linked to","vehicle_ref"]]}],"prim":{"id":"Edenred Vehicle ID 004521","anchor":"Anchored on: VIN, then the national registry number; until then, the plate with two stable facts","grade":"C","gradeWhy":"Plate (dated, country and state) plus two of: client legal entity, cost centre, technical profile, telematics device, contract line","bridges":["Fuel card","Telematics device","Plate (dated)"]},"cx":{"name":"Energy cost per km","rule":["Energy cost per vehicle and month divided by trusted distance.","Certified only where telematics covers the period; absolute cost is published for the rest (coverage rule)."],"owner":"Business-line data owner, Mobility","kind":"vehicle"},"q":{"initials":"M","who":"Fleet manager","ask":"What does each vehicle cost me per km?","answer":"Pickup 004521 has the highest cost per km in the fleet: €1.20 for energy alone.","decision":"Which vehicles to review","fresh":"Needed once a month"},"ex":{"sor":"Three systems know the pickup: by its plate, by its fuel card, by its telematics device.","int":"Each system sends its data at the pace the questions need.","cert":"A fill-up becomes a Transaction, the van a Vehicle, the box a Telematics Device.","prim":"Card 7781, plate ABC1C34 and device T-22 are the same pickup — one vehicle.","cx":"€3,420 of energy in September ÷ 2,860 km of trusted distance = €1.20 per km.","q":"Marco sees the pickup at the top of his list, and why."},"calc":"vehicle"}},"canon":{"entity":"Client","fields":[["client_id","Edenred identifier"],["legal_entity_ref","The Legal Entity it is…"],["legal_name","Registered name"],["country","Country scope"],["business_line","Business line scope"],["client_segment","SME · Middle Market · K…"],["company_size_tier","Micro · small · medium…"]],"sources":[["Salesforce · Account","Name · BillingCountry","Tax_ID__c · Segment__c"],["Oracle ERP · Customer","PARTY_NAME · TAX_REF","CUST_STATUS"],["Zuora · Billing account","accountName · status","crmId"],["Card platform · Client","client_code · company","state"]]},"inspire":{"standards":["ISO 3166","ISO 4217","ISO 20022","ISO 8583","ISO 18245","ISO 3779","OCPI","OCPP","EN 16931","GS1"],"programs":["Summit","Smarter"],"software":["Salesforce","Oracle Cloud ERP","Zuora","Jira","Confluence & SharePoint · Microsoft 365","Workday","Genesys","Medallia"]},"lists":{"mapping":{"list":"Client segment","code":"KEY_ACCOUNT","label":"Key Account","others":["SME","MIDDLE_MARKET"],"valid_from":"2026-11-28","raw":[["Key acct","CRM"],["KA","billing"],["GRAND COMPTE","card platform"],["key account","spreadsheet"]]},"group_list":{"name":"Client segment","codes":["SME","MIDDLE_MARKET","KEY_ACCOUNT"]},"group_frame":{"name":"Payment method","parent":"TRANSFER","parent_label":"transfer","children":[["BR_PIX","Pix (instant transfer)"],["MX_SPEI","SPEI (interbank transfer)"],["EU_SEPA_CT","SEPA credit transfer"],["EU_SEPA_INST","SEPA instant credit transfer"]],"standard":"ISO 20022 payment method codes"},"local_list":{"name":"Energy tariffs, time-of-use prices, grid fees","standard":"OCPI Tariffs","codes":["ENERGY","FLAT","PARKING_TIME","TIME"]},"whole":[["ISO 3166-1 alpha-2",249,"Country"],["ISO 4217",181,"Currency"],["ISO 18245",995,"Merchant category"]],"retired_example":"SILVER"},"zoom":{"frame_list":"Tax-identifier type","group":["VAT_NUMBER","COMPANY_REGISTER_NUMBER","TAX_NUMBER"],"national":["CNPJ","RFC","CUIT","SIREN","SIRET (establishment)","Enterprise number (KBO/BCE)"],"reasons":["LOST","CANCELLED","NOT_RENEWED","BLOCKED"]},"sofia":{"answer":"Active client status","question":"Is the client still active?","meaning":"The client orders every month and its people use the cards.","not":"Client status \"live\": a contract exists.","owner":"Business-line data owner, Benefits & Engagement","fresh":"Once a month, before the account review","sources":["Order capture","Program & card management (issuing)","Sales","Transaction processing"],"bl":"Benefits & Engagement","label":"example label C, local use"}};   // read from the model by tools/valuechain.py
+const VC = {"meta":{"version":"V1 Baseline","date":"2026-11-28"},"counts":{"entities":95,"group_references":21,"lists":116,"systems_of_record":39,"questions":51,"canonical_entities":74},"stories":{"client":{"label":"Client360","who":"<b>Anna<\/b>, account manager, prepares the yearly review of <b>Grupo Herrera<\/b>, an invented client.","sys":[{"n":"Sales","rec":["Account: Grupo Herrera SA","Tax ID: GHE850101AB1","Segment: Key"]},{"n":"Order capture","rec":["Customer: GRUPO HERRERA","Order 4410 · 3 Oct","Meal cards · 1,240"]},{"n":"Transaction processing","rec":["Client code: C-4410","Card payments, Oct","1,180 cards used"]}],"pipes":[["every change","within minutes"],["its own pace","to set at SCOPE"],["every change","within minutes"]],"cert":[{"e":"Client","f":[["Account","legal_name"],["Segment","client_segment"]]},{"e":"Sales Order","f":[["Customer","client_ref"],["Order 4410","sales_order_number"]]},{"e":"Transaction","f":[["Client code","client_program_ref"],["Card payments","transaction_type"]]}],"prim":{"id":"Edenred client ID 000184","anchor":"Anchored on: Tax identifier","grade":"A","gradeWhy":"Tax identifier verified against the official register, or by a business verification marked Verified","bridges":["CRM record","Core Issuing & Payments client ID","Platform client code"]},"cx":{"name":"Active client status","rule":["Two signals, both required, in each month of the window.","The client orders again and again: a load or an order every month.","Its people use what it buys: purchases, redemptions or fill-ups, counted per client, never per person."],"owner":"Business-line data owner, Benefits & Engagement","kind":"client"},"q":{"initials":"A","who":"Country GM, account manager","ask":"Is the client still active?","answer":"Yes. It orders every month, and 95% of its employees used their card.","decision":"Where the retention team spends the quarter","fresh":"Needed once a month"},"ex":{"sor":"Three systems know Grupo Herrera. Each one writes its name in its own way.","int":"Each system sends its data at the pace the questions need.","cert":"\"Account\", \"Customer\" and \"Client code\" all become one entity: the Client.","prim":"Eight records in two CRM organisations, billing and the card platform become one client.","cx":"August, September and October: orders every month. 1,180 of 1,240 employees used their card.","q":"Anna gets her answer before the review, with the rule and the owner behind it."},"calc":"client","plan":{"q":["Is the client still active?","Country GM, account manager","Where the retention team spends the quarter","Once a month, before the account review"],"cx":[["Active client status","Business-line data owner, Benefits & Engagement"]],"prim":["Client","Client Program","Sales Order","Transaction"],"bridges":["Core Issuing & Payments client ID","Platform client code"],"cert":["Client","Client Program","Sales Order","Transaction","Client Unit"],"lists":[],"int":{"when":"Once a month, before the account review","pace":[],"outside":[]},"sor":["Order capture","Program & card management (issuing)","Sales","Transaction processing"]}},"vehicle":{"label":"Vehicle360","who":"<b>Marco<\/b>, fleet manager, looks for the vehicles that cost the most per km.","sys":[{"n":"Fleet management","rec":["Vehicle: Pickup","Plate: ABC1C34","Depot: North"]},{"n":"Transaction processing","rec":["Card 7781","Fill-up: 62 L diesel","€98.40 · 14 Sep"]},{"n":"Telematics","rec":["Device T-22","Linked to: Pickup","2,860 km in Sept"]}],"pipes":[["its own pace","to set at SCOPE"],["every change","within minutes"],["every change","within minutes"]],"cert":[{"e":"Vehicle","f":[["Plate","registration_plate"],["Pickup","vehicle_class"]]},{"e":"Transaction","f":[["Fill-up","transaction_type"],["Card 7781","card_ref"]]},{"e":"Telematics Device","f":[["Device T-22","telematics_device_id"],["Linked to","vehicle_ref"]]}],"prim":{"id":"Edenred Vehicle ID 004521","anchor":"Anchored on: VIN, then the national registry number; until then, the plate with two stable facts","grade":"C","gradeWhy":"Plate (dated, country and state) plus two of: client legal entity, cost centre, technical profile, telematics device, contract line","bridges":["Fuel card","Telematics device","Plate (dated)"]},"cx":{"name":"Energy cost per km","rule":["Energy cost per vehicle and month divided by trusted distance.","Certified only where telematics covers the period; absolute cost is published for the rest (coverage rule)."],"owner":"Business-line data owner, Mobility","kind":"vehicle"},"q":{"initials":"M","who":"Fleet manager","ask":"What does each vehicle cost me per km?","answer":"Pickup 004521 has the highest cost per km in the fleet: €1.20 for energy alone.","decision":"Which vehicles to review","fresh":"Needed once a month"},"ex":{"sor":"Three systems know the pickup: by its plate, by its fuel card, by its telematics device.","int":"Each system sends its data at the pace the questions need.","cert":"A fill-up becomes a Transaction, the van a Vehicle, the box a Telematics Device.","prim":"Card 7781, plate ABC1C34 and device T-22 are the same pickup — one vehicle.","cx":"€3,420 of energy in September ÷ 2,860 km of trusted distance = €1.20 per km.","q":"Marco sees the pickup at the top of his list, and why."},"calc":"vehicle","plan":{"q":["What does each vehicle cost me per km?","Fleet manager","Which vehicles to review","Once a month, for the fleet review"],"cx":[["Cost per km","Business-line data owner, Mobility"],["Energy cost per km","Business-line data owner, Mobility"],["Energy cost per vehicle per month","Business-line data owner, Mobility"],["Trusted distance (odometer)","Business-line data owner, Mobility"],["Toll cost per vehicle","Business-line data owner, Mobility"],["Full cost of ownership","Business-line data owner, Mobility"]],"prim":["Vehicle","Transaction","Telematics Device","Card","Toll Tag","Maintenance Order","Tyre Set","Lease Contract","Insurance Policy","Vehicle Tax Record","Traffic Fine"],"bridges":["Fuel card","Telematics device","Toll tag","Plate (dated)"],"cert":["Vehicle","Transaction","Telematics Device","Card","Toll Tag","Maintenance Order","Tyre Set","Lease Contract","Insurance Policy","Vehicle Tax Record","Traffic Fine"],"lists":["Energy and fuel product"],"int":{"when":"Once a month, for the fleet review","pace":[],"outside":[["Lease Contract","leasing companies send monthly files","once a month"],["Insurance Policy","insurers send monthly files","once a month"],["Vehicle Tax Record","tax notices are yearly, entered within a week of receipt","once a week"],["Maintenance Order","workshops send daily invoices","once a day"]]},"sor":["Fleet management","Program & card management (issuing)","Telematics","Toll services","Transaction processing"]}}},"complex":{"question":["What does each vehicle cost me per km?","Fleet manager","Once a month, for the fleet review"],"top":[{"id":"ca.fv_cpk_full","name":"Cost per km","rules":[["Full cost of ownership per vehicle and month divided by trusted distance.","calculation"],["Certified only where telematics covers the period and every cost source is connected; absolute cost is published for the rest (coverage rule).","filter"]],"per":"vehicle × month","coverage":"Vehicles with a trusted distance and every cost source connected","example":"€2.41 per km","owner":"Business-line data owner, Mobility","reads_ca":["Full cost of ownership","Trusted distance (odometer)"],"reads_pa":[],"reads_vs":[]},{"id":"ca.fv_cpk","name":"Energy cost per km","rules":[["Energy cost per vehicle and month divided by trusted distance.","calculation"],["Certified only where telematics covers the period; absolute cost is published for the rest (coverage rule).","filter"]],"per":"vehicle × month","coverage":"Vehicles with a trusted distance — the coverage rule","example":"€1.20 per km","owner":"Business-line data owner, Mobility","reads_ca":[],"reads_pa":["Vehicle","Transaction","Telematics Device"],"reads_vs":[]},{"id":"ca.fv_energy","name":"Energy cost per vehicle per month","rules":[["Fuel and energy spend per vehicle and month, from fill-ups and charging payments tied to the vehicle through its card, as of the transaction date.","attribution"]],"per":"vehicle × month","coverage":"Share of fill-ups resolved to a vehicle","example":"€3,420 in September","owner":"Business-line data owner, Mobility","reads_ca":[],"reads_pa":["Vehicle","Transaction","Card"],"reads_vs":[]},{"id":"ca.fv_distance","name":"Trusted distance (odometer)","rules":[["Distance driven per vehicle and month — from telematics first; the odometer typed at the pump only as a flagged fallback.","filter"]],"per":"vehicle × month","coverage":"Vehicles with a telematics device for the whole month","example":"2,860 km in September","owner":"Business-line data owner, Mobility","reads_ca":[],"reads_pa":["Vehicle","Telematics Device"],"reads_vs":[]},{"id":"ca.fv_toll","name":"Toll cost per vehicle","rules":[["Toll passages tied to the vehicle through its tag, or through its plate as of the passage date for free-flow tolls.","attribution"]],"per":"vehicle × month","coverage":"Passages resolved to a vehicle","example":"€610 in September","owner":"Business-line data owner, Mobility","reads_ca":[],"reads_pa":["Toll Tag","Transaction","Vehicle"],"reads_vs":[]}],"applies_to":"Primary assets. A Complex asset cannot claim more than the lowest Primary asset it reads.","nested":{"Trusted distance (odometer)":{"id":"ca.fv_distance","name":"Trusted distance (odometer)","rules":[["Distance driven per vehicle and month — from telematics first; the odometer typed at the pump only as a flagged fallback.","filter"]],"per":"vehicle × month","coverage":"Vehicles with a telematics device for the whole month","example":"2,860 km in September","owner":"Business-line data owner, Mobility","reads_ca":[],"reads_pa":["Vehicle","Telematics Device"],"reads_vs":[]},"Full cost of ownership":{"id":"ca.fv_tco","name":"Full cost of ownership","rules":[["All costs per vehicle and month: energy, tolls, maintenance, tyres, lease, insurance, taxes and fines, each as of its date.","calculation"]],"per":"vehicle × month","coverage":"Vehicles with every cost source connected","example":"€6,900 in September","owner":"Business-line data owner, Mobility","reads_ca":[],"reads_pa":["Transaction","Vehicle","Maintenance Order","Tyre Set","Lease Contract","Insurance Policy","Vehicle Tax Record","Traffic Fine"],"reads_vs":["Energy and fuel product"]}}},"agent":{"tool":"Active client status","tier":"R0","zone":"certified","domain":"D11 Customer & Service","action":"the certified verdict from Core360","definition":"The certified verdict, matched with real orders, not read from the account record.","no_shortcut":"A shortcut may only return facts (\"three orders in 90 days\"), never the verdict.","ask":"Is it really active?","sors":["Sales","Order capture","Transaction processing"]},"canon":{"entity":"Client","fields":[["client_id","Edenred identifier"],["legal_entity_ref","The Legal Entity it is…"],["legal_name","Registered name"],["country","Country scope"],["business_line","Business line scope"],["client_segment","SME · Middle Market · K…"],["company_size_tier","Micro · small · medium…"]],"sources":[["Salesforce · Account","Name · BillingCountry","Tax_ID__c · Segment__c"],["Oracle ERP · Customer","PARTY_NAME · TAX_REF","CUST_STATUS"],["Zuora · Billing account","accountName · status","crmId"],["Card platform · Client","client_code · company","state"]]},"inspire":{"standards":["ISO 3166","ISO 4217","ISO 20022","ISO 8583","ISO 18245","ISO 3779","OCPI","OCPP","EN 16931","GS1"],"programs":["Summit","Smarter"],"software":["Salesforce","Oracle Cloud ERP","Zuora","Jira","Confluence & SharePoint · Microsoft 365","Workday","Genesys","Medallia"]},"lists":{"mapping":{"list":"Client segment","code":"KEY_ACCOUNT","label":"Key Account","others":["SME","MIDDLE_MARKET"],"valid_from":"2026-11-28","raw":[["Key acct","CRM"],["KA","billing"],["GRAND COMPTE","card platform"],["key account","spreadsheet"]]},"group_list":{"name":"Client segment","codes":["SME","MIDDLE_MARKET","KEY_ACCOUNT"]},"group_frame":{"name":"Payment method","parent":"TRANSFER","parent_label":"transfer","children":[["BR_PIX","Pix (instant transfer)"],["MX_SPEI","SPEI (interbank transfer)"],["EU_SEPA_CT","SEPA credit transfer"],["EU_SEPA_INST","SEPA instant credit transfer"]],"standard":"ISO 20022 payment method codes"},"local_list":{"name":"Energy tariffs, time-of-use prices, grid fees","standard":"OCPI Tariffs","codes":["ENERGY","FLAT","PARKING_TIME","TIME"]},"whole":[["ISO 3166-1 alpha-2",249,"Country"],["ISO 4217",181,"Currency"],["ISO 18245",995,"Merchant category"]],"retired_example":"SILVER"},"zoom":{"frame_list":"Tax-identifier type","group":["VAT_NUMBER","COMPANY_REGISTER_NUMBER","TAX_NUMBER"],"national":["CNPJ","RFC","CUIT","SIREN","SIRET (establishment)","Enterprise number (KBO/BCE)"],"reasons":["LOST","CANCELLED","NOT_RENEWED","BLOCKED"]},"sofia":{"answer":"Active client status","question":"Is the client still active?","meaning":"The client orders every month and its people use the cards.","not":"Client status \"live\": a contract exists.","owner":"Business-line data owner, Benefits & Engagement","fresh":"Once a month, before the account review","sources":["Order capture","Program & card management (issuing)","Sales","Transaction processing"],"bl":"Benefits & Engagement","label":"example label C, local use"}};   // read from the model by tools/valuechain.py
 const STORIES = VC.stories;
 const SF = VC.sofia;
 function foundHTML(){
@@ -683,31 +738,56 @@ const C = k => `var(--${k})`, CT = k => `var(--${k}-t)`;
 const ICO = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
 const onView = (el, fn) => { if (!('IntersectionObserver' in window)) { fn(); return; } const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { fn(); io.disconnect(); } }), {threshold:.35}); io.observe(el); };
 
-/* ---------- Sofia ---------- */
-const WITHOUT = [
-  ['Which system has the clients?', 'asks IT'], ['Is "Account" the same as "Customer"?', 'asks the CRM team'],
-  ['What does status 3 mean?', 'asks billing'], ['Is this figure from last month or today?', 'asks a colleague'],
-  ['Can I share this with the business line?', 'asks the data owner, if she can find them']
-];
-$('#v-without').innerHTML = `<div class="asks">${WITHOUT.map((a, i) => `<div class="ask" style="animation-delay:${i * .55}s"><span class="av" style="width:32px;height:32px;font-size:12px">S</span><div><div class="b">${esc(a[0])}</div><div class="to">${esc(a[1])}</div></div></div>`).join('')}</div>
-  <div class="clock"><span>⏱</span><span class="bar2"><i></i></span><span>2 weeks, 5 people</span></div>`;
-$('#v-with').innerHTML = `<div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="typed" id="typed"></span></div>
-  <div class="found">${foundHTML()}</div>
-  <div class="done-time">✓ <span>Found in 2 minutes, without asking anyone</span></div>`;
-function typeIt(){ const t = $('#typed'), s = 'is the client still active'; t.textContent = ''; if (RM) { t.textContent = s; return; } let i = 0; const step = () => { t.textContent = s.slice(0, ++i); if (i < s.length) setTimeout(step, 45); }; step(); }
+/* ---------- Sofia, or an agent: the same question, the same answer ---------- */
+const AG = VC.agent;
+const PERSONAS = {
+  sofia: {avatar:'S', title:'Sofia, analyst', grad:'linear-gradient(135deg,var(--meta),var(--cert))',
+    h2:'Sofia does not know the data. That is fine.',
+    sub:'Sofia just joined a team in a business unit. Tomorrow it could be someone in a business line. She needs to know if a client is still active. She does not know which system holds clients, what the fields mean, or who to ask.',
+    facts:[['New in the business unit'],['Has never opened the CRM'],['Does not know the field names'],['Knows her question', 1]],
+    without:[['Which system has the clients?', 'asks IT'], ['Is "Account" the same as "Customer"?', 'asks the CRM team'], ['What does status 3 mean?', 'asks billing'],
+      ['Is this figure from last month or today?', 'asks a colleague'], ['Can I share this with the business line?', 'asks the data owner, if she can find them']],
+    clock:'2 weeks, 5 people', clockColor:'var(--q)', done:'Found in 2 minutes, without asking anyone'},
+  agent: {avatar:'AI', title:'An agent', grad:'linear-gradient(135deg,var(--meta),var(--int))',
+    h2:'An agent does not know the data either.',
+    sub:'Anna asks her assistant the same question. The agent has never seen our systems, reads everything literally and cannot ask a colleague. Without labels it guesses, fast and with confidence. With EDP 360 it calls a tool of a domain product and reads the metadata.',
+    facts:[['Has never seen our systems'],['Reads every word literally'],['Cannot ask a colleague'],['Knows the question it was asked', 1]],
+    without:[['Picks the CRM table "Account" as the client list', 'a guess'], ['Reads status = live and answers "active"', 'wrong: live only means a contract exists'],
+      ['Adds the other business line\'s orders', 'not allowed'], ['Uses figures from three months ago', 'it cannot tell'], ['Lists the employees who used their card', 'personal data exposed']],
+    clock:'Answers in 3 seconds. Wrong.', clockColor:'var(--q)', done:'Answers in seconds, with the rule, the owner and the date'}
+};
+let persona = 'sofia';
+function drawPersona(){
+  const P = PERSONAS[persona];
+  $$('[data-p]').forEach(b => b.setAttribute('aria-pressed', b.dataset.p === persona));
+  $('#h-sofia').textContent = P.h2; $('#sofiaSub').textContent = P.sub;
+  $('#whoBody').innerHTML = `<span class="avatar" aria-hidden="true" style="background:${P.grad}">${P.avatar}</span><h3>${esc(P.title)}</h3>
+    <div class="facts">${P.facts.map(f => `<span class="${f[1] ? 'k' : ''}">${esc(f[0])}</span>`).join('')}</div>`;
+  $('#v-without').innerHTML = `<div class="asks">${P.without.map((a, i) => `<div class="ask" style="animation-delay:${i * .55}s"><span class="av" style="width:32px;height:32px;font-size:11px;background:${P.grad}">${P.avatar}</span><div><div class="b">${esc(a[0])}</div><div class="to">${esc(a[1])}</div></div></div>`).join('')}</div>
+    <div class="clock" style="color:${P.clockColor}"><span>⏱</span><span class="bar2"><i></i></span><span>${esc(P.clock)}</span></div>`;
+  $('#v-with').innerHTML = (persona === 'agent'
+      ? `<div class="toolcall"><span>call</span><b id="typed" class="typed"></b><span class="tag2">${esc(AG.tier)}</span><span class="tag2">${esc(AG.zone)} zone</span><span class="tag2">${esc(AG.domain)}</span></div>`
+      : `<div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="typed" id="typed"></span></div>`)
+    + `<div class="found">${foundHTML()}</div>`
+    + (persona === 'agent' ? `<p class="toolnote"><b>The tool:</b> ${esc(AG.definition)} ${esc(AG.no_shortcut)}</p>` : '')
+    + `<div class="done-time">✓ <span>${esc(P.done)}</span></div>`;
+}
+function typeIt(){ const t = $('#typed'), s = persona === 'agent' ? AG.tool : 'is the client still active'; t.textContent = ''; if (RM) { t.textContent = s; return; } let i = 0; const step = () => { t.textContent = s.slice(0, ++i); if (i < s.length) setTimeout(step, 45); }; step(); }
 function sofia(which){
   ['without','with'].forEach(k => { $('#s-' + k).setAttribute('aria-pressed', k === which); const v = $('#v-' + k); v.classList.toggle('on', k === which);
     if (k === which) { const h = v.innerHTML; v.innerHTML = ''; void v.offsetWidth; v.innerHTML = h; } });
   if (which === 'with') typeIt();
 }
-$('#s-without').onclick = () => sofia('without');
-$('#s-with').onclick = () => sofia('with');
 let sofiaTimer = null;
+$('#s-without').onclick = () => { clearTimeout(sofiaTimer); sofia('without'); };
+$('#s-with').onclick = () => { clearTimeout(sofiaTimer); sofia('with'); };
+$$('[data-p]').forEach(b => b.addEventListener('click', () => { clearTimeout(sofiaTimer); persona = b.dataset.p; drawPersona(); sofia('without'); if (!RM) sofiaTimer = setTimeout(() => sofia('with'), 5200); }));
+drawPersona();
 onView($('#sofia'), () => { sofia('without'); if (!RM) sofiaTimer = setTimeout(() => sofia('with'), 5200); });
-['#s-without', '#s-with'].forEach(s => $(s).addEventListener('click', () => clearTimeout(sofiaTimer)));
 
 /* ---------- six steps ---------- */
-let story = 'client', step = 0, playing = false, timer = null, countT = [];
+let story = 'client', mode = 'plan', step = 5, playing = false, timer = null, countT = [];
+const DIR = () => mode === 'plan' ? -1 : 1, FIRST = () => mode === 'plan' ? 5 : 0, LAST = () => mode === 'plan' ? 0 : 5;
 try { const s = localStorage.getItem('vc-story'); if (STORIES[s]) story = s; } catch(e) {}
 $('#metro').insertAdjacentHTML('beforeend', STEPS.map((s, i) =>
   `<button class="st" role="tab" data-i="${i}" style="--c:${C(s.k)}" aria-label="Step ${i + 1}: ${s.n}"><span class="dot">${i + 1}</span><span class="nm">${s.short}</span></button>`).join(''));
@@ -720,7 +800,7 @@ function scenes(S){
       <rect x="6" y="${y - 24}" width="150" height="48" rx="10" fill="var(--surface)" stroke="var(--sor)" stroke-width="2"/>
       <text x="81" y="${y + 5}" text-anchor="middle" font-weight="700">${esc(x.n.length > 20 ? x.n.slice(0, 19) + '…' : x.n)}</text>
       <path id="p${i}" class="flow" d="M156 ${y} C 250 ${y}, 270 140, 352 140" stroke="var(--int)" stroke-width="3.5" fill="none"/>
-      <text class="lbl" x="${i === 1 ? 220 : 210}" y="${i === 0 ? y - 8 : i === 1 ? y - 10 : y + 20}">${esc(S.pipes[i][0])} · ${esc(S.pipes[i][1])}</text>
+      <text class="lbl" x="${i === 1 ? 160 : 210}" y="${i === 0 ? y - 8 : i === 1 ? y - 10 : y + 20}">${esc(S.pipes[i][0])} · ${esc(S.pipes[i][1])}</text>
       ${RM ? '' : `<circle r="6" fill="var(--int)"><animateMotion dur="${1.6 + i * .5}s" repeatCount="indefinite"><mpath href="#p${i}"/></animateMotion></circle>`}`; }).join('')}
       <rect x="352" y="96" width="160" height="88" rx="16" fill="var(--int-t)" stroke="var(--int)" stroke-width="2.5"/>
       <text x="432" y="133" text-anchor="middle" font-weight="700" font-size="16" fill="var(--ink)">EDP 360</text>
@@ -759,22 +839,50 @@ function render(){
   $('#scene').innerHTML = scenes(S).map((h, i) => `<div class="sc" data-s="${i}">${h}</div>`).join('');
   go(step, true);
 }
+const PLAN = {
+  q:    ['What must someone decide?', 'Start with the decision, who takes it, and how fresh the answer must be.'],
+  cx:   ['Which answers do we need?', 'Each answer is a complex asset: a written rule, what it counts, how much it covers, and a named owner.'],
+  prim: ['Which real things must we recognise?', 'The clients, vehicles or payments the answers count, each recognised as one.'],
+  cert: ['Which entities, fields and lists?', 'Name them in the canonical model. Values come from reference lists.'],
+  int:  ['How fresh must each source be?', 'The question sets the pace. A source only needs to be as fast as the strictest question it feeds.'],
+  sor:  ['Which system holds each kind of data?', 'One System of Record for each kind of data, in each business line.']
+};
+const chips = (a, max = 8) => `<div class="chips">${a.slice(0, max).map(x => `<span>${esc(x)}</span>`).join('')}${a.length > max ? `<span>+${a.length - max} more</span>` : ''}</div>`;
+function planFacts(k, S){
+  const P = S.plan;
+  if (!P) return '';
+  if (k === 'q') return `<ul><li><b>${esc(P.q[0])}</b></li><li>Asked by: ${esc(P.q[1])}</li><li>Decision: ${esc(P.q[2])}</li><li>Needed: ${esc(P.q[3])}</li></ul>`;
+  if (k === 'cx') return chips(P.cx.map(c => c[0])) + `<span class="thenbuild">Owner: ${esc((P.cx[0] || [])[1] || '')}</span>`;
+  if (k === 'prim') return chips(P.prim) + (P.bridges.length ? `<span class="thenbuild">Linked by: ${P.bridges.map(esc).join(' · ')}</span>` : '');
+  if (k === 'cert') return chips(P.cert) + (P.lists.length ? `<span class="thenbuild">Lists: ${P.lists.map(esc).join(' · ')}</span>` : '');
+  if (k === 'int') return `<ul><li>Needed: <b>${esc(P.int.when)}</b></li><li>${P.int.pace.length ? 'Must be fast: ' + P.int.pace.map(esc).join(', ') : 'No source needs to be faster than that.'}</li>${P.int.outside.map(x => `<li>${esc(x[0])}: ${esc(x[1])} (${esc(x[2])})</li>`).join('')}</ul>`;
+  if (k === 'sor') return chips(P.sor);
+  return '';
+}
 function go(i, force){
   if (i < 0 || i > 5) return;
   const changed = i !== step || force; step = i;
   const s = STEPS[i], S = STORIES[story], L = LIKE[s.k];
   $$('.st').forEach((b, j) => b.setAttribute('aria-current', j === i ? 'step' : 'false'));
-  $('#fill').style.width = `calc(${i} * (83.34% / 5))`;
+  $('#metro').classList.toggle('plan', mode === 'plan');
+  $('#fill').style.width = `calc(${mode === 'plan' ? 5 - i : i} * (83.34% / 5))`;
   $$('.sc').forEach(el => { const on = +el.dataset.s === i; if (on && changed) { const h = el.innerHTML; el.innerHTML = ''; void el.offsetWidth; el.innerHTML = h; } el.classList.toggle('on', on); });
   const ex = $('#explain'); ex.style.setProperty('--c', C(s.k)); ex.style.setProperty('--ct', CT(s.k));
-  ex.innerHTML = `<span class="tag">Step ${i + 1} of 6</span><h2>${s.n}</h2><p class="one">${ONE[s.k]}</p>
-    <div class="like">${ICO(s.ico)}<p><b>Think of it as ${L[0]}.</b> ${L[1]}</p></div>
-    <p class="ex"><b>${esc(S.label)}:</b> ${esc(S.ex[s.k])}</p>
-    <div class="ctrl"><button class="btn" id="prev" ${i === 0 ? 'disabled' : ''}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 5l-7 7 7 7"/></svg>Back</button>
-      <button class="btn primary" id="next">${i === 5 ? 'Start again' : 'Next step'}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 5l7 7-7 7"/></svg></button>
+  const n = mode === 'plan' ? 6 - i : i + 1;
+  const body = mode === 'plan'
+    ? `<span class="tag">Plan · ${n} of 6 · ${s.n}</span><h2>${PLAN[s.k][0]}</h2><p class="one">${PLAN[s.k][1]}</p>
+       <div class="planbox"><span class="h">The model answers · ${esc(S.label)}</span>${planFacts(s.k, S)}</div>
+       <p class="thenbuild">${i > 0 ? `Next, we ask what <b>${esc(STEPS[i - 1].n.toLowerCase())}</b> must provide.` : 'The plan is complete. Now we can build it, from the systems to the answer.'}</p>`
+    : `<span class="tag">Build · ${n} of 6</span><h2>${s.n}</h2><p class="one">${ONE[s.k]}</p>
+       <div class="like">${ICO(s.ico)}<p><b>Think of it as ${L[0]}.</b> ${L[1]}</p></div>
+       <p class="ex"><b>${esc(S.label)}:</b> ${esc(S.ex[s.k])}</p>`;
+  const atEnd = i === LAST();
+  ex.innerHTML = `${body}
+    <div class="ctrl"><button class="btn" id="prev" ${i === FIRST() ? 'disabled' : ''}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 5l-7 7 7 7"/></svg>Back</button>
+      <button class="btn primary" id="next">${atEnd ? (mode === 'plan' ? 'Now build it' : 'Start again') : (mode === 'plan' ? 'Next question' : 'Next step')}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 5l7 7-7 7"/></svg></button>
       <button class="btn" id="play" aria-pressed="${playing}">${playing ? 'Pause' : 'Play all'}</button><span class="hint">← → to move</span></div>`;
-  $('#prev').onclick = () => { stop(); go(step - 1); };
-  $('#next').onclick = () => { stop(); go(step === 5 ? 0 : step + 1); };
+  $('#prev').onclick = () => { stop(); go(step - DIR()); };
+  $('#next').onclick = () => { stop(); if (step !== LAST()) go(step + DIR()); else if (mode === 'plan') setMode('build'); else go(FIRST()); };
   $('#play').onclick = () => playing ? stop() : play();
   if (i === 4) runCalc();
 }
@@ -790,7 +898,9 @@ function runCalc(){
   });
   countT.push(setTimeout(() => { const r = sc.querySelector('[data-res]'); if (r) r.classList.add('done'); }, RM ? 0 : 1800));
 }
-function play(){ playing = true; go(step); timer = setInterval(() => { if (step === 5) { stop(); return; } go(step + 1); }, 6500); }
+function play(){ playing = true; go(step); timer = setInterval(() => { if (step === LAST()) { stop(); return; } go(step + DIR()); }, 6500); }
+function setMode(m){ mode = m; stop(); $$('[data-mode]').forEach(b => b.setAttribute('aria-pressed', b.dataset.mode === m)); step = FIRST(); go(step, true); }
+$$('[data-mode]').forEach(b => b.addEventListener('click', () => setMode(b.dataset.mode)));
 function stop(){ playing = false; clearInterval(timer); const b = $('#play'); if (b) { b.textContent = 'Play all'; b.setAttribute('aria-pressed', 'false'); } }
 $$('[data-story]').forEach(b => b.addEventListener('click', () => { story = b.dataset.story; try { localStorage.setItem('vc-story', story); } catch(e) {} stop(); render(); }));
 document.addEventListener('keydown', e => {
@@ -918,7 +1028,8 @@ $$('[data-v="version"]').forEach(e => e.textContent = VC.meta.version + (VC.meta
 /* ---------- navigation: chapters, sticky bar with scrollspy, next links, back to top, swipe ---------- */
 const CH = [
   ['sofia', 'Meet Sofia', 'Why a shared model saves weeks', 1, 'meta'],
-  ['steps', 'The six steps', 'From system to decision, with a client or a vehicle', 3, 'q'],
+  ['steps', 'Plan, then build', 'From the question back, from the systems forward', 3, 'q'],
+  ['complex', 'Complex assets', 'Answers built in layers, each with a recipe', 2, 'cx'],
   ['canon', 'The canonical model', 'One common language, inspired by the best', 2, 'cert'],
   ['lists', 'Reference lists', 'Codes, not free text', 2, 'cert'],
   ['local', 'Global and local', 'Converge where it helps, localise where it matters', 1, 'prim'],
@@ -975,6 +1086,41 @@ let sx = null, sy = null;
 $('#scene').addEventListener('touchstart', e => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, {passive: true});
 $('#scene').addEventListener('touchend', e => { if (sx === null) return; const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy; sx = null;
   if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) { stop(); go(Math.max(0, Math.min(5, step + (dx < 0 ? 1 : -1)))); } }, {passive: true});
+
+/* ---------- complex assets: right to left, from the question back ---------- */
+const CXD = VC.complex;
+const ALL_CX = [...CXD.top, ...Object.values(CXD.nested).filter(n => !CXD.top.some(t => t.name === n.name))];
+const NESTED = Object.values(CXD.nested);
+const PA = [...new Set(ALL_CX.flatMap(c => c.reads_pa))];
+let cxSel = null;
+function drawComplex(){
+  const card = (c, i) => `<button class="cxc" data-cx="${esc(c.name)}" aria-pressed="${cxSel === c.name}" style="animation-delay:${.15 + i * .12}s"><b>${esc(c.name)}</b><small>per ${esc(c.per)}</small></button>`;
+  $('#cxflow').innerHTML = `
+    <div class="cxcol"><span class="colh">Primary assets</span>${PA.map((p, i) => `<span class="pac" data-pa="${esc(p)}" style="animation-delay:${1.3 + i * .06}s">${esc(p)}</span>`).join('')}</div>
+    <div class="arr2" aria-hidden="true">→</div>
+    <div class="cxcol"><span class="colh">Answers inside answers</span>${NESTED.map((c, i) => card(c, i + 6)).join('')}</div>
+    <div class="arr2" aria-hidden="true">→</div>
+    <div class="cxcol"><span class="colh">Answers the question reads</span>${CXD.top.map((c, i) => card(c, i + 1)).join('')}</div>
+    <div class="arr2" aria-hidden="true">→</div>
+    <div class="cxcol"><span class="colh">The question</span><div class="qcard" style="animation-delay:0s"><b>${esc(CXD.question[0])}</b><small>${esc(CXD.question[1])} · ${esc(CXD.question[2])}</small></div></div>`;
+  selectCx(cxSel || (CXD.top[0] || {}).name);
+}
+function selectCx(n){
+  cxSel = n; const c = ALL_CX.find(x => x.name === n); if (!c) return;
+  const flow = $('#cxflow'); flow.classList.add('sel');
+  $$('#cxflow [data-cx]').forEach(b => { const on = b.dataset.cx === n || c.reads_ca.includes(b.dataset.cx); b.classList.toggle('on', on); b.setAttribute('aria-pressed', b.dataset.cx === n); });
+  $$('#cxflow [data-pa]').forEach(b => b.classList.toggle('on', c.reads_pa.includes(b.dataset.pa)));
+  const built = [...c.reads_ca.map(x => `<span style="border-color:var(--cx)">${esc(x)}</span>`), ...c.reads_pa.map(x => `<span style="border-color:var(--prim)">${esc(x)}</span>`), ...c.reads_vs.map(x => `<span style="border-color:var(--cert)">${esc(x)}</span>`)].join('');
+  $('#cxdetail').innerHTML = `<div style="display:flex;flex-direction:column;gap:10px"><span class="eyebrow" style="color:var(--cx)">Complex asset · the recipe</span><h3>${esc(c.name)}</h3>
+      <ol>${c.rules.map(r => `<li>${esc(r[0])}<span class="k">${esc(r[1] || '')}</span></li>`).join('')}</ol>
+      <div><span class="eyebrow">Built from</span><div class="chips" style="margin-top:6px">${built}</div></div></div>
+    <div class="facts2"><div><span>Counted per</span><span>${esc(c.per)}</span></div><div><span>Coverage</span><span>${esc(c.coverage)}</span></div>
+      <div><span>Example</span><span>${esc(c.example)}</span></div><div><span>Owner</span><span>${esc(c.owner)}</span></div></div>`;
+}
+$('#cxflow').addEventListener('click', e => { const b = e.target.closest('[data-cx]'); if (b) selectCx(b.dataset.cx); });
+$('#cxtrust').textContent = CXD.applies_to + ' So the trust of an answer is always the trust of its weakest input.';
+onView($('#complex'), drawComplex);
+drawComplex();
 
 render();
 onScroll();
