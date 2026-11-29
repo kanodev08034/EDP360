@@ -15,6 +15,7 @@ python3 tools/draft_events.py             # draft the event type of a new entity
 python3 tools/freshness.py                # the freshness each System of Record must deliver, pulled by its strictest question
 python3 tools/agentic.py uc.<id> [inst.<id>]   # agentic lineage of a use case: journeys → tools → assets → System of Record
 python3 tools/explorer.py                # build/explorer.html from the model; export.py runs it
+python3 tools/register.py                # build/governance-register.yaml, the governance register; export.py runs it
 ```
 
 CI (`.github/workflows/model.yml`) runs the merge gate on pull requests, then validates and builds on every push.

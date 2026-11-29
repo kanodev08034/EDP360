@@ -92,6 +92,7 @@ python3 tools/import_bindings.py build/bindings/inst.mobility.csv
 python3 tools/check_pr.py --changed <files> --body <pr.txt>
 python3 tools/draft_events.py           # draft the event type of every entity that has none; never overwrites
 python3 tools/explorer.py               # build/explorer.html, the Explorer page; export.py runs it
+python3 tools/register.py               # build/governance-register.yaml, the governance register; export.py runs it
 ```
 
 `build/canonical-model.yaml` is the release model file of the V1 Baseline, built from the objects.
@@ -99,6 +100,10 @@ python3 tools/explorer.py               # build/explorer.html, the Explorer page
 ## The Explorer
 
 `build/explorer.html` is the EDP 360 Explorer: one page that walks from each business question back to the systems that hold the data, for data product owners and engineers. `tools/explorer.py` builds it from the model on every export, so it always shows the release in `framework/meta.yaml`. Never edit the page. Its app code is `tools/templates/explorer.html`. The few words the model does not hold — personas, plain-English descriptions, the narration of the walk-throughs — are in `tools/templates/explorer-copy.json`, keyed by object IDs; copy whose ID no longer exists is left out and named in the build output. A 360 with no question yet is not shown. In CI the page is stamped with the commit.
+
+## The governance register
+
+`build/governance-register.yaml` is one YAML to govern the design day to day. It holds the principles (commandments, naming rules, System-of-Record rules, severities, register and common rules, envelopes, lane gates, the certification score), every standard with the objects that follow it, the owner roles, and every domain, System of Record (with its bindings per instance), entity, reference list (with its codes and labels), primary asset, complex asset and question. Each object lists its owners and its open governance items (`gaps`); `summary` counts them. `tools/register.py` builds it on every export. Never edit it: change the model.
 
 ## Agentic lineage
 
