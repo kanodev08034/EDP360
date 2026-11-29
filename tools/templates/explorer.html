@@ -1722,7 +1722,7 @@ function inspE(o){
   const vs = V360.filter(x => e.assets && e.assets[x]);
   const role = ROLES[e.generic_sor];
   const B = e.bundle ? D.bundles[e.bundle] : null;
-  return `${inspHead('Entity · ' + (KINDNAME[e.class]||e.class), 'e', e.name, gl(e.definition || ''), kic(e.class))}
+  return `${inspHead('Canonical model · Entity · ' + (e.group === 'F' ? 'group reference · ' : '') + (KINDNAME[e.class]||e.class), 'e', e.name, gl(e.definition || ''), kic(e.class))}
     ${dl([['Domain', `<button class="links" style="all:unset;cursor:pointer;text-decoration:underline" data-open="dom:${esc(e.domain)}">${esc(e.domain)}</button>`],
           ['System of Record', role ? `<button style="all:unset;cursor:pointer;text-decoration:underline" data-open="s:${esc(e.generic_sor)}">${esc(role.name)}</button>` : esc(e.generic_sor)],
           ['Declared', esc(e.declared_sor)], ['Business line', esc(e.business_line)],
@@ -2900,7 +2900,7 @@ const MF = { q:'', cls:new Set(), v:new Set(), dom:new Set(), tier:new Set() };
 function renderModel(){
   const m = ST.route.m; const M = MODEL_ORDER.find(x => x[0] === m) || MODEL_ORDER[0];
   const intro = {
-    entities:'The things we hold data about. Each has one System of Record and one domain that owns its meaning.',
+    entities:'Canonical model · Entity: the things we hold data about. Each has one System of Record and one domain that owns its meaning. Most are canonical entities of our business; group references are records of the group\u2019s own operations.',
     systems:'The one place where a kind of data is written and corrected, named by its job, not its vendor.',
     lists:'The same values everywhere. Each source keeps its codes and maps them once.',
     network:'Merchants and their outlets, distribution partners, roaming partners — and the one company behind each role.',

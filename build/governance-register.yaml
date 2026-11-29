@@ -3307,6 +3307,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'One place where Edenred solutions are accepted — a store, a restaurant, a fuel station, a workshop — under
     one Partner Merchant: the card acceptor of payment networks. It carries its own category code and the dated keys of its
     payment terminals. A transaction carries the acceptor and terminal keys, so it says where it happened. Example: a restaurant
@@ -3406,6 +3408,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'One posting in the ledger of an Edenred Company: account, amount, period, and the client and solution it concerns
     where the ledger carries them. It splits business volume and revenue by client, solution and period.'
   class: event
@@ -3537,6 +3541,8 @@ entities:
   owners:
     meaning_owner: role.group-function-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: group reference
   definition: A software application Edenred runs or subscribes to, with its owner, its instances and the System-of-Record
     roles it plays. The systems listed in the model are its first entries.
   class: master
@@ -3599,6 +3605,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Benefits & Engagement
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: One product line of a purchase — what was bought, in which category, for how much — received from a partner
     merchant under a data contract. Counted in groups only, never shown for one person.
   class: event
@@ -3683,6 +3691,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Benefits & Engagement
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: A person entitled to a Benefits & Engagement program (meal, gift, wellbeing), funded by an employer.
   class: master
   group: A
@@ -3816,6 +3826,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: The account a Subscription bills against.
   class: master
   group: C
@@ -3905,6 +3917,8 @@ entities:
   owners:
     meaning_owner: role.group-data-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'A change we observe about something we track, inside or outside Edenred, recorded so that it can raise an alert:
     an insolvency notice, a change of director, a card blocked for fraud, a charger going offline, a competitor''s price change.
     Observed signals come from a source or a data provider; derived signals come from our own models, such as a score crossing
@@ -4050,6 +4064,8 @@ entities:
   owners:
     meaning_owner: role.group-data-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: group reference
   definition: 'How Edenred organises and owns: a business line in a country, or a group of countries (for example a Benefits
     & Engagement business unit). It is a management view, not a legal one; it is linked, with dates, to the Edenred Companies
     that run it. Ownership runs Group → business line → Business Unit. It is not the operational business unit of the finance
@@ -4151,6 +4167,8 @@ entities:
   owners:
     meaning_owner: role.group-data-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: The check of a Client's or Partner Merchant's identity and legitimacy (KYB) and its decision — automated first,
     a person by exception.
   class: document
@@ -4256,6 +4274,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: A physical or virtual card issued under a Client Program — meal, food, gift, fuel or multi-energy. Toll tags
     and charge tokens are separate instruments.
   class: master
@@ -4371,6 +4391,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: The balance left on a card or a wallet at a given time, as the issuing platform reports it. It replaces working
     the balance out from loads and purchases.
   class: event
@@ -4451,6 +4473,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Mobility
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: One physical charging station.
   class: master
   group: D
@@ -4544,6 +4568,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Mobility
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: An RFID card or app credential that starts and pays for EV charging (OCPI Token).
   class: master
   group: C
@@ -4646,6 +4672,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Mobility
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'A repair on a charger — remote or on site — with the outage it answers, its outcome and its cost. It is the
     twin of the Maintenance Order, for chargers: without it no one can measure the time to restore a charger or learn which
     fixes work.'
@@ -4742,6 +4770,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Mobility
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: One plug on an EVSE.
   class: master
   group: D
@@ -4844,6 +4874,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Mobility
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: The energy delivered in one 15-minute slice of a Charging Session, from the meter values the charger sends.
     The CO₂ rule needs the grid at each hour, and energy cost can follow hourly prices; a session total cannot give either.
     Roaming sessions may not carry it.
@@ -4910,6 +4942,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Mobility
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'One charge, with its charge detail record — the money. Every session records Edenred''s role — operator or
     service provider — and where it happens: public, depot or home.'
   class: event
@@ -5068,6 +5102,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Mobility
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: A location with charge points — a Location in the open charging protocol's terms. A depot, a car park or a public
     station.
   class: master
@@ -5165,6 +5201,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: A company, non-profit or public institution that buys Edenred solutions — the legal entity, anchored on its
     tax identifier.
   class: master
@@ -5328,6 +5366,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: A person acting for a Client — or for a Prospect, before it becomes a Client — an HR or benefits manager, a
     fleet or mobility manager, finance — with a role and an authority level (Explorer, Authorised, Legal representative).
   class: master
@@ -5485,6 +5525,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: A signed commercial agreement with a Client.
   class: document
   group: B
@@ -5598,6 +5640,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: The group or holding above one or more Clients — the key-account view of a relationship.
   class: master
   group: A
@@ -5703,6 +5747,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: A billing document issued to a Client.
   class: document
   group: C
@@ -5890,6 +5936,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'Money received from a Client: a Client Invoice paid, or a Client Program prefunded before its loads (the float).'
   class: event
   group: C
@@ -6040,6 +6088,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'One Client''s configured subscription to one Solution, in one country and business line: the rules, limits,
     funding and acceptance under which its Beneficiaries or Drivers use their instruments. Example: Maison Lemaire''s meal-voucher
     program in Benefits & Engagement. It is not the issuer''s card programme: the issuer-level offering set up with a card
@@ -6146,6 +6196,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: A site, department or cost centre inside a Client, where users are attached and costs roll up — a depot or a
     cost centre in Mobility, a site or a department in Benefits & Engagement. Two depots are two units of one Client, not
     two Clients.
@@ -6268,6 +6320,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: A person's permission per purpose and channel (GDPR, LGPD), including the WhatsApp opt-in — honoured by agents
     and marketing.
   class: master
@@ -6361,6 +6415,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'The share of a cost the ledger allocates to one client, solution or site for a period: service effort, fees,
     funding cost, energy. It gives the cost to serve, and with revenue, the margin.'
   class: document
@@ -6495,6 +6551,8 @@ entities:
   owners:
     meaning_owner: role.finance-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: group reference
   definition: A unit that collects costs in the books of an Edenred Company, with its owner and its dates. Budgets, purchases,
     expenses and people's costs are counted per cost centre.
   class: reference
@@ -6583,6 +6641,8 @@ entities:
   owners:
     meaning_owner: role.group-function-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: group reference
   definition: A laptop, phone or other device Edenred owns, with the person it is assigned to, dated.
   class: master
   group: F
@@ -6654,6 +6714,8 @@ entities:
   owners:
     meaning_owner: role.group-data-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'One person''s login on an Edenred portal or app: a client''s administrator (an HR manager, a fleet manager),
     a partner merchant''s user, a beneficiary or a driver. It is not the person: the person is the Client Contact, the Beneficiary
     or the Driver, and one person can hold several Digital Accounts, one per portal.'
@@ -6745,6 +6807,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'One tracked action in an Edenred portal or app — a screen viewed, a load started, a card blocked — named from
     the portal''s tracking plan. Example: an HR manager in Benefits & Engagement starts a monthly load in the client portal;
     the analytics source records one Digital Usage Event, order_load_started.'
@@ -6868,6 +6932,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: A reseller, broker or partner that sells or refers Edenred solutions to Clients.
   class: master
   group: A
@@ -6983,6 +7049,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Mobility
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: A person operating a fleet vehicle under a Mobility program; transacts at fuel and mobility merchants.
   class: master
   group: A
@@ -7092,6 +7160,8 @@ entities:
   owners:
     meaning_owner: role.group-data-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: group reference
   definition: 'One of Edenred''s own legal companies: it signs contracts, issues invoices and keeps the books. A role of a
     Legal Entity. Each invoicing instance in D10 Finance & Invoicing is one Edenred Company. Example: the Edenred company
     that issues Maison Lemaire''s invoices.'
@@ -7220,6 +7290,8 @@ entities:
   owners:
     meaning_owner: role.group-function-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: group reference
   definition: 'A person employed by an Edenred Company, as the HR system records them: their company, organisation unit, cost
     centre, manager and dates of employment. It is the most sensitive data the group holds. The person''s sign-in identity
     stays in the identity directory; an Employee is read as counts, and one person''s record only through an R1 action logged
@@ -7339,6 +7411,8 @@ entities:
   owners:
     meaning_owner: role.group-data-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: The average price of fuel or energy by area and day, from an outside source, by version. It tells a fleet manager
     whether a price paid is high.
   class: reference
@@ -7433,6 +7507,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Mobility
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: What the energy supplier billed us for one site and period, with the energy delivered. It gives the energy cost
     of each charging site.
   class: document
@@ -7559,6 +7635,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Mobility
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: One point that charges one vehicle at a time — the level roaming partners use.
   class: master
   group: D
@@ -7658,6 +7736,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Mobility
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'Each change of status of a charging point, with its time: available, charging, faulted, offline. It gives the
     availability of every charger.'
   class: event
@@ -7763,6 +7843,8 @@ entities:
   owners:
     meaning_owner: role.finance-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: group reference
   definition: 'The expenses one person claims for a period, with their lines, approval and payment. It is personal data: read
     as counts and totals, and one person''s report only through an R1 action logged with its purpose.'
   class: document
@@ -7876,6 +7958,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: The order as executed by the back office — fulfilment, card issuance or loads, credentials — created from one
     confirmed Sales Order.
   class: document
@@ -7958,6 +8042,8 @@ entities:
   owners:
     meaning_owner: role.group-data-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: group reference
   definition: A general-ledger account in the financial backbone.
   class: reference
   group: F
@@ -8077,6 +8163,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Mobility
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'What an employer pays back to an employee for charging at home, for a period: the energy, the tariff and the
     amount. It references the employer; the home address never crosses.'
   class: document
@@ -8178,6 +8266,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Mobility
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'The insurance of a vehicle: the insurer, the premium, the dates, and the claims made under it.'
   class: document
   group: D
@@ -8275,6 +8365,8 @@ entities:
   owners:
     meaning_owner: role.group-function-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: group reference
   definition: A planned modification to a service.
   class: document
   group: F
@@ -8349,6 +8441,8 @@ entities:
   owners:
     meaning_owner: role.group-function-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: group reference
   definition: An unplanned service disruption.
   class: document
   group: F
@@ -8436,6 +8530,8 @@ entities:
   owners:
     meaning_owner: role.group-function-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: group reference
   definition: The root cause behind one or more Incidents.
   class: document
   group: F
@@ -8506,6 +8602,8 @@ entities:
   owners:
     meaning_owner: role.group-data-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: group reference
   definition: A curated, version-controlled knowledge document.
   class: document
   group: F
@@ -8577,6 +8675,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Mobility
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'The lease or rental contract of a vehicle with a third party: monthly rent, term and contract mileage. It is
     not an Edenred Client Contract.'
   class: document
@@ -8675,6 +8775,8 @@ entities:
   owners:
     meaning_owner: role.group-data-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'A legal person — a company, a non-profit, a public institution or a sole trader — recognised once per country
     and anchored on its tax identifier. What it is to Edenred is a role: Client, Prospect, Partner Merchant, Distribution
     Partner, Supplier or Edenred Company. One Legal Entity may play several roles, in several business lines. Example: a supermarket
@@ -8806,6 +8908,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Mobility
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'One servicing, repair or parts job on a vehicle: what was done, where, when, for how much, and how long the
     vehicle was off the road.'
   class: document
@@ -8907,6 +9011,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'One step of one activation for one recipient: held back, sent, delivered, shown, opened, clicked, replied,
     unsubscribed, bounced or converted. It is an outbound interaction, and the feedback loop of marketing and activation:
     joined to orders, transactions and opportunities as of its date, it shows the impact of a campaign and checks the model
@@ -9022,6 +9128,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'A defined group of clients, users, drivers or merchants selected for one activation: its purpose, its selection
     rule, its size and the share held back on purpose as a control group. It is the unit we activate or sell, never a list
     of people that leaves Edenred. Example: "Weekday lunch, city centre", 18,400 users with consent for personalised offers,
@@ -9131,6 +9239,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: A marketing action towards Prospects or Clients, including promotion and referral codes.
   class: document
   group: E
@@ -9243,6 +9353,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'A sponsored offer from a brand or a partner merchant, shown to a Marketing Audience in our own channels: its
     brand, its merchants, its budget, its dates and its terms. Marketing Campaign is our own marketing; a Marketing Offer
     is paid for by someone else.'
@@ -9344,6 +9456,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'What Edenred pays a Partner Merchant: the face value of the transactions it accepted, less the merchant commission
     — the reimbursement of the merchant.'
   class: event
@@ -9452,6 +9566,8 @@ entities:
   owners:
     meaning_owner: role.group-data-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: group reference
   definition: A certified KPI or metric definition, with its rule card — the measure layer of the One Edenred Language. Means
     the same thing in every country and business line.
   class: reference
@@ -9564,6 +9680,8 @@ entities:
   owners:
     meaning_owner: role.group-function-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: group reference
   definition: 'A place where Edenred people work: an office or a hub, with its address, its company and its capacity. Its
     address is resolved to a Place.'
   class: master
@@ -9635,6 +9753,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: An active sales pursuit against a Client.
   class: document
   group: B
@@ -9777,6 +9897,8 @@ entities:
   owners:
     meaning_owner: role.group-function-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: group reference
   definition: One unit of the group's organisation tree — a division, a department, a team — with its parent, its head and
     its dates. It is how people are organised; the Business Unit is how the group owns and steers, and a unit may be linked
     to one.
@@ -9867,6 +9989,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: A business that accepts Edenred solutions as payment, under a contract with Edenred — restaurants and retailers
     in Benefits & Engagement; fuel networks, workshops and toll operators in Mobility. Its outlets (stores, stations, workshops)
     are its Acceptance Points, and together they form the acceptance network (closed, filtered or open loop).
@@ -9975,6 +10099,8 @@ entities:
   owners:
     meaning_owner: role.group-data-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'A physical location, recognised once per country and anchored on its geocoded address. What happens there is
     a located record that points to it: a client''s site or depot (Client Unit), an Acceptance Point, where our cards are
     accepted, a charging site, an outside point of interaction such as a fuel station outside our network. Example: a depot
@@ -10073,6 +10199,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'One planned amount: a budget or forecast figure for one business unit, account and month, in one scenario and
     version. It holds the plan only. Actual figures always come from the ledger and the other systems of record; a plan figure
     is compared with them, never used to build them.'
@@ -10157,6 +10285,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: The prices at which a Solution is sold in one country and business line — fees, commissions, subscription rates
     — with their validity. Quotes and Subscriptions take their prices from it; Client pricing (D08 B2B Commerce & Contracts,
     R1) reads it.
@@ -10261,6 +10391,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: A company we are pursuing that is not yet a Client. Its propensity score is an attribute, computed in marketing.
   class: master
   group: A
@@ -10387,6 +10519,8 @@ entities:
   owners:
     meaning_owner: role.finance-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: group reference
   definition: 'An order Edenred places with a Supplier: who buys, for which cost centre, what category, how much, and its
     approval and receipt.'
   class: document
@@ -10501,6 +10635,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: A priced offer issued to a Client.
   class: document
   group: B
@@ -10597,6 +10733,8 @@ entities:
   owners:
     meaning_owner: role.group-data-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'One recommendation made by one of our models, rule cards or agents to one recipient about one subject: what
     was proposed, by which model and version, with which score and explanation, and how the recipient responded. With the
     outcome that followed, it is how a model is checked against reality. Example: "Propose gift cards to Maison Lemaire",
@@ -10757,6 +10895,8 @@ entities:
   owners:
     meaning_owner: role.group-data-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: The expected resale value of a vehicle by make, model, age and distance, from an outside valuation source, by
     version.
   class: reference
@@ -10850,6 +10990,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Mobility
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'The contract with a roaming partner that lets our drivers charge on its network, or its drivers charge on ours:
     the tariffs, the settlement terms and the data rights of each party.'
   class: document
@@ -10932,6 +11074,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Mobility
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: What we owe a roaming partner, or what it owes us, for the charges made on each other's networks in a period.
   class: document
   group: C
@@ -11033,6 +11177,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: One email or meeting with a client contact, a prospect's contact or a merchant contact, recorded in the CRM's
     activity log by the sales or account team. It completes the Interaction timeline with the exchanges that are neither calls
     nor conversations. Only the facts cross — type, direction, purpose, party, time, team — never the body of an email or
@@ -11175,6 +11321,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: Once confirmed and paid, it is executed as a Final Order in the back-office OMS.
   class: document
   group: B
@@ -11280,6 +11428,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: A customer service interaction record on a Client.
   class: document
   group: E
@@ -11448,6 +11598,8 @@ entities:
   owners:
     meaning_owner: role.group-data-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: One attempt to sign in to an Edenred portal or app with a Digital Account — successful or not. It is a digital
     log-in, not an employee's or an agent's access, which stay with the platform's own identity services.
   class: event
@@ -11524,6 +11676,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Mobility
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'What we pay a site owner for hosting chargers, for a period: the charges it covers, the share agreed and the
     amount.'
   class: document
@@ -11649,6 +11803,8 @@ entities:
   owners:
     meaning_owner: role.group-function-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: group reference
   definition: Seats bought for an Application, from a Supplier, for a period, against the seats in use.
   class: reference
   group: F
@@ -11721,6 +11877,8 @@ entities:
   owners:
     meaning_owner: role.group-data-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: An Edenred offer in the catalogue — a meal or food card, a gift card, a fuel or multi-energy card, a toll tag,
     maintenance, EV charging, a SaaS plan — as sold in one country and business line.
   class: master
@@ -11817,6 +11975,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: A recurring billing arrangement with a Client.
   class: document
   group: C
@@ -11906,6 +12066,8 @@ entities:
   owners:
     meaning_owner: role.finance-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: group reference
   definition: A company that sells to Edenred — a role of its Legal Entity, anchored on its tax identifier, so one supplier
     is recognised once across every Edenred Company it serves.
   class: master
@@ -12013,6 +12175,8 @@ entities:
   owners:
     meaning_owner: role.finance-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: group reference
   definition: 'An invoice Edenred receives from a Supplier, in payables: its totals, the purchase order it matches and the
     cost centre it is charged to. An Energy Supply Invoice adds the energy detail of one of them.'
   class: document
@@ -12127,6 +12291,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'One answer to an Edenred survey, given by a merchant''s user, a user (a beneficiary or a driver) or a client''s
     contact: a score, the survey and the moment it followed, and the themes classified at the source. Example: after a case
     is closed, an HR manager in Benefits & Engagement gives a CSAT of 2 out of 5, with the theme slow load correction.'
@@ -12278,6 +12444,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Mobility
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: A device in a vehicle that reports distance, trips and status — the source of the trusted odometer.
   class: master
   group: D
@@ -12366,6 +12534,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Mobility
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: An on-board unit or tag that pays tolls — and sometimes parking — for one vehicle.
   class: master
   group: C
@@ -12445,6 +12615,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Mobility
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'A traffic or parking fine for a vehicle: the offence, the date, the amount, and the driver it was assigned
     to where the law allows.'
   class: event
@@ -12546,6 +12718,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'A money movement on an Edenred instrument: a load funded by the client — the source of issue volume — or a
     payment made with the instrument — a purchase or a voucher redemption in Benefits & Engagement; a fill-up, a toll passage
     or a charging payment in Mobility — the source of transaction volume. The type tells them apart. Balances and limits are
@@ -12711,6 +12885,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Mobility
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'A set of tyres fitted to a vehicle: when it was fitted, at what distance, and when it was replaced.'
   class: master
   group: D
@@ -12800,6 +12976,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Mobility
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: A vehicle in a managed fleet, anchored on its VIN, with the national registry number as second anchor. Its plate,
     client, cost centre and contract are dated, so a changed plate never splits one vehicle into two.
   class: master
@@ -12934,6 +13112,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Mobility
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'A required inspection or emissions test of a vehicle: when it is due, when it was done, and the result.'
   class: document
   group: D
@@ -13025,6 +13205,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: Mobility
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: 'An annual tax or registration fee owed for a vehicle: what, how much, and when it is due. Vehicle registries
     enter as dated observations.'
   class: document
@@ -13125,6 +13307,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: One voice call with a Client Contact, a user or a Prospect — inbound or outbound, handled by a person or a voice
     agent.
   class: event
@@ -13254,6 +13438,8 @@ entities:
   owners:
     meaning_owner: role.group-function-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: group reference
   definition: 'A unit of project or engineering work: a story, a bug, a task or an epic, on a team''s board.'
   class: document
   group: F
@@ -13343,6 +13529,8 @@ entities:
   owners:
     meaning_owner: role.group-function-owner
     steward: null
+  label: Canonical model · Entity
+  entity_kind: group reference
   definition: A shared document or file.
   class: document
   group: F
@@ -13424,6 +13612,8 @@ entities:
     meaning_owner: role.bl-data-owner
     steward: null
     business_line: each
+  label: Canonical model · Entity
+  entity_kind: canonical entity
   definition: One written conversation with a Client Contact, a user or a Prospect — WhatsApp, web chat, email — handled by
     an agent, a flow or a person.
   class: event

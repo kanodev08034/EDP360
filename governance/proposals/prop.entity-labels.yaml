@@ -1,0 +1,14 @@
+id: prop.entity-labels
+type: proposal
+name: The glossary says what an entity is, and outside the model an entity is labelled "Canonical model · Entity"
+raised_by: Claude (draft, on request)
+raised_on: '2026-11-29'
+status: open
+review_by: role.group-data-owner
+source: 'Question 2026-11-29: should entities be renamed canonical entities? Decision asked: no rename, because "canonical entity"
+  already names a subset (74 canonical entities and 21 group references in V1) and canonical is a status only a ruling sets.
+  The glossary term Entity said the model has 60 (V1 has 95) and now names both kinds. The Explorer and the governance
+  register label each entity "Canonical model · Entity" and say whether it is a canonical entity or a group reference.'
+targets:
+- term.entity
+comments: []

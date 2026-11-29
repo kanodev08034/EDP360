@@ -115,7 +115,9 @@ entities = []
 for i, o in sorted(BY.get("entity", {}).items()):
     ev = evt.get(i)
     kf = [clean({"field": f["field"], "holds": f.get("holds"), "type": f.get("type"), "pii": f.get("pii"), "value_sets": f.get("value_sets")}) for f in o.get("key_fields", [])]
-    entities.append(clean({**head(i, o), "definition": o.get("definition"), "class": o.get("class"), "group": o.get("group"),
+    entities.append(clean({**head(i, o), "label": "Canonical model · Entity",
+                           "entity_kind": "group reference" if o.get("group") == "F" else "canonical entity",
+                           "definition": o.get("definition"), "class": o.get("class"), "group": o.get("group"),
                            "domain": o.get("domain"), "system_of_record": o.get("generic_sor"), "declared_system": o.get("declared_sor"),
                            "business_line": o.get("business_line"), "standard": o.get("standard"), "conformance": o.get("conformance"),
                            "key_fields": kf, "relations": o.get("relations"), "rules": sorted(rules_of.get(i, []), key=lambda x: x["id"]),

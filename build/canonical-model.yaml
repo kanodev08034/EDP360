@@ -12926,9 +12926,11 @@ glossary:
   example: One country's "Perdido — precio" and another country's "Churn — concorrência" both map to lost · price or lost · competitor.
 - term: Entity
   group: Canonical model
-  plain: One kind of business thing, with one Edenred name that every business line recognises. The model has 60.
-  example: Client, Client Program, Transaction, Client Invoice, Vehicle.
-  not: A system's object name, such as Account or Lead.
+  plain: One kind of business thing in the canonical model, with one Edenred name that every business line recognises. There are two kinds. A canonical entity is a thing of our business — a client, a card,
+    a transaction, a vehicle. A group reference (group F) is a record of the group's own operations that the business points to — a business unit, a cost centre, an employee, a supplier, an IT incident.
+    Each release counts both. Outside the model, an entity is labelled "Canonical model · Entity".
+  example: 'Canonical entities: Client, Client Program, Transaction, Client Invoice, Vehicle. Group references: Business Unit, Cost Centre, Employee, Supplier.'
+  not: A system's object name, such as Account or Lead. Not the status canonical, which only a ruling sets.
 - term: Envelope
   group: Delivery
   plain: The few fields every row carries to say where it comes from — system, instance, record number, country, business line, dates and run.
