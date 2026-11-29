@@ -178,7 +178,8 @@ for vk in [k for k in order if k in M["assets_360"]]:
     if cv.get("default") and cv["default"] != default: dropped.append(f"default question {cv['default']} of {vk}")
     views.append({"id": vk, "title": A["name"], "tagline": A.get("purpose", ""), "persona": cv.get("persona", ""),
                   "instance": (ao.get("owners") or {}).get("business_line") or A.get("business_line", ""), "anchors": anchors,
-                  "default": default, "questions": questions, "features": features, "primary": primary})
+                  "default": default, "questions": questions, "features": features, "primary": primary,
+                  "anchor": A.get("anchor") or {}, "identity": A.get("identity") or {}})
 VBY = {v["id"]: v for v in views}
 
 bmeta = {"anchor": {k: [(a.get("anchor") or {}).get("entity", "The entity"), (a.get("anchor") or {}).get("unique_id", "")] for k, a in M["assets_360"].items()},
@@ -269,7 +270,7 @@ D = {"meta": meta, "views": views, "pkind": COPY["pkind"], "entities": entities,
      "glossary": M["glossary"], "domains": domains, "domain_rules": domain_rules, "value_sets": value_sets,
      "register_rules": M["register_rules"], "severities": M["severities"], "to_confirm": [], "stories": stories, "bviews": bviews,
      "tiers": tiers, "gallery": COPY["gallery"], "fresh": fresh, "sorfresh": sorfresh, "bmeta": bmeta, "release": release,
-     "mcp": mcp, "tools": tools}
+     "mcp": mcp, "tools": tools, "certification": M.get("certification_score")}
 
 tpl = open(os.path.join(ROOT, "tools/templates/explorer.html")).read()
 data = json.dumps(D, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")

@@ -713,6 +713,34 @@ table.fbt td{vertical-align:top} table.fbt details p{margin:4px 0} table.fbt sel
 .impl-t .lbl,.impl-tr .lbl{font-family:var(--mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)} .impl-t p,.impl-tr p{margin:0}
 @media (max-width:1099px){.tlist{display:none} .tpick{display:block} .tbarx{top:56px}}
 @media (max-width:700px){.thead{flex-direction:column}.thead>div:last-child{align-items:flex-start!important;width:100%}}
+/* unique ID of a 360 and the certification score */
+.idbox{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--c-p);border-radius:10px;margin:-4px 0 16px}
+.idbox>summary{list-style:none;cursor:pointer;padding:11px 16px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}
+.idbox>summary::-webkit-details-marker{display:none}
+.idbox>summary::after{content:'Show';margin-left:auto;font-size:12.5px;color:var(--muted);text-decoration:underline}
+.idbox[open]>summary::after{content:'Hide'}
+.idbox>summary b{font-size:14.5px}
+.idbody{padding:0 16px 16px;display:flex;flex-direction:column;gap:14px;font-size:14px}
+.idbody h4{margin:0 0 6px;font-size:13px}
+.idk{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--c-p);font-weight:500}
+.tscroll{overflow-x:auto;max-width:100%}
+.gtab{width:100%;border-collapse:collapse;font-size:13.5px;min-width:520px}
+.gtab th,.gtab td{text-align:left;vertical-align:top;padding:8px 10px;border-top:1px solid var(--line)}
+.gtab thead th{font-size:11.5px;color:var(--muted);font-weight:600;border-top:0}
+.gtab th.grp{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);background:var(--surface2)}
+.gl{display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:7px;font-weight:700;font-size:14px;border:1px solid}
+.gl-A{color:var(--good);background:var(--good-soft)} .gl-B{color:var(--c-p);background:var(--t-p)} .gl-C{color:var(--c-e);background:var(--t-e)}
+.gl-D{color:var(--c-f);background:var(--t-f)} .gl-E{color:var(--bad);background:var(--bad-soft)}
+.letters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.letter{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:6px;font-size:13.5px}
+.letter .gl{align-self:flex-start} .letter b{font-size:14.5px} .letter p{margin:0;color:var(--ink2)} .letter.nc{border-style:dashed}
+.olist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+.notyet{border:1px dashed var(--c-f);background:var(--t-f);border-radius:10px;padding:10px 14px;font-size:14px}
+.idcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (max-width:1100px){.letters{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:700px){.letters,.idcols{grid-template-columns:1fr}
+  .gtab{min-width:0} .gtab thead{display:none} .gtab tr,.gtab td,.gtab th{display:block} .gtab tr{border-top:1px solid var(--line);padding:6px 0}
+  .gtab td,.gtab th{border:0;padding:3px 0} .gtab td[data-h]::before{content:attr(data-h);display:block;font-size:11px;color:var(--muted);font-weight:600}}
 </style>
 <div class="app" data-depth="1" id="app">
   <header class="top">
@@ -929,7 +957,7 @@ function counts(v){
 function viewsUsing(key){ return VIEWS.filter(v => graph(v).N.has(key)); }
 
 /* ---------- router ---------- */
-const LEARN_ORDER = [['path','The path'],['integration','Integration'],['source-owners','Source owners'],['certified-primary','Certified & Primary'],['bridges','Bridges'],['reference-lists','Reference lists'],['skipping','Skipping a step']];
+const LEARN_ORDER = [['path','The path'],['integration','Integration'],['source-owners','Source owners'],['certified-primary','Certified & Primary'],['certification','Certification score'],['bridges','Bridges'],['reference-lists','Reference lists'],['skipping','Skipping a step']];
 const MODEL_ORDER = [['entities','Entities','e'],['systems','Systems of Record','s'],['lists','Reference lists','r'],['network','The network','net'],['tools','Agent tools','tool'],['domains','Domains','dom']];
 function parseHash(){
   const h = (location.hash || '').slice(1);
@@ -1510,8 +1538,62 @@ function skipping(){
 }
 
 
-const LEARN = [['path','The path'],['integration','Integration'],['source-owners','Source owners'],['certified-primary','Certified & Primary'],['reference-lists','Reference lists'],['skipping','Skipping a step']];
-const LEARN_FN = {path:overview, integration:integration, 'source-owners':sourceOwners, 'certified-primary':certPrimary, 'reference-lists':refLists, skipping:skipping};
+/* ---------- the unique ID of a 360 and the certification score, both read from the model ---------- */
+const GRADE = l => `<span class="gl gl-${esc(l)}">${esc(l)}</span>`;
+const IDLIST = (xs, tag = 'ul') => xs && xs.length ? `<${tag} class="olist">${xs.map(x => `<li>${esc(x)}</li>`).join('')}</${tag}>` : '';
+function idPanel(v){
+  const I = v.identity || {}, A = v.anchor || {};
+  if (!I.subject && !A.unique_id) return '';
+  const G = Object.entries(I.grades || {});
+  const blk = (h, body, cls = '') => body ? `<div class="${cls}"><h4>${esc(h)}</h4>${body}</div>` : '';
+  const txt = x => x ? `<p>${esc(x)}</p>` : '';
+  return `<details class="idbox" id="idbox">
+    <summary><span class="idk">Unique ID</span><b>${esc(A.unique_id || '')}</b>${A.key ? `<span class="small muted">anchored on: ${esc(A.key)}</span>` : ''}${G.length ? `<span class="small muted">identity grades ${G.map(g => esc(g[0])).join(' · ')}</span>` : ''}</summary>
+    <div class="idbody">
+      ${txt(I.subject)}
+      ${G.length ? `<div class="tscroll"><table class="gtab"><thead><tr><th>Identity grade</th><th>When</th><th>What it allows</th></tr></thead><tbody>${G.map(([g, x]) => `<tr><td>${GRADE(g)}</td><td data-h="When">${esc(x.rule || '')}</td><td data-h="What it allows">${esc(x.unlocks || '')}</td></tr>`).join('')}</tbody></table></div>` : ''}
+      ${I.grades_note ? `<p class="small muted">${esc(I.grades_note)}</p>` : ''}
+      <div class="idcols">${blk('Never a key', IDLIST(I.never_a_key))}${blk('Example', txt(I.example))}</div>
+      <div class="d3 idbody" style="padding:0">
+        <div class="idcols">${blk('Match in this order', IDLIST(I.matching_order, 'ol'))}${blk('Supporting evidence', IDLIST(I.supporting))}</div>
+        ${blk('The hard part', txt(I.hard_part))}
+        ${blk('When the identity changes', txt(I.identity_change))}
+        ${blk('Enrichment', IDLIST(I.enrichment))}
+        ${blk('Privacy', txt(I.privacy))}
+        ${blk('Decision', txt([I.decision, I.condition].filter(Boolean).join(' · ')))}
+      </div>
+      <p class="small muted d1o">Detailed shows the matching order, supporting evidence, the hard part, enrichment and privacy.</p>
+    </div></details>`;
+}
+function certScore(){
+  const C = D.certification;
+  if (!C) return '<div class="tabpanel"><p class="muted">The model holds no certification score.</p></div>';
+  const groups = [...new Set((C.criteria || []).map(c => c.group))];
+  const K = C.key_criteria || {}, Mo = C.monitoring || {};
+  return `<div class="tabpanel">
+    <div style="display:flex;flex-direction:column;gap:6px"><h2>The certification score</h2><p class="lead">${esc(C.summary || '')}</p><p class="small muted">${esc(C.applies_to || '')}</p></div>
+    ${C.not_yet ? `<div class="notyet"><b>${esc(D.meta.version)}:</b> ${esc(C.not_yet)}</div>` : ''}
+    <div class="letters">${(C.letters || []).map(l => `<div class="letter ${l.certified ? '' : 'nc'}">${GRADE(l.letter)}<b>${esc(l.name)}</b><p>${esc(l.allows)}</p><span class="small muted">${esc(l.rule)}</span></div>`).join('')}</div>
+    <div class="sec-t" style="margin:8px 0 0"><h2>What each use needs</h2></div>
+    <p class="small">${esc((C.rules || [])[0] || '')}</p>
+    <div class="tscroll"><table class="gtab"><thead><tr><th>Use</th><th>Example</th><th>Score needed</th></tr></thead><tbody>${(C.needed_by_use || []).map(u => `<tr><td><b>${esc(u.use)}</b></td><td data-h="Example">${esc(u.example)}</td><td data-h="Score needed">${GRADE(u.score)}</td></tr>`).join('')}</tbody></table></div>
+    <div class="sec-t" style="margin:8px 0 0"><h2>How a score is given</h2></div>
+    <ol class="olist">${(C.process || []).map(p => `<li><b>${esc(p.step)}</b> · ${esc(p.who)}: ${esc(p.what)}</li>`).join('')}</ol>
+    ${C.example ? `<div class="box"><span class="idk">What a label looks like${C.example.invented ? ' · invented example' : ''}</span><b style="font-size:16px">${esc(C.example.asset)} · ${esc(C.example.label)}</b><span class="small muted">${esc(C.example.instance || '')}${C.example.trend ? ' · ' + esc(C.example.trend) : ''}</span></div>` : ''}
+    <div class="d3 tabpanel">
+      <div class="sec-t" style="margin:8px 0 0"><h2>The twelve checks</h2></div>
+      <p class="small">${esc(C.computation || '')}</p>
+      <div class="tscroll"><table class="gtab"><thead><tr><th>Check</th>${(C.steps || []).map(x => `<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${groups.map(g => `<tr><th class="grp" colspan="${(C.steps || []).length + 1}">${esc(g)}</th></tr>` + C.criteria.filter(c => c.group === g).map(c => `<tr><td><b>${esc(c.name)}</b>${c.key ? ' <span class="pill k-p">key check</span>' : ''}${c.per_use ? ' <span class="pill k-f">per use</span>' : ''}</td>${c.steps.map((x, i) => `<td data-h="${esc((C.steps || [])[i] || '')}">${esc(x)}</td>`).join('')}</tr>`).join('')).join('')}</tbody></table></div>
+      ${K.why ? `<div class="box"><h3 style="font-size:14.5px">The two key checks</h3><p>${esc(K.why)}</p>${IDLIST(K.effects)}${K.limit ? `<p class="small muted">${esc(K.limit)}</p>` : ''}</div>` : ''}
+      ${(C.reach || []).length ? `<div class="two">${C.reach.map(x => `<div class="box"><b>${esc(x.mark)}</b><p class="small">${esc(x.meaning)}</p></div>`).join('')}</div>` : ''}
+      ${(C.rules || []).length > 1 ? `<div><h3 style="font-size:14.5px;margin-bottom:6px">Rules</h3>${IDLIST(C.rules.slice(1))}</div>` : ''}
+      ${Mo.principle ? `<div class="box"><h3 style="font-size:14.5px">${esc(Mo.title || 'Monitoring')}</h3><p>${esc(Mo.principle)}</p>${(Mo.rules || []).map(x => `<p class="small"><b>${esc(x.name)}.</b> ${esc(x.text)}</p>`).join('')}</div>` : ''}
+      ${(C.open_items || []).length ? `<div class="box warn"><h3>Still open</h3>${IDLIST(C.open_items)}</div>` : ''}
+    </div>
+  </div>`;
+}
+const LEARN = [['path','The path'],['integration','Integration'],['source-owners','Source owners'],['certified-primary','Certified & Primary'],['certification','Certification score'],['reference-lists','Reference lists'],['skipping','Skipping a step']];
+const LEARN_FN = {path:overview, integration:integration, 'source-owners':sourceOwners, 'certified-primary':certPrimary, certification:certScore, 'reference-lists':refLists, skipping:skipping};
 const SEEIT = {
   path:[['client360',0,null,'Follow one whole question: which clients to put in a cross-selling campaign'],['vehicle360',1,null,'Follow what drives a fleet’s total cost']],
   integration:[['vehicle360',1,'sor:Fleet management','See a monthly feed from leasing companies set the pace of a TCO answer'],['infrastructure360',0,'sor:EV charging','See why charger status must arrive as it happens']],
@@ -1628,6 +1710,7 @@ function inspP(o){
     ${p.kind === 'bridge' && p.decides ? `<h4>What it decides</h4><p class="small" style="font-size:14px">${esc(p.decides)}</p>` : ''}
     ${four || (p.identity ? `<p class="small" style="margin-top:8px">${esc(p.identity)}</p>` : '')}
     ${p.owners ? `<h4>Owner</h4><p class="small">${esc(p.owners)}</p>` : ''}
+    ${p.kind !== 'bridge' && D.certification ? `<h4>Certification score</h4><p class="small">${D.certification.not_yet ? 'Not scored yet.' : 'See its label in the catalogue.'} <button class="xlink" data-go="learn-certification">How the score works</button></p>` : ''}
     <h4>Used by these answers</h4>${links(uf, 'f', v.id)}
     <div class="d2"><h4>How it is built</h4>${dl([['Identity', esc(p.identity)], ['History', esc(p.history)], ['Resolution', esc(p.resolution)], ['Coverage', esc(p.coverage)], ['Example', esc(p.example)]])}</div>
     <h4>From these Systems of Record</h4>${links(rs, 's', v.id)}
@@ -1764,6 +1847,7 @@ function render360(full){
      </div></div>
    ${DRAFT360.has(v.id) ? `<div class="netgap draft" style="margin:-4px 0 14px"><div>${ic('net')}</div><div><b>Draft.</b> Not yet tested with the network teams.</div></div>` : ''}
    ${bv.reuse ? `<p class="small muted d1o" style="margin:-6px 0 14px;max-width:110ch">${esc(bv.reuse)}</p>` : ''}
+   ${idPanel(v)}
    <div class="ws ${qCollapsed() ? 'qc' : ''}" id="ws">
      <div class="qlist" id="qlist"></div>
      <div class="canvas" id="canvas"></div>
