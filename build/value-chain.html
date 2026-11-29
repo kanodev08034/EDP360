@@ -1,0 +1,874 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>From System to Decision</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one metro line of six stations. The story follows Sofia, who knows neither the data nor the systems.
+   Each station keeps its colour everywhere: colour always means "which step". Metadata gets its own ink (--meta). */
+:root{
+  --bg:#F3F5F9; --surface:#FFFFFF; --surface2:#EAEEF5; --ink:#132033; --ink2:#3A4659; --muted:#5D6879; --line:#D9DFE9;
+  --sor:#556A86; --int:#6F52E8; --cert:#1C72D6; --prim:#0B8F79; --cx:#B57C00; --q:#D8312C; --meta:#C2338A;
+  --sor-t:#E7ECF3; --int-t:#EEEAFE; --cert-t:#E5F0FC; --prim-t:#E0F4F0; --cx-t:#FBF1DA; --q-t:#FCE8E7; --meta-t:#FBE6F2;
+  --good:#0B8A55; --good-t:#E1F5EB;
+  --shadow:0 10px 30px rgba(19,32,51,.10);
+  --f-display:"Sora",ui-sans-serif,system-ui,"Segoe UI",sans-serif;
+  --f-body:"Manrope",ui-sans-serif,system-ui,"Segoe UI",Roboto,sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0E141E; --surface:#161F2D; --surface2:#1D2838; --ink:#E7ECF3; --ink2:#C2CBD8; --muted:#97A3B5; --line:#2B3749;
+  --sor:#9DB0CB; --int:#A893FF; --cert:#5FA8F5; --prim:#3CCFB2; --cx:#E8B53E; --q:#FF6B63; --meta:#F27CC2;
+  --sor-t:#1F2A3A; --int-t:#241E40; --cert-t:#152A42; --prim-t:#123129; --cx-t:#33290F; --q-t:#3A1D1C; --meta-t:#3A1830;
+  --good:#45D193; --good-t:#123326; --shadow:0 12px 34px rgba(0,0,0,.45); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0E141E; --surface:#161F2D; --surface2:#1D2838; --ink:#E7ECF3; --ink2:#C2CBD8; --muted:#97A3B5; --line:#2B3749;
+  --sor:#9DB0CB; --int:#A893FF; --cert:#5FA8F5; --prim:#3CCFB2; --cx:#E8B53E; --q:#FF6B63; --meta:#F27CC2;
+  --sor-t:#1F2A3A; --int-t:#241E40; --cert-t:#152A42; --prim-t:#123129; --cx-t:#33290F; --q-t:#3A1D1C; --meta-t:#3A1830;
+  --good:#45D193; --good-t:#123326; --shadow:0 12px 34px rgba(0,0,0,.45); color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--f-body);-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-display);letter-spacing:-.01em;text-wrap:balance;margin:0}
+p{margin:0}
+.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--cert);outline-offset:2px;border-radius:6px}
+.muted{color:var(--muted)}
+.mono{font-family:var(--f-mono);font-size:12.5px}
+code{font-family:var(--f-mono);font-size:.88em;background:var(--surface2);padding:1px 6px;border-radius:5px}
+
+/* ---------- hero ---------- */
+.hero{padding-block:44px 10px;display:grid;gap:20px}
+.hero h1{font-size:clamp(32px,5.4vw,58px);line-height:1.04;font-weight:700;max-width:16ch}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--sor),var(--int),var(--cert),var(--prim),var(--cx),var(--q));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lede{font-size:clamp(17px,2vw,20px);color:var(--ink2);max-width:60ch}
+.linebox{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px 14px 8px;box-shadow:var(--shadow)}
+#heroCanvas{width:100%;height:150px;display:block}
+.dirs{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13.5px;color:var(--muted);padding:4px 6px 6px}
+.dirs b{color:var(--ink)}
+.toc{display:flex;flex-wrap:wrap;gap:8px}
+.toc a{text-decoration:none;color:var(--ink2);font-weight:700;font-size:14px;padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
+.toc a:hover{border-color:var(--ink2)}
+
+section.blk{padding-block:44px 8px;display:grid;gap:16px;scroll-margin-top:12px}
+section.blk>h2{font-size:clamp(26px,3.2vw,36px)}
+section.blk>.sub{color:var(--ink2);max-width:64ch;font-size:17px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow)}
+
+/* ---------- Sofia ---------- */
+.sofia{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:0;overflow:hidden}
+.who-card{padding:22px;display:flex;flex-direction:column;gap:12px;border-right:1px solid var(--line);background:var(--surface2)}
+.who-card .avatar{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--meta),var(--cert));display:grid;place-items:center;font:700 26px var(--f-display);color:#fff}
+.who-card h3{font-size:22px}
+.facts{display:flex;flex-direction:column;gap:6px;font-size:14.5px;color:var(--ink2)}
+.facts span{display:flex;gap:8px;align-items:baseline}
+.facts span::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--q);transform:translateY(-1px)}
+.facts span.k::before{background:var(--good)}
+.toggle{display:inline-flex;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:4px;gap:4px;align-self:flex-start}
+.toggle button{border:0;background:transparent;border-radius:9px;padding:8px 14px;font-weight:700;font-size:14px;color:var(--muted)}
+.toggle button[aria-pressed="true"]{background:var(--ink);color:var(--surface)}
+.view{position:relative;min-height:400px;padding:22px}
+.vw{position:absolute;inset:22px;display:flex;flex-direction:column;gap:12px;opacity:0;pointer-events:none;transition:opacity .4s}
+.vw.on{opacity:1;pointer-events:auto}
+.asks{display:flex;flex-direction:column;gap:10px}
+.ask{display:flex;gap:10px;align-items:flex-start;opacity:0;transform:translateY(8px);animation:in .45s forwards}
+.ask .b{background:var(--q-t);border-radius:14px 14px 14px 4px;padding:8px 12px;font-size:15px}
+.ask .to{font-size:12.5px;color:var(--muted);margin-top:4px}
+.clock{margin-top:auto;display:flex;gap:10px;align-items:center;font-weight:700;color:var(--q)}
+.clock .bar2{flex:1;height:8px;border-radius:4px;background:var(--surface2);overflow:hidden}
+.clock .bar2 i{display:block;height:100%;width:0;background:var(--q);animation:grow 3.4s .4s forwards}
+.search{display:flex;gap:10px;align-items:center;border:2px solid var(--meta);border-radius:12px;padding:10px 12px;background:var(--surface);font-size:16px}
+.search svg{width:20px;height:20px;color:var(--meta);flex:none}
+.typed{border-right:2px solid var(--meta);white-space:nowrap;overflow:hidden;animation:caret .8s step-end infinite}
+.found{border:1px solid var(--line);border-radius:16px;padding:14px;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;opacity:0;transform:translateY(10px);animation:in .5s 1.6s forwards;background:var(--surface)}
+.found .ttl{grid-column:1/-1;display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.found .ttl b{font:700 19px var(--f-display)}
+.kv{display:flex;flex-direction:column;font-size:14px;min-width:0}
+.kv span:first-child{font:600 11px var(--f-mono);text-transform:uppercase;letter-spacing:.06em;color:var(--meta)}
+.badge{font:700 12px var(--f-mono);padding:3px 9px;border-radius:999px;background:var(--prim-t);color:var(--prim)}
+.done-time{margin-top:auto;display:flex;gap:10px;align-items:center;font-weight:700;color:var(--good);opacity:0;animation:in .4s 2.4s forwards}
+
+/* ---------- story switch + metro ---------- */
+.bar{border-bottom:1px solid var(--line)}
+.barin{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-block:10px}
+.seg{display:inline-flex;background:var(--surface2);border-radius:12px;padding:4px;gap:4px}
+.seg button{border:0;background:transparent;border-radius:9px;padding:8px 14px;font-weight:700;font-size:14.5px;color:var(--muted);display:flex;gap:8px;align-items:center}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.seg .ico{width:18px;height:18px}
+.bar .who{font-size:14px;color:var(--muted);min-width:0;flex:1}
+.bar .who b{color:var(--ink)}
+.journey{display:grid;gap:16px}
+.metro{position:relative;display:grid;grid-template-columns:repeat(6,1fr);padding:6px 0 2px}
+.metro::before{content:"";position:absolute;left:8.33%;right:8.33%;top:24px;height:6px;border-radius:3px;background:var(--line)}
+.metro .fill{position:absolute;left:8.33%;top:24px;height:6px;border-radius:3px;background:linear-gradient(90deg,var(--sor),var(--int),var(--cert),var(--prim),var(--cx),var(--q));width:0;transition:width .7s cubic-bezier(.2,.8,.2,1)}
+.st{position:relative;border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:6px;padding:0 2px;min-width:0}
+.st .dot{width:30px;height:30px;border-radius:50%;background:var(--surface);border:5px solid var(--c);display:grid;place-items:center;font:700 12px var(--f-mono);color:var(--c);transition:transform .3s,background .3s,color .3s;z-index:1}
+.st[aria-current="step"] .dot{background:var(--c);color:var(--surface);transform:scale(1.22)}
+.st .nm{font-weight:700;font-size:13px;line-height:1.25;text-align:center;color:var(--muted)}
+.st[aria-current="step"] .nm{color:var(--ink)}
+.st:hover .dot{transform:scale(1.12)}
+.stage{background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);overflow:hidden;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+.scene{position:relative;min-height:420px;padding:22px;background:radial-gradient(circle at 1px 1px,color-mix(in srgb,var(--line) 70%,transparent) 1px,transparent 0) 0 0/18px 18px,var(--surface2);border-right:1px solid var(--line);overflow:hidden}
+.explain{padding:24px 24px 20px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.explain .tag{align-self:flex-start;font:600 12px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--ct);color:var(--c)}
+.explain h2{font-size:clamp(24px,3vw,32px);line-height:1.1}
+.explain .one{font-size:18px;color:var(--ink);font-weight:600;line-height:1.45}
+.like{display:flex;gap:12px;align-items:flex-start;background:var(--ct);border-radius:14px;padding:12px 14px}
+.like svg{flex:none;width:36px;height:36px;color:var(--c)}
+.like p{font-size:15px;color:var(--ink2)}
+.like b{color:var(--ink)}
+.ex{font-size:15px;color:var(--ink2);border-left:3px solid var(--c);padding-left:12px}
+.ctrl{margin-top:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:10px 16px;font-weight:700;font-size:15px;display:inline-flex;gap:8px;align-items:center}
+.btn.primary{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.btn:disabled{opacity:.4;cursor:default}
+.btn svg{width:16px;height:16px}
+.ctrl .hint{font-size:12.5px;color:var(--muted);margin-left:auto}
+
+.sc{position:absolute;inset:22px;display:flex;flex-direction:column;gap:12px;opacity:0;pointer-events:none;transition:opacity .35s}
+.sc.on{opacity:1;pointer-events:auto}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;box-shadow:0 4px 14px rgba(19,32,51,.07);font-size:13.5px;line-height:1.45;min-width:0}
+.card .src{font:600 11px var(--f-mono);text-transform:uppercase;letter-spacing:.06em;color:var(--sor)}
+.row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.sys{background:var(--surface);border:2px solid var(--sor);border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.sys h4{margin:0;font:700 13.5px var(--f-body);display:flex;gap:6px;align-items:center;color:var(--ink)}
+.sys h4 i{width:9px;height:9px;border-radius:50%;background:var(--sor);animation:ping 1.8s infinite}
+.sys .rec{background:var(--sor-t);border-radius:8px;padding:7px 8px;font-size:12.5px}
+.sys .rec span{display:block;opacity:0;animation:typein .4s forwards}
+.sys .rec span:nth-child(2){animation-delay:.25s}.sys .rec span:nth-child(3){animation-delay:.5s}
+.cap{font-size:13.5px;color:var(--muted);text-align:center}
+.cap b{color:var(--ink)}
+.pipes{flex:1;min-height:250px;width:100%}
+.flow{stroke-dasharray:8 8;animation:dash 1s linear infinite}
+.pipes text{font-family:var(--f-body);font-size:12.5px;fill:var(--ink2)}
+.pipes .lbl{font-family:var(--f-mono);font-size:11px;fill:var(--int)}
+.fld{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 8px;align-items:center}
+.swap{position:relative;display:block;height:1.45em;overflow:hidden}
+.swap>span{position:absolute;inset:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.swap .a{animation:out .5s .9s forwards;color:var(--muted);text-decoration:line-through}
+.swap .b{opacity:0;transform:translateY(100%);animation:in .5s 1.2s forwards;color:var(--cert);font-weight:700;font-family:var(--f-mono);font-size:12.5px}
+.ok{width:20px;height:20px;border-radius:50%;background:var(--good-t);color:var(--good);display:grid;place-items:center;font-size:12px;font-weight:800;opacity:0;transform:scale(.4);animation:pop .4s forwards}
+.etag{display:inline-block;margin-top:6px;font:600 11.5px var(--f-mono);color:var(--cert);background:var(--cert-t);padding:2px 8px;border-radius:999px;opacity:0;animation:typein .4s 1.7s forwards}
+.merge{position:relative;flex:1;min-height:270px}
+.merge .card.f{position:absolute;width:44%;left:28%;top:34%;animation:fly 1.3s cubic-bezier(.6,0,.3,1) forwards}
+.merge .card.f:nth-child(1){--fx:-62%;--fy:-120%}.merge .card.f:nth-child(2){--fx:0%;--fy:-150%}.merge .card.f:nth-child(3){--fx:62%;--fy:-120%}
+.one-card{position:absolute;left:50%;top:50%;width:min(330px,88%);transform:translate(-50%,-38%) scale(.8);opacity:0;animation:land .6s 1.15s forwards;border:2px solid var(--prim);background:var(--surface);border-radius:16px;padding:14px;box-shadow:0 14px 36px rgba(11,143,121,.18);display:flex;flex-direction:column;gap:8px}
+.one-card .id{font:700 18px var(--f-display);color:var(--prim)}
+.grades{display:flex;gap:6px;align-items:center;font-size:12.5px;color:var(--muted)}
+.grades span{width:26px;height:26px;border-radius:7px;display:grid;place-items:center;font-weight:800;border:1px solid var(--line);color:var(--muted)}
+.grades span.on{background:var(--prim);color:var(--surface);border-color:var(--prim);animation:pulse 1.6s 1.8s 2}
+.bridges{display:flex;flex-wrap:wrap;gap:6px}
+.bridges span{font:500 11.5px var(--f-mono);background:var(--prim-t);color:var(--prim);padding:2px 8px;border-radius:999px}
+.rulebox{border:2px dashed var(--cx);border-radius:14px;padding:12px;background:var(--cx-t);font-size:14px;display:flex;flex-direction:column;gap:6px}
+.calc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.metric{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.metric .k{font-size:12px;color:var(--muted)}
+.metric .v{font:700 22px var(--f-display);font-variant-numeric:tabular-nums}
+.months{display:flex;gap:5px}
+.months span{flex:1;text-align:center;font:600 11px var(--f-mono);padding:4px 0;border-radius:6px;background:var(--surface2);color:var(--muted);transition:background .3s,color .3s}
+.months span.y{background:var(--good-t);color:var(--good)}
+.result{align-self:center;font:700 20px var(--f-display);padding:10px 22px;border-radius:999px;background:var(--surface2);color:var(--muted);transition:all .5s}
+.result.done{background:var(--cx);color:var(--surface);transform:scale(1.04)}
+.chat{display:flex;flex-direction:column;gap:12px;flex:1;justify-content:center}
+.msg{display:flex;gap:10px;align-items:flex-end;opacity:0;transform:translateY(10px);animation:in .5s forwards}
+.msg.r{flex-direction:row-reverse}
+.av{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font:700 14px var(--f-display);color:#fff;background:var(--q)}
+.av.p{background:linear-gradient(135deg,var(--prim),var(--cert))}
+.bub{background:var(--surface);border:1px solid var(--line);border-radius:16px 16px 16px 4px;padding:10px 14px;font-size:15px;max-width:80%;box-shadow:0 4px 14px rgba(19,32,51,.07)}
+.msg.r .bub{border-radius:16px 16px 4px 16px;background:var(--q-t);border-color:transparent}
+.bub small{display:block;color:var(--muted);font-size:12px}
+.decide{align-self:center;display:flex;gap:8px;flex-wrap:wrap;justify-content:center;opacity:0;animation:in .5s 2.2s forwards}
+.chip{font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+.chip.q{border-color:var(--q);color:var(--q)}
+
+/* ---------- canonical model ---------- */
+.canon{padding:18px;display:grid;gap:18px}
+.canon-svg{width:100%;height:auto;display:block}
+.canon-svg text{font-family:var(--f-body)}
+.canon-svg .mono{font-family:var(--f-mono)}
+.naming{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.nr{border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:4px;background:var(--surface2);font-size:13.5px;color:var(--ink2)}
+.nr code{align-self:flex-start;background:var(--cert-t);color:var(--cert)}
+.nr s{color:var(--muted)}
+.inspire{display:grid;grid-template-columns:minmax(0,1fr) 120px minmax(0,1fr);gap:12px;align-items:center}
+.lanes{display:flex;flex-direction:column;gap:12px}
+.lane{border:1px solid var(--line);border-radius:14px;padding:10px 12px;background:var(--surface);display:flex;flex-direction:column;gap:8px}
+.lane h4{margin:0;font:700 14px var(--f-body);display:flex;gap:8px;align-items:center}
+.lane h4 i{width:10px;height:10px;border-radius:3px;background:var(--lc)}
+.pills{display:flex;flex-wrap:wrap;gap:6px}
+.pills span{font-size:12.5px;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--surface2);border:1px solid var(--line);animation:drift 4s ease-in-out infinite;animation-delay:calc(var(--i) * -.6s)}
+.funnel{display:grid;place-items:center;height:100%}
+.funnel svg{width:100%;height:220px}
+.outcome{border:2px solid var(--cert);border-radius:16px;padding:16px;background:var(--cert-t);display:flex;flex-direction:column;gap:8px}
+.outcome h3{font-size:20px;color:var(--ink)}
+.outcome p{font-size:14.5px;color:var(--ink2)}
+
+/* ---------- reference lists ---------- */
+.lists{padding:18px;display:grid;gap:18px}
+.xwalk{display:grid;grid-template-columns:minmax(0,1fr) 90px minmax(0,1fr);gap:10px;align-items:center}
+.raw{display:flex;flex-direction:column;gap:8px}
+.raw span{font-family:var(--f-mono);font-size:13px;background:var(--surface2);border:1px dashed var(--line);border-radius:8px;padding:6px 10px;display:flex;justify-content:space-between;gap:8px;opacity:0;animation:typein .4s forwards}
+.raw span small{color:var(--muted);font-family:var(--f-body)}
+.codebox{border:2px solid var(--cert);border-radius:14px;padding:14px;background:var(--surface);display:flex;flex-direction:column;gap:6px;opacity:0;transform:scale(.9);animation:pop .5s 1.4s forwards}
+.codebox .c{font:700 20px var(--f-mono);color:var(--cert)}
+.kinds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.kind{border:1px solid var(--line);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px;background:var(--surface);min-width:0}
+.kind .h{font:700 15px var(--f-display)}
+.kind .d{font-size:13.5px;color:var(--ink2)}
+.tree{font-family:var(--f-mono);font-size:12.5px;display:flex;flex-direction:column;gap:3px}
+.tree .g{font-weight:600;color:var(--ink)}
+.tree .l{padding-left:16px;color:var(--muted);position:relative}
+.tree .l::before{content:"└";position:absolute;left:2px;color:var(--line)}
+.kind .who{margin-top:auto;font-size:12px;color:var(--muted)}
+.never{display:flex;gap:10px;align-items:center;font-size:14.5px;color:var(--ink2);background:var(--surface2);border-radius:12px;padding:10px 14px}
+.never .old{font-family:var(--f-mono);text-decoration:line-through;color:var(--muted)}
+
+/* ---------- converge / localise ---------- */
+.zoom{padding:18px;display:grid;gap:16px}
+.zoom .toggle{align-self:start}
+.zt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
+.levels{display:flex;flex-direction:column;gap:10px}
+.lv{border-radius:14px;padding:12px 14px;border:1px solid var(--line);background:var(--surface2);transition:all .45s}
+.lv h4{margin:0 0 6px;font:700 15px var(--f-body);display:flex;justify-content:space-between;gap:8px}
+.lv h4 span{font:600 11px var(--f-mono);color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.lv .items{display:flex;flex-wrap:wrap;gap:6px}
+.lv .items span{font:600 12px var(--f-mono);padding:3px 8px;border-radius:7px;background:var(--surface);border:1px solid var(--line)}
+.lv.dim{opacity:.35;filter:saturate(.3)}
+.lv.focus{border-color:var(--prim);background:var(--prim-t)}
+.balance{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.side{border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.side.c{background:var(--cert-t)} .side.l{background:var(--prim-t)}
+.side h4{margin:0;font:700 16px var(--f-display)}
+.side ul{margin:0;padding-left:18px;font-size:14px;color:var(--ink2);display:flex;flex-direction:column;gap:4px}
+
+/* ---------- metadata ---------- */
+.meta{padding:18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:18px}
+.label-demo{display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:flex-start;padding-top:28px;min-height:380px;position:relative}
+.bare{font:700 54px var(--f-display);color:var(--ink);font-variant-numeric:tabular-nums}
+.bare-q{font-size:14px;color:var(--muted);text-align:center;max-width:30ch}
+.tagcloud{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;max-width:420px}
+.tagcloud span{font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--meta-t);color:var(--meta);border:1px solid color-mix(in srgb,var(--meta) 35%,transparent);opacity:0;transform:translateY(8px) scale(.9);transition:all .4s}
+.tagcloud span.on{opacity:1;transform:none}
+.tagcloud span b{color:var(--ink);font-weight:700}
+.agent{border:1px solid var(--line);border-radius:16px;background:var(--surface2);padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.agent .askq{display:flex;gap:10px;align-items:center}
+.agent .askq .b{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:8px 12px;font-size:15px;font-weight:600}
+.trace{display:flex;flex-direction:column;gap:8px}
+.tr{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start;opacity:.25;transition:opacity .4s}
+.tr.on{opacity:1}
+.tr .n{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;font:700 12px var(--f-mono);background:var(--surface);border:1px solid var(--line);color:var(--muted)}
+.tr.on .n{background:var(--meta);color:#fff;border-color:var(--meta)}
+.tr b{font-size:14.5px}
+.tr p{font-size:13.5px;color:var(--ink2)}
+.tr .md{font:500 11.5px var(--f-mono);color:var(--meta)}
+.final{border:2px solid var(--good);background:var(--good-t);border-radius:14px;padding:12px;font-size:14.5px;opacity:0;transition:opacity .5s}
+.final.on{opacity:1}
+.final small{display:block;color:var(--ink2);font-size:12.5px;margin-top:4px}
+.contrast{display:flex;gap:10px;font-size:13.5px;color:var(--ink2);background:var(--q-t);border-radius:12px;padding:10px 12px}
+.contrast b{color:var(--q)}
+
+/* ---------- shared, words, rules, quiz ---------- */
+.shared{padding:12px}
+.shared svg{width:100%;height:auto;display:block}
+.shared text{font-family:var(--f-body)}
+.words{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.w{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:6px}
+.w h3{font-size:17px}
+.w p{font-size:14.5px;color:var(--ink2)}
+.w .e{font-size:13.5px;color:var(--muted)}
+.rules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.rule{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.rule .big{font:700 19px var(--f-display);line-height:1.2}
+.rule p{font-size:14.5px;color:var(--ink2)}
+.quiz{padding:18px;display:grid;gap:14px}
+.qq{display:grid;gap:8px}
+.qq p{font-weight:700;font-size:16px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{border:1px solid var(--line);background:var(--surface2);border-radius:999px;padding:8px 14px;font-weight:700;font-size:14px;display:flex;gap:6px;align-items:center}
+.opts button i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.opts button.right{background:var(--good-t);border-color:var(--good);color:var(--good)}
+.opts button.wrong{background:var(--q-t);border-color:var(--q);color:var(--q)}
+.fb{font-size:14px;color:var(--ink2);min-height:1.4em}
+.score{font:700 16px var(--f-display)}
+footer{padding-block:36px 40px;color:var(--muted);font-size:13.5px;display:grid;gap:6px}
+
+@keyframes ping{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--sor) 60%,transparent)}100%{box-shadow:0 0 0 9px transparent}}
+@keyframes typein{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+@keyframes dash{to{stroke-dashoffset:-16}}
+@keyframes out{to{opacity:0;transform:translateY(-100%)}}
+@keyframes in{to{opacity:1;transform:none}}
+@keyframes pop{to{opacity:1;transform:scale(1)}}
+@keyframes fly{0%{transform:translate(var(--fx),var(--fy))}70%{opacity:1}100%{transform:translate(0,0) scale(.9);opacity:0}}
+@keyframes land{to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+@keyframes pulse{50%{transform:scale(1.18)}}
+@keyframes grow{to{width:100%}}
+@keyframes caret{50%{border-color:transparent}}
+@keyframes drift{50%{transform:translateY(-3px)}}
+
+@media (max-width:900px){
+  .stage,.sofia,.meta,.zt{grid-template-columns:1fr}
+  .scene{border-right:0;border-bottom:1px solid var(--line);min-height:470px;padding:16px}
+  .sc{inset:16px}
+  .who-card{border-right:0;border-bottom:1px solid var(--line)}
+  .naming,.kinds{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .inspire{grid-template-columns:1fr}
+  .funnel svg{height:90px;transform:rotate(90deg)}
+}
+@media (max-width:560px){
+  .metro .nm{font-size:10.5px}
+  .st .dot{width:26px;height:26px;border-width:4px}
+  .metro::before,.metro .fill{top:20px}
+  .row3,.calc,.naming,.kinds,.balance,.rules,.found,.xwalk{grid-template-columns:1fr}
+  .scene{min-height:600px}
+  .view{min-height:560px}
+  .ctrl .hint,.bar .who{display:none}
+  .bare{font-size:42px}
+  .xwalk .arrowcol{transform:rotate(90deg);height:60px;justify-self:center}
+}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.001s!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
+}
+</style>
+</head>
+<body>
+
+<header class="wrap hero">
+  <span class="eyebrow">EDP 360 · the value chain, explained simply</span>
+  <h1>From <em>system</em> to decision</h1>
+  <p class="lede">Every answer in EDP 360 is built in six steps. Data is born in a system, travels to the platform, is checked, is recognised as one real thing, is calculated with a written rule, and finally answers a question someone asked. A common language and good labels make it work for everyone, people and agents.</p>
+  <div class="linebox" aria-hidden="true">
+    <canvas id="heroCanvas"></canvas>
+    <div class="dirs"><span>We <b>plan</b> from the question, right to left ←</span><span>→ We <b>build</b> from the systems, left to right</span></div>
+  </div>
+  <nav class="toc" aria-label="On this page">
+    <a href="#sofia">Meet Sofia</a><a href="#steps">The six steps</a><a href="#canon">The canonical model</a><a href="#lists">Reference lists</a><a href="#local">Global and local</a><a href="#meta">Metadata and agents</a><a href="#words">The words</a><a href="#quiz">Check yourself</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <!-- ============ Sofia ============ -->
+  <section class="blk" id="sofia" aria-labelledby="h-sofia">
+    <span class="eyebrow">Why this matters</span>
+    <h2 id="h-sofia">Sofia does not know the data. That is fine.</h2>
+    <p class="sub">Sofia just joined a team in a business unit. Tomorrow it could be someone in a business line, or an agent. She needs to know if a client is still active. She does not know which system holds clients, what the fields mean, or who to ask.</p>
+    <div class="panel sofia">
+      <div class="who-card">
+        <span class="avatar" aria-hidden="true">S</span>
+        <h3>Sofia, analyst</h3>
+        <div class="facts">
+          <span>New in the business unit</span>
+          <span>Has never opened the CRM</span>
+          <span>Does not know the field names</span>
+          <span class="k">Knows her question</span>
+        </div>
+        <div class="toggle" role="group" aria-label="Show Sofia's day"><button id="s-without" aria-pressed="true">Without a shared model</button><button id="s-with" aria-pressed="false">With EDP 360</button></div>
+      </div>
+      <div class="view" aria-live="polite">
+        <div class="vw on" id="v-without"></div>
+        <div class="vw" id="v-with"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ the six steps ============ -->
+  <section class="blk" id="steps" aria-labelledby="h-steps">
+    <span class="eyebrow">The value chain</span>
+    <h2 id="h-steps">One answer, six steps</h2>
+    <p class="sub">Follow one real question from the systems to the decision. Choose a client or a vehicle.</p>
+    <div class="bar"><div class="barin">
+      <div class="seg" role="group" aria-label="Choose an example">
+        <button id="b-client" aria-pressed="true" data-story="client"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21V7l9-4 9 4v14"/><path d="M9 21v-6h6v6"/></svg>Client360</button>
+        <button id="b-vehicle" aria-pressed="false" data-story="vehicle"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 13l2-6h11l3 6"/><rect x="2" y="13" width="20" height="5" rx="2"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Vehicle360</button>
+      </div>
+      <p class="who" id="who"></p>
+    </div></div>
+    <div class="journey">
+      <div class="metro" id="metro" role="tablist" aria-label="Steps"><div class="fill" id="fill"></div></div>
+      <div class="stage">
+        <div class="scene" id="scene" aria-live="polite"></div>
+        <div class="explain" id="explain"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ canonical model ============ -->
+  <section class="blk" id="canon" aria-labelledby="h-canon">
+    <span class="eyebrow">Step 3, up close</span>
+    <h2 id="h-canon">The canonical model: one common language</h2>
+    <p class="sub">Every system names things its own way. The canonical model gives each business thing one name, one shape and one meaning, the same in every country and business line. Each system is translated into it once.</p>
+    <div class="panel canon">
+      <svg class="canon-svg" viewBox="0 0 980 330" role="img" aria-label="Four systems name the client differently; the canonical Client entity gives one name to each field">
+        <g font-size="13">
+          <g id="canonSrc"></g>
+          <path class="flow" d="M250 49 C 420 49, 450 120, 600 120" stroke="var(--cert)" stroke-width="2.5" fill="none"/>
+          <path class="flow" d="M250 129 C 420 129, 450 150, 600 150" stroke="var(--cert)" stroke-width="2.5" fill="none"/>
+          <path class="flow" d="M250 209 C 420 209, 450 185, 600 185" stroke="var(--cert)" stroke-width="2.5" fill="none"/>
+          <path class="flow" d="M250 289 C 420 289, 450 215, 600 215" stroke="var(--cert)" stroke-width="2.5" fill="none"/>
+          <text x="425" y="34" text-anchor="middle" font-size="12" fill="var(--muted)">translated once, per system</text>
+          <g id="canonCard" transform="translate(600,40)"></g>
+        </g>
+      </svg>
+      <div class="naming">
+        <div class="nr"><code>client_status</code><span>A name reads on its own. <s>status</s> alone means nothing.</span></div>
+        <div class="nr"><code>client_ref</code><span>Ends with <b>_ref</b>: it points to another entity of the model.</span></div>
+        <div class="nr"><code>crm_client_key</code><span>Ends with <b>_key</b>: an ID that comes from outside.</span></div>
+        <div class="nr"><code>signed_date</code><span>Dates end with <b>_date</b>, timestamps with <b>_at</b>. Yes/no fields start with <b>is_</b>.</span></div>
+      </div>
+      <div>
+        <h3 style="font-size:20px;margin-bottom:6px">Inspired by the best. Owned by Edenred.</h3>
+        <p class="muted" style="max-width:70ch">We do not invent what the world already agreed on. We take standards as they are, learn from our own programs, and study how leading software models the same things. Then we write it in Edenred words, so no vendor decides our language.</p>
+      </div>
+      <div class="inspire">
+        <div class="lanes">
+          <div class="lane" style="--lc:var(--cert)"><h4><i></i>International standards, used as they are</h4>
+            <div class="pills" id="pStd"></div></div>
+          <div class="lane" style="--lc:var(--q)"><h4><i></i>Our own programs</h4>
+            <div class="pills" id="pProg"></div></div>
+          <div class="lane" style="--lc:var(--int)"><h4><i></i>Leading software we learn from</h4>
+            <div class="pills" id="pSoft"></div></div>
+        </div>
+        <div class="funnel" aria-hidden="true">
+          <svg viewBox="0 0 120 220"><path class="flow" d="M5 30 C 60 30, 60 110, 115 110" stroke="var(--cert)" stroke-width="3" fill="none"/><path class="flow" d="M5 110 H115" stroke="var(--q)" stroke-width="3" fill="none"/><path class="flow" d="M5 190 C 60 190, 60 110, 115 110" stroke="var(--int)" stroke-width="3" fill="none"/></svg>
+        </div>
+        <div class="outcome">
+          <span class="eyebrow" style="color:var(--cert)">The result</span>
+          <h3>One model, in Edenred words</h3>
+          <p><span data-v="entities"></span> entities, each with one name, one System of Record and one owner. A standard's own codes are kept as they are. A vendor's name never becomes the name of our data: when a system changes, the model does not.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ reference lists ============ -->
+  <section class="blk" id="lists" aria-labelledby="h-lists">
+    <span class="eyebrow">The values inside the fields</span>
+    <h2 id="h-lists">Reference lists: codes, not free text</h2>
+    <p class="sub">Each system writes the same value in its own way. A reference list gives each value one code, with a label people can read. Each system's own values are mapped to the code once.</p>
+    <div class="panel lists">
+      <div class="xwalk">
+        <div class="raw" id="rawvals"></div>
+        <svg class="arrowcol" viewBox="0 0 90 160" aria-hidden="true"><path class="flow" d="M0 20 C 45 20, 45 80, 90 80 M0 60 C 45 60, 45 80, 90 80 M0 100 C 45 100, 45 80, 90 80 M0 140 C 45 140, 45 80, 90 80" stroke="var(--cert)" stroke-width="2.5" fill="none"/></svg>
+        <div class="codebox" id="codebox"></div>
+      </div>
+      <div class="kinds" id="kinds"></div>
+      <div class="never" id="never"></div>
+    </div>
+  </section>
+
+  <!-- ============ global and local ============ -->
+  <section class="blk" id="local" aria-labelledby="h-local">
+    <span class="eyebrow">Convergence, without a straitjacket</span>
+    <h2 id="h-local">The same where it helps. Local where it matters.</h2>
+    <p class="sub">The canonical model does not erase local needs. It makes us converge where it creates value: one meaning, one ID, comparable figures. It leaves room for what is truly local: national identifiers, local tariffs, local rules. Zoom in to see both at once.</p>
+    <div class="panel zoom">
+      <div class="toggle" role="group" aria-label="Zoom level"><button data-z="0" aria-pressed="true">Group</button><button data-z="1" aria-pressed="false">Business line</button><button data-z="2" aria-pressed="false">Business unit</button></div>
+      <div class="zt">
+        <div class="levels" id="levels">
+          <div class="lv" data-l="0"><h4>Group <span>the same everywhere</span></h4><div class="items" id="z0"></div></div>
+          <div class="lv" data-l="1"><h4>Business line <span>its own instance</span></h4><div class="items" id="z1"></div></div>
+          <div class="lv" data-l="2"><h4>Business unit <span>a country takes it up</span></h4><div class="items" id="z2"></div></div>
+        </div>
+        <div class="balance">
+          <div class="side c"><h4>We converge</h4><ul><li>One name and one meaning for each entity</li><li>One Edenred ID for each client and vehicle</li><li>Group lists and group frames</li><li>Naming rules and quality rules</li><li>Metadata on everything</li></ul></div>
+          <div class="side l"><h4>We localise</h4><ul><li>National codes beneath a group frame</li><li>Local lists, mapped once</li><li>One instance per business line</li><li>Thresholds set by the business line</li><li>Local fields kept, not forced in</li></ul></div>
+        </div>
+      </div>
+      <p class="muted" id="zcap" style="font-size:14.5px"></p>
+    </div>
+  </section>
+
+  <!-- ============ metadata ============ -->
+  <section class="blk" id="meta" aria-labelledby="h-meta">
+    <span class="eyebrow">The label on every piece of data</span>
+    <h2 id="h-meta">Metadata: the data about the data</h2>
+    <p class="sub">A number alone means nothing. Metadata says what it is, where it comes from, how fresh it is, who owns it and how far you can trust it. It is what lets Sofia, or an agent, use data they have never seen before.</p>
+    <div class="panel meta">
+      <div class="label-demo">
+        <span class="bare" id="bare">95%</span>
+        <span class="bare-q" id="bareq">What is this? Can I use it?</span>
+        <div class="tagcloud" id="tags"></div>
+        <button class="btn" id="relabel">Show the labels again</button>
+      </div>
+      <div class="agent">
+        <span class="eyebrow" style="color:var(--meta)">An agent, using only metadata</span>
+        <div class="askq"><span class="av" style="background:var(--meta)">S</span><span class="b">Is Grupo Herrera still active?</span></div>
+        <div class="trace" id="trace"></div>
+        <div class="final" id="final"></div>
+        <div class="contrast"><span>⚠</span><span><b>Without metadata, the agent guesses.</b> It finds <code>status = live</code> in the CRM and says "active". But "live" only means a contract exists. Active means the client orders and its people use the cards.</span></div>
+        <button class="btn" id="replay" style="align-self:flex-start">Replay the agent</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ shared ============ -->
+  <section class="blk" aria-labelledby="h-shared">
+    <span class="eyebrow">Why it saves time</span>
+    <h2 id="h-shared">Built once, used twice</h2>
+    <p class="sub">The same payments feed both examples. The card transaction is recognised once, as one primary asset. Client360 uses it to see if people use their cards. Vehicle360 uses it to count fuel. Nobody builds it a second time.</p>
+    <div class="panel shared">
+      <svg viewBox="0 0 900 230" role="img" aria-label="One Transaction primary asset feeds both Client360 and Vehicle360">
+        <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--prim)"/></marker></defs>
+        <rect x="20" y="85" width="170" height="60" rx="12" fill="var(--sor-t)" stroke="var(--sor)" stroke-width="2"/>
+        <text x="105" y="111" text-anchor="middle" font-size="15" font-weight="700" fill="var(--ink)">Transaction</text>
+        <text x="105" y="131" text-anchor="middle" font-size="12" fill="var(--muted)">processing system</text>
+        <path class="flow" d="M190 115 H330" stroke="var(--int)" stroke-width="4" fill="none"/>
+        <rect x="330" y="72" width="230" height="86" rx="16" fill="var(--prim-t)" stroke="var(--prim)" stroke-width="2.5"/>
+        <text x="445" y="104" text-anchor="middle" font-size="12" font-weight="700" fill="var(--prim)" letter-spacing="1">PRIMARY ASSET</text>
+        <text x="445" y="128" text-anchor="middle" font-size="19" font-weight="700" fill="var(--ink)">Transaction</text>
+        <text x="445" y="148" text-anchor="middle" font-size="12" fill="var(--muted)">built once</text>
+        <path class="flow" d="M560 100 C640 100 640 50 720 50" stroke="var(--prim)" stroke-width="4" fill="none" marker-end="url(#arr)"/>
+        <path class="flow" d="M560 130 C640 130 640 180 720 180" stroke="var(--prim)" stroke-width="4" fill="none" marker-end="url(#arr)"/>
+        <rect x="724" y="22" width="160" height="58" rx="12" fill="var(--q-t)" stroke="var(--q)" stroke-width="2"/>
+        <text x="804" y="47" text-anchor="middle" font-size="15" font-weight="700" fill="var(--ink)">Client360</text>
+        <text x="804" y="66" text-anchor="middle" font-size="12" fill="var(--muted)">do people use the cards?</text>
+        <rect x="724" y="152" width="160" height="58" rx="12" fill="var(--q-t)" stroke="var(--q)" stroke-width="2"/>
+        <text x="804" y="177" text-anchor="middle" font-size="15" font-weight="700" fill="var(--ink)">Vehicle360</text>
+        <text x="804" y="196" text-anchor="middle" font-size="12" fill="var(--muted)">how much fuel per vehicle?</text>
+      </svg>
+    </div>
+  </section>
+
+  <section class="blk" id="words" aria-labelledby="h-words">
+    <span class="eyebrow">The words, one line each</span>
+    <h2 id="h-words">Sixteen words to know</h2>
+    <p class="sub">The same words are used in every country and every team.</p>
+    <div class="words" id="wordgrid"></div>
+  </section>
+
+  <section class="blk" aria-labelledby="h-rules">
+    <span class="eyebrow">Remember these</span>
+    <h2 id="h-rules">Four rules</h2>
+    <div class="rules">
+      <div class="rule" style="--c:var(--q)"><span class="big">Start from the question</span><p>We never collect data "just in case". A real question decides which data we need, how fresh it must be, and who owns the answer.</p></div>
+      <div class="rule" style="--c:var(--sor)"><span class="big">One System of Record for each kind of data</span><p>Each kind of data has one home, per business line. If two systems disagree, the System of Record wins. The platform reads it and never writes back.</p></div>
+      <div class="rule" style="--c:var(--cert)"><span class="big">Converge by default, localise by exception</span><p>Use the group's names, IDs and lists. Add local detail beneath them when the country really needs it, and map it once.</p></div>
+      <div class="rule" style="--c:var(--meta)"><span class="big">No data without its label</span><p>Every piece of data carries its meaning, owner, source, freshness and trust level. That is how people and agents use it safely.</p></div>
+    </div>
+  </section>
+
+  <section class="blk" id="quiz" aria-labelledby="h-quiz">
+    <span class="eyebrow">Check yourself</span>
+    <h2 id="h-quiz">Which idea is it?</h2>
+    <div class="panel quiz" id="quizbox"></div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Built from the EDP 360 canonical model, <span data-v="version"></span>. The questions, systems, entities, lists, rules, standards and grades are the model's own. Company names, IDs, field names of systems and numbers are invented examples.</p>
+  <p>Use ← and → to move between steps. Press the space bar to play or pause.</p>
+</footer>
+
+<script>
+(() => {
+const STEPS = [
+  {k:'sor',  n:'System of Record', short:'System', ico:'M4 6h16v12H4z M4 10h16 M8 14h3'},
+  {k:'int',  n:'Integration',      short:'Integration', ico:'M3 12h13 M12 7l5 5-5 5 M20 5v14'},
+  {k:'cert', n:'Certified entity', short:'Certified', ico:'M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z M8.5 12l2.5 2.5 4.5-5'},
+  {k:'prim', n:'Primary asset',    short:'Primary', ico:'M12 3a4 4 0 110 8 4 4 0 010-8z M4 21c1-4 4.5-6 8-6s7 2 8 6'},
+  {k:'cx',   n:'Complex asset',    short:'Complex', ico:'M5 4h14v16H5z M8 8h8 M8 12h8 M8 16h4'},
+  {k:'q',    n:'Question',         short:'Question', ico:'M4 5h16v11H9l-5 4z M10 9.5a2 2 0 113 1.7c-.6.3-1 .8-1 1.3'}
+];
+const LIKE = {
+  sor:  ['the town hall', 'Your birth is written in one register, at one town hall. Other offices keep copies, but corrections are made only at the town hall.'],
+  int:  ['the delivery van', 'It brings a copy of the data to the platform, every day or within minutes. It never changes the original.'],
+  cert: ['the translator and the inspector', 'Every system writes the same thing differently. Here, everything gets the same names from the canonical model, and each record is checked.'],
+  prim: ['the family tree', 'Many records, in many systems, are about the same real client. We put them together, under one ID.'],
+  cx:   ['the recipe', 'A written rule, with a named owner. Anyone who follows it gets the same result.'],
+  q:    ['the order at the counter', 'Someone needs to decide something. We start here, and plan backwards to the systems.']
+};
+const ONE = {
+  sor:  'The one system where a kind of data is first written and corrected.',
+  int:  'How the data travels from the system to the platform: once a day, or within minutes.',
+  cert: 'Each record is translated into our common language, the canonical model, and checked. One kind of record is called an entity.',
+  prim: 'Records from different systems are recognised as one real thing: one client, one vehicle. It gets one unique ID.',
+  cx:   'The answer, calculated with a written business rule and a named owner.',
+  q:    'The decision a person must take. Every answer starts here.'
+};
+const VC = {"meta":{"version":"V1 Baseline","date":"2026-11-28"},"counts":{"entities":95,"group_references":21,"lists":116,"systems_of_record":39,"questions":51,"canonical_entities":74},"stories":{"client":{"label":"Client360","who":"<b>Anna<\/b>, account manager, prepares the yearly review of <b>Grupo Herrera<\/b>, an invented client.","sys":[{"n":"Sales","rec":["Account: Grupo Herrera SA","Tax ID: GHE850101AB1","Segment: Key"]},{"n":"Order capture","rec":["Customer: GRUPO HERRERA","Order 4410 · 3 Oct","Meal cards · 1,240"]},{"n":"Transaction processing","rec":["Client code: C-4410","Card payments, Oct","1,180 cards used"]}],"pipes":[["every change","within minutes"],["its own pace","to set at SCOPE"],["every change","within minutes"]],"cert":[{"e":"Client","f":[["Account","legal_name"],["Segment","client_segment"]]},{"e":"Sales Order","f":[["Customer","client_ref"],["Order 4410","sales_order_number"]]},{"e":"Transaction","f":[["Client code","client_program_ref"],["Card payments","transaction_type"]]}],"prim":{"id":"Edenred client ID 000184","anchor":"Anchored on: Tax identifier","grade":"A","gradeWhy":"Tax identifier verified against the official register, or by a business verification marked Verified","bridges":["CRM record","Core Issuing & Payments client ID","Platform client code"]},"cx":{"name":"Active client status","rule":["Two signals, both required, in each month of the window.","The client orders again and again: a load or an order every month.","Its people use what it buys: purchases, redemptions or fill-ups, counted per client, never per person."],"owner":"Business-line data owner, Benefits & Engagement","kind":"client"},"q":{"initials":"A","who":"Country GM, account manager","ask":"Is the client still active?","answer":"Yes. It orders every month, and 95% of its employees used their card.","decision":"Where the retention team spends the quarter","fresh":"Needed once a month"},"ex":{"sor":"Three systems know Grupo Herrera. Each one writes its name in its own way.","int":"Each system sends its data at the pace the questions need.","cert":"\"Account\", \"Customer\" and \"Client code\" all become one entity: the Client.","prim":"Eight records in two CRM organisations, billing and the card platform become one client.","cx":"August, September and October: orders every month. 1,180 of 1,240 employees used their card.","q":"Anna gets her answer before the review, with the rule and the owner behind it."},"calc":"client"},"vehicle":{"label":"Vehicle360","who":"<b>Marco<\/b>, fleet manager, looks for the vehicles that cost the most per km.","sys":[{"n":"Fleet management","rec":["Vehicle: Pickup","Plate: ABC1C34","Depot: North"]},{"n":"Transaction processing","rec":["Card 7781","Fill-up: 62 L diesel","€98.40 · 14 Sep"]},{"n":"Telematics","rec":["Device T-22","Linked to: Pickup","2,860 km in Sept"]}],"pipes":[["its own pace","to set at SCOPE"],["every change","within minutes"],["every change","within minutes"]],"cert":[{"e":"Vehicle","f":[["Plate","registration_plate"],["Pickup","vehicle_class"]]},{"e":"Transaction","f":[["Fill-up","transaction_type"],["Card 7781","card_ref"]]},{"e":"Telematics Device","f":[["Device T-22","telematics_device_id"],["Linked to","vehicle_ref"]]}],"prim":{"id":"Edenred Vehicle ID 004521","anchor":"Anchored on: VIN, then the national registry number; until then, the plate with two stable facts","grade":"C","gradeWhy":"Plate (dated, country and state) plus two of: client legal entity, cost centre, technical profile, telematics device, contract line","bridges":["Fuel card","Telematics device","Plate (dated)"]},"cx":{"name":"Energy cost per km","rule":["Energy cost per vehicle and month divided by trusted distance.","Certified only where telematics covers the period; absolute cost is published for the rest (coverage rule)."],"owner":"Business-line data owner, Mobility","kind":"vehicle"},"q":{"initials":"M","who":"Fleet manager","ask":"What does each vehicle cost me per km?","answer":"Pickup 004521 has the highest cost per km in the fleet: €1.20 for energy alone.","decision":"Which vehicles to review","fresh":"Needed once a month"},"ex":{"sor":"Three systems know the pickup: by its plate, by its fuel card, by its telematics device.","int":"Each system sends its data at the pace the questions need.","cert":"A fill-up becomes a Transaction, the van a Vehicle, the box a Telematics Device.","prim":"Card 7781, plate ABC1C34 and device T-22 are the same pickup — one vehicle.","cx":"€3,420 of energy in September ÷ 2,860 km of trusted distance = €1.20 per km.","q":"Marco sees the pickup at the top of his list, and why."},"calc":"vehicle"}},"canon":{"entity":"Client","fields":[["client_id","Edenred identifier"],["legal_entity_ref","The Legal Entity it is…"],["legal_name","Registered name"],["country","Country scope"],["business_line","Business line scope"],["client_segment","SME · Middle Market · K…"],["company_size_tier","Micro · small · medium…"]],"sources":[["Salesforce · Account","Name · BillingCountry","Tax_ID__c · Segment__c"],["Oracle ERP · Customer","PARTY_NAME · TAX_REF","CUST_STATUS"],["Zuora · Billing account","accountName · status","crmId"],["Card platform · Client","client_code · company","state"]]},"inspire":{"standards":["ISO 3166","ISO 4217","ISO 20022","ISO 8583","ISO 18245","ISO 3779","OCPI","OCPP","EN 16931","GS1"],"programs":["Summit","Smarter"],"software":["Salesforce","Oracle Cloud ERP","Zuora","Jira","Confluence & SharePoint · Microsoft 365","Workday","Genesys","Medallia"]},"lists":{"mapping":{"list":"Client segment","code":"KEY_ACCOUNT","label":"Key Account","others":["SME","MIDDLE_MARKET"],"valid_from":"2026-11-28","raw":[["Key acct","CRM"],["KA","billing"],["GRAND COMPTE","card platform"],["key account","spreadsheet"]]},"group_list":{"name":"Client segment","codes":["SME","MIDDLE_MARKET","KEY_ACCOUNT"]},"group_frame":{"name":"Payment method","parent":"TRANSFER","parent_label":"transfer","children":[["BR_PIX","Pix (instant transfer)"],["MX_SPEI","SPEI (interbank transfer)"],["EU_SEPA_CT","SEPA credit transfer"],["EU_SEPA_INST","SEPA instant credit transfer"]],"standard":"ISO 20022 payment method codes"},"local_list":{"name":"Energy tariffs, time-of-use prices, grid fees","standard":"OCPI Tariffs","codes":["ENERGY","FLAT","PARKING_TIME","TIME"]},"whole":[["ISO 3166-1 alpha-2",249,"Country"],["ISO 4217",181,"Currency"],["ISO 18245",995,"Merchant category"]],"retired_example":"SILVER"},"zoom":{"frame_list":"Tax-identifier type","group":["VAT_NUMBER","COMPANY_REGISTER_NUMBER","TAX_NUMBER"],"national":["CNPJ","RFC","CUIT","SIREN","SIRET (establishment)","Enterprise number (KBO/BCE)"],"reasons":["LOST","CANCELLED","NOT_RENEWED","BLOCKED"]},"sofia":{"answer":"Active client status","question":"Is the client still active?","meaning":"The client orders every month and its people use the cards.","not":"Client status \"live\": a contract exists.","owner":"Business-line data owner, Benefits & Engagement","fresh":"Once a month, before the account review","sources":["Order capture","Program & card management (issuing)","Sales","Transaction processing"],"bl":"Benefits & Engagement","label":"example label C, local use"}};   // read from the model by tools/valuechain.py
+const STORIES = VC.stories;
+const SF = VC.sofia;
+function foundHTML(){
+  const kv = (k, v) => `<div class="kv"><span>${esc(k)}</span><span>${esc(v)}</span></div>`;
+  return `<div class="ttl"><b>${esc(SF.answer)}</b><span class="badge">Answer · ${esc(SF.label)}</span></div>`
+    + kv('What it means', SF.meaning) + kv('Not the same as', SF.not) + kv('Owner', SF.owner) + kv('Fresh', SF.fresh)
+    + kv('Comes from', SF.sources.join(' · ')) + kv('Applies to', SF.bl);
+}
+const WORDS = [
+  ['sor','System of Record','The one system where a kind of data is first written and corrected.','The Sales system for clients.'],
+  ['int','Integration','How data travels from a system to the platform, and how often.','Card payments: within minutes.'],
+  ['cert','Canonical model','Our common language: one name, shape and meaning for each business thing.','"Account" and "Customer" both become Client.'],
+  ['cert','Entity','One kind of business thing in the canonical model.','Client, Vehicle, Transaction.'],
+  ['cert','Certified','Data in our common language, checked one system at a time.','A record with a valid tax identifier.'],
+  ['meta','Certification score','A trust label from A to E. Each use says the score it needs.','C: fine to analyse inside the company.'],
+  ['cert','Reference list','A shared list of codes, each with a readable label.','Client segment: SME, Middle Market, Key Account.'],
+  ['cert','Group frame','The top of a list set by the Group, with local values beneath.','Transfer, with Pix and SEPA beneath it.'],
+  ['prim','Primary asset','One real thing, recognised across all systems.','One client, not eight records.'],
+  ['prim','Unique ID','The one ID that stays with the real thing.','Edenred client ID 000184.'],
+  ['prim','Identity grade','How sure we are that records are the same thing: A to D.','A: tax ID checked at the register.'],
+  ['prim','Bridge','A dated link between our ID and a key in a system.','Our client ↔ the CRM record.'],
+  ['cx','Complex asset','An answer, calculated with a written rule and a named owner.','Active client status.'],
+  ['q','Question','The decision a person must take. Everything starts here.','Is the client still active?'],
+  ['q','360','All the answers about one subject, in one place.','Client360, Vehicle360.'],
+  ['meta','Metadata','The label on the data: meaning, owner, source, freshness, trust.','"95%: share of users, owned by the business line, as of 31 Oct."']
+];
+const QUIZ = [
+  ['"Customer" in one system and "Account" in another both become "Client".', 'cert', 'One name for everyone: the canonical model, at the Certified step.'],
+  ['"Card 7781", "plate ABC1C34" and "device T-22" are found to be the same pickup.', 'prim', 'Records recognised as one real thing: a primary asset.'],
+  ['"KA", "Key acct" and "GRAND COMPTE" all become the code KEY_ACCOUNT.', 'cert', 'A reference list gives one code to each value. Lists belong to the canonical model.'],
+  ['An agent checks the owner, freshness and trust label before it answers.', 'meta', 'That is metadata: the label on the data.'],
+  ['The rule "orders every month and people use their cards" is written down, with an owner.', 'cx', 'A calculated answer with a written rule: a complex asset.'],
+  ['A fleet manager wants to know which vehicles to review.', 'q', 'A decision a person must take: a question.']
+];
+const QOPTS = [{k:'sor',n:'System of Record'},{k:'cert',n:'Canonical model'},{k:'prim',n:'Primary asset'},{k:'cx',n:'Complex asset'},{k:'q',n:'Question'},{k:'meta',n:'Metadata'}];
+
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const C = k => `var(--${k})`, CT = k => `var(--${k}-t)`;
+const ICO = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
+const onView = (el, fn) => { if (!('IntersectionObserver' in window)) { fn(); return; } const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { fn(); io.disconnect(); } }), {threshold:.35}); io.observe(el); };
+
+/* ---------- Sofia ---------- */
+const WITHOUT = [
+  ['Which system has the clients?', 'asks IT'], ['Is "Account" the same as "Customer"?', 'asks the CRM team'],
+  ['What does status 3 mean?', 'asks billing'], ['Is this figure from last month or today?', 'asks a colleague'],
+  ['Can I share this with the business line?', 'asks the data owner, if she can find them']
+];
+$('#v-without').innerHTML = `<div class="asks">${WITHOUT.map((a, i) => `<div class="ask" style="animation-delay:${i * .55}s"><span class="av" style="width:32px;height:32px;font-size:12px">S</span><div><div class="b">${esc(a[0])}</div><div class="to">${esc(a[1])}</div></div></div>`).join('')}</div>
+  <div class="clock"><span>⏱</span><span class="bar2"><i></i></span><span>2 weeks, 5 people</span></div>`;
+$('#v-with').innerHTML = `<div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="typed" id="typed"></span></div>
+  <div class="found">${foundHTML()}</div>
+  <div class="done-time">✓ <span>Found in 2 minutes, without asking anyone</span></div>`;
+function typeIt(){ const t = $('#typed'), s = 'is the client still active'; t.textContent = ''; if (RM) { t.textContent = s; return; } let i = 0; const step = () => { t.textContent = s.slice(0, ++i); if (i < s.length) setTimeout(step, 45); }; step(); }
+function sofia(which){
+  ['without','with'].forEach(k => { $('#s-' + k).setAttribute('aria-pressed', k === which); const v = $('#v-' + k); v.classList.toggle('on', k === which);
+    if (k === which) { const h = v.innerHTML; v.innerHTML = ''; void v.offsetWidth; v.innerHTML = h; } });
+  if (which === 'with') typeIt();
+}
+$('#s-without').onclick = () => sofia('without');
+$('#s-with').onclick = () => sofia('with');
+let sofiaTimer = null;
+onView($('#sofia'), () => { sofia('without'); if (!RM) sofiaTimer = setTimeout(() => sofia('with'), 5200); });
+['#s-without', '#s-with'].forEach(s => $(s).addEventListener('click', () => clearTimeout(sofiaTimer)));
+
+/* ---------- six steps ---------- */
+let story = 'client', step = 0, playing = false, timer = null, countT = [];
+try { const s = localStorage.getItem('vc-story'); if (STORIES[s]) story = s; } catch(e) {}
+$('#metro').insertAdjacentHTML('beforeend', STEPS.map((s, i) =>
+  `<button class="st" role="tab" data-i="${i}" style="--c:${C(s.k)}" aria-label="Step ${i + 1}: ${s.n}"><span class="dot">${i + 1}</span><span class="nm">${s.short}</span></button>`).join(''));
+$('#metro').addEventListener('click', e => { const b = e.target.closest('.st'); if (b) { stop(); go(+b.dataset.i); } });
+
+function scenes(S){
+  const sys = S.sys.map(x => `<div class="sys"><h4><i></i>${esc(x.n)}</h4><div class="rec">${x.rec.map(r => `<span>${esc(r)}</span>`).join('')}</div></div>`).join('');
+  const pipes = `<svg class="pipes" viewBox="0 0 520 280" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+    ${S.sys.map((x, i) => { const y = 40 + i * 100; return `
+      <rect x="6" y="${y - 24}" width="150" height="48" rx="10" fill="var(--surface)" stroke="var(--sor)" stroke-width="2"/>
+      <text x="81" y="${y + 5}" text-anchor="middle" font-weight="700">${esc(x.n.length > 20 ? x.n.slice(0, 19) + '…' : x.n)}</text>
+      <path id="p${i}" class="flow" d="M156 ${y} C 250 ${y}, 270 140, 352 140" stroke="var(--int)" stroke-width="3.5" fill="none"/>
+      <text class="lbl" x="${i === 1 ? 220 : 210}" y="${i === 0 ? y - 8 : i === 1 ? y - 10 : y + 20}">${esc(S.pipes[i][0])} · ${esc(S.pipes[i][1])}</text>
+      ${RM ? '' : `<circle r="6" fill="var(--int)"><animateMotion dur="${1.6 + i * .5}s" repeatCount="indefinite"><mpath href="#p${i}"/></animateMotion></circle>`}`; }).join('')}
+      <rect x="352" y="96" width="160" height="88" rx="16" fill="var(--int-t)" stroke="var(--int)" stroke-width="2.5"/>
+      <text x="432" y="133" text-anchor="middle" font-weight="700" font-size="16" fill="var(--ink)">EDP 360</text>
+      <text x="432" y="155" text-anchor="middle" font-size="12" fill="var(--muted)">a copy, read only</text>
+      <text x="260" y="272" text-anchor="middle" font-size="12" fill="var(--q)">✕ never writes back to a system</text></svg>`;
+  const cert = S.cert.map((c, i) => `<div class="card"><div class="src">${esc(S.sys[i].n)}</div>
+      ${c.f.map((f, j) => `<div class="fld"><span class="swap"><span class="a">${esc(f[0])}</span><span class="b">${esc(f[1])}</span></span><span class="ok" style="animation-delay:${1.5 + j * .2 + i * .15}s">✓</span></div>`).join('')}
+      <span class="etag">Entity: ${esc(c.e)}</span></div>`).join('');
+  const P = S.prim;
+  const prim = `<div class="merge">${S.sys.map(x => `<div class="card f"><div class="src">${esc(x.n)}</div>${esc(x.rec[0])}</div>`).join('')}
+      <div class="one-card"><span class="eyebrow" style="color:var(--prim)">Primary asset · one ${S.cx.kind}</span><span class="id">${esc(P.id)}</span>
+        <span class="muted" style="font-size:13.5px">${esc(P.anchor)}</span>
+        <div class="grades">Identity grade ${['A','B','C','D'].map(g => `<span class="${g === P.grade ? 'on' : ''}">${g}</span>`).join('')}</div>
+        <span style="font-size:12.5px;color:var(--ink2)">${esc(P.gradeWhy)}</span>
+        <div class="bridges">${P.bridges.map(b => `<span>↔ ${esc(b)}</span>`).join('')}</div></div></div>`;
+  const X = S.cx;
+  const calc = X.kind === 'client'
+    ? `<div class="calc"><div class="metric"><span class="k">Orders, each month</span><div class="months"><span data-m>Aug</span><span data-m>Sep</span><span data-m>Oct</span></div></div>
+        <div class="metric"><span class="k">People who used their card</span><span class="v"><span data-count="1180">0</span> / 1,240</span></div>
+        <div class="metric"><span class="k">Share of users</span><span class="v"><span data-count="95">0</span>%</span></div></div><div class="result" data-res>Active client</div>`
+    : `<div class="calc"><div class="metric"><span class="k">Energy in September</span><span class="v">€<span data-count="3420">0</span></span></div>
+        <div class="metric"><span class="k">Trusted distance</span><span class="v"><span data-count="2860">0</span> km</span></div>
+        <div class="metric"><span class="k">Energy cost per km</span><span class="v">€<span data-count="1.20" data-dec="2">0</span></span></div></div><div class="result" data-res>€1.20 per km</div>`;
+  const cx = `<div class="rulebox"><span class="eyebrow" style="color:var(--cx)">Written rule · ${esc(X.name)}</span>${X.rule.map(r => `<span>${esc(r)}</span>`).join('')}<span class="muted" style="font-size:12.5px">Owner: ${esc(X.owner)}</span></div>${calc}`;
+  const Q = S.q;
+  const q = `<div class="chat"><div class="msg"><span class="av">${esc(Q.initials)}</span><div class="bub"><small>${esc(Q.who)}</small>${esc(Q.ask)}</div></div>
+      <div class="msg r" style="animation-delay:1s"><span class="av p">360</span><div class="bub"><small>${esc(S.label)}</small>${esc(Q.answer)}</div></div>
+      <div class="decide"><span class="chip q">Decision: ${esc(Q.decision)}</span><span class="chip">${esc(Q.fresh)}</span><span class="chip">Rule and owner known</span></div></div>`;
+  return [`<div class="row3">${sys}</div><p class="cap"><b>Three systems, three ways</b> to write the same ${S.cx.kind}. Each is the System of Record for its kind of data.</p>`, pipes,
+    `<div class="row3">${cert}</div><p class="cap">Old names become <b>the canonical model's names</b>. Each record is <b>checked</b>.</p>`, prim, cx, q];
+}
+function render(){
+  const S = STORIES[story];
+  $('#who').innerHTML = S.who;
+  ['client','vehicle'].forEach(k => $('#b-' + k).setAttribute('aria-pressed', k === story));
+  $('#scene').innerHTML = scenes(S).map((h, i) => `<div class="sc" data-s="${i}">${h}</div>`).join('');
+  go(step, true);
+}
+function go(i, force){
+  if (i < 0 || i > 5) return;
+  const changed = i !== step || force; step = i;
+  const s = STEPS[i], S = STORIES[story], L = LIKE[s.k];
+  $$('.st').forEach((b, j) => b.setAttribute('aria-current', j === i ? 'step' : 'false'));
+  $('#fill').style.width = `calc(${i} * (83.34% / 5))`;
+  $$('.sc').forEach(el => { const on = +el.dataset.s === i; if (on && changed) { const h = el.innerHTML; el.innerHTML = ''; void el.offsetWidth; el.innerHTML = h; } el.classList.toggle('on', on); });
+  const ex = $('#explain'); ex.style.setProperty('--c', C(s.k)); ex.style.setProperty('--ct', CT(s.k));
+  ex.innerHTML = `<span class="tag">Step ${i + 1} of 6</span><h2>${s.n}</h2><p class="one">${ONE[s.k]}</p>
+    <div class="like">${ICO(s.ico)}<p><b>Think of it as ${L[0]}.</b> ${L[1]}</p></div>
+    <p class="ex"><b>${esc(S.label)}:</b> ${esc(S.ex[s.k])}</p>
+    <div class="ctrl"><button class="btn" id="prev" ${i === 0 ? 'disabled' : ''}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 5l-7 7 7 7"/></svg>Back</button>
+      <button class="btn primary" id="next">${i === 5 ? 'Start again' : 'Next step'}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 5l7 7-7 7"/></svg></button>
+      <button class="btn" id="play" aria-pressed="${playing}">${playing ? 'Pause' : 'Play all'}</button><span class="hint">← → to move</span></div>`;
+  $('#prev').onclick = () => { stop(); go(step - 1); };
+  $('#next').onclick = () => { stop(); go(step === 5 ? 0 : step + 1); };
+  $('#play').onclick = () => playing ? stop() : play();
+  if (i === 4) runCalc();
+}
+function runCalc(){
+  countT.forEach(clearTimeout); countT = [];
+  const sc = $('.sc[data-s="4"]'); if (!sc) return;
+  sc.querySelectorAll('[data-m]').forEach((m, j) => countT.push(setTimeout(() => m.classList.add('y'), RM ? 0 : 400 + j * 450)));
+  sc.querySelectorAll('[data-count]').forEach(el => {
+    const to = +el.dataset.count, dec = +(el.dataset.dec || 0), t0 = performance.now(), dur = RM ? 1 : 1500;
+    const fmt = v => dec ? v.toFixed(dec) : Math.round(v).toLocaleString('en-US');
+    const tick = t => { const p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3); el.textContent = fmt(to * e); if (p < 1) requestAnimationFrame(tick); };
+    requestAnimationFrame(tick);
+  });
+  countT.push(setTimeout(() => { const r = sc.querySelector('[data-res]'); if (r) r.classList.add('done'); }, RM ? 0 : 1800));
+}
+function play(){ playing = true; go(step); timer = setInterval(() => { if (step === 5) { stop(); return; } go(step + 1); }, 6500); }
+function stop(){ playing = false; clearInterval(timer); const b = $('#play'); if (b) { b.textContent = 'Play all'; b.setAttribute('aria-pressed', 'false'); } }
+$$('[data-story]').forEach(b => b.addEventListener('click', () => { story = b.dataset.story; try { localStorage.setItem('vc-story', story); } catch(e) {} stop(); render(); }));
+document.addEventListener('keydown', e => {
+  if (e.target.closest('input,textarea')) return;
+  const inSteps = $('#steps').getBoundingClientRect(); const visible = inSteps.top < innerHeight && inSteps.bottom > 0;
+  if (!visible) return;
+  if (e.key === 'ArrowRight') { stop(); go(Math.min(5, step + 1)); }
+  else if (e.key === 'ArrowLeft') { stop(); go(Math.max(0, step - 1)); }
+  else if (e.key === ' ' && !e.target.closest('button')) { e.preventDefault(); playing ? stop() : play(); }
+});
+
+/* ---------- global and local ---------- */
+const ZCAP = ['At Group level, everyone shares the same entity, the same field names and the same group frame of tax identifiers.',
+  'Each business line runs its own instance. It adds its own reasons beneath the group frame and sets its own thresholds.',
+  'A business unit takes the model up in its country. Its national identifiers sit beneath the group frame. Nothing local is lost, and everything still adds up at Group level.'];
+function zoom(z){
+  $$('[data-z]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.z === z));
+  $$('.lv').forEach(l => { const n = +l.dataset.l; l.classList.toggle('dim', n > z); l.classList.toggle('focus', n === z); });
+  $('#zcap').textContent = ZCAP[z];
+}
+$$('[data-z]').forEach(b => b.addEventListener('click', () => { clearInterval(zt); zoom(+b.dataset.z); }));
+let zt = null; onView($('#local'), () => { let z = 0; zoom(0); if (!RM) zt = setInterval(() => { z = (z + 1) % 3; zoom(z); }, 3200); });
+zoom(0);
+
+/* ---------- metadata ---------- */
+const TAGS = [['What', 'share of employees who used their card'], ['Answer', SF.answer], ['Client', 'Grupo Herrera · ID 000184'],
+  ['As of', '2026-10-31'], ['Fresh', SF.fresh.toLowerCase()], ['Owner', SF.owner], ['From', SF.sources.join(' · ')],
+  ['Trust', SF.label], ['Applies to', SF.bl], ['Personal data', 'counted, never named']];
+const TRACE = [
+  ['Understand the question', `Finds the question "${SF.question}" and its answer, ${SF.answer}, with the written rule.`, 'reads: definition · rule · glossary'],
+  ['Find the right client', 'Recognises Grupo Herrera by its Edenred client ID, not by its name.', 'reads: unique ID · identity grade A'],
+  ['Check the scope', `Sofia works in ${SF.bl}. The answer applies there. Another business line would only see "known to Edenred".`, 'reads: business line · access rules'],
+  ['Check the trust', 'The data is from 31 October, as the rule needs. Its trust label (here an example: C, local use) is enough for this use. No asset is scored yet in V1.', 'reads: freshness · certification score'],
+  ['Protect people', 'Counts employees who used their card. Never shows who they are.', 'reads: personal data notes'],
+  ['Answer with its sources', 'Gives the answer, the rule, the owner and the date.', 'reads: owner · lineage']
+];
+$('#tags').innerHTML = TAGS.map(t => `<span>${esc(t[0])}: <b>${esc(t[1])}</b></span>`).join('');
+$('#trace').innerHTML = TRACE.map((t, i) => `<div class="tr"><span class="n">${i + 1}</span><div><b>${esc(t[0])}</b><p>${esc(t[1])}</p><span class="md">${esc(t[2])}</span></div></div>`).join('');
+let mt = [];
+function labels(){ mt.forEach(clearTimeout); mt = []; const tg = $$('#tags span'); tg.forEach(s => s.classList.remove('on')); $('#bareq').textContent = 'What is this? Can I use it?';
+  tg.forEach((s, i) => mt.push(setTimeout(() => { s.classList.add('on'); if (i === tg.length - 1) $('#bareq').textContent = 'Now anyone can use it, safely.'; }, RM ? 0 : 600 + i * 380))); }
+function agent(){ const tr = $$('.tr'); tr.forEach(t => t.classList.remove('on')); $('#final').classList.remove('on');
+  tr.forEach((t, i) => mt.push(setTimeout(() => t.classList.add('on'), RM ? 0 : 900 + i * 900)));
+  mt.push(setTimeout(() => $('#final').classList.add('on'), RM ? 0 : 900 + tr.length * 900)); }
+$('#relabel').onclick = labels; $('#replay').onclick = agent;
+onView($('#meta'), () => { labels(); agent(); });
+
+/* ---------- words ---------- */
+$('#wordgrid').innerHTML = WORDS.map(w => `<div class="w" style="--c:${C(w[0])}"><h3>${esc(w[1])}</h3><p>${esc(w[2])}</p><span class="e">For example: ${esc(w[3])}</span></div>`).join('');
+
+/* ---------- quiz ---------- */
+let score = 0, answered = 0;
+$('#quizbox').innerHTML = QUIZ.map((q, i) => `<div class="qq" data-q="${i}"><p>${i + 1}. ${esc(q[0])}</p><div class="opts">${QOPTS.map(s => `<button data-k="${s.k}" style="--c:${C(s.k)}"><i></i>${s.n}</button>`).join('')}</div><p class="fb" aria-live="polite"></p></div>`).join('')
+  + `<p class="score" id="score">Tap one answer for each sentence.</p>`;
+$('#quizbox').addEventListener('click', e => {
+  const b = e.target.closest('.opts button'); if (!b) return;
+  const box = b.closest('.qq'); if (box.dataset.done) return;
+  const q = QUIZ[+box.dataset.q], right = b.dataset.k === q[1];
+  box.dataset.done = '1'; answered++; if (right) score++;
+  b.classList.add(right ? 'right' : 'wrong');
+  if (!right) box.querySelector(`[data-k="${q[1]}"]`).classList.add('right');
+  box.querySelector('.fb').textContent = (right ? 'Yes. ' : 'Not quite. ') + q[2];
+  $('#score').textContent = answered === QUIZ.length ? `${score} of ${QUIZ.length} right. ${score === QUIZ.length ? 'You know the chain.' : 'Walk through the page again, then try once more.'}` : `${score} of ${answered} right so far.`;
+});
+
+/* ---------- hero: data travels along the six stations ---------- */
+const cv = $('#heroCanvas'), cx = cv.getContext('2d');
+let W = 0, H = 0, parts = [];
+const col = k => getComputedStyle(document.documentElement).getPropertyValue('--' + k).trim();
+function size(){ const r = cv.getBoundingClientRect(), d = devicePixelRatio || 1; W = r.width; H = r.height; cv.width = W * d; cv.height = H * d; cx.setTransform(d, 0, 0, d, 0, 0); }
+function xs(){ const pad = Math.max(40, W * .06); return STEPS.map((s, i) => pad + i * (W - 2 * pad) / 5); }
+function draw(){
+  cx.clearRect(0, 0, W, H);
+  const X = xs(), y = 58, small = W < 520;
+  const g = cx.createLinearGradient(X[0], 0, X[5], 0); STEPS.forEach((s, i) => g.addColorStop(i / 5, col(s.k)));
+  cx.lineWidth = 6; cx.lineCap = 'round'; cx.strokeStyle = g; cx.beginPath(); cx.moveTo(X[0], y); cx.lineTo(X[5], y); cx.stroke();
+  parts.forEach(p => { if (!RM) p.x += p.v; if (p.x > 1) p.x = 0; });
+  parts.forEach(p => {
+    const px = X[0] + p.x * (X[5] - X[0]), stage = Math.min(5, Math.floor(p.x * 5 + .001)), spread = Math.max(0, 1 - p.x / .6) * 16;
+    cx.fillStyle = col(STEPS[stage].k); cx.beginPath(); cx.arc(px, y + p.o * spread, p.x > .6 ? 6 : 4.5, 0, 7); cx.fill();
+  });
+  STEPS.forEach((s, i) => {
+    cx.fillStyle = col('surface'); cx.strokeStyle = col(s.k); cx.lineWidth = 5;
+    cx.beginPath(); cx.arc(X[i], y, small ? 10 : 13, 0, 7); cx.fill(); cx.stroke();
+    cx.fillStyle = col('ink'); cx.font = `700 ${small ? 10.5 : 13}px Manrope, system-ui, sans-serif`; cx.textAlign = 'center';
+    const lines = small ? [s.short] : s.n === 'System of Record' ? ['System of', 'Record'] : s.n.split(' ');
+    lines.forEach((l, j) => cx.fillText(l, X[i], y + 34 + j * 16));
+  });
+  if (!RM) requestAnimationFrame(draw);
+}
+parts = Array.from({length: 18}, (_, i) => ({x: i / 18, v: .0016 + (i % 3) * .0004, o: (i % 3) - 1}));
+size(); draw();
+addEventListener('resize', () => { size(); if (RM) draw(); });
+
+/* ---------- model slots: the canonical model, lists, global and local, footer ---------- */
+const CN = VC.canon;
+$('#canonSrc').innerHTML = CN.sources.map((x, i) => `<g transform="translate(10,${14 + i * 80})"><rect width="240" height="70" rx="12" fill="var(--sor-t)" stroke="var(--sor)" stroke-width="1.5"/>
+  <text x="14" y="24" font-weight="700" fill="var(--ink)">${esc(x[0])}</text><text class="mono" x="14" y="46" font-size="12" fill="var(--muted)">${esc(x[1])}</text><text class="mono" x="14" y="62" font-size="12" fill="var(--muted)">${esc(x[2])}</text></g>`).join('');
+$('#canonCard').innerHTML = `<rect width="370" height="${60 + CN.fields.length * 26}" rx="16" fill="var(--surface)" stroke="var(--cert)" stroke-width="2.5"/>
+  <rect width="370" height="44" rx="16" fill="var(--cert-t)"/><text x="18" y="28" font-weight="700" font-size="16" fill="var(--ink)">Entity · ${esc(CN.entity)}</text>
+  <text x="352" y="28" text-anchor="end" font-size="11.5" fill="var(--cert)">canonical model</text>
+  ${CN.fields.map((f, i) => `<text class="mono" x="18" y="${72 + i * 26}" font-size="12.5" fill="var(--cert)">${esc(f[0])}</text><text x="196" y="${72 + i * 26}" font-size="12" fill="var(--muted)">${esc(f[1])}</text>`).join('')}`;
+const pills = a => a.map((x, i) => `<span style="--i:${i + 1}">${esc(x)}</span>`).join('');
+$('#pStd').innerHTML = pills(VC.inspire.standards); $('#pProg').innerHTML = pills(VC.inspire.programs); $('#pSoft').innerHTML = pills(VC.inspire.software);
+const LS = VC.lists;
+$('#rawvals').innerHTML = LS.mapping.raw.map((x, i) => `<span style="animation-delay:${i * .2}s">${esc(x[0])} <small>${esc(x[1])}</small></span>`).join('');
+$('#codebox').innerHTML = `<span class="eyebrow" style="color:var(--cert)">Reference list · ${esc(LS.mapping.list)}</span><span class="c">${esc(LS.mapping.code)}</span><span>Label: ${esc(LS.mapping.label)}</span>
+  <span class="muted" style="font-size:13px">Other codes: ${LS.mapping.others.map(esc).join(' · ')}. Valid from ${esc(LS.mapping.valid_from || '')}.</span>`;
+const tree = (g, ls) => `<div class="tree"><span class="g">${esc(g)}</span>${ls.map(l => `<span class="l">${esc(l)}</span>`).join('')}</div>`;
+const kind = (h, d, t, who) => `<div class="kind"><span class="h">${h}</span><span class="d">${d}</span>${t}<span class="who">${who}</span></div>`;
+$('#kinds').innerHTML =
+  kind('One group list', 'Every country uses the same values.', tree(LS.group_list.name, LS.group_list.codes), 'Owned by the Group')
+  + kind('A group frame, local detail beneath', 'The Group sets the top. Each country adds its own values under it.', tree(`${LS.group_frame.name} · ${LS.group_frame.parent}`, LS.group_frame.children.map(c => `${c[0]} · ${c[1]}`)), 'Frame by the Group, detail by the country')
+  + kind('A local list, mapped', 'The country keeps its own list and maps it to ours.', tree(`${LS.local_list.name}${LS.local_list.standard ? ' (' + LS.local_list.standard + ')' : ''}`, [LS.local_list.codes.join(' · '), '+ local values']), 'Owned locally, mapped once')
+  + kind('A world standard, held whole', 'Pinned to its version, never copied by hand.', `<div class="tree">${LS.whole.map(w => `<span class="g">${esc(w[2])}: ${w[1].toLocaleString('en-US')} codes</span><span class="l">${esc(w[0])}</span>`).join('')}</div>`, 'Owned by the standard');
+$('#never').innerHTML = `<span class="old">${esc(LS.retired_example)}</span><span>→</span><span><b>A code is never deleted or reused.</b> It gets an end date, so old records still make sense.</span>`;
+const Z = VC.zoom, zi = a => a.map(x => `<span>${esc(x)}</span>`).join('');
+$('#z0').innerHTML = zi([`Entity: ${CN.entity}`, ...Z.group, LS.group_list.name]);
+$('#z1').innerHTML = zi(['Benefits & Engagement', 'Mobility', `${Z.reasons.join(' · ')} + their own reasons`, 'their own thresholds']);
+$('#z2').innerHTML = zi([...Z.national, 'local tariffs', 'local fields kept in raw']);
+$('#final').innerHTML = `Yes, active. It ordered every month and 95% of its employees used their card.<small>Source: ${esc(SF.answer)} · owner: ${esc(SF.owner)} · data as of 2026-10-31 · ${esc(SF.bl)} only.</small>`;
+$$('[data-v="entities"]').forEach(e => e.textContent = VC.counts.entities);
+$$('[data-v="version"]').forEach(e => e.textContent = VC.meta.version + (VC.meta.build ? ' · ' + VC.meta.build : ''));
+
+render();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+# Presentation copy of the value chain page (build/value-chain.html): the people, the invented records and numbers,
+# and the plain-English narration. Keyed by model IDs. Every model fact on the page — questions, decisions, Systems of
+# Record, entities and their field names, identity rules, bridges, business rules, owners, freshness, list codes,
+# standards, programs and software, counts — is read from the model by tools/valuechain.py. Never type a model fact here.
+# Field names listed here are checked against the entity's key fields; a name the entity does not have is left out
+# and named in the build output.
+
+stories:
+  client:
+    question: q.q_active
+    complex_asset: ca.f_active
+    asset_360: a360.client360
+    who: '<b>Anna</b>, account manager, prepares the yearly review of <b>Grupo Herrera</b>, an invented client.'
+    initials: A
+    kind: client
+    systems:
+      - sor: sor.sales
+        entity: ent.client
+        record: ['Account: Grupo Herrera SA', 'Tax ID: GHE850101AB1', 'Segment: Key']
+        fields: [['Account', legal_name], ['Segment', client_segment]]
+      - sor: sor.order-capture
+        entity: ent.sales-order
+        record: ['Customer: GRUPO HERRERA', 'Order 4410 · 3 Oct', 'Meal cards · 1,240']
+        fields: [['Customer', client_ref], ['Order 4410', sales_order_number]]
+      - sor: sor.transaction-processing
+        entity: ent.transaction
+        record: ['Client code: C-4410', 'Card payments, Oct', '1,180 cards used']
+        fields: [['Client code', client_program_ref], ['Card payments', transaction_type]]
+    unique_id: Edenred client ID 000184
+    grade: A
+    bridges: [brg.b1, brg.b3, brg.b4]
+    calc: client
+    answer: 'Yes. It orders every month, and 95% of its employees used their card.'
+    examples:
+      sor: Three systems know Grupo Herrera. Each one writes its name in its own way.
+      int: Each system sends its data at the pace the questions need.
+      cert: '"Account", "Customer" and "Client code" all become one entity: the Client.'
+      prim: Eight records in two CRM organisations, billing and the card platform become one client.
+      cx: 'August, September and October: orders every month. 1,180 of 1,240 employees used their card.'
+      q: Anna gets her answer before the review, with the rule and the owner behind it.
+  vehicle:
+    question: q.qv_cpk
+    complex_asset: ca.fv_cpk
+    asset_360: a360.vehicle360
+    who: '<b>Marco</b>, fleet manager, looks for the vehicles that cost the most per km.'
+    initials: M
+    kind: vehicle
+    systems:
+      - sor: sor.fleet-management
+        entity: ent.vehicle
+        record: ['Vehicle: Pickup', 'Plate: ABC1C34', 'Depot: North']
+        fields: [['Plate', registration_plate], ['Pickup', vehicle_class]]
+      - sor: sor.transaction-processing
+        entity: ent.transaction
+        record: ['Card 7781', 'Fill-up: 62 L diesel', '€98.40 · 14 Sep']
+        fields: [['Fill-up', transaction_type], ['Card 7781', card_ref]]
+      - sor: sor.telematics
+        entity: ent.telematics-device
+        record: ['Device T-22', 'Linked to: Pickup', '2,860 km in Sept']
+        fields: [['Device T-22', telematics_device_id], ['Linked to', vehicle_ref]]
+    unique_id: Edenred Vehicle ID 004521
+    grade: C
+    bridges: [brg.bv1, brg.bv2, brg.bv3]
+    calc: vehicle
+    answer: 'Pickup 004521 has the highest cost per km in the fleet: €1.20 for energy alone.'
+    examples:
+      sor: 'Three systems know the pickup: by its plate, by its fuel card, by its telematics device.'
+      int: Each system sends its data at the pace the questions need.
+      cert: A fill-up becomes a Transaction, the van a Vehicle, the box a Telematics Device.
+      prim: Card 7781, plate ABC1C34 and device T-22 are the same pickup — one vehicle.
+      cx: €3,420 of energy in September ÷ 2,860 km of trusted distance = €1.20 per km.
+      q: Marco sees the pickup at the top of his list, and why.
+
+# Sofia's search result: the plain meaning and what it is not. Owner, freshness, sources and business lines come from the model.
+sofia:
+  meaning: The client orders every month and its people use the cards.
+  not_the_same_as: 'Client status "live": a contract exists.'
+  example_label: example label C, local use
+
+# The canonical model illustration: invented field names of source systems (the systems' own names, not ours).
+source_shapes:
+  - [Salesforce · Account, 'Name · BillingCountry', 'Tax_ID__c · Segment__c']
+  - [Oracle ERP · Customer, 'PARTY_NAME · TAX_REF', CUST_STATUS]
+  - [Zuora · Billing account, 'accountName · status', crmId]
+  - [Card platform · Client, 'client_code · company', state]
+canonical_entity: ent.client
+
+# Sources of inspiration. Each is shown only if the model holds it: a standard cited by an entity or a list,
+# a portal code of vs.portal-and-app, a system of objects/systems.
+inspiration:
+  standards: [ISO 3166, ISO 4217, ISO 20022, ISO 8583, ISO 18245, ISO 3779, OCPI, OCPP, EN 16931, GS1]
+  programs: [SUMMIT, SMARTER]
+  software: [Salesforce, Oracle Cloud ERP (SAXO), Zuora, Jira, Confluence & SharePoint · Microsoft 365, Workday, Genesys, Medallia]
+
+# Reference lists shown, by kind. Codes, labels, parents and counts come from the model.
+lists:
+  mapping: {list: vs.client-segment, code: KEY_ACCOUNT, raw: [['Key acct', CRM], ['KA', billing], ['GRAND COMPTE', card platform], ['key account', spreadsheet]]}
+  group_list: vs.client-segment
+  group_frame: {list: vs.payment-method, parent: TRANSFER}
+  local_list: vs.energy-tariffs-time-of-use-prices-grid-fees
+  standards_held_whole: [vs.country, vs.currency, vs.merchant-category]
+  retired_example: SILVER
+
+# The zoom from Group to business unit.
+zoom:
+  frame_list: vs.tax-identifier-type
+  reasons_list: vs.reason-code

@@ -17,6 +17,7 @@ python3 tools/agentic.py uc.<id> [inst.<id>]   # agentic lineage of a use case: 
 python3 tools/explorer.py                # build/explorer.html from the model; export.py runs it
 python3 tools/register.py                # build/governance-register.yaml, the governance register; export.py runs it
 python3 tools/business_lines.py [id]     # the business lines an object applies to, read from the model; never type them in
+python3 tools/valuechain.py              # build/value-chain.html, the value chain for newcomers; export.py runs it
 ```
 
 CI (`.github/workflows/model.yml`) runs the merge gate on pull requests, then validates and builds on every push.

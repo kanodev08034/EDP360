@@ -94,6 +94,7 @@ python3 tools/draft_events.py           # draft the event type of every entity t
 python3 tools/explorer.py               # build/explorer.html, the Explorer page; export.py runs it
 python3 tools/register.py               # build/governance-register.yaml, the governance register; export.py runs it
 python3 tools/business_lines.py [id]    # the business lines each object applies to, read from the model
+python3 tools/valuechain.py             # build/value-chain.html, the value chain for newcomers; export.py runs it
 ```
 
 `build/canonical-model.yaml` is the release model file of the V1 Baseline, built from the objects.
@@ -101,6 +102,10 @@ python3 tools/business_lines.py [id]    # the business lines each object applies
 ## The Explorer
 
 `build/explorer.html` is the EDP 360 Explorer: one page that walks from each business question back to the systems that hold the data, for data product owners and engineers. `tools/explorer.py` builds it from the model on every export, so it always shows the release in `framework/meta.yaml`. Never edit the page. Its app code is `tools/templates/explorer.html`. The few words the model does not hold — personas, plain-English descriptions, the narration of the walk-throughs — are in `tools/templates/explorer-copy.json`, keyed by object IDs; copy whose ID no longer exists is left out and named in the build output. A 360 with no question yet is not shown. In CI the page is stamped with the commit.
+
+## The value chain page
+
+`build/value-chain.html` explains EDP 360 to someone who knows neither the data nor the systems: the six steps from System of Record to question, told with one Client360 and one Vehicle360 question, then the canonical model, reference lists, global and local, and metadata for people and agents. `tools/valuechain.py` builds it from the model on every export: questions, Systems of Record, entities and field names, identity rules, bridges, business rules, owners, freshness, list codes, standards, programs and software, counts. `tools/templates/value-chain-copy.yaml` keeps only the people, invented records and numbers, and the narration; copy that points to something the model does not hold is left out and named in the build output. Never edit the page.
 
 ## The governance register
 
