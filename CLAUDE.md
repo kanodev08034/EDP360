@@ -14,6 +14,7 @@ python3 tools/lineage.py <id>             # what an object serves and where it c
 python3 tools/draft_events.py             # draft the event type of a new entity; never overwrites
 python3 tools/freshness.py                # the freshness each System of Record must deliver, pulled by its strictest question
 python3 tools/agentic.py uc.<id> [inst.<id>]   # agentic lineage of a use case: journeys → tools → assets → System of Record
+python3 tools/explorer.py                # build/explorer.html from the model; export.py runs it
 ```
 
 CI (`.github/workflows/model.yml`) runs the merge gate on pull requests, then validates and builds on every push.
@@ -21,7 +22,7 @@ CI (`.github/workflows/model.yml`) runs the merge gate on pull requests, then va
 ## How a change is made
 
 1. Branch from `main`: `prop/<short-name>` for a model change, `docs/<short-name>` for anything else.
-2. Edit the objects. Never edit `build/` by hand: run `tools/export.py` and commit what it writes.
+2. Edit the objects. Never edit `build/` by hand: run `tools/export.py` and commit what it writes. The Explorer's wording lives in `tools/templates/explorer-copy.json`; never type a model fact there.
 3. Add a proposal, `governance/proposals/prop.<short-name>.yaml`: status `open`, `review_by` a role, and `targets` listing every object it touches. New objects carry `status: proposed` and `release: next`.
 4. Run the validator and the merge gate, then open a pull request whose body starts `Proposal: prop.<id>`.
 5. Only a ruling sets `baseline` or `canonical`. That needs a file in `governance/rulings` and a line `Ruling: rul.<id>` in the pull request; the gate refuses otherwise. Never write a ruling on your own initiative: GC or the Design Authority decides, and Claude only drafts.

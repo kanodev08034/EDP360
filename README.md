@@ -91,9 +91,14 @@ python3 tools/import_crosswalk.py <sheet.csv> vs.evse-status bind.mobility.ev-ch
 python3 tools/import_bindings.py build/bindings/inst.mobility.csv
 python3 tools/check_pr.py --changed <files> --body <pr.txt>
 python3 tools/draft_events.py           # draft the event type of every entity that has none; never overwrites
+python3 tools/explorer.py               # build/explorer.html, the Explorer page; export.py runs it
 ```
 
 `build/canonical-model.yaml` is the release model file of the V1 Baseline, built from the objects.
+
+## The Explorer
+
+`build/explorer.html` is the EDP 360 Explorer: one page that walks from each business question back to the systems that hold the data, for data product owners and engineers. `tools/explorer.py` builds it from the model on every export, so it always shows the release in `framework/meta.yaml`. Never edit the page. Its app code is `tools/templates/explorer.html`. The few words the model does not hold — personas, plain-English descriptions, the narration of the walk-throughs — are in `tools/templates/explorer-copy.json`, keyed by object IDs; copy whose ID no longer exists is left out and named in the build output. A 360 with no question yet is not shown. In CI the page is stamped with the commit.
 
 ## Agentic lineage
 
